@@ -1,0 +1,2274 @@
+{
+ "project": "project2",
+ "episodes": [
+  {
+   "ep": "EP001",
+   "title": "放榜日",
+   "score": 50.5,
+   "grade": "D",
+   "scenes": 1,
+   "est_sec": 113.0,
+   "target": 75.0,
+   "dialog_lines": 1,
+   "dialog_chars": 8,
+   "action_chars": 891,
+   "open_hook": "none",
+   "end_hook": "none",
+   "payoff_score": 11.5,
+   "payoff_types": 3,
+   "fore_score": 0,
+   "world_score": 10,
+   "dlg_score": 15.0,
+   "pace": 50.5,
+   "e": 0,
+   "w": 3,
+   "i": 2,
+   "issues": [
+    {
+     "level": "warn",
+     "cat": "开场",
+     "line": 0,
+     "msg": "开头 4 行没有出现冲突/悬念词，前 3 秒可能抓不住人",
+     "fix": "把协议、钱、婚约、威胁或问题提到第一句"
+    },
+    {
+     "level": "warn",
+     "cat": "结尾",
+     "line": 0,
+     "msg": "结尾没有新问题/新信息，缺下一集钩子",
+     "fix": "最后一句改成问句、威胁、身份揭示或新人物进场"
+    },
+    {
+     "level": "warn",
+     "cat": "节奏",
+     "line": 0,
+     "msg": "估算 113s，超过目标 75s 的 1.45 倍",
+     "fix": "合并重复场次或删解释"
+    },
+    {
+     "level": "info",
+     "cat": "人物",
+     "line": 0,
+     "msg": "「身后传来禁军的呼喝声」独占 100% 台词，对手戏可能失衡",
+     "fix": "给对手角色一句能立住的反击"
+    },
+    {
+     "level": "info",
+     "cat": "时间线",
+     "line": 5,
+     "msg": "场次「EP001-SC001」没有可识别的时间标识（上午/午后/夜…）",
+     "fix": "在场景标题末尾补时间标识，例如「· 午后」"
+    }
+   ]
+  },
+  {
+   "ep": "EP002",
+   "title": "追杀",
+   "score": 56.5,
+   "grade": "D",
+   "scenes": 1,
+   "est_sec": 103.2,
+   "target": 75.0,
+   "dialog_lines": 0,
+   "dialog_chars": 0,
+   "action_chars": 826,
+   "open_hook": "none",
+   "end_hook": "strong",
+   "payoff_score": 4.5,
+   "payoff_types": 1,
+   "fore_score": 0,
+   "world_score": 10,
+   "dlg_score": 15.0,
+   "pace": 56.5,
+   "e": 0,
+   "w": 1,
+   "i": 4,
+   "issues": [
+    {
+     "level": "warn",
+     "cat": "开场",
+     "line": 0,
+     "msg": "开头 4 行没有出现冲突/悬念词，前 3 秒可能抓不住人",
+     "fix": "把协议、钱、婚约、威胁或问题提到第一句"
+    },
+    {
+     "level": "info",
+     "cat": "爽点",
+     "line": 0,
+     "msg": "爽点类型只有 1 种，密度 8.7",
+     "fix": "中段补一次打脸/护短/身份揭示"
+    },
+    {
+     "level": "info",
+     "cat": "爽点",
+     "line": 0,
+     "msg": "最长 42 行没有爽点，节奏可能塌",
+     "fix": "在空档处加一个信息差或小反转"
+    },
+    {
+     "level": "info",
+     "cat": "时间线",
+     "line": 5,
+     "msg": "场次「EP002-SC001」没有可识别的时间标识（上午/午后/夜…）",
+     "fix": "在场景标题末尾补时间标识，例如「· 午后」"
+    },
+    {
+     "level": "info",
+     "cat": "表演",
+     "line": 31,
+     "msg": "静态动作：陈知白攥紧玉玺，指节发白。他想起父亲说过的话：知白，做人要堂堂正正，宁可站着死，",
+     "fix": "给人物一个具体动作或空间变化"
+    }
+   ]
+  },
+  {
+   "ep": "EP003",
+   "title": "入城",
+   "score": 44.0,
+   "grade": "D",
+   "scenes": 1,
+   "est_sec": 101.8,
+   "target": 75.0,
+   "dialog_lines": 5,
+   "dialog_chars": 44,
+   "action_chars": 744,
+   "open_hook": "none",
+   "end_hook": "none",
+   "payoff_score": 0.0,
+   "payoff_types": 0,
+   "fore_score": 0,
+   "world_score": 10,
+   "dlg_score": 15.0,
+   "pace": 44.0,
+   "e": 0,
+   "w": 3,
+   "i": 4,
+   "issues": [
+    {
+     "level": "warn",
+     "cat": "开场",
+     "line": 0,
+     "msg": "开头 4 行没有出现冲突/悬念词，前 3 秒可能抓不住人",
+     "fix": "把协议、钱、婚约、威胁或问题提到第一句"
+    },
+    {
+     "level": "warn",
+     "cat": "结尾",
+     "line": 0,
+     "msg": "结尾没有新问题/新信息，缺下一集钩子",
+     "fix": "最后一句改成问句、威胁、身份揭示或新人物进场"
+    },
+    {
+     "level": "warn",
+     "cat": "爽点",
+     "line": 0,
+     "msg": "没有识别到明确的爽点/反转/身份/金钱兑现",
+     "fix": "至少加一个可见的得失或身份落差"
+    },
+    {
+     "level": "info",
+     "cat": "爽点",
+     "line": 0,
+     "msg": "最长 37 行没有爽点，节奏可能塌",
+     "fix": "在空档处加一个信息差或小反转"
+    },
+    {
+     "level": "info",
+     "cat": "时间线",
+     "line": 5,
+     "msg": "场次「EP003-SC001」没有可识别的时间标识（上午/午后/夜…）",
+     "fix": "在场景标题末尾补时间标识，例如「· 午后」"
+    },
+    {
+     "level": "info",
+     "cat": "表演",
+     "line": 27,
+     "msg": "静态动作：陈知白的手停住了。（他们在怕。他们怕这身衣服。这就够了。）",
+     "fix": "给人物一个具体动作或空间变化"
+    },
+    {
+     "level": "info",
+     "cat": "表演",
+     "line": 63,
+     "msg": "静态动作：他低头看着自己的手，那双手还在微微颤抖，像风中的枯叶。",
+     "fix": "给人物一个具体动作或空间变化"
+    }
+   ]
+  },
+  {
+   "ep": "EP004",
+   "title": "县令",
+   "score": 44.0,
+   "grade": "D",
+   "scenes": 1,
+   "est_sec": 124.7,
+   "target": 75.0,
+   "dialog_lines": 2,
+   "dialog_chars": 21,
+   "action_chars": 964,
+   "open_hook": "none",
+   "end_hook": "none",
+   "payoff_score": 5.0,
+   "payoff_types": 2,
+   "fore_score": 0,
+   "world_score": 10,
+   "dlg_score": 15.0,
+   "pace": 44.0,
+   "e": 0,
+   "w": 3,
+   "i": 6,
+   "issues": [
+    {
+     "level": "warn",
+     "cat": "开场",
+     "line": 0,
+     "msg": "开头 4 行没有出现冲突/悬念词，前 3 秒可能抓不住人",
+     "fix": "把协议、钱、婚约、威胁或问题提到第一句"
+    },
+    {
+     "level": "warn",
+     "cat": "结尾",
+     "line": 0,
+     "msg": "结尾没有新问题/新信息，缺下一集钩子",
+     "fix": "最后一句改成问句、威胁、身份揭示或新人物进场"
+    },
+    {
+     "level": "warn",
+     "cat": "节奏",
+     "line": 0,
+     "msg": "估算 125s，超过目标 75s 的 1.45 倍",
+     "fix": "合并重复场次或删解释"
+    },
+    {
+     "level": "info",
+     "cat": "爽点",
+     "line": 0,
+     "msg": "爽点类型只有 2 种，密度 6.3",
+     "fix": "中段补一次打脸/护短/身份揭示"
+    },
+    {
+     "level": "info",
+     "cat": "爽点",
+     "line": 0,
+     "msg": "最长 36 行没有爽点，节奏可能塌",
+     "fix": "在空档处加一个信息差或小反转"
+    },
+    {
+     "level": "info",
+     "cat": "时间线",
+     "line": 5,
+     "msg": "场次「EP004-SC001」没有可识别的时间标识（上午/午后/夜…）",
+     "fix": "在场景标题末尾补时间标识，例如「· 午后」"
+    },
+    {
+     "level": "info",
+     "cat": "表演",
+     "line": 43,
+     "msg": "静态动作：县衙门口，一个年轻人背着手站着。黑色的蟒袍，金线刺绣，在太阳下闪闪发亮。那背影挺",
+     "fix": "给人物一个具体动作或空间变化"
+    },
+    {
+     "level": "info",
+     "cat": "表演",
+     "line": 61,
+     "msg": "静态动作：陈知白开口，声音比自己想象的稳。他缓缓转身，居高临下地看着那颗油亮的脑袋。",
+     "fix": "给人物一个具体动作或空间变化"
+    },
+    {
+     "level": "info",
+     "cat": "表演",
+     "line": 83,
+     "msg": "静态动作：陈知白看着跪在地上的县令，心中涌起一种奇异的感觉。",
+     "fix": "给人物一个具体动作或空间变化"
+    }
+   ]
+  },
+  {
+   "ep": "EP005",
+   "title": "试探",
+   "score": 60.5,
+   "grade": "C",
+   "scenes": 1,
+   "est_sec": 93.2,
+   "target": 75.0,
+   "dialog_lines": 3,
+   "dialog_chars": 15,
+   "action_chars": 722,
+   "open_hook": "none",
+   "end_hook": "none",
+   "payoff_score": 11.5,
+   "payoff_types": 3,
+   "fore_score": 5.0,
+   "world_score": 10,
+   "dlg_score": 15.0,
+   "pace": 60.5,
+   "e": 0,
+   "w": 2,
+   "i": 1,
+   "issues": [
+    {
+     "level": "warn",
+     "cat": "开场",
+     "line": 0,
+     "msg": "开头 4 行没有出现冲突/悬念词，前 3 秒可能抓不住人",
+     "fix": "把协议、钱、婚约、威胁或问题提到第一句"
+    },
+    {
+     "level": "warn",
+     "cat": "结尾",
+     "line": 0,
+     "msg": "结尾没有新问题/新信息，缺下一集钩子",
+     "fix": "最后一句改成问句、威胁、身份揭示或新人物进场"
+    },
+    {
+     "level": "info",
+     "cat": "爽点",
+     "line": 0,
+     "msg": "最长 40 行没有爽点，节奏可能塌",
+     "fix": "在空档处加一个信息差或小反转"
+    }
+   ]
+  },
+  {
+   "ep": "EP006",
+   "title": "第一个小动作",
+   "score": 66.0,
+   "grade": "C",
+   "scenes": 1,
+   "est_sec": 74.5,
+   "target": 75.0,
+   "dialog_lines": 0,
+   "dialog_chars": 0,
+   "action_chars": 596,
+   "open_hook": "none",
+   "end_hook": "strong",
+   "payoff_score": 9.0,
+   "payoff_types": 2,
+   "fore_score": 5.0,
+   "world_score": 10,
+   "dlg_score": 15.0,
+   "pace": 66.0,
+   "e": 1,
+   "w": 1,
+   "i": 3,
+   "issues": [
+    {
+     "level": "error",
+     "cat": "世界观",
+     "line": 59,
+     "msg": "出现时代锁定禁用词「信息差」",
+     "fix": "改成当代器物/服装；或更新 项目设定/世界锁定.json"
+    },
+    {
+     "level": "warn",
+     "cat": "开场",
+     "line": 0,
+     "msg": "开头 4 行没有出现冲突/悬念词，前 3 秒可能抓不住人",
+     "fix": "把协议、钱、婚约、威胁或问题提到第一句"
+    },
+    {
+     "level": "info",
+     "cat": "爽点",
+     "line": 0,
+     "msg": "爽点类型只有 2 种，密度 17.7",
+     "fix": "中段补一次打脸/护短/身份揭示"
+    },
+    {
+     "level": "info",
+     "cat": "爽点",
+     "line": 0,
+     "msg": "最长 44 行没有爽点，节奏可能塌",
+     "fix": "在空档处加一个信息差或小反转"
+    },
+    {
+     "level": "info",
+     "cat": "表演",
+     "line": 45,
+     "msg": "静态动作：门外沉默了很久。",
+     "fix": "给人物一个具体动作或空间变化"
+    }
+   ]
+  },
+  {
+   "ep": "EP007",
+   "title": "小爽点",
+   "score": 62.5,
+   "grade": "C",
+   "scenes": 2,
+   "est_sec": 90.0,
+   "target": 75.0,
+   "dialog_lines": 3,
+   "dialog_chars": 41,
+   "action_chars": 654,
+   "open_hook": "none",
+   "end_hook": "none",
+   "payoff_score": 13.5,
+   "payoff_types": 3,
+   "fore_score": 5.0,
+   "world_score": 10,
+   "dlg_score": 15.0,
+   "pace": 62.5,
+   "e": 0,
+   "w": 2,
+   "i": 5,
+   "issues": [
+    {
+     "level": "warn",
+     "cat": "开场",
+     "line": 0,
+     "msg": "开头 4 行没有出现冲突/悬念词，前 3 秒可能抓不住人",
+     "fix": "把协议、钱、婚约、威胁或问题提到第一句"
+    },
+    {
+     "level": "warn",
+     "cat": "结尾",
+     "line": 0,
+     "msg": "结尾没有新问题/新信息，缺下一集钩子",
+     "fix": "最后一句改成问句、威胁、身份揭示或新人物进场"
+    },
+    {
+     "level": "info",
+     "cat": "爽点",
+     "line": 0,
+     "msg": "最长 64 行没有爽点，节奏可能塌",
+     "fix": "在空档处加一个信息差或小反转"
+    },
+    {
+     "level": "info",
+     "cat": "时间线",
+     "line": 5,
+     "msg": "场次「EP007-SC001」没有可识别的时间标识（上午/午后/夜…）",
+     "fix": "在场景标题末尾补时间标识，例如「· 午后」"
+    },
+    {
+     "level": "info",
+     "cat": "表演",
+     "line": 55,
+     "msg": "静态动作：大牢里一片寂静。其他书生都抬起头，看着这一幕，眼中燃起希望的火光。",
+     "fix": "给人物一个具体动作或空间变化"
+    },
+    {
+     "level": "info",
+     "cat": "时间线",
+     "line": 81,
+     "msg": "场次「EP007-SC002」没有可识别的时间标识（上午/午后/夜…）",
+     "fix": "在场景标题末尾补时间标识，例如「· 午后」"
+    },
+    {
+     "level": "info",
+     "cat": "表演",
+     "line": 101,
+     "msg": "静态动作：陈知白看着他的背影，想起自己。",
+     "fix": "给人物一个具体动作或空间变化"
+    }
+   ]
+  },
+  {
+   "ep": "EP008",
+   "title": "信息差优势",
+   "score": 63.5,
+   "grade": "C",
+   "scenes": 2,
+   "est_sec": 85.2,
+   "target": 75.0,
+   "dialog_lines": 0,
+   "dialog_chars": 0,
+   "action_chars": 682,
+   "open_hook": "none",
+   "end_hook": "strong",
+   "payoff_score": 11.5,
+   "payoff_types": 3,
+   "fore_score": 0,
+   "world_score": 10,
+   "dlg_score": 15.0,
+   "pace": 63.5,
+   "e": 3,
+   "w": 1,
+   "i": 4,
+   "issues": [
+    {
+     "level": "error",
+     "cat": "世界观",
+     "line": 1,
+     "msg": "出现时代锁定禁用词「信息差」",
+     "fix": "改成当代器物/服装；或更新 项目设定/世界锁定.json"
+    },
+    {
+     "level": "error",
+     "cat": "世界观",
+     "line": 27,
+     "msg": "出现时代锁定禁用词「信息差」",
+     "fix": "改成当代器物/服装；或更新 项目设定/世界锁定.json"
+    },
+    {
+     "level": "error",
+     "cat": "世界观",
+     "line": 49,
+     "msg": "出现时代锁定禁用词「系统」",
+     "fix": "改成当代器物/服装；或更新 项目设定/世界锁定.json"
+    },
+    {
+     "level": "warn",
+     "cat": "开场",
+     "line": 0,
+     "msg": "开头 4 行没有出现冲突/悬念词，前 3 秒可能抓不住人",
+     "fix": "把协议、钱、婚约、威胁或问题提到第一句"
+    },
+    {
+     "level": "info",
+     "cat": "爽点",
+     "line": 0,
+     "msg": "最长 52 行没有爽点，节奏可能塌",
+     "fix": "在空档处加一个信息差或小反转"
+    },
+    {
+     "level": "info",
+     "cat": "时间线",
+     "line": 5,
+     "msg": "场次「EP008-SC001」没有可识别的时间标识（上午/午后/夜…）",
+     "fix": "在场景标题末尾补时间标识，例如「· 午后」"
+    },
+    {
+     "level": "info",
+     "cat": "表演",
+     "line": 37,
+     "msg": "静态动作：沈照夜看着他，眼神变了。",
+     "fix": "给人物一个具体动作或空间变化"
+    },
+    {
+     "level": "info",
+     "cat": "时间线",
+     "line": 69,
+     "msg": "场次「EP008-SC002」没有可识别的时间标识（上午/午后/夜…）",
+     "fix": "在场景标题末尾补时间标识，例如「· 午后」"
+    }
+   ]
+  },
+  {
+   "ep": "EP009",
+   "title": "前世闪回",
+   "score": 60.5,
+   "grade": "C",
+   "scenes": 2,
+   "est_sec": 93.9,
+   "target": 75.0,
+   "dialog_lines": 4,
+   "dialog_chars": 59,
+   "action_chars": 656,
+   "open_hook": "none",
+   "end_hook": "none",
+   "payoff_score": 11.5,
+   "payoff_types": 3,
+   "fore_score": 5.0,
+   "world_score": 10,
+   "dlg_score": 15.0,
+   "pace": 60.5,
+   "e": 0,
+   "w": 2,
+   "i": 2,
+   "issues": [
+    {
+     "level": "warn",
+     "cat": "开场",
+     "line": 0,
+     "msg": "开头 4 行没有出现冲突/悬念词，前 3 秒可能抓不住人",
+     "fix": "把协议、钱、婚约、威胁或问题提到第一句"
+    },
+    {
+     "level": "warn",
+     "cat": "结尾",
+     "line": 0,
+     "msg": "结尾没有新问题/新信息，缺下一集钩子",
+     "fix": "最后一句改成问句、威胁、身份揭示或新人物进场"
+    },
+    {
+     "level": "info",
+     "cat": "爽点",
+     "line": 0,
+     "msg": "最长 72 行没有爽点，节奏可能塌",
+     "fix": "在空档处加一个信息差或小反转"
+    },
+    {
+     "level": "info",
+     "cat": "表演",
+     "line": 55,
+     "msg": "静态动作：陈知白看着她。她的眼神平静，但陈知白能感觉到，那平静下面藏着什么。",
+     "fix": "给人物一个具体动作或空间变化"
+    }
+   ]
+  },
+  {
+   "ep": "EP010",
+   "title": "关键人物",
+   "score": 66.0,
+   "grade": "C",
+   "scenes": 2,
+   "est_sec": 87.1,
+   "target": 75.0,
+   "dialog_lines": 3,
+   "dialog_chars": 28,
+   "action_chars": 652,
+   "open_hook": "none",
+   "end_hook": "strong",
+   "payoff_score": 9.0,
+   "payoff_types": 2,
+   "fore_score": 5.0,
+   "world_score": 10,
+   "dlg_score": 15.0,
+   "pace": 66.0,
+   "e": 0,
+   "w": 1,
+   "i": 2,
+   "issues": [
+    {
+     "level": "warn",
+     "cat": "开场",
+     "line": 0,
+     "msg": "开头 4 行没有出现冲突/悬念词，前 3 秒可能抓不住人",
+     "fix": "把协议、钱、婚约、威胁或问题提到第一句"
+    },
+    {
+     "level": "info",
+     "cat": "爽点",
+     "line": 0,
+     "msg": "爽点类型只有 2 种，密度 26.9",
+     "fix": "中段补一次打脸/护短/身份揭示"
+    },
+    {
+     "level": "info",
+     "cat": "爽点",
+     "line": 0,
+     "msg": "最长 36 行没有爽点，节奏可能塌",
+     "fix": "在空档处加一个信息差或小反转"
+    }
+   ]
+  },
+  {
+   "ep": "EP011",
+   "title": "真钦差要来了",
+   "score": 51.5,
+   "grade": "D",
+   "scenes": 1,
+   "est_sec": 61.4,
+   "target": 75.0,
+   "dialog_lines": 1,
+   "dialog_chars": 20,
+   "action_chars": 459,
+   "open_hook": "none",
+   "end_hook": "none",
+   "payoff_score": 2.5,
+   "payoff_types": 1,
+   "fore_score": 5.0,
+   "world_score": 10,
+   "dlg_score": 15.0,
+   "pace": 51.5,
+   "e": 0,
+   "w": 2,
+   "i": 3,
+   "issues": [
+    {
+     "level": "warn",
+     "cat": "开场",
+     "line": 0,
+     "msg": "开头 4 行没有出现冲突/悬念词，前 3 秒可能抓不住人",
+     "fix": "把协议、钱、婚约、威胁或问题提到第一句"
+    },
+    {
+     "level": "warn",
+     "cat": "结尾",
+     "line": 0,
+     "msg": "结尾没有新问题/新信息，缺下一集钩子",
+     "fix": "最后一句改成问句、威胁、身份揭示或新人物进场"
+    },
+    {
+     "level": "info",
+     "cat": "爽点",
+     "line": 0,
+     "msg": "爽点类型只有 1 种，密度 4.9",
+     "fix": "中段补一次打脸/护短/身份揭示"
+    },
+    {
+     "level": "info",
+     "cat": "爽点",
+     "line": 0,
+     "msg": "最长 64 行没有爽点，节奏可能塌",
+     "fix": "在空档处加一个信息差或小反转"
+    },
+    {
+     "level": "info",
+     "cat": "人物",
+     "line": 0,
+     "msg": "「她走近一步，声音压低」独占 100% 台词，对手戏可能失衡",
+     "fix": "给对手角色一句能立住的反击"
+    }
+   ]
+  },
+  {
+   "ep": "EP012",
+   "title": "玉玺的秘密",
+   "score": 68.5,
+   "grade": "C",
+   "scenes": 1,
+   "est_sec": 63.1,
+   "target": 75.0,
+   "dialog_lines": 1,
+   "dialog_chars": 8,
+   "action_chars": 492,
+   "open_hook": "none",
+   "end_hook": "strong",
+   "payoff_score": 11.5,
+   "payoff_types": 3,
+   "fore_score": 5.0,
+   "world_score": 10,
+   "dlg_score": 15.0,
+   "pace": 68.5,
+   "e": 0,
+   "w": 1,
+   "i": 4,
+   "issues": [
+    {
+     "level": "warn",
+     "cat": "开场",
+     "line": 0,
+     "msg": "开头 4 行没有出现冲突/悬念词，前 3 秒可能抓不住人",
+     "fix": "把协议、钱、婚约、威胁或问题提到第一句"
+    },
+    {
+     "level": "info",
+     "cat": "爽点",
+     "line": 0,
+     "msg": "最长 26 行没有爽点，节奏可能塌",
+     "fix": "在空档处加一个信息差或小反转"
+    },
+    {
+     "level": "info",
+     "cat": "人物",
+     "line": 0,
+     "msg": "「底部刻着四个字」独占 100% 台词，对手戏可能失衡",
+     "fix": "给对手角色一句能立住的反击"
+    },
+    {
+     "level": "info",
+     "cat": "表演",
+     "line": 27,
+     "msg": "静态动作：沈照夜看着他，眼神复杂。",
+     "fix": "给人物一个具体动作或空间变化"
+    },
+    {
+     "level": "info",
+     "cat": "表演",
+     "line": 41,
+     "msg": "静态动作：陈知白沉默了很久。",
+     "fix": "给人物一个具体动作或空间变化"
+    }
+   ]
+  },
+  {
+   "ep": "EP013",
+   "title": "布局",
+   "score": 58.0,
+   "grade": "D",
+   "scenes": 2,
+   "est_sec": 61.9,
+   "target": 75.0,
+   "dialog_lines": 1,
+   "dialog_chars": 3,
+   "action_chars": 490,
+   "open_hook": "none",
+   "end_hook": "none",
+   "payoff_score": 9.0,
+   "payoff_types": 2,
+   "fore_score": 5.0,
+   "world_score": 10,
+   "dlg_score": 15.0,
+   "pace": 58.0,
+   "e": 0,
+   "w": 2,
+   "i": 5,
+   "issues": [
+    {
+     "level": "warn",
+     "cat": "开场",
+     "line": 0,
+     "msg": "开头 4 行没有出现冲突/悬念词，前 3 秒可能抓不住人",
+     "fix": "把协议、钱、婚约、威胁或问题提到第一句"
+    },
+    {
+     "level": "warn",
+     "cat": "结尾",
+     "line": 0,
+     "msg": "结尾没有新问题/新信息，缺下一集钩子",
+     "fix": "最后一句改成问句、威胁、身份揭示或新人物进场"
+    },
+    {
+     "level": "info",
+     "cat": "爽点",
+     "line": 0,
+     "msg": "爽点类型只有 2 种，密度 16.5",
+     "fix": "中段补一次打脸/护短/身份揭示"
+    },
+    {
+     "level": "info",
+     "cat": "爽点",
+     "line": 0,
+     "msg": "最长 30 行没有爽点，节奏可能塌",
+     "fix": "在空档处加一个信息差或小反转"
+    },
+    {
+     "level": "info",
+     "cat": "人物",
+     "line": 0,
+     "msg": "「沈照夜皱眉」独占 100% 台词，对手戏可能失衡",
+     "fix": "给对手角色一句能立住的反击"
+    },
+    {
+     "level": "info",
+     "cat": "时间线",
+     "line": 37,
+     "msg": "场次「EP013-SC002」没有可识别的时间标识（上午/午后/夜…）",
+     "fix": "在场景标题末尾补时间标识，例如「· 午后」"
+    },
+    {
+     "level": "info",
+     "cat": "表演",
+     "line": 69,
+     "msg": "静态动作：陈知白心中冷笑，脸上却不动声色。",
+     "fix": "给人物一个具体动作或空间变化"
+    }
+   ]
+  },
+  {
+   "ep": "EP014",
+   "title": "第一个中型爽点",
+   "score": 66.0,
+   "grade": "C",
+   "scenes": 1,
+   "est_sec": 59.1,
+   "target": 75.0,
+   "dialog_lines": 1,
+   "dialog_chars": 6,
+   "action_chars": 463,
+   "open_hook": "none",
+   "end_hook": "strong",
+   "payoff_score": 9.0,
+   "payoff_types": 2,
+   "fore_score": 5.0,
+   "world_score": 10,
+   "dlg_score": 15.0,
+   "pace": 66.0,
+   "e": 0,
+   "w": 1,
+   "i": 4,
+   "issues": [
+    {
+     "level": "warn",
+     "cat": "开场",
+     "line": 0,
+     "msg": "开头 4 行没有出现冲突/悬念词，前 3 秒可能抓不住人",
+     "fix": "把协议、钱、婚约、威胁或问题提到第一句"
+    },
+    {
+     "level": "info",
+     "cat": "爽点",
+     "line": 0,
+     "msg": "爽点类型只有 2 种，密度 17.3",
+     "fix": "中段补一次打脸/护短/身份揭示"
+    },
+    {
+     "level": "info",
+     "cat": "爽点",
+     "line": 0,
+     "msg": "最长 30 行没有爽点，节奏可能塌",
+     "fix": "在空档处加一个信息差或小反转"
+    },
+    {
+     "level": "info",
+     "cat": "人物",
+     "line": 0,
+     "msg": "「周德海跪在中间，满头大汗」独占 100% 台词，对手戏可能失衡",
+     "fix": "给对手角色一句能立住的反击"
+    },
+    {
+     "level": "info",
+     "cat": "时间线",
+     "line": 5,
+     "msg": "场次「EP014-SC001」没有可识别的时间标识（上午/午后/夜…）",
+     "fix": "在场景标题末尾补时间标识，例如「· 午后」"
+    }
+   ]
+  },
+  {
+   "ep": "EP015",
+   "title": "真钦差登场",
+   "score": 49.5,
+   "grade": "D",
+   "scenes": 1,
+   "est_sec": 46.1,
+   "target": 75.0,
+   "dialog_lines": 3,
+   "dialog_chars": 50,
+   "action_chars": 289,
+   "open_hook": "none",
+   "end_hook": "strong",
+   "payoff_score": 2.5,
+   "payoff_types": 1,
+   "fore_score": 0,
+   "world_score": 10,
+   "dlg_score": 15.0,
+   "pace": 49.5,
+   "e": 1,
+   "w": 1,
+   "i": 4,
+   "issues": [
+    {
+     "level": "error",
+     "cat": "世界观",
+     "line": 51,
+     "msg": "出现时代锁定禁用词「满文」",
+     "fix": "改成当代器物/服装；或更新 项目设定/世界锁定.json"
+    },
+    {
+     "level": "warn",
+     "cat": "开场",
+     "line": 0,
+     "msg": "开头 4 行没有出现冲突/悬念词，前 3 秒可能抓不住人",
+     "fix": "把协议、钱、婚约、威胁或问题提到第一句"
+    },
+    {
+     "level": "info",
+     "cat": "爽点",
+     "line": 0,
+     "msg": "爽点类型只有 1 种，密度 7.8",
+     "fix": "中段补一次打脸/护短/身份揭示"
+    },
+    {
+     "level": "info",
+     "cat": "爽点",
+     "line": 0,
+     "msg": "最长 58 行没有爽点，节奏可能塌",
+     "fix": "在空档处加一个信息差或小反转"
+    },
+    {
+     "level": "info",
+     "cat": "节奏",
+     "line": 0,
+     "msg": "估算 46s，明显短于目标 75s",
+     "fix": "补一场信息场或把关键反应拉长"
+    },
+    {
+     "level": "info",
+     "cat": "时间线",
+     "line": 5,
+     "msg": "场次「EP015-SC001」没有可识别的时间标识（上午/午后/夜…）",
+     "fix": "在场景标题末尾补时间标识，例如「· 午后」"
+    }
+   ]
+  },
+  {
+   "ep": "EP016",
+   "title": "以假乱真",
+   "score": 50.5,
+   "grade": "D",
+   "scenes": 1,
+   "est_sec": 47.6,
+   "target": 75.0,
+   "dialog_lines": 1,
+   "dialog_chars": 12,
+   "action_chars": 362,
+   "open_hook": "none",
+   "end_hook": "none",
+   "payoff_score": 11.5,
+   "payoff_types": 3,
+   "fore_score": 0,
+   "world_score": 10,
+   "dlg_score": 15.0,
+   "pace": 50.5,
+   "e": 1,
+   "w": 2,
+   "i": 4,
+   "issues": [
+    {
+     "level": "error",
+     "cat": "世界观",
+     "line": 7,
+     "msg": "出现时代锁定禁用词「满文」",
+     "fix": "改成当代器物/服装；或更新 项目设定/世界锁定.json"
+    },
+    {
+     "level": "warn",
+     "cat": "开场",
+     "line": 0,
+     "msg": "开头 4 行没有出现冲突/悬念词，前 3 秒可能抓不住人",
+     "fix": "把协议、钱、婚约、威胁或问题提到第一句"
+    },
+    {
+     "level": "warn",
+     "cat": "结尾",
+     "line": 0,
+     "msg": "结尾没有新问题/新信息，缺下一集钩子",
+     "fix": "最后一句改成问句、威胁、身份揭示或新人物进场"
+    },
+    {
+     "level": "info",
+     "cat": "节奏",
+     "line": 0,
+     "msg": "估算 48s，明显短于目标 75s",
+     "fix": "补一场信息场或把关键反应拉长"
+    },
+    {
+     "level": "info",
+     "cat": "人物",
+     "line": 0,
+     "msg": "「老妇人跪下，泪流满面」独占 100% 台词，对手戏可能失衡",
+     "fix": "给对手角色一句能立住的反击"
+    },
+    {
+     "level": "info",
+     "cat": "时间线",
+     "line": 5,
+     "msg": "场次「EP016-SC001」没有可识别的时间标识（上午/午后/夜…）",
+     "fix": "在场景标题末尾补时间标识，例如「· 午后」"
+    },
+    {
+     "level": "info",
+     "cat": "表演",
+     "line": 39,
+     "msg": "静态动作：（台词）这是当年太子的乳母，孙嬷嬷。她亲眼看着太子被抱出宫。",
+     "fix": "给人物一个具体动作或空间变化"
+    }
+   ]
+  },
+  {
+   "ep": "EP017",
+   "title": "对方反应",
+   "score": 46.0,
+   "grade": "D",
+   "scenes": 1,
+   "est_sec": 44.1,
+   "target": 75.0,
+   "dialog_lines": 2,
+   "dialog_chars": 43,
+   "action_chars": 284,
+   "open_hook": "strong",
+   "end_hook": "none",
+   "payoff_score": 2.5,
+   "payoff_types": 1,
+   "fore_score": 0,
+   "world_score": 10,
+   "dlg_score": 13.5,
+   "pace": 46.0,
+   "e": 0,
+   "w": 1,
+   "i": 5,
+   "issues": [
+    {
+     "level": "warn",
+     "cat": "结尾",
+     "line": 0,
+     "msg": "结尾没有新问题/新信息，缺下一集钩子",
+     "fix": "最后一句改成问句、威胁、身份揭示或新人物进场"
+    },
+    {
+     "level": "info",
+     "cat": "爽点",
+     "line": 0,
+     "msg": "爽点类型只有 1 种，密度 6.8",
+     "fix": "中段补一次打脸/护短/身份揭示"
+    },
+    {
+     "level": "info",
+     "cat": "节奏",
+     "line": 0,
+     "msg": "估算 44s，明显短于目标 75s",
+     "fix": "补一场信息场或把关键反应拉长"
+    },
+    {
+     "level": "info",
+     "cat": "时间线",
+     "line": 5,
+     "msg": "场次「EP017-SC001」没有可识别的时间标识（上午/午后/夜…）",
+     "fix": "在场景标题末尾补时间标识，例如「· 午后」"
+    },
+    {
+     "level": "info",
+     "cat": "台词",
+     "line": 13,
+     "msg": "解释性台词（因为）：人物在替观众说明动机",
+     "fix": "删掉解释，改成动作或反问"
+    },
+    {
+     "level": "info",
+     "cat": "表演",
+     "line": 41,
+     "msg": "静态动作：他看着那柄剑，忽然想起放榜那天。",
+     "fix": "给人物一个具体动作或空间变化"
+    }
+   ]
+  },
+  {
+   "ep": "EP018",
+   "title": "内心释放",
+   "score": 48.0,
+   "grade": "D",
+   "scenes": 1,
+   "est_sec": 47.1,
+   "target": 75.0,
+   "dialog_lines": 1,
+   "dialog_chars": 11,
+   "action_chars": 359,
+   "open_hook": "none",
+   "end_hook": "none",
+   "payoff_score": 9.0,
+   "payoff_types": 2,
+   "fore_score": 0,
+   "world_score": 10,
+   "dlg_score": 15.0,
+   "pace": 48.0,
+   "e": 1,
+   "w": 2,
+   "i": 6,
+   "issues": [
+    {
+     "level": "error",
+     "cat": "世界观",
+     "line": 25,
+     "msg": "出现时代锁定禁用词「心理战」",
+     "fix": "改成当代器物/服装；或更新 项目设定/世界锁定.json"
+    },
+    {
+     "level": "warn",
+     "cat": "开场",
+     "line": 0,
+     "msg": "开头 4 行没有出现冲突/悬念词，前 3 秒可能抓不住人",
+     "fix": "把协议、钱、婚约、威胁或问题提到第一句"
+    },
+    {
+     "level": "warn",
+     "cat": "结尾",
+     "line": 0,
+     "msg": "结尾没有新问题/新信息，缺下一集钩子",
+     "fix": "最后一句改成问句、威胁、身份揭示或新人物进场"
+    },
+    {
+     "level": "info",
+     "cat": "爽点",
+     "line": 0,
+     "msg": "爽点类型只有 2 种，密度 28.0",
+     "fix": "中段补一次打脸/护短/身份揭示"
+    },
+    {
+     "level": "info",
+     "cat": "爽点",
+     "line": 0,
+     "msg": "最长 30 行没有爽点，节奏可能塌",
+     "fix": "在空档处加一个信息差或小反转"
+    },
+    {
+     "level": "info",
+     "cat": "节奏",
+     "line": 0,
+     "msg": "估算 47s，明显短于目标 75s",
+     "fix": "补一场信息场或把关键反应拉长"
+    },
+    {
+     "level": "info",
+     "cat": "人物",
+     "line": 0,
+     "msg": "「李大人还在喊」独占 100% 台词，对手戏可能失衡",
+     "fix": "给对手角色一句能立住的反击"
+    },
+    {
+     "level": "info",
+     "cat": "时间线",
+     "line": 5,
+     "msg": "场次「EP018-SC001」没有可识别的时间标识（上午/午后/夜…）",
+     "fix": "在场景标题末尾补时间标识，例如「· 午后」"
+    },
+    {
+     "level": "info",
+     "cat": "表演",
+     "line": 21,
+     "msg": "静态动作：陈知白看着他的眼睛，看到了恐惧。",
+     "fix": "给人物一个具体动作或空间变化"
+    }
+   ]
+  },
+  {
+   "ep": "EP019",
+   "title": "揪出暗敌",
+   "score": 55.5,
+   "grade": "D",
+   "scenes": 1,
+   "est_sec": 54.7,
+   "target": 75.0,
+   "dialog_lines": 1,
+   "dialog_chars": 6,
+   "action_chars": 428,
+   "open_hook": "none",
+   "end_hook": "none",
+   "payoff_score": 11.5,
+   "payoff_types": 3,
+   "fore_score": 0,
+   "world_score": 10,
+   "dlg_score": 15.0,
+   "pace": 55.5,
+   "e": 0,
+   "w": 2,
+   "i": 2,
+   "issues": [
+    {
+     "level": "warn",
+     "cat": "开场",
+     "line": 0,
+     "msg": "开头 4 行没有出现冲突/悬念词，前 3 秒可能抓不住人",
+     "fix": "把协议、钱、婚约、威胁或问题提到第一句"
+    },
+    {
+     "level": "warn",
+     "cat": "结尾",
+     "line": 0,
+     "msg": "结尾没有新问题/新信息，缺下一集钩子",
+     "fix": "最后一句改成问句、威胁、身份揭示或新人物进场"
+    },
+    {
+     "level": "info",
+     "cat": "爽点",
+     "line": 0,
+     "msg": "最长 26 行没有爽点，节奏可能塌",
+     "fix": "在空档处加一个信息差或小反转"
+    },
+    {
+     "level": "info",
+     "cat": "人物",
+     "line": 0,
+     "msg": "「陈知白笑了」独占 100% 台词，对手戏可能失衡",
+     "fix": "给对手角色一句能立住的反击"
+    }
+   ]
+  },
+  {
+   "ep": "EP020",
+   "title": "情感转折",
+   "score": 39.0,
+   "grade": "D",
+   "scenes": 1,
+   "est_sec": 46.3,
+   "target": 75.0,
+   "dialog_lines": 2,
+   "dialog_chars": 29,
+   "action_chars": 324,
+   "open_hook": "none",
+   "end_hook": "none",
+   "payoff_score": 0.0,
+   "payoff_types": 0,
+   "fore_score": 0,
+   "world_score": 10,
+   "dlg_score": 15.0,
+   "pace": 39.0,
+   "e": 1,
+   "w": 3,
+   "i": 6,
+   "issues": [
+    {
+     "level": "error",
+     "cat": "世界观",
+     "line": 31,
+     "msg": "出现时代锁定禁用词「剧本」",
+     "fix": "改成当代器物/服装；或更新 项目设定/世界锁定.json"
+    },
+    {
+     "level": "warn",
+     "cat": "开场",
+     "line": 0,
+     "msg": "开头 4 行没有出现冲突/悬念词，前 3 秒可能抓不住人",
+     "fix": "把协议、钱、婚约、威胁或问题提到第一句"
+    },
+    {
+     "level": "warn",
+     "cat": "结尾",
+     "line": 0,
+     "msg": "结尾没有新问题/新信息，缺下一集钩子",
+     "fix": "最后一句改成问句、威胁、身份揭示或新人物进场"
+    },
+    {
+     "level": "warn",
+     "cat": "爽点",
+     "line": 0,
+     "msg": "没有识别到明确的爽点/反转/身份/金钱兑现",
+     "fix": "至少加一个可见的得失或身份落差"
+    },
+    {
+     "level": "info",
+     "cat": "爽点",
+     "line": 0,
+     "msg": "最长 32 行没有爽点，节奏可能塌",
+     "fix": "在空档处加一个信息差或小反转"
+    },
+    {
+     "level": "info",
+     "cat": "节奏",
+     "line": 0,
+     "msg": "估算 46s，明显短于目标 75s",
+     "fix": "补一场信息场或把关键反应拉长"
+    },
+    {
+     "level": "info",
+     "cat": "人物",
+     "line": 0,
+     "msg": "「陈知白喝了口酒」独占 72% 台词，对手戏可能失衡",
+     "fix": "给对手角色一句能立住的反击"
+    },
+    {
+     "level": "info",
+     "cat": "表演",
+     "line": 33,
+     "msg": "静态动作：沈照夜沉默了很久。",
+     "fix": "给人物一个具体动作或空间变化"
+    },
+    {
+     "level": "info",
+     "cat": "表演",
+     "line": 39,
+     "msg": "静态动作：陈知白低下头，看着杯底的残酒。",
+     "fix": "给人物一个具体动作或空间变化"
+    },
+    {
+     "level": "info",
+     "cat": "表演",
+     "line": 47,
+     "msg": "静态动作：沈照夜看着他，眼神变了。",
+     "fix": "给人物一个具体动作或空间变化"
+    }
+   ]
+  },
+  {
+   "ep": "EP021",
+   "title": "计划显效",
+   "score": 46.5,
+   "grade": "D",
+   "scenes": 3,
+   "est_sec": 59.4,
+   "target": 75.0,
+   "dialog_lines": 2,
+   "dialog_chars": 21,
+   "action_chars": 442,
+   "open_hook": "none",
+   "end_hook": "none",
+   "payoff_score": 2.5,
+   "payoff_types": 1,
+   "fore_score": 0,
+   "world_score": 10,
+   "dlg_score": 15.0,
+   "pace": 46.5,
+   "e": 2,
+   "w": 2,
+   "i": 6,
+   "issues": [
+    {
+     "level": "error",
+     "cat": "世界观",
+     "line": 31,
+     "msg": "出现时代锁定禁用词「演技」",
+     "fix": "改成当代器物/服装；或更新 项目设定/世界锁定.json"
+    },
+    {
+     "level": "error",
+     "cat": "世界观",
+     "line": 33,
+     "msg": "出现时代锁定禁用词「演技」",
+     "fix": "改成当代器物/服装；或更新 项目设定/世界锁定.json"
+    },
+    {
+     "level": "warn",
+     "cat": "开场",
+     "line": 0,
+     "msg": "开头 4 行没有出现冲突/悬念词，前 3 秒可能抓不住人",
+     "fix": "把协议、钱、婚约、威胁或问题提到第一句"
+    },
+    {
+     "level": "warn",
+     "cat": "结尾",
+     "line": 0,
+     "msg": "结尾没有新问题/新信息，缺下一集钩子",
+     "fix": "最后一句改成问句、威胁、身份揭示或新人物进场"
+    },
+    {
+     "level": "info",
+     "cat": "爽点",
+     "line": 0,
+     "msg": "爽点类型只有 1 种，密度 6.1",
+     "fix": "中段补一次打脸/护短/身份揭示"
+    },
+    {
+     "level": "info",
+     "cat": "爽点",
+     "line": 0,
+     "msg": "最长 58 行没有爽点，节奏可能塌",
+     "fix": "在空档处加一个信息差或小反转"
+    },
+    {
+     "level": "info",
+     "cat": "时间线",
+     "line": 5,
+     "msg": "场次「EP021-SC001」没有可识别的时间标识（上午/午后/夜…）",
+     "fix": "在场景标题末尾补时间标识，例如「· 午后」"
+    },
+    {
+     "level": "info",
+     "cat": "时间线",
+     "line": 15,
+     "msg": "场次「EP021-SC002」没有可识别的时间标识（上午/午后/夜…）",
+     "fix": "在场景标题末尾补时间标识，例如「· 午后」"
+    },
+    {
+     "level": "info",
+     "cat": "表演",
+     "line": 37,
+     "msg": "静态动作：他们看着这个\"太子\"，从钦差变成反贼，从反贼变成正统，历经磨难，终于等到忠臣来援",
+     "fix": "给人物一个具体动作或空间变化"
+    },
+    {
+     "level": "info",
+     "cat": "表演",
+     "line": 81,
+     "msg": "静态动作：摄政王沉默了。",
+     "fix": "给人物一个具体动作或空间变化"
+    }
+   ]
+  },
+  {
+   "ep": "EP022",
+   "title": "反派溃败",
+   "score": 52.0,
+   "grade": "D",
+   "scenes": 2,
+   "est_sec": 47.2,
+   "target": 75.0,
+   "dialog_lines": 3,
+   "dialog_chars": 54,
+   "action_chars": 291,
+   "open_hook": "none",
+   "end_hook": "strong",
+   "payoff_score": 6.5,
+   "payoff_types": 1,
+   "fore_score": 0,
+   "world_score": 10,
+   "dlg_score": 13.5,
+   "pace": 52.0,
+   "e": 0,
+   "w": 1,
+   "i": 8,
+   "issues": [
+    {
+     "level": "warn",
+     "cat": "开场",
+     "line": 0,
+     "msg": "开头 4 行没有出现冲突/悬念词，前 3 秒可能抓不住人",
+     "fix": "把协议、钱、婚约、威胁或问题提到第一句"
+    },
+    {
+     "level": "info",
+     "cat": "爽点",
+     "line": 0,
+     "msg": "爽点类型只有 1 种，密度 25.4",
+     "fix": "中段补一次打脸/护短/身份揭示"
+    },
+    {
+     "level": "info",
+     "cat": "爽点",
+     "line": 0,
+     "msg": "最长 32 行没有爽点，节奏可能塌",
+     "fix": "在空档处加一个信息差或小反转"
+    },
+    {
+     "level": "info",
+     "cat": "节奏",
+     "line": 0,
+     "msg": "估算 47s，明显短于目标 75s",
+     "fix": "补一场信息场或把关键反应拉长"
+    },
+    {
+     "level": "info",
+     "cat": "时间线",
+     "line": 5,
+     "msg": "场次「EP022-SC001」没有可识别的时间标识（上午/午后/夜…）",
+     "fix": "在场景标题末尾补时间标识，例如「· 午后」"
+    },
+    {
+     "level": "info",
+     "cat": "时间线",
+     "line": 31,
+     "msg": "场次「EP022-SC002」没有可识别的时间标识（上午/午后/夜…）",
+     "fix": "在场景标题末尾补时间标识，例如「· 午后」"
+    },
+    {
+     "level": "info",
+     "cat": "表演",
+     "line": 33,
+     "msg": "静态动作：陈知白站在门口，看着周德海倒下。",
+     "fix": "给人物一个具体动作或空间变化"
+    },
+    {
+     "level": "info",
+     "cat": "台词",
+     "line": 41,
+     "msg": "解释性台词（因为）：人物在替观众说明动机",
+     "fix": "删掉解释，改成动作或反问"
+    },
+    {
+     "level": "info",
+     "cat": "表演",
+     "line": 45,
+     "msg": "静态动作：陈知白沉默了很久。",
+     "fix": "给人物一个具体动作或空间变化"
+    }
+   ]
+  },
+  {
+   "ep": "EP023",
+   "title": "弥补遗憾",
+   "score": 46.5,
+   "grade": "D",
+   "scenes": 2,
+   "est_sec": 59.3,
+   "target": 75.0,
+   "dialog_lines": 0,
+   "dialog_chars": 0,
+   "action_chars": 474,
+   "open_hook": "none",
+   "end_hook": "none",
+   "payoff_score": 2.5,
+   "payoff_types": 1,
+   "fore_score": 0,
+   "world_score": 10,
+   "dlg_score": 15.0,
+   "pace": 46.5,
+   "e": 0,
+   "w": 2,
+   "i": 4,
+   "issues": [
+    {
+     "level": "warn",
+     "cat": "开场",
+     "line": 0,
+     "msg": "开头 4 行没有出现冲突/悬念词，前 3 秒可能抓不住人",
+     "fix": "把协议、钱、婚约、威胁或问题提到第一句"
+    },
+    {
+     "level": "warn",
+     "cat": "结尾",
+     "line": 0,
+     "msg": "结尾没有新问题/新信息，缺下一集钩子",
+     "fix": "最后一句改成问句、威胁、身份揭示或新人物进场"
+    },
+    {
+     "level": "info",
+     "cat": "爽点",
+     "line": 0,
+     "msg": "爽点类型只有 1 种，密度 5.1",
+     "fix": "中段补一次打脸/护短/身份揭示"
+    },
+    {
+     "level": "info",
+     "cat": "爽点",
+     "line": 0,
+     "msg": "最长 34 行没有爽点，节奏可能塌",
+     "fix": "在空档处加一个信息差或小反转"
+    },
+    {
+     "level": "info",
+     "cat": "时间线",
+     "line": 5,
+     "msg": "场次「EP023-SC001」没有可识别的时间标识（上午/午后/夜…）",
+     "fix": "在场景标题末尾补时间标识，例如「· 午后」"
+    },
+    {
+     "level": "info",
+     "cat": "时间线",
+     "line": 45,
+     "msg": "场次「EP023-SC002」没有可识别的时间标识（上午/午后/夜…）",
+     "fix": "在场景标题末尾补时间标识，例如「· 午后」"
+    }
+   ]
+  },
+  {
+   "ep": "EP024",
+   "title": "身份反转",
+   "score": 51.5,
+   "grade": "D",
+   "scenes": 2,
+   "est_sec": 52.9,
+   "target": 75.0,
+   "dialog_lines": 2,
+   "dialog_chars": 4,
+   "action_chars": 417,
+   "open_hook": "none",
+   "end_hook": "none",
+   "payoff_score": 2.5,
+   "payoff_types": 1,
+   "fore_score": 5.0,
+   "world_score": 10,
+   "dlg_score": 15.0,
+   "pace": 51.5,
+   "e": 0,
+   "w": 2,
+   "i": 7,
+   "issues": [
+    {
+     "level": "warn",
+     "cat": "开场",
+     "line": 0,
+     "msg": "开头 4 行没有出现冲突/悬念词，前 3 秒可能抓不住人",
+     "fix": "把协议、钱、婚约、威胁或问题提到第一句"
+    },
+    {
+     "level": "warn",
+     "cat": "结尾",
+     "line": 0,
+     "msg": "结尾没有新问题/新信息，缺下一集钩子",
+     "fix": "最后一句改成问句、威胁、身份揭示或新人物进场"
+    },
+    {
+     "level": "info",
+     "cat": "爽点",
+     "line": 0,
+     "msg": "爽点类型只有 1 种，密度 5.7",
+     "fix": "中段补一次打脸/护短/身份揭示"
+    },
+    {
+     "level": "info",
+     "cat": "爽点",
+     "line": 0,
+     "msg": "最长 62 行没有爽点，节奏可能塌",
+     "fix": "在空档处加一个信息差或小反转"
+    },
+    {
+     "level": "info",
+     "cat": "时间线",
+     "line": 5,
+     "msg": "场次「EP024-SC001」没有可识别的时间标识（上午/午后/夜…）",
+     "fix": "在场景标题末尾补时间标识，例如「· 午后」"
+    },
+    {
+     "level": "info",
+     "cat": "表演",
+     "line": 49,
+     "msg": "静态动作：陈知白看着摄政王，眼神平静。",
+     "fix": "给人物一个具体动作或空间变化"
+    },
+    {
+     "level": "info",
+     "cat": "表演",
+     "line": 53,
+     "msg": "静态动作：摄政王沉默了很久，然后深深一揖。",
+     "fix": "给人物一个具体动作或空间变化"
+    },
+    {
+     "level": "info",
+     "cat": "时间线",
+     "line": 57,
+     "msg": "场次「EP024-SC002」没有可识别的时间标识（上午/午后/夜…）",
+     "fix": "在场景标题末尾补时间标识，例如「· 午后」"
+    },
+    {
+     "level": "info",
+     "cat": "表演",
+     "line": 61,
+     "msg": "静态动作：陈知白下车，抬头看着那高大的城墙。",
+     "fix": "给人物一个具体动作或空间变化"
+    }
+   ]
+  },
+  {
+   "ep": "EP025",
+   "title": "最大反派溃败",
+   "score": 48.5,
+   "grade": "D",
+   "scenes": 2,
+   "est_sec": 54.0,
+   "target": 75.0,
+   "dialog_lines": 3,
+   "dialog_chars": 50,
+   "action_chars": 352,
+   "open_hook": "none",
+   "end_hook": "none",
+   "payoff_score": 4.5,
+   "payoff_types": 1,
+   "fore_score": 0,
+   "world_score": 10,
+   "dlg_score": 15.0,
+   "pace": 48.5,
+   "e": 0,
+   "w": 2,
+   "i": 4,
+   "issues": [
+    {
+     "level": "warn",
+     "cat": "开场",
+     "line": 0,
+     "msg": "开头 4 行没有出现冲突/悬念词，前 3 秒可能抓不住人",
+     "fix": "把协议、钱、婚约、威胁或问题提到第一句"
+    },
+    {
+     "level": "warn",
+     "cat": "结尾",
+     "line": 0,
+     "msg": "结尾没有新问题/新信息，缺下一集钩子",
+     "fix": "最后一句改成问句、威胁、身份揭示或新人物进场"
+    },
+    {
+     "level": "info",
+     "cat": "爽点",
+     "line": 0,
+     "msg": "爽点类型只有 1 种，密度 11.1",
+     "fix": "中段补一次打脸/护短/身份揭示"
+    },
+    {
+     "level": "info",
+     "cat": "爽点",
+     "line": 0,
+     "msg": "最长 26 行没有爽点，节奏可能塌",
+     "fix": "在空档处加一个信息差或小反转"
+    },
+    {
+     "level": "info",
+     "cat": "时间线",
+     "line": 5,
+     "msg": "场次「EP025-SC001」没有可识别的时间标识（上午/午后/夜…）",
+     "fix": "在场景标题末尾补时间标识，例如「· 午后」"
+    },
+    {
+     "level": "info",
+     "cat": "时间线",
+     "line": 53,
+     "msg": "场次「EP025-SC002」没有可识别的时间标识（上午/午后/夜…）",
+     "fix": "在场景标题末尾补时间标识，例如「· 午后」"
+    }
+   ]
+  },
+  {
+   "ep": "EP026",
+   "title": "情感高潮",
+   "score": 50.5,
+   "grade": "D",
+   "scenes": 1,
+   "est_sec": 47.1,
+   "target": 75.0,
+   "dialog_lines": 2,
+   "dialog_chars": 13,
+   "action_chars": 356,
+   "open_hook": "none",
+   "end_hook": "none",
+   "payoff_score": 11.5,
+   "payoff_types": 3,
+   "fore_score": 0,
+   "world_score": 10,
+   "dlg_score": 15.0,
+   "pace": 50.5,
+   "e": 0,
+   "w": 2,
+   "i": 6,
+   "issues": [
+    {
+     "level": "warn",
+     "cat": "开场",
+     "line": 0,
+     "msg": "开头 4 行没有出现冲突/悬念词，前 3 秒可能抓不住人",
+     "fix": "把协议、钱、婚约、威胁或问题提到第一句"
+    },
+    {
+     "level": "warn",
+     "cat": "结尾",
+     "line": 0,
+     "msg": "结尾没有新问题/新信息，缺下一集钩子",
+     "fix": "最后一句改成问句、威胁、身份揭示或新人物进场"
+    },
+    {
+     "level": "info",
+     "cat": "爽点",
+     "line": 0,
+     "msg": "最长 32 行没有爽点，节奏可能塌",
+     "fix": "在空档处加一个信息差或小反转"
+    },
+    {
+     "level": "info",
+     "cat": "节奏",
+     "line": 0,
+     "msg": "估算 47s，明显短于目标 75s",
+     "fix": "补一场信息场或把关键反应拉长"
+    },
+    {
+     "level": "info",
+     "cat": "人物",
+     "line": 0,
+     "msg": "「他转头看她」独占 77% 台词，对手戏可能失衡",
+     "fix": "给对手角色一句能立住的反击"
+    },
+    {
+     "level": "info",
+     "cat": "表演",
+     "line": 17,
+     "msg": "静态动作：陈知白站在宫墙上，看着远处的灯火。",
+     "fix": "给人物一个具体动作或空间变化"
+    },
+    {
+     "level": "info",
+     "cat": "表演",
+     "line": 41,
+     "msg": "静态动作：沈照夜沉默了很久。",
+     "fix": "给人物一个具体动作或空间变化"
+    },
+    {
+     "level": "info",
+     "cat": "表演",
+     "line": 45,
+     "msg": "静态动作：她看着他，\"但我知道，你值得。\"",
+     "fix": "给人物一个具体动作或空间变化"
+    }
+   ]
+  },
+  {
+   "ep": "EP027",
+   "title": "坦白",
+   "score": 54.5,
+   "grade": "D",
+   "scenes": 2,
+   "est_sec": 51.6,
+   "target": 75.0,
+   "dialog_lines": 0,
+   "dialog_chars": 0,
+   "action_chars": 412,
+   "open_hook": "none",
+   "end_hook": "strong",
+   "payoff_score": 2.5,
+   "payoff_types": 1,
+   "fore_score": 0,
+   "world_score": 10,
+   "dlg_score": 15.0,
+   "pace": 54.5,
+   "e": 0,
+   "w": 1,
+   "i": 4,
+   "issues": [
+    {
+     "level": "warn",
+     "cat": "开场",
+     "line": 0,
+     "msg": "开头 4 行没有出现冲突/悬念词，前 3 秒可能抓不住人",
+     "fix": "把协议、钱、婚约、威胁或问题提到第一句"
+    },
+    {
+     "level": "info",
+     "cat": "爽点",
+     "line": 0,
+     "msg": "爽点类型只有 1 种，密度 5.8",
+     "fix": "中段补一次打脸/护短/身份揭示"
+    },
+    {
+     "level": "info",
+     "cat": "爽点",
+     "line": 0,
+     "msg": "最长 30 行没有爽点，节奏可能塌",
+     "fix": "在空档处加一个信息差或小反转"
+    },
+    {
+     "level": "info",
+     "cat": "时间线",
+     "line": 5,
+     "msg": "场次「EP027-SC001」没有可识别的时间标识（上午/午后/夜…）",
+     "fix": "在场景标题末尾补时间标识，例如「· 午后」"
+    },
+    {
+     "level": "info",
+     "cat": "表演",
+     "line": 37,
+     "msg": "静态动作：沈照夜看着那道疤，\"提醒你是从哪里开始的。\"",
+     "fix": "给人物一个具体动作或空间变化"
+    }
+   ]
+  },
+  {
+   "ep": "EP028",
+   "title": "和解",
+   "score": 48.0,
+   "grade": "D",
+   "scenes": 2,
+   "est_sec": 43.0,
+   "target": 75.0,
+   "dialog_lines": 0,
+   "dialog_chars": 0,
+   "action_chars": 344,
+   "open_hook": "none",
+   "end_hook": "none",
+   "payoff_score": 9.0,
+   "payoff_types": 2,
+   "fore_score": 0,
+   "world_score": 10,
+   "dlg_score": 15.0,
+   "pace": 48.0,
+   "e": 0,
+   "w": 2,
+   "i": 7,
+   "issues": [
+    {
+     "level": "warn",
+     "cat": "开场",
+     "line": 0,
+     "msg": "开头 4 行没有出现冲突/悬念词，前 3 秒可能抓不住人",
+     "fix": "把协议、钱、婚约、威胁或问题提到第一句"
+    },
+    {
+     "level": "warn",
+     "cat": "结尾",
+     "line": 0,
+     "msg": "结尾没有新问题/新信息，缺下一集钩子",
+     "fix": "最后一句改成问句、威胁、身份揭示或新人物进场"
+    },
+    {
+     "level": "info",
+     "cat": "爽点",
+     "line": 0,
+     "msg": "爽点类型只有 2 种，密度 26.5",
+     "fix": "中段补一次打脸/护短/身份揭示"
+    },
+    {
+     "level": "info",
+     "cat": "爽点",
+     "line": 0,
+     "msg": "最长 26 行没有爽点，节奏可能塌",
+     "fix": "在空档处加一个信息差或小反转"
+    },
+    {
+     "level": "info",
+     "cat": "节奏",
+     "line": 0,
+     "msg": "估算 43s，明显短于目标 75s",
+     "fix": "补一场信息场或把关键反应拉长"
+    },
+    {
+     "level": "info",
+     "cat": "时间线",
+     "line": 5,
+     "msg": "场次「EP028-SC001」没有可识别的时间标识（上午/午后/夜…）",
+     "fix": "在场景标题末尾补时间标识，例如「· 午后」"
+    },
+    {
+     "level": "info",
+     "cat": "表演",
+     "line": 33,
+     "msg": "静态动作：陈知白看着这一切，忽然想起那个梦。",
+     "fix": "给人物一个具体动作或空间变化"
+    },
+    {
+     "level": "info",
+     "cat": "时间线",
+     "line": 49,
+     "msg": "场次「EP028-SC002」没有可识别的时间标识（上午/午后/夜…）",
+     "fix": "在场景标题末尾补时间标识，例如「· 午后」"
+    },
+    {
+     "level": "info",
+     "cat": "表演",
+     "line": 51,
+     "msg": "静态动作：沈照夜站在侧门，看着这一幕。",
+     "fix": "给人物一个具体动作或空间变化"
+    }
+   ]
+  },
+  {
+   "ep": "EP029",
+   "title": "新的开始",
+   "score": 42.5,
+   "grade": "D",
+   "scenes": 2,
+   "est_sec": 45.3,
+   "target": 75.0,
+   "dialog_lines": 4,
+   "dialog_chars": 54,
+   "action_chars": 276,
+   "open_hook": "none",
+   "end_hook": "none",
+   "payoff_score": 0.0,
+   "payoff_types": 0,
+   "fore_score": 5.0,
+   "world_score": 10,
+   "dlg_score": 13.5,
+   "pace": 42.5,
+   "e": 0,
+   "w": 3,
+   "i": 6,
+   "issues": [
+    {
+     "level": "warn",
+     "cat": "开场",
+     "line": 0,
+     "msg": "开头 4 行没有出现冲突/悬念词，前 3 秒可能抓不住人",
+     "fix": "把协议、钱、婚约、威胁或问题提到第一句"
+    },
+    {
+     "level": "warn",
+     "cat": "结尾",
+     "line": 0,
+     "msg": "结尾没有新问题/新信息，缺下一集钩子",
+     "fix": "最后一句改成问句、威胁、身份揭示或新人物进场"
+    },
+    {
+     "level": "warn",
+     "cat": "爽点",
+     "line": 0,
+     "msg": "没有识别到明确的爽点/反转/身份/金钱兑现",
+     "fix": "至少加一个可见的得失或身份落差"
+    },
+    {
+     "level": "info",
+     "cat": "爽点",
+     "line": 0,
+     "msg": "最长 35 行没有爽点，节奏可能塌",
+     "fix": "在空档处加一个信息差或小反转"
+    },
+    {
+     "level": "info",
+     "cat": "节奏",
+     "line": 0,
+     "msg": "估算 45s，明显短于目标 75s",
+     "fix": "补一场信息场或把关键反应拉长"
+    },
+    {
+     "level": "info",
+     "cat": "时间线",
+     "line": 5,
+     "msg": "场次「EP029-SC001」没有可识别的时间标识（上午/午后/夜…）",
+     "fix": "在场景标题末尾补时间标识，例如「· 午后」"
+    },
+    {
+     "level": "info",
+     "cat": "表演",
+     "line": 15,
+     "msg": "静态动作：台下坐着一个书生，听得入神。",
+     "fix": "给人物一个具体动作或空间变化"
+    },
+    {
+     "level": "info",
+     "cat": "时间线",
+     "line": 47,
+     "msg": "场次「EP029-SC002」没有可识别的时间标识（上午/午后/夜…）",
+     "fix": "在场景标题末尾补时间标识，例如「· 午后」"
+    },
+    {
+     "level": "info",
+     "cat": "台词",
+     "line": 71,
+     "msg": "解释性台词（因为）：人物在替观众说明动机",
+     "fix": "删掉解释，改成动作或反问"
+    }
+   ]
+  },
+  {
+   "ep": "EP030",
+   "title": "留白",
+   "score": 42.0,
+   "grade": "D",
+   "scenes": 1,
+   "est_sec": 36.3,
+   "target": 75.0,
+   "dialog_lines": 1,
+   "dialog_chars": 7,
+   "action_chars": 279,
+   "open_hook": "none",
+   "end_hook": "none",
+   "payoff_score": 0.0,
+   "payoff_types": 0,
+   "fore_score": 5.0,
+   "world_score": 10,
+   "dlg_score": 15.0,
+   "pace": 42.0,
+   "e": 0,
+   "w": 3,
+   "i": 3,
+   "issues": [
+    {
+     "level": "warn",
+     "cat": "开场",
+     "line": 0,
+     "msg": "开头 4 行没有出现冲突/悬念词，前 3 秒可能抓不住人",
+     "fix": "把协议、钱、婚约、威胁或问题提到第一句"
+    },
+    {
+     "level": "warn",
+     "cat": "结尾",
+     "line": 0,
+     "msg": "结尾没有新问题/新信息，缺下一集钩子",
+     "fix": "最后一句改成问句、威胁、身份揭示或新人物进场"
+    },
+    {
+     "level": "warn",
+     "cat": "爽点",
+     "line": 0,
+     "msg": "没有识别到明确的爽点/反转/身份/金钱兑现",
+     "fix": "至少加一个可见的得失或身份落差"
+    },
+    {
+     "level": "info",
+     "cat": "爽点",
+     "line": 0,
+     "msg": "最长 33 行没有爽点，节奏可能塌",
+     "fix": "在空档处加一个信息差或小反转"
+    },
+    {
+     "level": "info",
+     "cat": "节奏",
+     "line": 0,
+     "msg": "估算 36s，明显短于目标 75s",
+     "fix": "补一场信息场或把关键反应拉长"
+    },
+    {
+     "level": "info",
+     "cat": "人物",
+     "line": 0,
+     "msg": "「陈知白笑了」独占 100% 台词，对手戏可能失衡",
+     "fix": "给对手角色一句能立住的反击"
+    }
+   ]
+  }
+ ],
+ "compliance": {
+  "detail": [
+   {
+    "ep": "EP001",
+    "cat": "擦边亲密",
+    "word": "腿",
+    "line": 45
+   },
+   {
+    "ep": "EP001",
+    "cat": "暴力胁迫",
+    "word": "血",
+    "line": 51
+   },
+   {
+    "ep": "EP002",
+    "cat": "擦边亲密",
+    "word": "腿",
+    "line": 45
+   },
+   {
+    "ep": "EP004",
+    "cat": "擦边亲密",
+    "word": "腿",
+    "line": 33
+   },
+   {
+    "ep": "EP004",
+    "cat": "暴力胁迫",
+    "word": "跪下",
+    "line": 45
+   },
+   {
+    "ep": "EP004",
+    "cat": "暴力胁迫",
+    "word": "砸",
+    "line": 53
+   },
+   {
+    "ep": "EP004",
+    "cat": "暴力胁迫",
+    "word": "跪下",
+    "line": 57
+   },
+   {
+    "ep": "EP005",
+    "cat": "暴力胁迫",
+    "word": "巴掌",
+    "line": 41
+   },
+   {
+    "ep": "EP006",
+    "cat": "擦边亲密",
+    "word": "床",
+    "line": 7
+   },
+   {
+    "ep": "EP006",
+    "cat": "擦边亲密",
+    "word": "胸口",
+    "line": 73
+   },
+   {
+    "ep": "EP007",
+    "cat": "擦边亲密",
+    "word": "胸口",
+    "line": 49
+   },
+   {
+    "ep": "EP007",
+    "cat": "擦边亲密",
+    "word": "腿",
+    "line": 77
+   },
+   {
+    "ep": "EP007",
+    "cat": "暴力胁迫",
+    "word": "跪下",
+    "line": 77
+   },
+   {
+    "ep": "EP010",
+    "cat": "擦边亲密",
+    "word": "胸口",
+    "line": 69
+   },
+   {
+    "ep": "EP013",
+    "cat": "暴力胁迫",
+    "word": "血",
+    "line": 59
+   },
+   {
+    "ep": "EP013",
+    "cat": "擦边亲密",
+    "word": "腿",
+    "line": 63
+   },
+   {
+    "ep": "EP016",
+    "cat": "暴力胁迫",
+    "word": "跪下",
+    "line": 41
+   },
+   {
+    "ep": "EP018",
+    "cat": "暴力胁迫",
+    "word": "血",
+    "line": 37
+   },
+   {
+    "ep": "EP022",
+    "cat": "暴力胁迫",
+    "word": "血",
+    "line": 41
+   },
+   {
+    "ep": "EP024",
+    "cat": "暴力胁迫",
+    "word": "血",
+    "line": 9
+   },
+   {
+    "ep": "EP024",
+    "cat": "暴力胁迫",
+    "word": "血",
+    "line": 47
+   },
+   {
+    "ep": "EP024",
+    "cat": "暴力胁迫",
+    "word": "血",
+    "line": 87
+   }
+  ],
+  "totals": {
+   "擦边亲密": 9,
+   "暴力胁迫": 13
+  }
+ }
+}

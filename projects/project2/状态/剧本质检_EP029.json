@@ -1,0 +1,236 @@
+{
+ "ep": "EP029",
+ "doc": "剧本",
+ "title": "新的开始",
+ "score": 42.5,
+ "grade": "D",
+ "structure": {
+  "scenes": 2,
+  "shots": 0,
+  "est_sec": 45.3,
+  "target_sec": 75.0,
+  "dialogue_lines": 4,
+  "dialogue_chars": 54,
+  "action_chars": 276,
+  "open_hook": {
+   "strength": "none",
+   "hit": "",
+   "text": "三年后。 清河县。 一个茶馆里，说书人正在讲《假钦差》的故事。 （台词）话说那陈知白，本是穷秀才，被诬陷舞弊，走投无路……"
+  },
+  "end_hook": {
+   "strength": "none",
+   "hit": "",
+   "text": "\"因为可以和你一起微服私访。\" （台词）就因为这个？ （台词）就因为这个。 （本集钩子）他们要去哪里？"
+  }
+ },
+ "timeline": [
+  {
+   "kind": "scene",
+   "scene": "EP029-SC001",
+   "shot": "",
+   "desc": "清河县茶馆",
+   "sec": 31.2,
+   "at": 0.0,
+   "clock": null,
+   "time": "日",
+   "line": 5
+  },
+  {
+   "kind": "scene",
+   "scene": "EP029-SC002",
+   "shot": "",
+   "desc": "马车",
+   "sec": 14.1,
+   "at": 31.2,
+   "clock": null,
+   "time": "日",
+   "line": 47
+  }
+ ],
+ "payoff": {
+  "beats": [],
+  "types": 0,
+  "density": 0.0,
+  "max_gap_lines": 35,
+  "first_third": 0,
+  "last_third": 0,
+  "score": 0.0
+ },
+ "foreshadow": {
+  "items": [
+   {
+    "motif": "车",
+    "status": "跨集埋点",
+    "count": 12,
+    "first": {
+     "ep": "EP024",
+     "line": 5,
+     "text": "## EP024-SC001 外 · 回京马车 · 日"
+    },
+    "last": {
+     "ep": "EP030",
+     "line": 65,
+     "text": "他转身，走向马车。"
+    },
+    "current": [
+     {
+      "ep": "EP029",
+      "line": 27,
+      "text": "街角，一辆马车等着他。"
+     },
+     {
+      "ep": "EP029",
+      "line": 29,
+      "text": "车帘掀开，是沈照夜。"
+     },
+     {
+      "ep": "EP029",
+      "line": 35,
+      "text": "陈知白——现在是皇帝，微服私访的皇帝——爬上马车，坐在她身边。"
+     }
+    ]
+   }
+  ],
+  "unresolved": [],
+  "explicit": [],
+  "cross_pairs": 1,
+  "score": 5.0
+ },
+ "world": {
+  "locked": true,
+  "era": "架空王朝「大晟」中后期，典章制度参照明中后期（约嘉靖—万历），纯汉制，不含清代元素",
+  "tone": "低饱和青灰冷调、烛火暖橙主光、浅景深、电影级写实、轻颗粒胶片质感",
+  "facts": {
+   "覆盖": [
+    "时代基准",
+    "地理空间",
+    "契约/金钱规则",
+    "禁忌边界"
+   ]
+  },
+  "coverage": [
+   "时代基准",
+   "地理空间",
+   "契约/金钱规则",
+   "禁忌边界"
+  ],
+  "score": 10,
+  "issues": []
+ },
+ "dialogue": {
+  "lines": 4,
+  "avg_chars": 13.5,
+  "max_chars": 27,
+  "long": [],
+  "on_nose": [
+   {
+    "line": 71,
+    "text": "\"因为可以和你一起微服私访。\"",
+    "word": "因为"
+   }
+  ],
+  "written": [],
+  "repeats": [],
+  "static": [
+   {
+    "line": 15,
+    "text": "台下坐着一个书生，听得入神。"
+   }
+  ],
+  "characters": [
+   {
+    "name": "书生笑了",
+    "lines": 1,
+    "chars": 27,
+    "first": 19,
+    "last": 19
+   },
+   {
+    "name": "旁边的人问他",
+    "lines": 1,
+    "chars": 12,
+    "first": 17,
+    "last": 17
+   },
+   {
+    "name": "陈知白看着她，眼神温柔",
+    "lines": 1,
+    "chars": 12,
+    "first": 71,
+    "last": 71
+   }
+  ],
+  "score": 13.5
+ },
+ "issues": [
+  {
+   "level": "warn",
+   "cat": "开场",
+   "line": 0,
+   "msg": "开头 4 行没有出现冲突/悬念词，前 3 秒可能抓不住人",
+   "fix": "把协议、钱、婚约、威胁或问题提到第一句"
+  },
+  {
+   "level": "warn",
+   "cat": "结尾",
+   "line": 0,
+   "msg": "结尾没有新问题/新信息，缺下一集钩子",
+   "fix": "最后一句改成问句、威胁、身份揭示或新人物进场"
+  },
+  {
+   "level": "warn",
+   "cat": "爽点",
+   "line": 0,
+   "msg": "没有识别到明确的爽点/反转/身份/金钱兑现",
+   "fix": "至少加一个可见的得失或身份落差"
+  },
+  {
+   "level": "info",
+   "cat": "爽点",
+   "line": 0,
+   "msg": "最长 35 行没有爽点，节奏可能塌",
+   "fix": "在空档处加一个信息差或小反转"
+  },
+  {
+   "level": "info",
+   "cat": "节奏",
+   "line": 0,
+   "msg": "估算 45s，明显短于目标 75s",
+   "fix": "补一场信息场或把关键反应拉长"
+  },
+  {
+   "level": "info",
+   "cat": "时间线",
+   "line": 5,
+   "msg": "场次「EP029-SC001」没有可识别的时间标识（上午/午后/夜…）",
+   "fix": "在场景标题末尾补时间标识，例如「· 午后」"
+  },
+  {
+   "level": "info",
+   "cat": "表演",
+   "line": 15,
+   "msg": "静态动作：台下坐着一个书生，听得入神。",
+   "fix": "给人物一个具体动作或空间变化"
+  },
+  {
+   "level": "info",
+   "cat": "时间线",
+   "line": 47,
+   "msg": "场次「EP029-SC002」没有可识别的时间标识（上午/午后/夜…）",
+   "fix": "在场景标题末尾补时间标识，例如「· 午后」"
+  },
+  {
+   "level": "info",
+   "cat": "台词",
+   "line": 71,
+   "msg": "解释性台词（因为）：人物在替观众说明动机",
+   "fix": "删掉解释，改成动作或反问"
+  }
+ ],
+ "counts": {
+  "error": 0,
+  "warn": 3,
+  "info": 6
+ },
+ "line_count": 78
+}

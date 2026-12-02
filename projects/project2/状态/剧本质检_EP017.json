@@ -1,0 +1,171 @@
+{
+ "ep": "EP017",
+ "doc": "剧本",
+ "title": "对方反应",
+ "score": 46.0,
+ "grade": "D",
+ "structure": {
+  "scenes": 1,
+  "shots": 0,
+  "est_sec": 44.1,
+  "target_sec": 75.0,
+  "dialogue_lines": 2,
+  "dialogue_chars": 43,
+  "action_chars": 284,
+  "open_hook": {
+   "strength": "strong",
+   "hit": "死",
+   "text": "（台词）不可能…… 李大人摇头，\"太子当年只有三岁，怎么可能……\" （台词）怎么可能活下来？ \"因为有人替我死了。一个宫女，把她自己的女儿扮成太子，引开了追兵。\""
+  },
+  "end_hook": {
+   "strength": "none",
+   "hit": "",
+   "text": "（台词）李大人，你杀我，就是杀先皇嫡子。你杀先皇嫡子，就是弑君。 他往前走一步，剑锋抵住他的喉咙。 （台词）来。弑君。 （本集钩子）李大人敢动手吗？"
+  }
+ },
+ "timeline": [
+  {
+   "kind": "scene",
+   "scene": "EP017-SC001",
+   "shot": "",
+   "desc": "县衙大堂",
+   "sec": 44.1,
+   "at": 0.0,
+   "clock": null,
+   "time": "日",
+   "line": 5
+  }
+ ],
+ "payoff": {
+  "beats": [
+   {
+    "type": "危机/悬念",
+    "line": 13,
+    "text": "\"因为有人替我死了。一个宫女，把她自己的女儿扮成太子，引开了追兵。\"",
+    "weight": 5
+   }
+  ],
+  "types": 1,
+  "density": 6.8,
+  "max_gap_lines": 13,
+  "first_third": 0,
+  "last_third": 0,
+  "score": 2.5
+ },
+ "foreshadow": {
+  "items": [],
+  "unresolved": [],
+  "explicit": [],
+  "cross_pairs": 0,
+  "score": 0
+ },
+ "world": {
+  "locked": true,
+  "era": "架空王朝「大晟」中后期，典章制度参照明中后期（约嘉靖—万历），纯汉制，不含清代元素",
+  "tone": "低饱和青灰冷调、烛火暖橙主光、浅景深、电影级写实、轻颗粒胶片质感",
+  "facts": {
+   "覆盖": [
+    "时代基准",
+    "地理空间",
+    "契约/金钱规则",
+    "禁忌边界"
+   ]
+  },
+  "coverage": [
+   "时代基准",
+   "地理空间",
+   "契约/金钱规则",
+   "禁忌边界"
+  ],
+  "score": 10,
+  "issues": []
+ },
+ "dialogue": {
+  "lines": 2,
+  "avg_chars": 21.5,
+  "max_chars": 28,
+  "long": [],
+  "on_nose": [
+   {
+    "line": 13,
+    "text": "\"因为有人替我死了。一个宫女，把她自己的女儿扮成太子，引开了追兵。\"",
+    "word": "因为"
+   }
+  ],
+  "written": [],
+  "repeats": [],
+  "static": [
+   {
+    "line": 41,
+    "text": "他看着那柄剑，忽然想起放榜那天。"
+   }
+  ],
+  "characters": [
+   {
+    "name": "陈知白走近他，压低声音",
+    "lines": 1,
+    "chars": 28,
+    "first": 13,
+    "last": 13
+   },
+   {
+    "name": "他忽然拔出剑",
+    "lines": 1,
+    "chars": 15,
+    "first": 33,
+    "last": 33
+   }
+  ],
+  "score": 13.5
+ },
+ "issues": [
+  {
+   "level": "warn",
+   "cat": "结尾",
+   "line": 0,
+   "msg": "结尾没有新问题/新信息，缺下一集钩子",
+   "fix": "最后一句改成问句、威胁、身份揭示或新人物进场"
+  },
+  {
+   "level": "info",
+   "cat": "爽点",
+   "line": 0,
+   "msg": "爽点类型只有 1 种，密度 6.8",
+   "fix": "中段补一次打脸/护短/身份揭示"
+  },
+  {
+   "level": "info",
+   "cat": "节奏",
+   "line": 0,
+   "msg": "估算 44s，明显短于目标 75s",
+   "fix": "补一场信息场或把关键反应拉长"
+  },
+  {
+   "level": "info",
+   "cat": "时间线",
+   "line": 5,
+   "msg": "场次「EP017-SC001」没有可识别的时间标识（上午/午后/夜…）",
+   "fix": "在场景标题末尾补时间标识，例如「· 午后」"
+  },
+  {
+   "level": "info",
+   "cat": "台词",
+   "line": 13,
+   "msg": "解释性台词（因为）：人物在替观众说明动机",
+   "fix": "删掉解释，改成动作或反问"
+  },
+  {
+   "level": "info",
+   "cat": "表演",
+   "line": 41,
+   "msg": "静态动作：他看着那柄剑，忽然想起放榜那天。",
+   "fix": "给人物一个具体动作或空间变化"
+  }
+ ],
+ "counts": {
+  "error": 0,
+  "warn": 1,
+  "info": 5
+ },
+ "line_count": 58
+}

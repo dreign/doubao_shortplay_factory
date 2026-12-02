@@ -1,0 +1,175 @@
+{
+ "ep": "EP015",
+ "doc": "剧本",
+ "title": "真钦差登场",
+ "score": 49.5,
+ "grade": "D",
+ "structure": {
+  "scenes": 1,
+  "shots": 0,
+  "est_sec": 46.1,
+  "target_sec": 75.0,
+  "dialogue_lines": 3,
+  "dialogue_chars": 50,
+  "action_chars": 289,
+  "open_hook": {
+   "strength": "none",
+   "hit": "",
+   "text": "第二天，真钦差到了。 八抬大轿，仪仗鲜明。从京城来的李大人，穿着正四品官服，带着太后的手谕，威风凛凛。 他在县衙门口下轿，看见陈知白穿着钦差服，站在台阶上。 两人四目相对。"
+  },
+  "end_hook": {
+   "strength": "strong",
+   "hit": "秘密",
+   "text": "李大人的脸，僵住了。 （心声）他怎么会知道？ （心声）太后都不知道！ （本集钩子）陈知白怎么知道玉玺的秘密？"
+  }
+ },
+ "timeline": [
+  {
+   "kind": "scene",
+   "scene": "EP015-SC001",
+   "shot": "",
+   "desc": "清河县衙门口",
+   "sec": 46.1,
+   "at": 0.0,
+   "clock": null,
+   "time": "日",
+   "line": 5
+  }
+ ],
+ "payoff": {
+  "beats": [
+   {
+    "type": "反转/揭示",
+    "line": 59,
+    "text": "（本集钩子）陈知白怎么知道玉玺的秘密？",
+    "weight": 6
+   }
+  ],
+  "types": 1,
+  "density": 7.8,
+  "max_gap_lines": 58,
+  "first_third": 0,
+  "last_third": 1,
+  "score": 2.5
+ },
+ "foreshadow": {
+  "items": [],
+  "unresolved": [],
+  "explicit": [],
+  "cross_pairs": 0,
+  "score": 0
+ },
+ "world": {
+  "locked": true,
+  "era": "架空王朝「大晟」中后期，典章制度参照明中后期（约嘉靖—万历），纯汉制，不含清代元素",
+  "tone": "低饱和青灰冷调、烛火暖橙主光、浅景深、电影级写实、轻颗粒胶片质感",
+  "facts": {
+   "覆盖": [
+    "时代基准",
+    "地理空间",
+    "契约/金钱规则",
+    "禁忌边界"
+   ]
+  },
+  "coverage": [
+   "时代基准",
+   "地理空间",
+   "契约/金钱规则",
+   "禁忌边界"
+  ],
+  "score": 10,
+  "issues": [
+   {
+    "level": "error",
+    "cat": "世界观",
+    "line": 51,
+    "msg": "出现时代锁定禁用词「满文」",
+    "fix": "改成当代器物/服装；或更新 项目设定/世界锁定.json"
+   }
+  ]
+ },
+ "dialogue": {
+  "lines": 3,
+  "avg_chars": 16.7,
+  "max_chars": 19,
+  "long": [],
+  "on_nose": [],
+  "written": [],
+  "repeats": [],
+  "static": [],
+  "characters": [
+   {
+    "name": "但他很快镇定",
+    "lines": 1,
+    "chars": 19,
+    "first": 33,
+    "last": 33
+   },
+   {
+    "name": "陈知白笑了",
+    "lines": 1,
+    "chars": 16,
+    "first": 39,
+    "last": 39
+   },
+   {
+    "name": "李大人笑了",
+    "lines": 1,
+    "chars": 15,
+    "first": 21,
+    "last": 21
+   }
+  ],
+  "score": 15.0
+ },
+ "issues": [
+  {
+   "level": "error",
+   "cat": "世界观",
+   "line": 51,
+   "msg": "出现时代锁定禁用词「满文」",
+   "fix": "改成当代器物/服装；或更新 项目设定/世界锁定.json"
+  },
+  {
+   "level": "warn",
+   "cat": "开场",
+   "line": 0,
+   "msg": "开头 4 行没有出现冲突/悬念词，前 3 秒可能抓不住人",
+   "fix": "把协议、钱、婚约、威胁或问题提到第一句"
+  },
+  {
+   "level": "info",
+   "cat": "爽点",
+   "line": 0,
+   "msg": "爽点类型只有 1 种，密度 7.8",
+   "fix": "中段补一次打脸/护短/身份揭示"
+  },
+  {
+   "level": "info",
+   "cat": "爽点",
+   "line": 0,
+   "msg": "最长 58 行没有爽点，节奏可能塌",
+   "fix": "在空档处加一个信息差或小反转"
+  },
+  {
+   "level": "info",
+   "cat": "节奏",
+   "line": 0,
+   "msg": "估算 46s，明显短于目标 75s",
+   "fix": "补一场信息场或把关键反应拉长"
+  },
+  {
+   "level": "info",
+   "cat": "时间线",
+   "line": 5,
+   "msg": "场次「EP015-SC001」没有可识别的时间标识（上午/午后/夜…）",
+   "fix": "在场景标题末尾补时间标识，例如「· 午后」"
+  }
+ ],
+ "counts": {
+  "error": 1,
+  "warn": 1,
+  "info": 4
+ },
+ "line_count": 60
+}

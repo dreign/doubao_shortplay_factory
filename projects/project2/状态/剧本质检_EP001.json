@@ -1,0 +1,170 @@
+{
+ "ep": "EP001",
+ "doc": "剧本",
+ "title": "放榜日",
+ "score": 50.5,
+ "grade": "D",
+ "structure": {
+  "scenes": 1,
+  "shots": 0,
+  "est_sec": 113.0,
+  "target_sec": 75.0,
+  "dialogue_lines": 1,
+  "dialogue_chars": 8,
+  "action_chars": 891,
+  "open_hook": {
+   "strength": "none",
+   "hit": "",
+   "text": "天还没亮透。 贡院门口的石狮子在晨雾里若隐若现，像一头沉睡的巨兽。陈知白就跪在那石狮子旁，膝盖下的青石板缝儿里结着霜，刺骨的冷透过单薄的青衫，钻进骨头里。 他已经跪了整整一夜。 手"
+  },
+  "end_hook": {
+   "strength": "none",
+   "hit": "",
+   "text": "（心声）钦差。钦差可以先斩后奏。钦差可以调兵。钦差……可以活命。 他脱下自己的青衫，套上那件黑袍。 大小正好。 （本集钩子）穷秀才变身钦差，这戏怎么演？"
+  }
+ },
+ "timeline": [
+  {
+   "kind": "scene",
+   "scene": "EP001-SC001",
+   "shot": "",
+   "desc": "贡院门口",
+   "sec": 113.0,
+   "at": 0.0,
+   "clock": null,
+   "time": "晨",
+   "line": 5
+  }
+ ],
+ "payoff": {
+  "beats": [
+   {
+    "type": "危机/悬念",
+    "line": 23,
+    "text": "（心声）今天通缉，他是死囚。",
+    "weight": 5
+   },
+   {
+    "type": "危机/悬念",
+    "line": 43,
+    "text": "会元陈知白。死囚陈知白。",
+    "weight": 5
+   },
+   {
+    "type": "危机/悬念",
+    "line": 55,
+    "text": "巷子尽头是一堵墙。死胡同。",
+    "weight": 5
+   },
+   {
+    "type": "打脸/反击",
+    "line": 79,
+    "text": "旁边滚着半块玉。温润的，缺了一半，上面刻着龙纹。",
+    "weight": 8
+   },
+   {
+    "type": "偏爱/护短",
+    "line": 83,
+    "text": "（心声）钦差。钦差可以先斩后奏。钦差可以调兵。钦差……可以活命。",
+    "weight": 7
+   }
+  ],
+  "types": 3,
+  "density": 15.9,
+  "max_gap_lines": 24,
+  "first_third": 0,
+  "last_third": 4,
+  "score": 11.5
+ },
+ "foreshadow": {
+  "items": [],
+  "unresolved": [],
+  "explicit": [],
+  "cross_pairs": 0,
+  "score": 0
+ },
+ "world": {
+  "locked": true,
+  "era": "架空王朝「大晟」中后期，典章制度参照明中后期（约嘉靖—万历），纯汉制，不含清代元素",
+  "tone": "低饱和青灰冷调、烛火暖橙主光、浅景深、电影级写实、轻颗粒胶片质感",
+  "facts": {
+   "覆盖": [
+    "时代基准",
+    "地理空间",
+    "契约/金钱规则",
+    "禁忌边界"
+   ]
+  },
+  "coverage": [
+   "时代基准",
+   "地理空间",
+   "契约/金钱规则",
+   "禁忌边界"
+  ],
+  "score": 10,
+  "issues": []
+ },
+ "dialogue": {
+  "lines": 1,
+  "avg_chars": 8.0,
+  "max_chars": 8,
+  "long": [],
+  "on_nose": [],
+  "written": [],
+  "repeats": [],
+  "static": [],
+  "characters": [
+   {
+    "name": "身后传来禁军的呼喝声",
+    "lines": 1,
+    "chars": 8,
+    "first": 49,
+    "last": 49
+   }
+  ],
+  "score": 15.0
+ },
+ "issues": [
+  {
+   "level": "warn",
+   "cat": "开场",
+   "line": 0,
+   "msg": "开头 4 行没有出现冲突/悬念词，前 3 秒可能抓不住人",
+   "fix": "把协议、钱、婚约、威胁或问题提到第一句"
+  },
+  {
+   "level": "warn",
+   "cat": "结尾",
+   "line": 0,
+   "msg": "结尾没有新问题/新信息，缺下一集钩子",
+   "fix": "最后一句改成问句、威胁、身份揭示或新人物进场"
+  },
+  {
+   "level": "warn",
+   "cat": "节奏",
+   "line": 0,
+   "msg": "估算 113s，超过目标 75s 的 1.45 倍",
+   "fix": "合并重复场次或删解释"
+  },
+  {
+   "level": "info",
+   "cat": "人物",
+   "line": 0,
+   "msg": "「身后传来禁军的呼喝声」独占 100% 台词，对手戏可能失衡",
+   "fix": "给对手角色一句能立住的反击"
+  },
+  {
+   "level": "info",
+   "cat": "时间线",
+   "line": 5,
+   "msg": "场次「EP001-SC001」没有可识别的时间标识（上午/午后/夜…）",
+   "fix": "在场景标题末尾补时间标识，例如「· 午后」"
+  }
+ ],
+ "counts": {
+  "error": 0,
+  "warn": 3,
+  "info": 2
+ },
+ "line_count": 90
+}

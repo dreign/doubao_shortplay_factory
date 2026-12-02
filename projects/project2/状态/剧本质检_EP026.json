@@ -1,0 +1,205 @@
+{
+ "ep": "EP026",
+ "doc": "剧本",
+ "title": "情感高潮",
+ "score": 50.5,
+ "grade": "D",
+ "structure": {
+  "scenes": 1,
+  "shots": 0,
+  "est_sec": 47.1,
+  "target_sec": 75.0,
+  "dialogue_lines": 2,
+  "dialogue_chars": 13,
+  "action_chars": 356,
+  "open_hook": {
+   "strength": "none",
+   "hit": "",
+   "text": "太后被软禁。 陈知白没有杀她。 （台词）为什么不杀？ 沈照夜问他。"
+  },
+  "end_hook": {
+   "strength": "none",
+   "hit": "",
+   "text": "（心声）原来如此。 （心声）大家都是骗子。 （心声）两个骗子，骗了天下人。 （本集钩子）两个骗子，能走到最后吗？"
+  }
+ },
+ "timeline": [
+  {
+   "kind": "scene",
+   "scene": "EP026-SC001",
+   "shot": "",
+   "desc": "宫墙",
+   "sec": 47.1,
+   "at": 0.0,
+   "clock": 21,
+   "time": "夜",
+   "line": 5
+  }
+ ],
+ "payoff": {
+  "beats": [
+   {
+    "type": "偏爱/护短",
+    "line": 29,
+    "text": "（台词）以前你是个骗子，只想着活命。现在……",
+    "weight": 7
+   },
+   {
+    "type": "偏爱/护短",
+    "line": 31,
+    "text": "（台词）现在还是想活命。",
+    "weight": 7
+   },
+   {
+    "type": "危机/悬念",
+    "line": 39,
+    "text": "（台词）那个太子，值不值得你娘去死。",
+    "weight": 5
+   },
+   {
+    "type": "反转/揭示",
+    "line": 71,
+    "text": "（心声）原来如此。",
+    "weight": 6
+   }
+  ],
+  "types": 3,
+  "density": 31.8,
+  "max_gap_lines": 32,
+  "first_third": 0,
+  "last_third": 4,
+  "score": 11.5
+ },
+ "foreshadow": {
+  "items": [],
+  "unresolved": [],
+  "explicit": [],
+  "cross_pairs": 0,
+  "score": 0
+ },
+ "world": {
+  "locked": true,
+  "era": "架空王朝「大晟」中后期，典章制度参照明中后期（约嘉靖—万历），纯汉制，不含清代元素",
+  "tone": "低饱和青灰冷调、烛火暖橙主光、浅景深、电影级写实、轻颗粒胶片质感",
+  "facts": {
+   "覆盖": [
+    "时代基准",
+    "地理空间",
+    "契约/金钱规则",
+    "禁忌边界"
+   ]
+  },
+  "coverage": [
+   "时代基准",
+   "地理空间",
+   "契约/金钱规则",
+   "禁忌边界"
+  ],
+  "score": 10,
+  "issues": []
+ },
+ "dialogue": {
+  "lines": 2,
+  "avg_chars": 6.5,
+  "max_chars": 10,
+  "long": [],
+  "on_nose": [],
+  "written": [],
+  "repeats": [],
+  "static": [
+   {
+    "line": 17,
+    "text": "陈知白站在宫墙上，看着远处的灯火。"
+   },
+   {
+    "line": 41,
+    "text": "沈照夜沉默了很久。"
+   },
+   {
+    "line": 45,
+    "text": "她看着他，\"但我知道，你值得。\""
+   }
+  ],
+  "characters": [
+   {
+    "name": "他转头看她",
+    "lines": 1,
+    "chars": 10,
+    "first": 35,
+    "last": 35
+   },
+   {
+    "name": "沈照夜走到他身边",
+    "lines": 1,
+    "chars": 3,
+    "first": 25,
+    "last": 25
+   }
+  ],
+  "score": 15.0
+ },
+ "issues": [
+  {
+   "level": "warn",
+   "cat": "开场",
+   "line": 0,
+   "msg": "开头 4 行没有出现冲突/悬念词，前 3 秒可能抓不住人",
+   "fix": "把协议、钱、婚约、威胁或问题提到第一句"
+  },
+  {
+   "level": "warn",
+   "cat": "结尾",
+   "line": 0,
+   "msg": "结尾没有新问题/新信息，缺下一集钩子",
+   "fix": "最后一句改成问句、威胁、身份揭示或新人物进场"
+  },
+  {
+   "level": "info",
+   "cat": "爽点",
+   "line": 0,
+   "msg": "最长 32 行没有爽点，节奏可能塌",
+   "fix": "在空档处加一个信息差或小反转"
+  },
+  {
+   "level": "info",
+   "cat": "节奏",
+   "line": 0,
+   "msg": "估算 47s，明显短于目标 75s",
+   "fix": "补一场信息场或把关键反应拉长"
+  },
+  {
+   "level": "info",
+   "cat": "人物",
+   "line": 0,
+   "msg": "「他转头看她」独占 77% 台词，对手戏可能失衡",
+   "fix": "给对手角色一句能立住的反击"
+  },
+  {
+   "level": "info",
+   "cat": "表演",
+   "line": 17,
+   "msg": "静态动作：陈知白站在宫墙上，看着远处的灯火。",
+   "fix": "给人物一个具体动作或空间变化"
+  },
+  {
+   "level": "info",
+   "cat": "表演",
+   "line": 41,
+   "msg": "静态动作：沈照夜沉默了很久。",
+   "fix": "给人物一个具体动作或空间变化"
+  },
+  {
+   "level": "info",
+   "cat": "表演",
+   "line": 45,
+   "msg": "静态动作：她看着他，\"但我知道，你值得。\"",
+   "fix": "给人物一个具体动作或空间变化"
+  }
+ ],
+ "counts": {
+  "error": 0,
+  "warn": 2,
+  "info": 6
+ },
+ "line_count": 78
+}

@@ -1,0 +1,221 @@
+{
+ "ep": "EP010",
+ "doc": "剧本",
+ "title": "关键人物",
+ "score": 66.0,
+ "grade": "C",
+ "structure": {
+  "scenes": 2,
+  "shots": 0,
+  "est_sec": 87.1,
+  "target_sec": 75.0,
+  "dialogue_lines": 3,
+  "dialogue_chars": 28,
+  "action_chars": 652,
+  "open_hook": {
+   "strength": "none",
+   "hit": "",
+   "text": "（台词）三日后，真钦差到。 周德海的声音像一道惊雷，在陈知白耳边炸响。 他的手僵在半空，脸上的表情凝固了。 （心声）三日后。"
+  },
+  "end_hook": {
+   "strength": "strong",
+   "hit": "失踪",
+   "text": "陈知白愣住。 （台词）大人，你手里有半枚玉玺。那是先皇的私玺，二十年前失踪的太子信物。 （台词）如果……\"她的眼睛在月光下闪闪发亮，\"如果你就是那个太子呢？ （本集钩子）沈照夜为什"
+  }
+ },
+ "timeline": [
+  {
+   "kind": "scene",
+   "scene": "EP010-SC001",
+   "shot": "",
+   "desc": "周德海书房",
+   "sec": 64.3,
+   "at": 0.0,
+   "clock": 21,
+   "time": "夜",
+   "line": 5
+  },
+  {
+   "kind": "scene",
+   "scene": "EP010-SC002",
+   "shot": "",
+   "desc": "县衙回廊",
+   "sec": 22.8,
+   "at": 64.3,
+   "clock": 21,
+   "time": "夜",
+   "line": 93
+  }
+ ],
+ "payoff": {
+  "beats": [
+   {
+    "type": "危机/悬念",
+    "line": 19,
+    "text": "（心声）他会变成欺君之罪，凌迟处死。",
+    "weight": 5
+   },
+   {
+    "type": "反转/揭示",
+    "line": 53,
+    "text": "（台词）他来清河县，真正的目的是什么？",
+    "weight": 6
+   },
+   {
+    "type": "反转/揭示",
+    "line": 67,
+    "text": "（台词）太后找了二十年的玉玺。据说，那玉玺关系到一个天大的秘密。",
+    "weight": 6
+   },
+   {
+    "type": "反转/揭示",
+    "line": 71,
+    "text": "（心声）原来如此。",
+    "weight": 6
+   },
+   {
+    "type": "危机/悬念",
+    "line": 107,
+    "text": "（台词）三日后真钦差到，你会死。除非……",
+    "weight": 5
+   },
+   {
+    "type": "危机/悬念",
+    "line": 115,
+    "text": "（台词）大人，你手里有半枚玉玺。那是先皇的私玺，二十年前失踪的太子信物。",
+    "weight": 5
+   },
+   {
+    "type": "反转/揭示",
+    "line": 119,
+    "text": "（本集钩子）沈照夜为什么知道玉玺的秘密？她到底是谁？",
+    "weight": 6
+   }
+  ],
+  "types": 2,
+  "density": 26.9,
+  "max_gap_lines": 36,
+  "first_third": 0,
+  "last_third": 6,
+  "score": 9.0
+ },
+ "foreshadow": {
+  "items": [
+   {
+    "motif": "房",
+    "status": "跨集埋点",
+    "count": 18,
+    "first": {
+     "ep": "EP005",
+     "line": 87,
+     "text": "陈知白站起身：\"本官累了。客房在哪？\""
+    },
+    "last": {
+     "ep": "EP014",
+     "line": 31,
+     "text": "（台词）周县令，本官问你，你书房暗格里，那箱银票从何而来？"
+    },
+    "current": [
+     {
+      "ep": "EP010",
+      "line": 5,
+      "text": "## EP010-SC001 内 · 周德海书房 · 夜"
+     },
+     {
+      "ep": "EP010",
+      "line": 95,
+      "text": "陈知白走出书房，看见沈照夜站在回廊下，月光把她的影子拉得很长。"
+     }
+    ]
+   }
+  ],
+  "unresolved": [],
+  "explicit": [],
+  "cross_pairs": 1,
+  "score": 5.0
+ },
+ "world": {
+  "locked": true,
+  "era": "架空王朝「大晟」中后期，典章制度参照明中后期（约嘉靖—万历），纯汉制，不含清代元素",
+  "tone": "低饱和青灰冷调、烛火暖橙主光、浅景深、电影级写实、轻颗粒胶片质感",
+  "facts": {
+   "覆盖": [
+    "时代基准",
+    "地理空间",
+    "契约/金钱规则",
+    "禁忌边界"
+   ]
+  },
+  "coverage": [
+   "时代基准",
+   "地理空间",
+   "契约/金钱规则",
+   "禁忌边界"
+  ],
+  "score": 10,
+  "issues": []
+ },
+ "dialogue": {
+  "lines": 3,
+  "avg_chars": 9.3,
+  "max_chars": 11,
+  "long": [],
+  "on_nose": [],
+  "written": [],
+  "repeats": [],
+  "static": [],
+  "characters": [
+   {
+    "name": "周德海犹豫了一下",
+    "lines": 1,
+    "chars": 11,
+    "first": 55,
+    "last": 55
+   },
+   {
+    "name": "沈照夜走近一步，压低声音",
+    "lines": 1,
+    "chars": 9,
+    "first": 111,
+    "last": 111
+   },
+   {
+    "name": "沈照夜转过身，看着他",
+    "lines": 1,
+    "chars": 8,
+    "first": 103,
+    "last": 103
+   }
+  ],
+  "score": 15.0
+ },
+ "issues": [
+  {
+   "level": "warn",
+   "cat": "开场",
+   "line": 0,
+   "msg": "开头 4 行没有出现冲突/悬念词，前 3 秒可能抓不住人",
+   "fix": "把协议、钱、婚约、威胁或问题提到第一句"
+  },
+  {
+   "level": "info",
+   "cat": "爽点",
+   "line": 0,
+   "msg": "爽点类型只有 2 种，密度 26.9",
+   "fix": "中段补一次打脸/护短/身份揭示"
+  },
+  {
+   "level": "info",
+   "cat": "爽点",
+   "line": 0,
+   "msg": "最长 36 行没有爽点，节奏可能塌",
+   "fix": "在空档处加一个信息差或小反转"
+  }
+ ],
+ "counts": {
+  "error": 0,
+  "warn": 1,
+  "info": 2
+ },
+ "line_count": 120
+}

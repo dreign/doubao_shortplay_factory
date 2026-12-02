@@ -1,0 +1,238 @@
+{
+ "ep": "EP024",
+ "doc": "剧本",
+ "title": "身份反转",
+ "score": 51.5,
+ "grade": "D",
+ "structure": {
+  "scenes": 2,
+  "shots": 0,
+  "est_sec": 52.9,
+  "target_sec": 75.0,
+  "dialogue_lines": 2,
+  "dialogue_chars": 4,
+  "action_chars": 417,
+  "open_hook": {
+   "strength": "none",
+   "hit": "",
+   "text": "回京的路上，摄政王和陈知白同乘一辆马车。 （台词）殿下，到了京城，需要滴血验亲。 （台词）本宫知道。 （台词）太后的宗室，不会承认一个来历不明的……"
+  },
+  "end_hook": {
+   "strength": "none",
+   "hit": "",
+   "text": "（台词）走吧。 （台词）去哪？ （台词）去拿回属于我们的东西。 （本集钩子）滴血验亲能过关吗？"
+  }
+ },
+ "timeline": [
+  {
+   "kind": "scene",
+   "scene": "EP024-SC001",
+   "shot": "",
+   "desc": "回京马车",
+   "sec": 37.6,
+   "at": 0.0,
+   "clock": null,
+   "time": "日",
+   "line": 5
+  },
+  {
+   "kind": "scene",
+   "scene": "EP024-SC002",
+   "shot": "",
+   "desc": "京城城门外",
+   "sec": 15.3,
+   "at": 37.6,
+   "clock": null,
+   "time": "日",
+   "line": 57
+  }
+ ],
+ "payoff": {
+  "beats": [
+   {
+    "type": "亲密/吃醋",
+    "line": 63,
+    "text": "（心声）二十年前，他从这里被抱出去。",
+    "weight": 5
+   }
+  ],
+  "types": 1,
+  "density": 5.7,
+  "max_gap_lines": 62,
+  "first_third": 0,
+  "last_third": 1,
+  "score": 2.5
+ },
+ "foreshadow": {
+  "items": [
+   {
+    "motif": "车",
+    "status": "跨集埋点",
+    "count": 12,
+    "first": {
+     "ep": "EP024",
+     "line": 5,
+     "text": "## EP024-SC001 外 · 回京马车 · 日"
+    },
+    "last": {
+     "ep": "EP030",
+     "line": 65,
+     "text": "他转身，走向马车。"
+    },
+    "current": [
+     {
+      "ep": "EP024",
+      "line": 5,
+      "text": "## EP024-SC001 外 · 回京马车 · 日"
+     },
+     {
+      "ep": "EP024",
+      "line": 7,
+      "text": "回京的路上，摄政王和陈知白同乘一辆马车。"
+     },
+     {
+      "ep": "EP024",
+      "line": 59,
+      "text": "马车停在京城城门外。"
+     }
+    ]
+   }
+  ],
+  "unresolved": [],
+  "explicit": [],
+  "cross_pairs": 1,
+  "score": 5.0
+ },
+ "world": {
+  "locked": true,
+  "era": "架空王朝「大晟」中后期，典章制度参照明中后期（约嘉靖—万历），纯汉制，不含清代元素",
+  "tone": "低饱和青灰冷调、烛火暖橙主光、浅景深、电影级写实、轻颗粒胶片质感",
+  "facts": {
+   "覆盖": [
+    "时代基准",
+    "地理空间",
+    "契约/金钱规则",
+    "禁忌边界"
+   ]
+  },
+  "coverage": [
+   "时代基准",
+   "地理空间",
+   "契约/金钱规则",
+   "禁忌边界"
+  ],
+  "score": 10,
+  "issues": []
+ },
+ "dialogue": {
+  "lines": 2,
+  "avg_chars": 2.0,
+  "max_chars": 2,
+  "long": [],
+  "on_nose": [],
+  "written": [],
+  "repeats": [],
+  "static": [
+   {
+    "line": 49,
+    "text": "陈知白看着摄政王，眼神平静。"
+   },
+   {
+    "line": 53,
+    "text": "摄政王沉默了很久，然后深深一揖。"
+   },
+   {
+    "line": 61,
+    "text": "陈知白下车，抬头看着那高大的城墙。"
+   }
+  ],
+  "characters": [
+   {
+    "name": "沈照夜走到他身边",
+    "lines": 1,
+    "chars": 2,
+    "first": 71,
+    "last": 71
+   },
+   {
+    "name": "陈知白笑了笑",
+    "lines": 1,
+    "chars": 2,
+    "first": 77,
+    "last": 77
+   }
+  ],
+  "score": 15.0
+ },
+ "issues": [
+  {
+   "level": "warn",
+   "cat": "开场",
+   "line": 0,
+   "msg": "开头 4 行没有出现冲突/悬念词，前 3 秒可能抓不住人",
+   "fix": "把协议、钱、婚约、威胁或问题提到第一句"
+  },
+  {
+   "level": "warn",
+   "cat": "结尾",
+   "line": 0,
+   "msg": "结尾没有新问题/新信息，缺下一集钩子",
+   "fix": "最后一句改成问句、威胁、身份揭示或新人物进场"
+  },
+  {
+   "level": "info",
+   "cat": "爽点",
+   "line": 0,
+   "msg": "爽点类型只有 1 种，密度 5.7",
+   "fix": "中段补一次打脸/护短/身份揭示"
+  },
+  {
+   "level": "info",
+   "cat": "爽点",
+   "line": 0,
+   "msg": "最长 62 行没有爽点，节奏可能塌",
+   "fix": "在空档处加一个信息差或小反转"
+  },
+  {
+   "level": "info",
+   "cat": "时间线",
+   "line": 5,
+   "msg": "场次「EP024-SC001」没有可识别的时间标识（上午/午后/夜…）",
+   "fix": "在场景标题末尾补时间标识，例如「· 午后」"
+  },
+  {
+   "level": "info",
+   "cat": "表演",
+   "line": 49,
+   "msg": "静态动作：陈知白看着摄政王，眼神平静。",
+   "fix": "给人物一个具体动作或空间变化"
+  },
+  {
+   "level": "info",
+   "cat": "表演",
+   "line": 53,
+   "msg": "静态动作：摄政王沉默了很久，然后深深一揖。",
+   "fix": "给人物一个具体动作或空间变化"
+  },
+  {
+   "level": "info",
+   "cat": "时间线",
+   "line": 57,
+   "msg": "场次「EP024-SC002」没有可识别的时间标识（上午/午后/夜…）",
+   "fix": "在场景标题末尾补时间标识，例如「· 午后」"
+  },
+  {
+   "level": "info",
+   "cat": "表演",
+   "line": 61,
+   "msg": "静态动作：陈知白下车，抬头看着那高大的城墙。",
+   "fix": "给人物一个具体动作或空间变化"
+  }
+ ],
+ "counts": {
+  "error": 0,
+  "warn": 2,
+  "info": 7
+ },
+ "line_count": 88
+}

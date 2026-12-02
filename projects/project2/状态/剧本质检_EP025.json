@@ -1,0 +1,184 @@
+{
+ "ep": "EP025",
+ "doc": "剧本",
+ "title": "最大反派溃败",
+ "score": 48.5,
+ "grade": "D",
+ "structure": {
+  "scenes": 2,
+  "shots": 0,
+  "est_sec": 54.0,
+  "target_sec": 75.0,
+  "dialogue_lines": 3,
+  "dialogue_chars": 50,
+  "action_chars": 352,
+  "open_hook": {
+   "strength": "none",
+   "hit": "",
+   "text": "太后在宫里等消息。 等来的，是陈知白。 他一个人走进大殿，穿着太子服，手里拿着完整的玉玺。 （台词）孽种！"
+  },
+  "end_hook": {
+   "strength": "none",
+   "hit": "",
+   "text": "（台词）本宫敢。 陈知白回头看她，眼神冰冷，\"因为本宫是太子。因为本宫手里有玉玺。因为……\" 他笑了笑，\"因为本宫比您更会骗人。\" （本集钩子）太后会甘心吗？"
+  }
+ },
+ "timeline": [
+  {
+   "kind": "scene",
+   "scene": "EP025-SC001",
+   "shot": "",
+   "desc": "太后宫殿",
+   "sec": 35.6,
+   "at": 0.0,
+   "clock": null,
+   "time": "日",
+   "line": 5
+  },
+  {
+   "kind": "scene",
+   "scene": "EP025-SC002",
+   "shot": "",
+   "desc": "大殿",
+   "sec": 18.4,
+   "at": 35.6,
+   "clock": null,
+   "time": "日",
+   "line": 53
+  }
+ ],
+ "payoff": {
+  "beats": [
+   {
+    "type": "危机/悬念",
+    "line": 27,
+    "text": "\"二十年前，您杀了我父皇，追杀我母后，把忠臣一个个处死。您以为，坐上龙椅，就能掩盖这些？\"",
+    "weight": 5
+   },
+   {
+    "type": "危机/悬念",
+    "line": 39,
+    "text": "（台词）他们中间，有当年被您贬黜的老臣，有您杀掉的忠臣的子孙，有您以为早就死绝的……",
+    "weight": 5
+   }
+  ],
+  "types": 1,
+  "density": 11.1,
+  "max_gap_lines": 26,
+  "first_third": 0,
+  "last_third": 2,
+  "score": 4.5
+ },
+ "foreshadow": {
+  "items": [],
+  "unresolved": [],
+  "explicit": [],
+  "cross_pairs": 0,
+  "score": 0
+ },
+ "world": {
+  "locked": true,
+  "era": "架空王朝「大晟」中后期，典章制度参照明中后期（约嘉靖—万历），纯汉制，不含清代元素",
+  "tone": "低饱和青灰冷调、烛火暖橙主光、浅景深、电影级写实、轻颗粒胶片质感",
+  "facts": {
+   "覆盖": [
+    "时代基准",
+    "地理空间",
+    "契约/金钱规则",
+    "禁忌边界"
+   ]
+  },
+  "coverage": [
+   "时代基准",
+   "地理空间",
+   "契约/金钱规则",
+   "禁忌边界"
+  ],
+  "score": 10,
+  "issues": []
+ },
+ "dialogue": {
+  "lines": 3,
+  "avg_chars": 16.7,
+  "max_chars": 36,
+  "long": [],
+  "on_nose": [],
+  "written": [],
+  "repeats": [],
+  "static": [],
+  "characters": [
+   {
+    "name": "陈知白的声音忽然变冷",
+    "lines": 1,
+    "chars": 36,
+    "first": 27,
+    "last": 27
+   },
+   {
+    "name": "他走近她，压低声音",
+    "lines": 1,
+    "chars": 9,
+    "first": 21,
+    "last": 21
+   },
+   {
+    "name": "太后后退",
+    "lines": 1,
+    "chars": 5,
+    "first": 29,
+    "last": 29
+   }
+  ],
+  "score": 15.0
+ },
+ "issues": [
+  {
+   "level": "warn",
+   "cat": "开场",
+   "line": 0,
+   "msg": "开头 4 行没有出现冲突/悬念词，前 3 秒可能抓不住人",
+   "fix": "把协议、钱、婚约、威胁或问题提到第一句"
+  },
+  {
+   "level": "warn",
+   "cat": "结尾",
+   "line": 0,
+   "msg": "结尾没有新问题/新信息，缺下一集钩子",
+   "fix": "最后一句改成问句、威胁、身份揭示或新人物进场"
+  },
+  {
+   "level": "info",
+   "cat": "爽点",
+   "line": 0,
+   "msg": "爽点类型只有 1 种，密度 11.1",
+   "fix": "中段补一次打脸/护短/身份揭示"
+  },
+  {
+   "level": "info",
+   "cat": "爽点",
+   "line": 0,
+   "msg": "最长 26 行没有爽点，节奏可能塌",
+   "fix": "在空档处加一个信息差或小反转"
+  },
+  {
+   "level": "info",
+   "cat": "时间线",
+   "line": 5,
+   "msg": "场次「EP025-SC001」没有可识别的时间标识（上午/午后/夜…）",
+   "fix": "在场景标题末尾补时间标识，例如「· 午后」"
+  },
+  {
+   "level": "info",
+   "cat": "时间线",
+   "line": 53,
+   "msg": "场次「EP025-SC002」没有可识别的时间标识（上午/午后/夜…）",
+   "fix": "在场景标题末尾补时间标识，例如「· 午后」"
+  }
+ ],
+ "counts": {
+  "error": 0,
+  "warn": 2,
+  "info": 4
+ },
+ "line_count": 78
+}

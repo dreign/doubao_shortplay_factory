@@ -1,0 +1,156 @@
+{
+ "ep": "EP023",
+ "doc": "剧本",
+ "title": "弥补遗憾",
+ "score": 46.5,
+ "grade": "D",
+ "structure": {
+  "scenes": 2,
+  "shots": 0,
+  "est_sec": 59.3,
+  "target_sec": 75.0,
+  "dialogue_lines": 0,
+  "dialogue_chars": 0,
+  "action_chars": 474,
+  "open_hook": {
+   "strength": "none",
+   "hit": "",
+   "text": "陈知白去了乱葬岗。 找到了父亲的坟。 没有碑，只有一个小土包，长满了草。在乱葬岗的荒草中，它和其他土包没什么区别。 陈知白跪在坟前，磕了三个头。"
+  },
+  "end_hook": {
+   "strength": "none",
+   "hit": "",
+   "text": "沈照夜走到他身边，\"因为你就是这样的人。不管有没有这套衣服，你都会走到这里。\" （台词）哪里？ （台词）最高处。 （本集钩子）陈知白会忘记初心吗？"
+  }
+ },
+ "timeline": [
+  {
+   "kind": "scene",
+   "scene": "EP023-SC001",
+   "shot": "",
+   "desc": "乱葬岗",
+   "sec": 31.9,
+   "at": 0.0,
+   "clock": null,
+   "time": "日",
+   "line": 5
+  },
+  {
+   "kind": "scene",
+   "scene": "EP023-SC002",
+   "shot": "",
+   "desc": "乱葬岗土坑",
+   "sec": 27.4,
+   "at": 31.9,
+   "clock": null,
+   "time": "日",
+   "line": 45
+  }
+ ],
+ "payoff": {
+  "beats": [
+   {
+    "type": "危机/悬念",
+    "line": 35,
+    "text": "（台词）周德海死了。李大人被关。太后……太后也快了。",
+    "weight": 5
+   }
+  ],
+  "types": 1,
+  "density": 5.1,
+  "max_gap_lines": 34,
+  "first_third": 0,
+  "last_third": 1,
+  "score": 2.5
+ },
+ "foreshadow": {
+  "items": [],
+  "unresolved": [],
+  "explicit": [],
+  "cross_pairs": 0,
+  "score": 0
+ },
+ "world": {
+  "locked": true,
+  "era": "架空王朝「大晟」中后期，典章制度参照明中后期（约嘉靖—万历），纯汉制，不含清代元素",
+  "tone": "低饱和青灰冷调、烛火暖橙主光、浅景深、电影级写实、轻颗粒胶片质感",
+  "facts": {
+   "覆盖": [
+    "时代基准",
+    "地理空间",
+    "契约/金钱规则",
+    "禁忌边界"
+   ]
+  },
+  "coverage": [
+   "时代基准",
+   "地理空间",
+   "契约/金钱规则",
+   "禁忌边界"
+  ],
+  "score": 10,
+  "issues": []
+ },
+ "dialogue": {
+  "lines": 0,
+  "avg_chars": 0,
+  "max_chars": 0,
+  "long": [],
+  "on_nose": [],
+  "written": [],
+  "repeats": [],
+  "static": [],
+  "characters": [],
+  "score": 15.0
+ },
+ "issues": [
+  {
+   "level": "warn",
+   "cat": "开场",
+   "line": 0,
+   "msg": "开头 4 行没有出现冲突/悬念词，前 3 秒可能抓不住人",
+   "fix": "把协议、钱、婚约、威胁或问题提到第一句"
+  },
+  {
+   "level": "warn",
+   "cat": "结尾",
+   "line": 0,
+   "msg": "结尾没有新问题/新信息，缺下一集钩子",
+   "fix": "最后一句改成问句、威胁、身份揭示或新人物进场"
+  },
+  {
+   "level": "info",
+   "cat": "爽点",
+   "line": 0,
+   "msg": "爽点类型只有 1 种，密度 5.1",
+   "fix": "中段补一次打脸/护短/身份揭示"
+  },
+  {
+   "level": "info",
+   "cat": "爽点",
+   "line": 0,
+   "msg": "最长 34 行没有爽点，节奏可能塌",
+   "fix": "在空档处加一个信息差或小反转"
+  },
+  {
+   "level": "info",
+   "cat": "时间线",
+   "line": 5,
+   "msg": "场次「EP023-SC001」没有可识别的时间标识（上午/午后/夜…）",
+   "fix": "在场景标题末尾补时间标识，例如「· 午后」"
+  },
+  {
+   "level": "info",
+   "cat": "时间线",
+   "line": 45,
+   "msg": "场次「EP023-SC002」没有可识别的时间标识（上午/午后/夜…）",
+   "fix": "在场景标题末尾补时间标识，例如「· 午后」"
+  }
+ ],
+ "counts": {
+  "error": 0,
+  "warn": 2,
+  "info": 4
+ },
+ "line_count": 82
+}

@@ -1,0 +1,192 @@
+{
+ "ep": "EP005",
+ "doc": "剧本",
+ "title": "试探",
+ "score": 60.5,
+ "grade": "C",
+ "structure": {
+  "scenes": 1,
+  "shots": 0,
+  "est_sec": 93.2,
+  "target_sec": 75.0,
+  "dialogue_lines": 3,
+  "dialogue_chars": 15,
+  "action_chars": 722,
+  "open_hook": {
+   "strength": "none",
+   "hit": "",
+   "text": "后堂设了宴。红木圆桌上摆满了珍馐美味，燕窝、鱼翅、熊掌，还有一坛陈年花雕，香气四溢。 周德海坐在下首，酒杯端得比眼睛还高，脸上的笑容堆得像一朵菊花。 （台词）大人一路辛苦，下官备了"
+  },
+  "end_hook": {
+   "strength": "none",
+   "hit": "",
+   "text": "（心声）试探。 （心声）这是试探。 \"大人请。\" （本集钩子）沈照夜的真实身份是什么？"
+  }
+ },
+ "timeline": [
+  {
+   "kind": "scene",
+   "scene": "EP005-SC001",
+   "shot": "",
+   "desc": "县衙后堂",
+   "sec": 93.2,
+   "at": 0.0,
+   "clock": 21,
+   "time": "夜",
+   "line": 5
+  }
+ ],
+ "payoff": {
+  "beats": [
+   {
+    "type": "打脸/反击",
+    "line": 41,
+    "text": "周德海的笑僵在脸上，像被人打了一巴掌。",
+    "weight": 8
+   },
+   {
+    "type": "反转/揭示",
+    "line": 51,
+    "text": "（台词）原来姹紫嫣红开遍，似这般都付与断井颓垣……",
+    "weight": 6
+   },
+   {
+    "type": "反转/揭示",
+    "line": 57,
+    "text": "（心声）他母亲生前最爱唱这个。",
+    "weight": 6
+   },
+   {
+    "type": "危机/悬念",
+    "line": 61,
+    "text": "现在，母亲死了，死在他被通缉的消息传来那天。她不信儿子会舞弊，急火攻心，一口气没上来。",
+    "weight": 5
+   }
+  ],
+  "types": 3,
+  "density": 16.1,
+  "max_gap_lines": 40,
+  "first_third": 0,
+  "last_third": 4,
+  "score": 11.5
+ },
+ "foreshadow": {
+  "items": [
+   {
+    "motif": "房",
+    "status": "跨集埋点",
+    "count": 18,
+    "first": {
+     "ep": "EP005",
+     "line": 87,
+     "text": "陈知白站起身：\"本官累了。客房在哪？\""
+    },
+    "last": {
+     "ep": "EP014",
+     "line": 31,
+     "text": "（台词）周县令，本官问你，你书房暗格里，那箱银票从何而来？"
+    },
+    "current": [
+     {
+      "ep": "EP005",
+      "line": 87,
+      "text": "陈知白站起身：\"本官累了。客房在哪？\""
+     },
+     {
+      "ep": "EP005",
+      "line": 89,
+      "text": "（台词）在、在东厢房，下官这就带大人去！"
+     }
+    ]
+   }
+  ],
+  "unresolved": [],
+  "explicit": [],
+  "cross_pairs": 1,
+  "score": 5.0
+ },
+ "world": {
+  "locked": true,
+  "era": "架空王朝「大晟」中后期，典章制度参照明中后期（约嘉靖—万历），纯汉制，不含清代元素",
+  "tone": "低饱和青灰冷调、烛火暖橙主光、浅景深、电影级写实、轻颗粒胶片质感",
+  "facts": {
+   "覆盖": [
+    "时代基准",
+    "地理空间",
+    "契约/金钱规则",
+    "禁忌边界"
+   ]
+  },
+  "coverage": [
+   "时代基准",
+   "地理空间",
+   "契约/金钱规则",
+   "禁忌边界"
+  ],
+  "score": 10,
+  "issues": []
+ },
+ "dialogue": {
+  "lines": 3,
+  "avg_chars": 5.0,
+  "max_chars": 8,
+  "long": [],
+  "on_nose": [],
+  "written": [],
+  "repeats": [],
+  "static": [],
+  "characters": [
+   {
+    "name": "陈知白站起身",
+    "lines": 1,
+    "chars": 8,
+    "first": 87,
+    "last": 87
+   },
+   {
+    "name": "陈知白把酒杯放下，看向沈照夜",
+    "lines": 1,
+    "chars": 4,
+    "first": 43,
+    "last": 43
+   },
+   {
+    "name": "她微微一笑",
+    "lines": 1,
+    "chars": 3,
+    "first": 99,
+    "last": 99
+   }
+  ],
+  "score": 15.0
+ },
+ "issues": [
+  {
+   "level": "warn",
+   "cat": "开场",
+   "line": 0,
+   "msg": "开头 4 行没有出现冲突/悬念词，前 3 秒可能抓不住人",
+   "fix": "把协议、钱、婚约、威胁或问题提到第一句"
+  },
+  {
+   "level": "warn",
+   "cat": "结尾",
+   "line": 0,
+   "msg": "结尾没有新问题/新信息，缺下一集钩子",
+   "fix": "最后一句改成问句、威胁、身份揭示或新人物进场"
+  },
+  {
+   "level": "info",
+   "cat": "爽点",
+   "line": 0,
+   "msg": "最长 40 行没有爽点，节奏可能塌",
+   "fix": "在空档处加一个信息差或小反转"
+  }
+ ],
+ "counts": {
+  "error": 0,
+  "warn": 2,
+  "info": 1
+ },
+ "line_count": 102
+}
