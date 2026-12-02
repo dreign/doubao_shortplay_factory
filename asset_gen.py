@@ -89,7 +89,9 @@ def vs_body(p):
 
 
 def _plain(txt):
-    t = re.sub(r"\*\*(.+?)\*\*\s*[：:]?", r"\1：", txt or "")
+    # 加粗转普通文本时只吃同一行的空白，否则 \s* 会把后面的换行一起吞掉、
+    # 把「关联道具：…」黏到上一段末尾（后面按行首匹配的解析就全失效了）
+    t = re.sub(r"\*\*(.+?)\*\*[ \t]*[：:]?", r"\1：", txt or "")
     t = re.sub(r"[ \t]+", " ", t)
     t = re.sub(r"\n{2,}", "\n", t).strip()
     return t
@@ -180,6 +182,22 @@ def _sec(txt, key):
     return m.group(1).strip() if m else ""
 
 
+def _linked(txt, vs):
+    """造型里写的「关联道具：A、B」-> [(道具名, 道具正文)]；服装／器物以道具条目为准，两处不许各写一套。"""
+    m = re.search(r"^关联道具\s*[：:]\s*(.+)$", txt or "", re.M)
+    if not m:
+        return []
+    out = []
+    for nm in [x.strip() for x in re.split(r"[、,，/]", m.group(1)) if x.strip()]:
+        body = (vs or {}).get(("道具", nm), "")
+        if not body:
+            continue
+        # 「与本剧造型是同一件…」是给人看的对账说明，不进画面提示词
+        body = "\n".join(ln for ln in body.split("\n") if not ln.strip().startswith("与本剧"))
+        out.append((nm, _plain(body)))
+    return out
+
+
 def build_prompt(p, kind, name, body=None, use_override=True):
     """use_override=False 时返回「按视觉设定自动拼」的那版，用来给详情页做「恢复自动」。"""
     if body is None and use_override:
@@ -224,7 +242,9 @@ def build_prompt(p, kind, name, body=None, use_override=True):
                     parts.append("衣（服装＋鞋）：%s" % cloth)
                 if acc:
                     parts.append("佩（腰挂＋首饰＋随身器物）：%s" % acc)
-                rest = [ln for ln in d2.split("\n") if ln.strip() and not re.match(r"^(头面|衣|佩)\s*[：:]", ln.strip())]
+                for pnm, ptxt in _linked(d2, vs):
+                    parts.append("本套要穿／要用的道具「%s」（形制以项目道具条目为准，与道具图同一件）：%s" % (pnm, ptxt))
+                rest = [ln for ln in d2.split("\n") if ln.strip() and not re.match(r"^(头面|衣|佩|关联道具)\s*[：:]", ln.strip())]
                 if rest:
                     parts.append("形制锁：%s" % "；".join(r.replace("连戏锁：", "") for r in rest))
                 d = "%s\n%s" % (d, "\n".join(parts))
