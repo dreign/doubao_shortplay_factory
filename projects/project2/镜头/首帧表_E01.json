@@ -1,7 +1,9 @@
 {
  "ep": "E01",
  "version": "v4",
- "note": "据 剧本 v4 + 分镜回填；len=8 秒×24fps=192 帧",
+ "storyboard_done": true,
+ "storyboard_shots": 16,
+ "note": "正式分镜回填",
  "scene": "贡院门口",
  "shots": [
   {
@@ -30,7 +32,8 @@
    "looks": {
     "陈知白": "青衫书生"
    },
-   "plan": "P01/F01"
+   "plan": "P01/F01",
+   "storyboard": true
   },
   {
    "name": "EP001_S02",
@@ -57,7 +60,8 @@
    "looks": {
     "陈知白": "青衫书生"
    },
-   "plan": "P01/F01"
+   "plan": "P01/F01",
+   "storyboard": true
   },
   {
    "name": "EP001_S03",
@@ -82,7 +86,8 @@
    "continuity_en": "",
    "hook": "",
    "looks": {},
-   "plan": "P01/F01"
+   "plan": "P01/F01",
+   "storyboard": true
   },
   {
    "name": "EP001_S04",
@@ -108,7 +113,8 @@
    "looks": {
     "陈知白": "青衫书生"
    },
-   "plan": "P01/F01"
+   "plan": "P01/F01",
+   "storyboard": true
   },
   {
    "name": "EP001_S05",
@@ -132,7 +138,8 @@
    "continuity_en": "",
    "hook": "",
    "looks": {},
-   "plan": "P01/F01"
+   "plan": "P01/F01",
+   "storyboard": true
   },
   {
    "name": "EP001_S06",
@@ -158,7 +165,8 @@
    "looks": {
     "陈知白": "青衫书生"
    },
-   "plan": "P01/F01"
+   "plan": "P01/F01",
+   "storyboard": true
   },
   {
    "name": "EP001_S07",
@@ -182,7 +190,8 @@
    "continuity_en": "",
    "hook": "",
    "looks": {},
-   "plan": "P01/F01"
+   "plan": "P01/F01",
+   "storyboard": true
   },
   {
    "name": "EP001_S08",
@@ -206,7 +215,8 @@
    "continuity_en": "",
    "hook": "",
    "looks": {},
-   "plan": "P01/F01"
+   "plan": "P01/F01",
+   "storyboard": true
   },
   {
    "name": "EP001_S09",
@@ -233,7 +243,8 @@
    "looks": {
     "陈知白": "青衫书生"
    },
-   "plan": "P01/F01"
+   "plan": "P01/F01",
+   "storyboard": true
   },
   {
    "name": "EP001_S10",
@@ -260,7 +271,8 @@
    "looks": {
     "陈知白": "青衫书生"
    },
-   "plan": "P01/F01"
+   "plan": "P01/F01",
+   "storyboard": true
   },
   {
    "name": "EP001_S11",
@@ -285,7 +297,8 @@
    "continuity_en": "",
    "hook": "",
    "looks": {},
-   "plan": "P01/F01"
+   "plan": "P01/F01",
+   "storyboard": true
   },
   {
    "name": "EP001_S12",
@@ -312,7 +325,8 @@
    "looks": {
     "陈知白": "青衫书生"
    },
-   "plan": "P01/F01"
+   "plan": "P01/F01",
+   "storyboard": true
   },
   {
    "name": "EP001_S13",
@@ -339,7 +353,8 @@
    "looks": {
     "陈知白": "青衫书生"
    },
-   "plan": "P01/F01"
+   "plan": "P01/F01",
+   "storyboard": true
   },
   {
    "name": "EP001_S14",
@@ -365,7 +380,8 @@
    "continuity_en": "",
    "hook": "",
    "looks": {},
-   "plan": "P01/F01"
+   "plan": "P01/F01",
+   "storyboard": true
   },
   {
    "name": "EP001_S15",
@@ -392,7 +408,8 @@
    "looks": {
     "陈知白": "青衫书生"
    },
-   "plan": "P01/F01"
+   "plan": "P01/F01",
+   "storyboard": true
   },
   {
    "name": "EP001_S16",
@@ -418,7 +435,8 @@
    "continuity_en": "",
    "hook": "坑外，一双玄色靴子停下。靴底沾着湿泥。",
    "looks": {},
-   "plan": "P01/F01"
+   "plan": "P01/F01",
+   "storyboard": true
   }
  ]
 }

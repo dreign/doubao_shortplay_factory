@@ -60,6 +60,8 @@ HEAD_RE = re.compile(r"^##\s+SHOT-(EP\d{3})-(\d{2,3})\s*·\s*(.+)$")
 
 def parse_board(ep):
     p = os.path.join(ROOT, "剧集", ep, "分镜.md")
+    if not os.path.exists(p):
+        return {}
     rows, cur = {}, None
     for ln in open(p, encoding="utf-8").read().splitlines():
         m = HEAD_RE.match(ln)
@@ -114,56 +116,75 @@ def motion_en(zh):
 
 ASSET_RE = re.compile(r"(人物|造型|地点|道具)「([^」]+)」")
 
+SHOT_EN = [("大特写", "extreme close-up"), ("特写", "close-up"), ("近景", "close shot"),
+           ("中景", "medium shot"), ("全景", "wide shot"), ("大全景", "extreme wide shot")]
+ANGLE_EN = [("俯拍", "high angle"), ("仰拍", "low angle"), ("跟拍", "tracking shot"),
+            ("贴地", "ground-level camera")]
+FALLBACK = ("9:16 vertical, %s, cinematic realism, cold desaturated palette, fine film grain, "
+            "practical light. %s")
 
-def build(ep_short):
-    """ep_short: E01 -> EP001"""
+
+def build(ep_short, force=False):
+    """ep_short: E01 -> EP001；无分镜时按剧本镜头描述兜底，标记 storyboard=false"""
     n = int(ep_short[1:])
     ep = "EP%03d" % n
     sc = parse_script(ep)
     bd = parse_board(ep)
     shots = []
-    prev_end = ""
+    prev_end, prev_sid = "", ""
     order = sorted(sc.keys(), key=lambda s: int(s[1:]))
+
+    def clip(s, n=14):
+        s = (s or "").strip()
+        return s if len(s) <= n else s[:n]
+
     for sid in order:
         s = sc[sid]
         key = f"{ep}_{sid}"
         b = bd.get(key)
-        if not b:
-            raise SystemExit(f"分镜缺镜 {key}")
-        f = b["f"]
         scn = s["scene"]
         loc = f"{scn['ie']} · {scn['place']} · {scn['time']}"
-        cast = f.get("出场设定", "").split("；画外：")[0]   # 画外不入画，不进参考图
-        names, looks = [], {}
-        for kind, nm in ASSET_RE.findall(cast):
-            names.append(nm)
-            if kind == "造型" and "·" in nm:
-                who, wear = nm.split("·", 1)
-                looks[who] = wear
-        refs = []
-        for kind, nm in ASSET_RE.findall(cast):
-            if kind in ("人物", "地点", "道具") and nm not in refs:
-                refs.append(nm)
-        # anchors 从起点/终点提炼，截短
-        def clip(s):
-            s = s.strip()
-            return s if len(s) <= 14 else s[:14]
-        starts = re.split(r"[，；。]", f.get("起点", ""))
-        ends = re.split(r"[，；。]", f.get("终点", ""))
-        anchors = [clip(x) for x in starts[:2] if x.strip()]
-        if ends and ends[0].strip() and clip(ends[0]) not in anchors:
-            anchors.append(clip(ends[0]))
-        hand = (f"接 {prev_sid}：{prev_end}；本镜起点：{f.get('起点','')}。" if prev_end else
-                f"开场：{f.get('起点','')}。")
+        if b:
+            f = b["f"]
+            cast = f.get("出场设定", "").split("；画外：")[0]   # 画外不入画，不进参考图
+            looks, refs = {}, []
+            for kind, nm in ASSET_RE.findall(cast):
+                if kind == "造型" and "·" in nm:
+                    who, wear = nm.split("·", 1)
+                    looks[who] = wear
+                if kind in ("人物", "地点", "道具") and nm not in refs:
+                    refs.append(nm)
+            starts = re.split(r"[，；。]", f.get("起点", ""))
+            ends = re.split(r"[，；。]", f.get("终点", ""))
+            anchors = [clip(x) for x in starts[:2] if x.strip()]
+            if ends and ends[0].strip() and clip(ends[0]) not in anchors:
+                anchors.append(clip(ends[0]))
+            hand = (f"接 {prev_sid}：{prev_end}；本镜起点：{f.get('起点','')}。" if prev_end else
+                    f"开场：{f.get('起点','')}。")
+            frame = b["kf"]
+            mzh = f.get("运镜", "")
+            sb = True
+        else:
+            # 兜底：剧本镜头描述 + 统一画风，供控制台先看到全 30 集
+            raw = s["desc"]
+            sen = next((v for k, v in SHOT_EN if raw.startswith(k)), "medium shot")
+            ang = next((v for k, v in ANGLE_EN if k in raw[:6]), "")
+            dsc = re.sub(r"^(大特写|特写|近景|中景|全景|大全景|跟拍|俯拍)[：:]\s*", "", raw)
+            frame = FALLBACK % (sen + (", " + ang if ang else ""), dsc)
+            mzh = ""
+            refs, looks, anchors = [], {}, [clip(x, 12) for x in re.split(r"[，；。：]", dsc) if x.strip()][:3]
+            hand = (f"接 {prev_sid}（{clip(prev_end, 18)}）；本镜：{clip(dsc, 26)}。" if prev_end
+                    else f"开场：{clip(dsc, 30)}。")
+            sb = False
         shots.append({
             "name": key,
             "len": 192,
             "sec": f"SC{scn['id'][-3:]}",
             "loc": loc,
             "refs": refs,
-            "frame": b["kf"],
-            "motion": f.get("运镜", ""),
-            "motion_en": motion_en(f.get("运镜", "")),
+            "frame": frame,
+            "motion": mzh,
+            "motion_en": motion_en(mzh),
             "line": "  ".join(s["line"]),
             "vo": "  ".join(s["vo"]),
             "anchors": anchors[:3],
@@ -172,9 +193,10 @@ def build(ep_short):
             "hook": "",
             "looks": looks,
             "plan": "P01/F01",
+            "storyboard": sb,
         })
         prev_sid = sid
-        prev_end = f.get("终点", "")
+        prev_end = (b["f"].get("终点", "") if b else s["desc"])
     # 集末钩子：优先取剧本末尾 `> 钩子：`
     hook = ""
     stxt = open(os.path.join(ROOT, "剧本", ep, "剧本.md"), encoding="utf-8").read()
@@ -184,20 +206,29 @@ def build(ep_short):
     if shots and hook:
         shots[-1]["hook"] = hook
     first = sc[order[0]]["scene"]
+    n_sb = sum(1 for x in shots if x["storyboard"])
     data = {
         "ep": ep_short,
         "version": "v4",
-        "note": "据 剧本 v4 + 分镜回填；len=8 秒×24fps=192 帧",
+        "storyboard_done": n_sb == len(shots),
+        "storyboard_shots": n_sb,
+        "note": ("正式分镜回填" if n_sb == len(shots) else
+                 ("部分分镜（%d/%d），其余按剧本镜头描述占位，待出分镜后覆盖" % (n_sb, len(shots)))),
         "scene": first["place"],
         "shots": shots,
     }
     out = os.path.join(ROOT, "镜头", f"首帧表_{ep_short}.json")
     os.makedirs(os.path.dirname(out), exist_ok=True)
     json.dump(data, open(out, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    return len(shots)
+    return len(shots), n_sb
 
 
 if __name__ == "__main__":
-    eps = sys.argv[1:] or ["E01", "E02", "E03"]
+    args = [a for a in sys.argv[1:] if not a.startswith("-")]
+    if args:
+        eps = args
+    else:
+        eps = ["E%02d" % i for i in range(1, 31)]
     for e in eps:
-        print(e, build(e), "镜")
+        t, sb = build(e)
+        print(e, t, "镜（分镜 %d）" % sb)

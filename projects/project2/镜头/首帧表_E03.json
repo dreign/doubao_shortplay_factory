@@ -1,7 +1,9 @@
 {
  "ep": "E03",
  "version": "v4",
- "note": "据 剧本 v4 + 分镜回填；len=8 秒×24fps=192 帧",
+ "storyboard_done": true,
+ "storyboard_shots": 18,
+ "note": "正式分镜回填",
  "scene": "清河县城门",
  "shots": [
   {
@@ -26,7 +28,8 @@
    "continuity_en": "",
    "hook": "",
    "looks": {},
-   "plan": "P01/F01"
+   "plan": "P01/F01",
+   "storyboard": true
   },
   {
    "name": "EP003_S02",
@@ -53,7 +56,8 @@
    "looks": {
     "陈知白": "钦差蟒袍"
    },
-   "plan": "P01/F01"
+   "plan": "P01/F01",
+   "storyboard": true
   },
   {
    "name": "EP003_S03",
@@ -79,7 +83,8 @@
    "looks": {
     "陈知白": "钦差蟒袍"
    },
-   "plan": "P01/F01"
+   "plan": "P01/F01",
+   "storyboard": true
   },
   {
    "name": "EP003_S04",
@@ -105,7 +110,8 @@
    "looks": {
     "陈知白": "钦差蟒袍"
    },
-   "plan": "P01/F01"
+   "plan": "P01/F01",
+   "storyboard": true
   },
   {
    "name": "EP003_S05",
@@ -130,7 +136,8 @@
    "continuity_en": "",
    "hook": "",
    "looks": {},
-   "plan": "P01/F01"
+   "plan": "P01/F01",
+   "storyboard": true
   },
   {
    "name": "EP003_S06",
@@ -157,7 +164,8 @@
    "looks": {
     "陈知白": "钦差蟒袍"
    },
-   "plan": "P01/F01"
+   "plan": "P01/F01",
+   "storyboard": true
   },
   {
    "name": "EP003_S07",
@@ -183,7 +191,8 @@
    "looks": {
     "陈知白": "钦差蟒袍"
    },
-   "plan": "P01/F01"
+   "plan": "P01/F01",
+   "storyboard": true
   },
   {
    "name": "EP003_S08",
@@ -210,7 +219,8 @@
    "looks": {
     "陈知白": "钦差蟒袍"
    },
-   "plan": "P01/F01"
+   "plan": "P01/F01",
+   "storyboard": true
   },
   {
    "name": "EP003_S09",
@@ -234,7 +244,8 @@
    "continuity_en": "",
    "hook": "",
    "looks": {},
-   "plan": "P01/F01"
+   "plan": "P01/F01",
+   "storyboard": true
   },
   {
    "name": "EP003_S10",
@@ -261,7 +272,8 @@
    "looks": {
     "陈知白": "钦差蟒袍"
    },
-   "plan": "P01/F01"
+   "plan": "P01/F01",
+   "storyboard": true
   },
   {
    "name": "EP003_S11",
@@ -285,7 +297,8 @@
    "continuity_en": "",
    "hook": "",
    "looks": {},
-   "plan": "P01/F01"
+   "plan": "P01/F01",
+   "storyboard": true
   },
   {
    "name": "EP003_S12",
@@ -312,7 +325,8 @@
    "looks": {
     "陈知白": "钦差蟒袍"
    },
-   "plan": "P01/F01"
+   "plan": "P01/F01",
+   "storyboard": true
   },
   {
    "name": "EP003_S13",
@@ -339,7 +353,8 @@
    "looks": {
     "陈知白": "钦差蟒袍"
    },
-   "plan": "P01/F01"
+   "plan": "P01/F01",
+   "storyboard": true
   },
   {
    "name": "EP003_S14",
@@ -363,7 +378,8 @@
    "continuity_en": "",
    "hook": "",
    "looks": {},
-   "plan": "P01/F01"
+   "plan": "P01/F01",
+   "storyboard": true
   },
   {
    "name": "EP003_S15",
@@ -389,7 +405,8 @@
    "looks": {
     "陈知白": "钦差蟒袍"
    },
-   "plan": "P01/F01"
+   "plan": "P01/F01",
+   "storyboard": true
   },
   {
    "name": "EP003_S16",
@@ -416,7 +433,8 @@
    "looks": {
     "陈知白": "钦差蟒袍"
    },
-   "plan": "P01/F01"
+   "plan": "P01/F01",
+   "storyboard": true
   },
   {
    "name": "EP003_S17",
@@ -443,7 +461,8 @@
    "looks": {
     "陈知白": "钦差蟒袍"
    },
-   "plan": "P01/F01"
+   "plan": "P01/F01",
+   "storyboard": true
   },
   {
    "name": "EP003_S18",
@@ -467,7 +486,8 @@
    "continuity_en": "",
    "hook": "县衙后堂，师爷跌撞冲进来——“大人，钦差到了！”",
    "looks": {},
-   "plan": "P01/F01"
+   "plan": "P01/F01",
+   "storyboard": true
   }
  ]
 }

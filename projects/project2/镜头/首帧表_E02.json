@@ -1,7 +1,9 @@
 {
  "ep": "E02",
  "version": "v4",
- "note": "据 剧本 v4 + 分镜回填；len=8 秒×24fps=192 帧",
+ "storyboard_done": true,
+ "storyboard_shots": 18,
+ "note": "正式分镜回填",
  "scene": "乱葬岗土坑",
  "shots": [
   {
@@ -26,7 +28,8 @@
    "continuity_en": "",
    "hook": "",
    "looks": {},
-   "plan": "P01/F01"
+   "plan": "P01/F01",
+   "storyboard": true
   },
   {
    "name": "EP002_S02",
@@ -53,7 +56,8 @@
    "looks": {
     "陈知白": "钦差蟒袍"
    },
-   "plan": "P01/F01"
+   "plan": "P01/F01",
+   "storyboard": true
   },
   {
    "name": "EP002_S03",
@@ -78,7 +82,8 @@
    "continuity_en": "",
    "hook": "",
    "looks": {},
-   "plan": "P01/F01"
+   "plan": "P01/F01",
+   "storyboard": true
   },
   {
    "name": "EP002_S04",
@@ -102,7 +107,8 @@
    "continuity_en": "",
    "hook": "",
    "looks": {},
-   "plan": "P01/F01"
+   "plan": "P01/F01",
+   "storyboard": true
   },
   {
    "name": "EP002_S05",
@@ -129,7 +135,8 @@
    "looks": {
     "陈知白": "钦差蟒袍"
    },
-   "plan": "P01/F01"
+   "plan": "P01/F01",
+   "storyboard": true
   },
   {
    "name": "EP002_S06",
@@ -156,7 +163,8 @@
    "looks": {
     "陈知白": "钦差蟒袍"
    },
-   "plan": "P01/F01"
+   "plan": "P01/F01",
+   "storyboard": true
   },
   {
    "name": "EP002_S07",
@@ -181,7 +189,8 @@
    "continuity_en": "",
    "hook": "",
    "looks": {},
-   "plan": "P01/F01"
+   "plan": "P01/F01",
+   "storyboard": true
   },
   {
    "name": "EP002_S08",
@@ -208,7 +217,8 @@
    "looks": {
     "陈知白": "青衫书生"
    },
-   "plan": "P01/F01"
+   "plan": "P01/F01",
+   "storyboard": true
   },
   {
    "name": "EP002_S09",
@@ -234,7 +244,8 @@
    "looks": {
     "陈知白": "青衫书生"
    },
-   "plan": "P01/F01"
+   "plan": "P01/F01",
+   "storyboard": true
   },
   {
    "name": "EP002_S10",
@@ -261,7 +272,8 @@
    "looks": {
     "陈知白": "钦差蟒袍"
    },
-   "plan": "P01/F01"
+   "plan": "P01/F01",
+   "storyboard": true
   },
   {
    "name": "EP002_S11",
@@ -288,7 +300,8 @@
    "looks": {
     "陈知白": "钦差蟒袍"
    },
-   "plan": "P01/F01"
+   "plan": "P01/F01",
+   "storyboard": true
   },
   {
    "name": "EP002_S12",
@@ -313,7 +326,8 @@
    "continuity_en": "",
    "hook": "",
    "looks": {},
-   "plan": "P01/F01"
+   "plan": "P01/F01",
+   "storyboard": true
   },
   {
    "name": "EP002_S13",
@@ -338,7 +352,8 @@
    "continuity_en": "",
    "hook": "",
    "looks": {},
-   "plan": "P01/F01"
+   "plan": "P01/F01",
+   "storyboard": true
   },
   {
    "name": "EP002_S14",
@@ -365,7 +380,8 @@
    "looks": {
     "陈知白": "钦差蟒袍"
    },
-   "plan": "P01/F01"
+   "plan": "P01/F01",
+   "storyboard": true
   },
   {
    "name": "EP002_S15",
@@ -390,7 +406,8 @@
    "continuity_en": "",
    "hook": "",
    "looks": {},
-   "plan": "P01/F01"
+   "plan": "P01/F01",
+   "storyboard": true
   },
   {
    "name": "EP002_S16",
@@ -416,7 +433,8 @@
    "looks": {
     "陈知白": "钦差蟒袍"
    },
-   "plan": "P01/F01"
+   "plan": "P01/F01",
+   "storyboard": true
   },
   {
    "name": "EP002_S17",
@@ -443,7 +461,8 @@
    "looks": {
     "陈知白": "钦差蟒袍"
    },
-   "plan": "P01/F01"
+   "plan": "P01/F01",
+   "storyboard": true
   },
   {
    "name": "EP002_S18",
@@ -470,7 +489,8 @@
    "looks": {
     "陈知白": "钦差蟒袍"
    },
-   "plan": "P01/F01"
+   "plan": "P01/F01",
+   "storyboard": true
   }
  ]
 }
