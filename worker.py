@@ -2469,13 +2469,20 @@ def do_direct(p, ep, mode):
 
 
 def all_eps(p):
-    """整剧有镜头表的所有集（按 shots_E*.json 的序号）。
+    """整剧可用的集：镜头/ 下有 shots_E##.json 或 首帧表_E##.json 的都算。
+    有的项目（如《假钦差》）只回填了首帧表、没有 shots_E##.json，
+    旧写法只认 shots_ 前缀，会误判成「没有镜头表，无法补首帧」。
     环境变量 DB_ALL_EPS=E05,E06 可以只跑指定集——给全剧作业做小样验证用，正式跑不要设。"""
     d = pfile(p, "镜头")
     if not os.path.isdir(d):
         return []
-    eps = sorted(m.group(1) for m in
-                  (re.match(r"shots_(E\d\d)\.json", f) for f in os.listdir(d)) if m)
+    eps = set()
+    for f in os.listdir(d):
+        for pat in (r"shots_(E\d\d)\.json$", r"首帧表_(E\d\d)\.json$"):
+            m = re.match(pat, f)
+            if m:
+                eps.add(m.group(1))
+    eps = sorted(eps)
     lim = (os.environ.get("DB_ALL_EPS") or "").strip()
     if lim:
         eps = [e for e in eps if e in [x.strip() for x in lim.split(",") if x.strip()]]
