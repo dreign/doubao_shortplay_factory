@@ -101,11 +101,17 @@ def person_desc(body):
 
 
 def look_desc(body):
-    """造型条目：去掉「生效 / 主用」两行（那是排期信息，不是画法），保留正文与连戏锁。"""
-    keep = []
+    """造型条目：去掉「生效 / 主用」两行（那是排期信息，不是画法），保留正文与连戏锁。
+    同条目里的「EP0xx 变体」是另一套行头（如沈照夜·宫装里的凤冠霞帔），不画进本套。"""
+    keep, skip_variant = [], False
     for ln in (body or "").split("\n"):
         s = ln.strip()
         if re.match(r"^(生效|主用)\s*[：:]", s):
+            continue
+        if re.match(r"^EP\d+\s*变体", s):
+            skip_variant = True
+            continue
+        if skip_variant:
             continue
         keep.append(ln)
     return _plain("\n".join(keep))
@@ -124,6 +130,12 @@ def first_look(p, who):
         if m and int(m.group(1)) < best_ep:
             best, best_ep = name, int(m.group(1))
     return best
+
+
+def _sec(txt, key):
+    """从造型正文里抽「头面／衣／佩」三行（视觉设定三段式写法）。"""
+    m = re.search(r"^%s\s*[：:]\s*(.+)$" % key, txt or "", re.M)
+    return m.group(1).strip() if m else ""
 
 
 def build_prompt(p, kind, name, body=None):
@@ -146,8 +158,39 @@ def build_prompt(p, kind, name, body=None):
             who, _, look = name.partition("·")
             d = person_desc((vs or {}).get(("人物", who), ""))
             d2 = look_desc(body if body is not None else (vs or {}).get(("造型", name), ""))
-            d = ("%s\n本套造型：%s" % (d, d2)).strip()
-        d = d.rstrip("。.；;，, \n") + "。头顶发式完整入画，不要裁掉发髻；全身配饰一律为剧中器物。"
+            head, cloth, acc = _sec(d2, "头面"), _sec(d2, "衣"), _sec(d2, "佩")
+            refs_note = ""
+            if kind == "造型" and refs_for(p, kind, name):
+                # 参考图会把基准造型的交领、布巾、书箱整块抄进来，必须显式限定它只锁脸
+                refs_note = ("参考图只用来锁定同一张脸与身高体型；服装、衣领形制、冠帽、发饰、配饰、随身器物"
+                             "全部按本套重画，参考图里的巾、冠、交领袍、书箱、鞋一律不得带入本图；"
+                             "肩背不得出现本套未写的斜挎绳带、书箱、包袱。")
+            if head or acc:
+                # 头面与配饰单独立句，避免模型沿用人物基准图（第一个造型）的头饰
+                parts = ["本套造型「%s」——同一人，头发、冠帽、发饰、身上配饰都必须换成本套所写，"
+                         "不得沿用他套的头饰与配饰；本套头面优先于上面人物条目里的日常发式描述。" % look]
+                if refs_note:
+                    parts.append(refs_note)
+                if head:
+                    parts.append("头面（发式＋冠帽＋发饰）：%s" % head)
+                if cloth:
+                    parts.append("衣（服装＋鞋）：%s" % cloth)
+                if acc:
+                    parts.append("佩（腰挂＋首饰＋随身器物）：%s" % acc)
+                rest = [ln for ln in d2.split("\n") if ln.strip() and not re.match(r"^(头面|衣|佩)\s*[：:]", ln.strip())]
+                if rest:
+                    parts.append("形制锁：%s" % "；".join(r.replace("连戏锁：", "") for r in rest))
+                d = "%s\n%s" % (d, "\n".join(parts))
+            else:
+                d = ("%s\n本套造型：%s" % (d, d2)).strip()
+        tail = ("。头顶发式完整入画，不要裁掉发髻；面部特写与三视图必须是同一套头饰、同一批配饰，"
+                "不得缝合成两套；全身配饰一律为剧中器物；"
+                "本套写明冠、帽、巾的，头顶必须画出该冠帽的实体（有帽体、帽檐或冠沿、明确外形），"
+                "冠帽戴在束起的发髻之上、鬓角露出，不可只画发髻、不可用发簪珠串代替冠")
+        if era_anchor(p) and ("当代" not in era_anchor(p)):
+            tail += ("；脚上必须是包脚布鞋或靴，包住全脚、不可露趾、不可画成拖鞋或凉鞋；"
+                     "随身器物只用木、竹、藤、布、皮、铜，不可出现现代箱包、金属拉杆、拉链、塑料件")
+        d = d.rstrip("。.；;，, \n") + tail + "。"
         era = era_anchor(p)
         if era:
             d = "%s；%s" % (era, d)
@@ -209,12 +252,33 @@ def existing(p, kind, name):
 
 
 # ---------- 生成 ----------
+def face_ref(p, who):
+    """从人物定型图裁出上半（面部特写区）当「只锁脸」的参考图。
+    整张人物图作参考时，模型会把基准造型的交领袍、布巾、书箱整块抄进新造型，
+    裁掉下半的三视图就断掉了这条路。"""
+    src = target(p, "人物", who)[0]
+    if not os.path.exists(src):
+        return ""
+    dst = os.path.join(os.path.dirname(src), "_face4_%s.png" % who)
+    try:
+        if os.path.exists(dst) and os.path.getmtime(dst) >= os.path.getmtime(src):
+            return dst
+        from PIL import Image
+        im = Image.open(src)
+        w, h = im.size
+        # 只留上半（面部特写 + 少量肩），切掉下半三视图；裁窄会把头巾当主体、反而抄成软巾
+        im.crop((0, 0, w, int(h * 0.66))).save(dst)
+        return dst
+    except Exception:
+        return src
+
+
 def refs_for(p, kind, name):
-    """造型拿同角色人物图锁脸；人物自己可以拿造型图（重出时更稳）；场景/道具不挂参考。"""
+    """造型只拿同角色的面部特写锁脸；人物自己可以拿造型图（重出时更稳）；场景/道具不挂参考。"""
     if kind == "造型":
         who = name.partition("·")[0]
-        fp = target(p, "人物", who)[0]
-        return [fp] if os.path.exists(fp) else []
+        fp = face_ref(p, who)
+        return [fp] if fp else []
     return []
 
 
@@ -245,7 +309,8 @@ def gen_one(p, kind, name, seed=0, log=print):
     refs = refs_for(p, kind, name)
     os.makedirs(os.path.dirname(fp), exist_ok=True)
     import frame_engine
-    sd = seed or random.SystemRandom().randint(1, 2 ** 31 - 1)
+    # 种子由「项目|类别|名字」派生：同一资产反复重出时脸和骨架不漂，只随提示词变
+    sd = seed or (int(hashlib.sha1(("%s|%s|%s" % (p, kind, name)).encode("utf-8")).hexdigest()[:8], 16) % (2 ** 31 - 1))
     ok, msg, sec = frame_engine.generate(refs, prompt, fp, seed=sd, tag="资产_" + (name.replace("·", "_")),
                                         width=W, height=H, prefix="资产")
     if not ok:
