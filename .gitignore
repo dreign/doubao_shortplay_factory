@@ -44,3 +44,6 @@ jobs.json
 projects/**/产出/**
 projects/**/镜头/首帧/**
 projects/**/日志/**
+
+# 首帧表自动备份（运行产物）
+*_bak_*.json
