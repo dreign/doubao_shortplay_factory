@@ -98,8 +98,10 @@ def _plain(txt):
 
 
 def person_desc(body):
-    """人物条目：整段当描述（外形、发式、气质锚点都要，出图靠它定脸和站姿）。"""
-    return _plain(body)
+    """人物条目：整段当描述（外形、发式、气质锚点都要，出图靠它定脸和站姿）。
+    「基准造型：X」是给程序挑基准装的指令，不重复塞进画面描述。"""
+    keep = [ln for ln in (body or "").split("\n") if not re.match(r"^基准造型\s*[：:]", ln.strip())]
+    return _plain("\n".join(keep))
 
 
 def look_desc(body):
@@ -162,17 +164,29 @@ def prompt_set(p, kind, name, text):
     return t
 
 
+def looks_of(vs, who):
+    """该角色名下全部造型名。who 带括号注解时（李大人（李崇））也认短名。"""
+    short = who.split("（")[0].split("(")[0]
+    return [n for (k, n) in vs if k == "造型" and n.partition("·")[0] in (who, short)]
+
+
 def first_look(p, who):
-    """该角色生效集最早的那套造型名（人物定型图要穿基准装，不能光着给模型自己编）。"""
+    """人物定型图该穿哪一套。
+    优先用人物条目里写的「基准造型：X」（日常身份装，不一定是最早出场的那套），
+    没写才退回「生效集最早的那套」。"""
     vs = vs_body(p)
+    body = vs.get(("人物", who), "") or ""
+    m = re.search(r"^基准造型\s*[：:]\s*(.+)$", body, re.M)
+    if m:
+        nm = m.group(1).strip()
+        if ("造型", nm) in vs:
+            return nm
     best, best_ep = "", 9999
-    for (kind, name) in vs:
-        if kind != "造型" or name.partition("·")[0] != who:
-            continue
+    for name in looks_of(vs, who):
         e = eff_eps(p, name)
-        m = re.search(r"E(\d+)", e or "")
-        if m and int(m.group(1)) < best_ep:
-            best, best_ep = name, int(m.group(1))
+        m2 = re.search(r"E(\d+)", e or "")
+        if m2 and int(m2.group(1)) < best_ep:
+            best, best_ep = name, int(m2.group(1))
     return best
 
 
@@ -328,15 +342,23 @@ def face_ref(p, who):
         return ""
     d = os.path.join(pfile(p, "资产"), "_面部参考")
     os.makedirs(d, exist_ok=True)
-    dst = os.path.join(d, "%s.png" % who)
+    dst = os.path.join(d, "%s_f7.png" % who)
     try:
         if os.path.exists(dst) and os.path.getmtime(dst) >= os.path.getmtime(src):
             return dst
-        from PIL import Image
-        im = Image.open(src)
+        from PIL import Image, ImageDraw
+        im = Image.open(src).convert("RGB")
         w, h = im.size
-        # 只留上半（面部特写 + 少量肩），切掉下半三视图；裁窄会把头巾当主体、反而抄成软巾
-        im.crop((0, 0, w, int(h * 0.66))).save(dst)
+        # 只留「脸」：上切到发际线以上一点、下切到下巴，左右切掉肩。
+        # 带帽子或领口的参考图会被整块抄进造型图，造成一张图里上下一套半衣服。
+        box = (int(w * 0.17), int(h * 0.02), int(w * 0.83), int(h * 0.32))
+        crop = im.crop(box)
+        cw, ch = crop.size
+        bg = im.getpixel((6, 6))  # 原图的灰底
+        d = ImageDraw.Draw(crop)
+        # 下巴以下那一小截必然是衣领，抹回灰底，断掉「抄衣服」的最后一条路
+        d.rectangle([0, int(ch * 0.80), cw, ch], fill=bg)
+        crop.save(dst)
         return dst
     except Exception:
         return src
