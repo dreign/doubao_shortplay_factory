@@ -1309,6 +1309,23 @@ class H(BaseHTTPRequestHandler):
     def do_POST(self):
         u = urllib.parse.urlparse(self.path)
         body = json.loads(self.rfile.read(int(self.headers.get("Content-Length", 0))).decode() or "{}")
+        if u.path == "/api/project_new":
+            import new_project as NP
+            pid = (body.get("id") or "").strip() or NP.next_id()
+            try:
+                meta = NP.create_project(pid, body.get("title"), alias=body.get("alias"),
+                                         genre=body.get("genre") or "待定",
+                                         episodes=body.get("episodes") or 0,
+                                         mode=body.get("mode") or "period",
+                                         anchor_zh=body.get("anchor_zh") or "",
+                                         anchor_en=body.get("anchor_en") or "",
+                                         fps=body.get("fps") or 24,
+                                         aspect=body.get("aspect") or "9:16")
+            except ValueError as e:
+                return self.send_json({"ok": False, "error": str(e)}, 400)
+            except Exception as e:
+                return self.send_json({"ok": False, "error": "创建失败：" + str(e)}, 500)
+            return self.send_json({"ok": True, "project": meta, "projects": list_projects()})
         if u.path == "/api/script_save":
             p, ep = body.get("p"), body.get("ep")
             doc = body.get("doc") or "剧本"

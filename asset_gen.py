@@ -239,6 +239,8 @@ def gen_one(p, kind, name, seed=0, log=print):
     body = vs_body(p).get((("人物" if kind == "人物" else kind), name), "")
     if not _plain(body) and kind != "造型":
         return {"ok": False, "name": name, "msg": "视觉设定里没有这条的描述"}
+    if _plain(body).strip().startswith("（"):
+        return {"ok": False, "name": name, "msg": "视觉设定还是占位描述，先写实这条再出图"}
     prompt = build_prompt(p, kind, name)
     refs = refs_for(p, kind, name)
     os.makedirs(os.path.dirname(fp), exist_ok=True)

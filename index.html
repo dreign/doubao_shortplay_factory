@@ -25,6 +25,9 @@
   .nav-sec{padding:8px 12px 0}
   .nav-sec.grow{flex:1;min-height:0;display:flex;flex-direction:column}
   .nav-h{display:flex;justify-content:space-between;align-items:center;color:var(--mute);font-size:11px;letter-spacing:1.2px;padding:6px 6px 8px}
+  .nav-h b{color:var(--dim);font-weight:600}
+  #pnew{cursor:pointer;color:#4f8dff;letter-spacing:0;font-weight:600}
+  #pnew:hover{color:#7fb0ff}
   #projList{display:flex;flex-direction:column;gap:6px}
   .prow{border:1px solid var(--line);background:var(--panel);border-radius:10px;padding:9px 10px;cursor:pointer;transition:.15s}
   .prow:hover{border-color:#33404f}
@@ -389,7 +392,7 @@
   <aside id="nav">
     <div class="brand">豆包短剧<b>工厂</b><small>DOUBAO DRAMA FACTORY · 8901</small></div>
     <div class="nav-sec">
-      <div class="nav-h"><span>项目</span><span id="pcount"></span></div>
+      <div class="nav-h"><span>项目 <b id="pcount"></b></span><span id="pnew" title="新建项目">＋ 新建</span></div>
       <div id="projList"></div>
     </div>
     <div class="nav-sec grow">
@@ -517,7 +520,55 @@ async function loadProjects(){
     row.appendChild(s);
     box.appendChild(row);
   });
-  if(!ps.length) box.appendChild(el('div','muted','还没有项目，用 new_project.py 建一个'));
+  if(!ps.length) box.appendChild(el('div','muted','还没有项目，点右上「＋ 新建」建一个'));
+}
+
+/* ---------- 新建项目 ---------- */
+function openProjectNew(){
+  openModal('新建项目',
+    '<div class="lockbox">'+
+      '<div class="two"><div><label>剧名（必填）</label><input id="npTitle" placeholder="例：青云台"></div>'+
+      '<div><label>目录名（留空自动，英文小写）</label><input id="npId" placeholder="project3"></div></div>'+
+      '<div class="two"><div><label>题材</label><input id="npGenre" placeholder="古装逆袭 · 身份反转"></div>'+
+      '<div><label>计划集数</label><input id="npEps" type="number" min="0" value="30"></div></div>'+
+      '<div class="two"><div><label>时代</label><select id="npMode">'+
+        '<option value="period">古装 / 架空 / 年代</option>'+
+        '<option value="modern">当代 / 都市</option></select></div>'+
+      '<div><label>时代锚（逐镜拼进提示词的那一句）</label><input id="npAnchor" placeholder="留空用默认"></div></div>'+
+      '<div class="muted" style="font-size:11px;line-height:1.7">'+
+        '会建好 剧本 / 项目设定 / 资产 / 镜头 / 产出 目录，写一份世界锁定（精简档）和视觉设定骨架'+
+        '（1 人物 · 1 造型 · 1 地点，进资产库可直接出图验证链路），建完自动切到新项目。'+
+      '</div>'+
+    '</div>'+
+    '<div class="vbar"><button id="npGo" class="on">创建</button><span class="muted" id="npMsg"></span></div>');
+  mBox().style.maxWidth = '700px';
+  document.getElementById('npGo').onclick = submitProjectNew;
+  document.getElementById('npTitle').focus();
+}
+async function submitProjectNew(){
+  const msg = document.getElementById('npMsg');
+  const go = document.getElementById('npGo');
+  const body = {
+    title: document.getElementById('npTitle').value.trim(),
+    id: document.getElementById('npId').value.trim(),
+    genre: document.getElementById('npGenre').value.trim(),
+    episodes: parseInt(document.getElementById('npEps').value || '0', 10) || 0,
+    mode: document.getElementById('npMode').value,
+    anchor_zh: document.getElementById('npAnchor').value.trim()
+  };
+  if(!body.title){ msg.textContent='剧名不能为空'; return; }
+  go.disabled = true; msg.textContent = '创建中…';
+  let d = null;
+  try{ d = await sayJSON('/api/project_new', body); }catch(e){ d = null; }
+  if(!d || !d.ok){
+    go.disabled = false; msg.textContent = (d && d.error) || '创建失败'; return;
+  }
+  closeModal();
+  toast('已创建「'+(d.project.title||d.project.id)+'」');
+  const nid = d.project.id;
+  history.replaceState(null, '', '?p=' + encodeURIComponent(nid));
+  clearBoard('切换中…');
+  P = nid; await loadProjects(); await loadAll();
 }
 
 /* ---------- 总览 ---------- */
@@ -2003,6 +2054,7 @@ document.getElementById('scriptBtn').onclick=()=>openScriptPage(EP||'E01','剧�
 document.getElementById('lockBtn').onclick=()=>openLockEditor();
 document.getElementById('lockSum').onclick=()=>openLockEditor();
 document.getElementById('assetBtn').onclick=()=>openAssetsPage();
+document.getElementById('pnew').onclick=()=>openProjectNew();
 
 function openScriptPage(epSel, doc){
   mBox().classList.add('lib-wide');
