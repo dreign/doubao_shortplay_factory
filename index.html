@@ -535,8 +535,11 @@ function renderLockSum(r){
   const L = (r && r.lock) || LOCK;
   if(!L){ box.textContent = '世界锁定 · 未配置（项目设定/世界锁定.json 不存在）'; return; }
   const war = Object.keys(L.wardrobe_zh || {}).length;
-  box.textContent = '世界锁定 · '+(L.era||'—')+' · 必须 '+(L.must_zh||[]).length+' 项 · 严禁 '+(L.ban_zh||[]).length
-                  + ' 项 · 服装锁定 '+war+' 人'+(L.tone? ' · '+L.tone : '');
+  const lvl = (L.lock_level || 'lite');
+  const lvlName = lvl==='full' ? '全量' : (lvl==='standard' ? '标准' : '精简');
+  const head = '【时代】'+((L.anchor_zh || L.era || '—'))+'。';
+  box.textContent = '世界锁定 · '+(L.anchor_zh || L.era || '—')+' · 锁定强度 '+lvlName+'（逐镜 '+
+                  head.length+' 字）· 禁用 '+(L.ban_zh||[]).length+' 项只做剧本标红 · 服装锁定 '+war+' 人';
 }
 function lockLines(list){ return (list||[]).join('\n'); }
 async function openLockEditor(){
@@ -546,16 +549,23 @@ async function openLockEditor(){
   LOCK = r.lock; const L = LOCK;
   openModal('世界锁定 · '+P,
     '<div class="lockbox">'+
-      '<div class="two"><div><label>时代（中文）</label><input id="lkEra"></div>'+
+      '<div class="two"><div><label>时代锚（中文，逐镜拼进提示词的那一句）</label><input id="lkAnchor"></div>'+
+      '<div><label>锁定强度</label><select id="lkLevel">'+
+        '<option value="lite">精简 · 只带时代锚（推荐）</option>'+
+        '<option value="standard">标准 · 加前 3 条器物锚</option>'+
+        '<option value="full">全量 · 旧口径（含禁用清单，返修用）</option>'+
+      '</select></div></div>'+
+      '<div class="two"><div><label>时代（完整中文字段，面板展示/存档用）</label><input id="lkEra"></div>'+
       '<div><label>英文时代锚（视频提示词用）</label><input id="lkEraEn"></div></div>'+
-      '<div><label>色调</label><input id="lkTone"></div>'+
+      '<div><label>色调与画风（只拼一次，放提示词末尾）</label><input id="lkTone"></div>'+
       '<div><label>必须出现（一行一条）</label><textarea id="lkMust" rows="4"></textarea></div>'+
       '<div><label>严禁出现（一行一条）</label><textarea id="lkBan" rows="6"></textarea></div>'+
       '<div><label>人物服装锁定（一行一人，写成「角色：服装」；留空即不锁定该角色）</label>'+
         '<textarea id="lkWar" rows="9"></textarea></div>'+
       '<div class="muted" style="font-size:11px;line-height:1.7">'+
-        '这段内容会拼在每条首帧提示词最前面，并作用于全剧。保存会重写 '+
-        '项目设定\\世界锁定.json，旧版自动备份到 项目设定\\历史\\。'+
+        '只有「时代锚」这一句会逐镜拼在首帧提示词最前面；禁用清单只用于剧本标红，不进画面提示词'+
+        '（正向提示词里写“严禁出现手机”等于把“手机”这个概念喂给模型）。'+
+        '保存会重写 项目设定\\世界锁定.json，旧版自动备份到 项目设定\\历史\\。'+
         '注意：镜头指纹按该文件的修改时间判定，一保存全剧镜头都会标成“过期”，下次直出会整集重渲。'+
       '</div>'+
     '</div>'+
@@ -563,6 +573,8 @@ async function openLockEditor(){
       '<button id="lkReload">还原成当前文件</button>'+
       '<span class="muted" id="lkMsg"></span></div>');
   mBox().style.maxWidth = '760px';
+  document.getElementById('lkAnchor').value = L.anchor_zh || L.era || '';
+  document.getElementById('lkLevel').value = L.lock_level || 'lite';
   document.getElementById('lkEra').value = L.era || '';
   document.getElementById('lkEraEn').value = L.era_en || '';
   document.getElementById('lkTone').value = L.tone || '';
@@ -575,6 +587,8 @@ async function openLockEditor(){
 async function saveLock(){
   const msg = document.getElementById('lkMsg');
   const L = Object.assign({}, LOCK || {});
+  L.anchor_zh = document.getElementById('lkAnchor').value.trim();
+  L.lock_level = document.getElementById('lkLevel').value;
   L.era = document.getElementById('lkEra').value.trim();
   L.era_en = document.getElementById('lkEraEn').value.trim();
   L.tone = document.getElementById('lkTone').value.trim();

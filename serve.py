@@ -693,21 +693,17 @@ def lock_of(p):
 
 
 def lock_prefix(p):
-    """时代锁定块：拼在每条首帧提示词最前面，压过文本里任何年代暗示。"""
+    """时代锚：与 worker.lock_head 同一实现（三档强度），避免两处口径漂移。"""
+    try:
+        import worker as W
+        return W.lock_head(p)
+    except Exception:
+        pass
     L = lock_of(p)
     if not L:
         return ""
-    must = "、".join((L.get("must_zh") or [])[:4])
-    ban = "、".join((L.get("ban_zh") or [])[:14])
-    head = "【时代锁定】%s。" % L.get("era", "")
-    if must:
-        head += "画面必须是%s的当代实景，器物用：%s。" % (L.get("era", ""), must)
-    if ban:
-        head += "严禁出现%s等任何年代错置元素（服装、发式、家具、窗格、灯具、餐具都要当代）。" % ban
-    tone = L.get("tone") or ""
-    if tone:
-        head += "色调%s。" % tone
-    return head
+    anchor = (L.get("anchor_zh") or L.get("era") or "").strip()
+    return "【时代】%s。" % anchor if anchor else ""
 
 
 def era_hits(p, text):

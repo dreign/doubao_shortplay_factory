@@ -341,6 +341,13 @@ def build(ep_short, force=False):
                     looks[who] = wear
                 if kind in ("人物", "地点", "道具") and nm not in refs:
                     refs.append(nm)
+            # 分镜漏写地点时按场头补一个场景参考，避免整镜没有空间锚
+            if not any(("地点", r) in VST for r in refs):
+                pl = PLACE_MAP.get(scn["place"], "")
+                if not pl or ("地点", pl) not in VST:
+                    pl = scn["place"] if ("地点", scn["place"]) in VST else ""
+                if pl:
+                    refs.append(pl)
             starts = re.split(r"[，；。]", f.get("起点", ""))
             ends = re.split(r"[，；。]", f.get("终点", ""))
             anchors = [clip(x) for x in starts[:2] if x.strip()]

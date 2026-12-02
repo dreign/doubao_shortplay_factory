@@ -551,14 +551,53 @@ def lock_of(p):
 
 def lock_en(p):
     """给视频提示词用的英文时代锚，跟中文首帧锁定同一份配置。
-    只写"不许年代错置"，不列举服装/建筑——一列举就会被模型当指令照抄（风衣、玻璃幕墙写字楼）。"""
+    只写"是什么时代"，不列举现代物也不列举"不许出现"——一列举就会被模型当指令照抄。"""
     L = lock_of(p)
     if not L:
         return ""
-    era = L.get("era_en") or "present-day urban China"
-    return ("Set in %s. Everything on screen is present-day: no period costume, hanfu, qipao, imperial"
-            " furniture, oil lamps, wooden lattice windows or historical artifacts. Wardrobe, props and"
-            " set dressing follow the reference images, never this sentence." % era).strip()
+    anchor = (L.get("anchor_en") or L.get("era_en") or "").strip()
+    if not anchor:
+        return ""
+    mode = (L.get("mode") or "").lower()
+    if not mode:   # 老项目没写 mode：按时代描述自己判断，别把现代剧写进"朝代"
+        mode = "modern" if ("当代" in (L.get("era") or "")
+                            or "present-day" in anchor.lower()) else "period"
+    if mode == "modern":
+        return ("Present-day China. Wardrobe, props and set dressing follow the reference images, "
+                "never this sentence.").strip()
+    return ("Set in %s. Wardrobe, props and set dressing follow the reference images, never this sentence."
+            % anchor).strip()
+
+
+def lock_head(p):
+    """首帧提示词最前面的时代锚，按 lock_level 分三档。
+    lite（默认）只带 anchor_zh 一句；standard 加前 3 条器物锚；full 才带禁用清单。
+    禁用清单同屏出现只会把概念喂给模型，默认排除。"""
+    L = lock_of(p) or {}
+    if not L:
+        return ""
+    anchor = (L.get("anchor_zh") or L.get("era") or "").strip()
+    if not anchor:
+        return ""
+    lvl = (L.get("lock_level") or "lite").lower()
+    if lvl == "full":
+        must = "、".join((L.get("must_zh") or [])[:4])
+        ban = "、".join((L.get("ban_zh") or [])[:14])
+        out = "【时代锁定】%s。" % anchor
+        if must:
+            out += "器物用：%s。" % must.replace("：", "，")
+        if ban:
+            out += "严禁出现%s等年代错置元素。" % ban
+        return out
+    if lvl == "standard":
+        tags = []
+        for m in (L.get("must_zh") or [])[:3]:
+            tags.append(m.split("：")[0].split(":")[0].strip())
+        out = "【时代】%s" % anchor
+        if tags:
+            out += "，%s" % "、".join(t for t in tags if t)
+        return out + "。"
+    return "【时代】%s。" % anchor
 
 
 def pace_cfg():
@@ -2193,7 +2232,7 @@ def lock_line(roles, person):
     if len(people) == 1:
         line = ("人物形象严格沿用%s（%s）：同一张脸、同一发型、体型，"
                 "服装的款式、颜色、面料与身上配件（领口、袖口、鞋履与配饰）全部照参考图，"
-                "不要换装、不要另加外套或西装；画面里只保留这一位主要人物"
+                "不要换装、不要另加衣物；画面里只保留这一位主要人物"
                 % (tags[people[0]], roles[people[0]].replace("（人物）", "")))
     elif len(people) >= 2:
         line = ("人物形象严格沿用%s与%s（%s、%s）：面部、发型、体型、服装款式与配色（含领口、袖口、鞋履与配饰）"
@@ -2251,25 +2290,15 @@ def strip_look(text):
 def frame_prompt(shot, roles, p=None):
     parts = []
     if p:
-        L = lock_of(p) or {}
-        if L:
-            must = "、".join((L.get("must_zh") or [])[:4])
-            ban = "、".join((L.get("ban_zh") or [])[:14])
-            head = "【时代锁定】%s。" % L.get("era", "")
-            if must:
-                head += "画面必须是%s的当代实景，器物用：%s。" % (L.get("era", ""), must)
-            if ban:
-                head += ("严禁出现%s等任何年代错置元素（服装、发式、家具、窗格、灯具、餐具都要当代）。" % ban)
-            if L.get("tone"):
-                head += "色调%s。" % L.get("tone")
+        head = lock_head(p)
+        if head:
             parts.append(head)
     if roles:
         parts.append("参考图说明：" + "；".join("<image%d>是%s" % (i + 1, r)
                                                for i, r in enumerate(roles)))
     loc = (shot.get("loc") or "").strip()
     if loc:
-        parts.append("本镜地点：%s——空间结构、地面材质、家具绿植与陈设必须符合这个地点，"
-                     "不要换成电梯间、走廊、商场、街景等别的地方" % loc)
+        parts.append("本镜地点：%s（空间与陈设以参考图为准）" % loc)
     if p and roles:
         W = (lock_of(p) or {}).get("wardrobe_zh") or {}
         ps = [r.split("（")[0] for r in roles if "（人物）" in r]
@@ -2284,14 +2313,14 @@ def frame_prompt(shot, roles, p=None):
             elif base_nm in W:
                 wl.append("%s：%s" % (nm, W[base_nm]))
         if wl:
-            parts.append("人物服装（以参考图为准，参考图里没有的外套、大衣、西装一件都不要加）："
-                         + "；".join(wl))
+            parts.append("人物服装（照参考图，不另加衣物）：" + "；".join(wl))
     body = (shot.get("frame") or "").strip() or (shot.get("motion") or "").strip()
     if body and any("（人物）" in r for r in roles):
         body = strip_look(body)      # 有定妆图就不再用文字复述长相与衣服，交给参考图
     if body:
-        parts.append("画面内容（定格在这一镜的第一帧）：" + body.rstrip("。"))
+        parts.append("画面内容（定格在这一镜的第一帧）：" + body.rstrip("。. "))
     hand = (shot.get("handoff") or "").strip()
+    hand = re.sub(r"[，、；:：]\s*[）)]", "）", hand)   # 截断留下的"（…，）"清掉尾逗号
     anchors = [a for a in (shot.get("anchors") or []) if str(a).strip()]
     if hand or anchors:
         line = "接戏"
@@ -2301,9 +2330,14 @@ def frame_prompt(shot, roles, p=None):
             line += "；空间锚：" + "、".join(str(a).strip().rstrip("。") for a in anchors[:4])
         parts.append(line)
     parts.append(lock_line(roles, has_person(p, shot) if p else bool(roles)))
-    parts.append("9:16 竖屏构图，电影级写实质感，浅景深，光线自然，人物面部与发型保持一致，"
-                 "画面无任何文字、字幕、水印、台标")
-    return "。".join(x.strip().rstrip("。") for x in parts if x) + "。"
+    # 画风只在这一句出现一次：tone 已含"电影级写实/浅景深"，就不再重复；
+    # body 自己写了 9:16 / vertical 时也不重复画幅
+    tone = ((lock_of(p) or {}).get("tone") or "").strip() if p else ""
+    style = tone or "电影级写实质感，浅景深"
+    ratio = "" if ("9:16" in body or "vertical" in body.lower()) else "9:16 竖屏构图，"
+    parts.append("%s%s，光线自然，人物面部与发型保持一致，画面无任何文字、字幕、水印、台标"
+                 % (ratio, style))
+    return "。".join(x.strip().rstrip("。. ") for x in parts if x) + "。"
 
 
 def _wait_frame_lock(p, limit=720):
