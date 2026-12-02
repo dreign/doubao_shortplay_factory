@@ -13,7 +13,8 @@
    "loc": "外 · 县衙门口 · 日",
    "refs": [
     "李大人（李崇）",
-    "县衙门口"
+    "县衙门口",
+    "长剑"
    ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 李大人握住剑柄，猛地抽出。剑光在日光下一闪，像一条白蛇。",
    "motion": "固定机位，极缓推近",
@@ -72,7 +73,8 @@
    "refs": [
     "陈知白",
     "李大人（李崇）",
-    "县衙门口"
+    "县衙门口",
+    "长剑"
    ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 剑尖指向陈知白的咽喉。陈知白没有躲。",
    "motion": "固定机位，轻微呼吸感",
@@ -130,7 +132,8 @@
    "refs": [
     "陈知白",
     "李大人（李崇）",
-    "县衙门口"
+    "县衙门口",
+    "长剑"
    ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 他往前走了半步。剑尖离咽喉只剩三寸。",
    "motion": "横移跟拍，保持人物在中轴",
@@ -159,8 +162,6 @@
    "loc": "外 · 县衙门口 · 日",
    "refs": [
     "陈知白",
-    "李大人（李崇）",
-    "太后",
     "县衙门口"
    ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 李大人的手腕，僵了一下。",
@@ -173,12 +174,10 @@
     "僵了一下"
    ],
    "handoff": "接 S05（中景：他往前走了半步。剑尖离咽喉只剩）；本镜：李大人的手腕，僵了一下。。",
-   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Li Chong, the Empress Dowager).",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
    "looks": {
-    "陈知白": "钦差蟒袍",
-    "李大人（李崇）": "绯袍",
-    "太后": "朝服"
+    "陈知白": "钦差蟒袍"
    },
    "seed": 2026121806,
    "plan": "P01/F01",
@@ -218,7 +217,8 @@
    "sec": "SC001",
    "loc": "外 · 县衙门口 · 日",
    "refs": [
-    "县衙门口"
+    "县衙门口",
+    "长剑"
    ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 剑尖抖了一下，往前递了半寸，刺破皮肤。",
    "motion": "固定机位，稳定构图",
@@ -302,8 +302,8 @@
    "loc": "外 · 县衙门口 · 日",
    "refs": [
     "李大人（李崇）",
-    "太后",
-    "县衙门口"
+    "县衙门口",
+    "长剑"
    ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 李大人的手，抖得剑身都在颤。",
    "motion": "固定机位，极缓推近",
@@ -315,11 +315,10 @@
     "抖得剑身都在颤"
    ],
    "handoff": "接 S10（近景：陈知白没有后退。他又往前走了半）；本镜：李大人的手，抖得剑身都在颤。。",
-   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Li Chong, the Empress Dowager).",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Li Chong).",
    "hook": "",
    "looks": {
-    "李大人（李崇）": "绯袍",
-    "太后": "朝服"
+    "李大人（李崇）": "绯袍"
    },
    "seed": 2026121811,
    "plan": "P03/F03",
@@ -360,8 +359,6 @@
    "loc": "外 · 县衙门口 · 日",
    "refs": [
     "陈知白",
-    "李大人（李崇）",
-    "太后",
     "县衙门口"
    ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 李大人的呼吸乱了。",
@@ -373,12 +370,10 @@
     "李大人的呼吸乱了"
    ],
    "handoff": "接 S12（中景：陈知白盯着他的眼睛，声音很轻。）；本镜：李大人的呼吸乱了。。",
-   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Li Chong, the Empress Dowager).",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
    "looks": {
-    "陈知白": "钦差蟒袍",
-    "李大人（李崇）": "绯袍",
-    "太后": "朝服"
+    "陈知白": "钦差蟒袍"
    },
    "seed": 2026121813,
    "plan": "P02/F02",
@@ -420,9 +415,8 @@
    "loc": "外 · 县衙门口 · 日",
    "refs": [
     "陈知白",
-    "李大人（李崇）",
-    "太后",
-    "县衙门口"
+    "县衙门口",
+    "长剑"
    ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白的脖子，又往前送了半寸。剑锋陷进皮肉。",
    "motion": "固定机位，稳定构图",
@@ -435,12 +429,10 @@
     "剑锋陷进皮肉"
    ],
    "handoff": "接 S14（特写：李大人猛地吼出来。）；本镜：陈知白的脖子，又往前送了半寸。剑锋陷进皮肉。。",
-   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Li Chong, the Empress Dowager).",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
    "looks": {
-    "陈知白": "钦差蟒袍",
-    "李大人（李崇）": "绯袍",
-    "太后": "朝服"
+    "陈知白": "钦差蟒袍"
    },
    "seed": 2026121815,
    "plan": "P01/F01",
@@ -482,7 +474,6 @@
    "loc": "外 · 县衙门口 · 日",
    "refs": [
     "李大人（李崇）",
-    "太后",
     "县衙门口"
    ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 李大人的脸，垮了。",
@@ -495,11 +486,10 @@
     "垮了"
    ],
    "handoff": "接 S16（近景：李大人不说话。）；本镜：李大人的脸，垮了。。",
-   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Li Chong, the Empress Dowager).",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Li Chong).",
    "hook": "",
    "looks": {
-    "李大人（李崇）": "绯袍",
-    "太后": "朝服"
+    "李大人（李崇）": "绯袍"
    },
    "seed": 2026121817,
    "plan": "P03/F03",
@@ -512,8 +502,6 @@
    "loc": "外 · 县衙门口 · 日",
    "refs": [
     "陈知白",
-    "李大人（李崇）",
-    "太后",
     "县衙门口"
    ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白的声音，忽然软了一寸。",
@@ -526,12 +514,10 @@
     "忽然软了一寸"
    ],
    "handoff": "接 S17（特写：李大人的脸，垮了。）；本镜：陈知白的声音，忽然软了一寸。。",
-   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Li Chong, the Empress Dowager).",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
    "looks": {
-    "陈知白": "钦差蟒袍",
-    "李大人（李崇）": "绯袍",
-    "太后": "朝服"
+    "陈知白": "钦差蟒袍"
    },
    "seed": 2026121818,
    "plan": "P01/F01",
@@ -543,7 +529,6 @@
    "sec": "SC001",
    "loc": "外 · 县衙门口 · 日",
    "refs": [
-    "李大人（李崇）",
     "县衙门口"
    ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 李大人的眼神，开始散。",
@@ -556,11 +541,9 @@
     "开始散"
    ],
    "handoff": "接 S18（近景：陈知白的声音，忽然软了一寸。）；本镜：李大人的眼神，开始散。。",
-   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Li Chong).",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
    "hook": "",
-   "looks": {
-    "李大人（李崇）": "绯袍"
-   },
+   "looks": {},
    "seed": 2026121819,
    "plan": "P02/F02",
    "storyboard": false

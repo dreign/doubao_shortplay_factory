@@ -56,7 +56,7 @@
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhou Dehai).",
    "hook": "",
    "looks": {
-    "陈知白": "青衫书生",
+    "陈知白": "钦差蟒袍",
     "周德海": "青袍县令"
    },
    "seed": 2026120702,
@@ -86,7 +86,7 @@
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
    "looks": {
-    "陈知白": "青衫书生"
+    "陈知白": "钦差蟒袍"
    },
    "seed": 2026120703,
    "plan": "P01/F01",
@@ -141,7 +141,7 @@
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
    "looks": {
-    "陈知白": "青衫书生"
+    "陈知白": "钦差蟒袍"
    },
    "seed": 2026120705,
    "plan": "P03/F03",
@@ -170,7 +170,7 @@
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
    "looks": {
-    "陈知白": "青衫书生"
+    "陈知白": "钦差蟒袍"
    },
    "seed": 2026120706,
    "plan": "P01/F01",
@@ -200,7 +200,7 @@
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhao Wenyuan).",
    "hook": "",
    "looks": {
-    "陈知白": "青衫书生",
+    "陈知白": "钦差蟒袍",
     "赵文远": "驿丞皂衣"
    },
    "seed": 2026120707,
@@ -214,7 +214,6 @@
    "loc": "内 · 县衙大牢 · 日",
    "refs": [
     "陈知白",
-    "赵文远",
     "县衙大牢"
    ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 赵文远的手指关节肿大变形，指腹一层硬茧。",
@@ -227,11 +226,10 @@
     "指腹一层硬茧"
    ],
    "handoff": "接 S07（近景：牢房深处，一个书生从草堆上站起）；本镜：赵文远的手指关节肿大变形，指腹一层硬茧。。",
-   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhao Wenyuan).",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
    "looks": {
-    "陈知白": "青衫书生",
-    "赵文远": "驿丞皂衣"
+    "陈知白": "钦差蟒袍"
    },
    "seed": 2026120708,
    "plan": "P03/F03",
@@ -260,7 +258,7 @@
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhou Dehai).",
    "hook": "",
    "looks": {
-    "陈知白": "青衫书生",
+    "陈知白": "钦差蟒袍",
     "周德海": "青袍县令"
    },
    "seed": 2026120709,
@@ -291,7 +289,7 @@
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhao Wenyuan).",
    "hook": "",
    "looks": {
-    "陈知白": "青衫书生",
+    "陈知白": "钦差蟒袍",
     "赵文远": "驿丞皂衣"
    },
    "seed": 2026120710,
@@ -321,7 +319,7 @@
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhao Wenyuan).",
    "hook": "",
    "looks": {
-    "陈知白": "青衫书生",
+    "陈知白": "钦差蟒袍",
     "赵文远": "驿丞皂衣"
    },
    "seed": 2026120711,
@@ -351,7 +349,7 @@
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
    "looks": {
-    "陈知白": "青衫书生"
+    "陈知白": "钦差蟒袍"
    },
    "seed": 2026120712,
    "plan": "P01/F01",
@@ -365,8 +363,7 @@
    "refs": [
     "陈知白",
     "赵文远",
-    "县衙大牢",
-    "钦差服（玄色蟒袍）"
+    "县衙大牢"
    ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白没有回头，声音很平。",
    "motion": "固定机位，轻微呼吸感",
@@ -413,7 +410,7 @@
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhou Dehai, Zhao Wenyuan).",
    "hook": "",
    "looks": {
-    "陈知白": "青衫书生",
+    "陈知白": "钦差蟒袍",
     "周德海": "青袍县令",
     "赵文远": "驿丞皂衣"
    },
@@ -444,7 +441,7 @@
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhou Dehai).",
    "hook": "",
    "looks": {
-    "陈知白": "青衫书生",
+    "陈知白": "钦差蟒袍",
     "周德海": "青袍县令"
    },
    "seed": 2026120715,
@@ -457,7 +454,6 @@
    "sec": "SC001",
    "loc": "内 · 县衙大牢 · 日",
    "refs": [
-    "周德海",
     "县衙大牢"
    ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 周德海的额头，冒出一层油汗。",
@@ -470,11 +466,9 @@
     "冒出一层油汗"
    ],
    "handoff": "接 S15（近景：陈知白侧过脸，看他一眼。）；本镜：周德海的额头，冒出一层油汗。。",
-   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Zhou Dehai).",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
    "hook": "",
-   "looks": {
-    "周德海": "青袍县令"
-   },
+   "looks": {},
    "seed": 2026120716,
    "plan": "P02/F02",
    "storyboard": false
@@ -531,7 +525,7 @@
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhou Dehai).",
    "hook": "周德海含糊地笑了笑，没有回答。",
    "looks": {
-    "陈知白": "青衫书生",
+    "陈知白": "钦差蟒袍",
     "周德海": "青袍县令"
    },
    "seed": 2026120718,

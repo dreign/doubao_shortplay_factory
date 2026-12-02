@@ -137,11 +137,11 @@ PLACE_MAP = {
     "客栈雅间": "清河客栈", "清河县茶馆": "清河茶馆",
     "宫墙": "宫墙夹道", "太后宫殿": "太后宫殿",
     "大殿": "金銮大殿", "大殿侧门": "金銮大殿",
-    "回京马车": "回京马车", "马车": "回京马车",
+    "回京马车": "回京马车", "马车": "马车（车厢）",
 }
 
 # 人物条目 + 别名（顺序即 refs 顺序）
-CAST = [("陈知白", ["陈知白", "知白", "本宫"]),
+CAST = [("陈知白", ["陈知白", "知白"]),
         ("沈照夜", ["沈照夜", "照夜", "沈姑娘", "沈医女"]),
         ("周德海", ["周德海", "周县令", "周大人"]),
         ("李大人（李崇）", ["李大人", "李崇"]),
@@ -149,7 +149,7 @@ CAST = [("陈知白", ["陈知白", "知白", "本宫"]),
         ("摄政王", ["摄政王", "王叔"]),
         ("赵文远", ["赵文远"]),
         ("陈母", ["陈母", "疯婆子"]),
-        ("陈父", ["陈父", "我爹", "爹这辈子"])]
+        ("陈父", ["陈父"])]
 
 PROPS = [("半块玉", ["半块玉", "那块玉", "白玉", "龙纹", "断口"]),
          ("夹带纸条", ["纸条", "那张纸"]),
@@ -157,13 +157,21 @@ PROPS = [("半块玉", ["半块玉", "那块玉", "白玉", "龙纹", "断口"])
          ("拓片", ["拓片"]),
          ("木牌", ["木牌"]),
          ("旧布鞋", ["布鞋"]),
-         ("圣旨（黄绫）", ["圣旨", "密旨", "黄绫", "诏书"]),
+         ("圣旨（黄绫）", ["圣旨", "密旨", "黄绫"]),
          ("钦差服（玄色蟒袍）", ["蟒袍", "钦差服"]),
          ("银票", ["银票"]),
          ("账册", ["账册", "账本"]),
          ("通缉画像", ["画像"]),
          ("匕首", ["匕首"]),
-         ("路引", ["路引"])]
+         ("路引", ["路引"]),
+         ("漆盒", ["漆盒"]),
+         ("科考试卷", ["试卷", "那卷纸", "一卷纸"]),
+         ("团扇", ["团扇"]),
+         ("包袱", ["包袱"]),
+         ("长剑", ["长剑", "剑柄", "剑尖", "剑锋", "一把剑", "剑身"]),
+         ("酒坛", ["酒坛"]),
+         ("酒壶", ["酒壶", "一壶酒"]),
+         ("红榜", ["红榜", "榜文"])]
 
 CHAR_EN = {"陈知白": "Chen Zhibai", "沈照夜": "Shen Zhaoye", "周德海": "Zhou Dehai",
            "李大人（李崇）": "Li Chong", "太后": "the Empress Dowager", "摄政王": "the Regent",
@@ -180,43 +188,92 @@ def vs_titles():
     return out
 
 
+def _eps_of(spec):
+    """'EP001–EP002' / 'EP027、EP029–EP030' -> {1,2,27,29,30}"""
+    out = set()
+    for a, b in re.findall(r"EP(\d{3})(?:\s*[–\-~—]\s*EP?(\d{3}))?", spec):
+        a = int(a)
+        b = int(b) if b else a
+        out.update(range(a, b + 1))
+    return out
+
+
+_WARD = {}
+
+
+def vs_wardrobes():
+    """解析视觉设定： (人物, 造型) -> 生效集集合"""
+    if _WARD:
+        return _WARD
+    p = os.path.join(ROOT, "项目设定", "视觉设定.md")
+    cur = None
+    for ln in open(p, encoding="utf-8"):
+        m = re.match(r"^##\s+造型\s*·\s*(.+?)·\s*(.+?)\s*$", ln)
+        if m:
+            cur = (m.group(1).strip(), m.group(2).strip())
+            _WARD.setdefault(cur, set())
+            continue
+        if re.match(r"^##\s+", ln):
+            cur = None
+            continue
+        if cur:
+            mm = re.match(r"^生效[：:]\s*(.+)$", ln.strip())
+            if mm:
+                _WARD[cur] |= _eps_of(mm.group(1))
+    return _WARD
+
+
+# 文本线索 -> 造型名（同一人物命中多个区间时用于消歧）
+WARD_KW = [("龙袍", "明黄龙袍"), ("明黄", "明黄龙袍"), ("太子常服", "太子常服"),
+           ("蟒袍", "钦差蟒袍"), ("钦差服", "钦差蟒袍"), ("青衫", "青衫书生"),
+           ("素色常服", "素色常服"), ("素衣", "素衣医女"), ("窄袖", "暗卫窄袖"),
+           ("暗卫", "暗卫窄袖"), ("宫装", "宫装"), ("软巾", "逃命软巾"),
+           ("囚服", "囚服"), ("绯袍", "绯袍"), ("朝服", "朝服"), ("甲胄", "蟒袍")]
+
+
 def wardrobe(epn, who, text):
-    """按集数区间 + 文本线索定造型；返回造型后缀名或空"""
-    if who == "陈知白":
-        if "龙袍" in text or "明黄" in text:
-            return "明黄龙袍"
-        if "蟒袍" in text or "钦差服" in text:
-            return "钦差蟒袍"
-        if "青衫" in text:
-            return "青衫书生"
-        if "素色常服" in text or "常服" in text:
-            return "素色常服"
-        if epn <= 9:
-            return "青衫书生"
-        if epn == 28:
-            return "明黄龙袍"
-        if epn in (27, 29, 30):
-            return "素色常服"
-        return "钦差蟒袍"
-    if who == "沈照夜":
-        if "窄袖" in text or "暗卫" in text or "短打" in text:
-            return "暗卫窄袖"
-        if epn in (1, 30):
-            return "暗卫窄袖"
-        return "素衣医女"
-    return {"周德海": "青袍县令", "李大人（李崇）": "绯袍", "太后": "朝服",
-            "摄政王": "蟒袍", "赵文远": "驿丞皂衣",
-            "陈母": "囚服", "陈父": "粗布短褐"}.get(who, "")
+    """按视觉设定的「生效：EP…」区间定造型；多命中时用文本线索消歧"""
+    W = vs_wardrobes()
+    short = who.split("（")[0]
+    cand = [(s, eps) for (w, s), eps in W.items() if w in (who, short) and eps]
+    if not cand:
+        return ""
+    hit = [(s, eps) for s, eps in cand if epn in eps]
+    if len(hit) == 1:
+        return hit[0][0]
+    pool = hit or cand
+    names = [s for s, _ in pool]
+    for kw, s in WARD_KW:
+        if kw in text and s in names:
+            return s
+    if hit:
+        return hit[0][0]
+    return min(pool, key=lambda c: min(abs(epn - e) for e in c[1]))[0]
 
 
 def infer_cast(s, scn, epn, VST):
-    text = s["desc"] + " " + " ".join(s["line"]) + " " + " ".join(s["vo"])
+    # 出场判定只看画面描述 + 说话人；台词/旁白正文里提到名字不算出场
+    desc = s["desc"]
+    for a, b in (("陈父坟", "坟"), ("陈父的坟", "坟"), ("我爹的坟", "坟"),
+                 ("太后那半", "另一半"), ("太后懿旨", "旨意"), ("太后旨意", "旨意"),
+                 ("太后宫殿", "宫殿")):
+        desc = desc.replace(a, b)
+    text = desc
     chars = set()
     for canon, aliases in CAST:
-        if any(a in text for a in aliases):
+        d2 = desc
+        for a in aliases:  # "太后的兵马""摄政王的军阵"属所属物，不算人物出场
+            d2 = re.sub(re.escape(a) + r"的", "", d2)
+        if any(a in d2 for a in aliases):
             chars.add(canon)
-    for ln in s["line"]:
-        sp = re.split(r"[：:]", ln, 1)[0].strip()
+    if epn == 29 and "书生" in desc:  # EP029 茶馆里的"青衫书生"就是陈知白（尚未亮明身份）
+        chars.add("陈知白")
+    lines = list(s["line"])
+    for blk in s["vo"]:
+        lines += [x for x in re.split(r"\s{2,}", blk) if x.strip()]
+    for ln in lines:
+        sp = re.split(r"[：:]", ln, maxsplit=1)[0].strip()
+        sp = re.sub(r"[（(].*?[）)]", "", sp).strip()
         for canon, aliases in CAST:
             if sp == canon or sp in aliases:
                 chars.add(canon)

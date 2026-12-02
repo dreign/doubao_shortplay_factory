@@ -140,7 +140,7 @@
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
    "looks": {
-    "陈知白": "青衫书生"
+    "陈知白": "钦差蟒袍"
    },
    "seed": 2026120305,
    "plan": "P03/F03",
@@ -349,7 +349,7 @@
    "loc": "内 · 城中街市 · 清晨",
    "refs": [
     "陈知白",
-    "清河县城门"
+    "城中街市"
    ],
    "frame": "9:16 vertical medium shot, 35mm lens at eye level, frontal. Chen Zhibai rides slowly into a market street at dawn, black python robe over the saddle. Stall awnings of coarse cloth line both sides, baskets of vegetables and stacked steamed buns on trestles. Vendors and buyers turn their heads, some already stepping back. Hard morning light with awning shadows striping the wet flagstones. Realistic cinematic keyframe, fine grain, desaturated, no text, no watermark.",
    "motion": "后拉，随马前行把街市拉开",
@@ -377,7 +377,7 @@
    "sec": "SC002",
    "loc": "内 · 城中街市 · 清晨",
    "refs": [
-    "清河县城门"
+    "城中街市"
    ],
    "frame": "9:16 vertical close-up, 50mm lens, high angle looking down at the roadside. An old man in a patched grey jacket kneels on wet flagstones, one hand pressing a small boy's head down, the boy still tilting his face up, a bamboo tray of flatbread beside them. A horse's foreleg and black satin hem enter at frame right. Hard morning light, long shadow of the horse across the stones. Realistic cinematic keyframe, fine grain, desaturated, no text, no watermark.",
    "motion": "固定",
@@ -432,7 +432,7 @@
    "loc": "内 · 城中街市 · 清晨",
    "refs": [
     "陈知白",
-    "清河县城门"
+    "城中街市"
    ],
    "frame": "9:16 vertical medium shot, 50mm lens at eye level, frontal. Chen Zhibai stands in a narrow alley with his back against a grey brick wall, one hand flat on the bricks, chest heaving, black python robe creased, cap slightly askew. The chestnut horse's head enters at frame left, reins loose. Hard morning light cutting down between the alley walls, the lower half in shadow. Realistic cinematic keyframe, fine grain, desaturated, no text, no watermark.",
    "motion": "固定，轻微手持",
@@ -489,7 +489,7 @@
    "sec": "SC002",
    "loc": "内 · 城中街市 · 清晨",
    "refs": [
-    "清河县城门"
+    "城中街市"
    ],
    "frame": "9:16 vertical wide shot, 35mm lens at eye level, oblique. At the far end of a narrow alley, a small blue-cloth sedan chair turns a street corner, its curtain drawn, carried by two runners in dark coats, one already leaning into the turn. Grey brick walls frame the alley, wet flagstones catching light. Hard morning sun from frame right. Realistic cinematic keyframe, fine grain, desaturated, no text, no watermark.",
    "motion": "固定，轿子从巷口横过",

@@ -42,7 +42,8 @@
    "loc": "内 · 太后宫殿 · 日",
    "refs": [
     "陈知白",
-    "太后宫殿"
+    "太后宫殿",
+    "漆盒"
    ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白一个人走进来，太子常服，手里托着那只漆盒，走得不快。",
    "motion": "横移跟拍，保持人物在中轴",
@@ -58,7 +59,7 @@
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
    "looks": {
-    "陈知白": "素色常服"
+    "陈知白": "太子常服"
    },
    "seed": 2026122502,
    "plan": "P03/F03",
@@ -113,7 +114,7 @@
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
    "looks": {
-    "陈知白": "钦差蟒袍"
+    "陈知白": "太子常服"
    },
    "seed": 2026122504,
    "plan": "P02/F02",
@@ -143,7 +144,7 @@
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, the Empress Dowager).",
    "hook": "",
    "looks": {
-    "陈知白": "钦差蟒袍",
+    "陈知白": "太子常服",
     "太后": "朝服"
    },
    "seed": 2026122505,
@@ -173,7 +174,7 @@
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, the Empress Dowager).",
    "hook": "",
    "looks": {
-    "陈知白": "钦差蟒袍",
+    "陈知白": "太子常服",
     "太后": "朝服"
    },
    "seed": 2026122506,
@@ -202,7 +203,7 @@
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, the Empress Dowager).",
    "hook": "",
    "looks": {
-    "陈知白": "钦差蟒袍",
+    "陈知白": "太子常服",
     "太后": "朝服"
    },
    "seed": 2026122507,
@@ -259,7 +260,7 @@
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
    "looks": {
-    "陈知白": "钦差蟒袍"
+    "陈知白": "太子常服"
    },
    "seed": 2026122509,
    "plan": "P01/F01",
@@ -288,7 +289,7 @@
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
    "looks": {
-    "陈知白": "钦差蟒袍"
+    "陈知白": "太子常服"
    },
    "seed": 2026122510,
    "plan": "P02/F02",
@@ -317,7 +318,7 @@
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, the Empress Dowager).",
    "hook": "",
    "looks": {
-    "陈知白": "钦差蟒袍",
+    "陈知白": "太子常服",
     "太后": "朝服"
    },
    "seed": 2026122511,
@@ -401,7 +402,7 @@
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
    "looks": {
-    "陈知白": "钦差蟒袍"
+    "陈知白": "太子常服"
    },
    "seed": 2026122514,
    "plan": "P03/F03",
@@ -413,7 +414,6 @@
    "sec": "SC002",
    "loc": "内 · 大殿 · 日",
    "refs": [
-    "陈知白",
     "太后",
     "金銮大殿"
    ],
@@ -428,10 +428,9 @@
     "凤冠歪了"
    ],
    "handoff": "接 S14（近景：陈知白没有反驳。）；本镜：太后被两名内侍扶着，站在殿中，凤冠歪了。。",
-   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, the Empress Dowager).",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (the Empress Dowager).",
    "hook": "",
    "looks": {
-    "陈知白": "钦差蟒袍",
     "太后": "朝服"
    },
    "seed": 2026122515,
@@ -461,7 +460,7 @@
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, the Empress Dowager).",
    "hook": "",
    "looks": {
-    "陈知白": "钦差蟒袍",
+    "陈知白": "太子常服",
     "太后": "朝服"
    },
    "seed": 2026122516,
@@ -520,7 +519,7 @@
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, the Empress Dowager).",
    "hook": "",
    "looks": {
-    "陈知白": "钦差蟒袍",
+    "陈知白": "太子常服",
     "太后": "朝服"
    },
    "seed": 2026122518,
@@ -550,7 +549,7 @@
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, the Empress Dowager).",
    "hook": "",
    "looks": {
-    "陈知白": "钦差蟒袍",
+    "陈知白": "太子常服",
     "太后": "朝服"
    },
    "seed": 2026122519,
@@ -581,7 +580,7 @@
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, the Empress Dowager).",
    "hook": "太后被拖下去，回头看他，眼神像淬了毒。",
    "looks": {
-    "陈知白": "钦差蟒袍",
+    "陈知白": "太子常服",
     "太后": "朝服"
    },
    "seed": 2026122520,

@@ -12,8 +12,6 @@
    "sec": "SC001",
    "loc": "外 · 清河县街道 · 日",
    "refs": [
-    "太后",
-    "摄政王",
     "清河县街道"
    ],
    "frame": "9:16 vertical, wide shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 城外人喊马嘶。太后的兵马撞上摄政王的军阵，尘土卷到半空。",
@@ -27,12 +25,9 @@
     "尘土卷到半空"
    ],
    "handoff": "开场：城外人喊马嘶。太后的兵马撞上摄政王的军阵，尘土卷到半空。。",
-   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (the Empress Dowager, the Regent).",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
    "hook": "",
-   "looks": {
-    "太后": "朝服",
-    "摄政王": "蟒袍"
-   },
+   "looks": {},
    "seed": 2026122201,
    "plan": "P02/F02",
    "storyboard": false
@@ -69,7 +64,8 @@
    "sec": "SC001",
    "loc": "外 · 清河县街道 · 日",
    "refs": [
-    "清河县街道"
+    "清河县街道",
+    "包袱"
    ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 县衙后门，一个胖身影挤出来，怀里抱着包袱，官帽都扔了，头上只剩一顶软巾。",
    "motion": "固定机位，轻微呼吸感",
@@ -97,7 +93,8 @@
    "refs": [
     "沈照夜",
     "周德海",
-    "清河县街道"
+    "清河县街道",
+    "长剑"
    ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 周德海刚跑出巷口，一把剑横在面前，剑身上还沾着灰。",
    "motion": "手持跟拍，轻微晃动",
@@ -114,7 +111,7 @@
    "hook": "",
    "looks": {
     "沈照夜": "素衣医女",
-    "周德海": "青袍县令"
+    "周德海": "逃命软巾"
    },
    "seed": 2026122204,
    "plan": "P02/F02",
@@ -128,7 +125,8 @@
    "refs": [
     "沈照夜",
     "周德海",
-    "清河县街道"
+    "清河县街道",
+    "长剑"
    ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 沈照夜站在巷子中央，一身素衣，剑尖朝地。",
    "motion": "固定机位，极缓推近",
@@ -145,7 +143,7 @@
    "hook": "",
    "looks": {
     "沈照夜": "素衣医女",
-    "周德海": "青袍县令"
+    "周德海": "逃命软巾"
    },
    "seed": 2026122205,
    "plan": "P03/F03",
@@ -160,7 +158,8 @@
     "沈照夜",
     "周德海",
     "清河县街道",
-    "银票"
+    "银票",
+    "包袱"
    ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 周德海后退一步，包袱掉在地上，银票散了一地。",
    "motion": "横移跟拍，保持人物在中轴",
@@ -177,7 +176,7 @@
    "hook": "",
    "looks": {
     "沈照夜": "素衣医女",
-    "周德海": "青袍县令"
+    "周德海": "逃命软巾"
    },
    "seed": 2026122206,
    "plan": "P01/F01",
@@ -191,7 +190,8 @@
    "refs": [
     "沈照夜",
     "周德海",
-    "清河县街道"
+    "清河县街道",
+    "长剑"
    ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 她往前走一步，剑尖抬起。",
    "motion": "横移跟拍，保持人物在中轴",
@@ -207,7 +207,7 @@
    "hook": "",
    "looks": {
     "沈照夜": "素衣医女",
-    "周德海": "青袍县令"
+    "周德海": "逃命软巾"
    },
    "seed": 2026122207,
    "plan": "P02/F02",
@@ -237,7 +237,7 @@
    "hook": "",
    "looks": {
     "沈照夜": "素衣医女",
-    "周德海": "青袍县令"
+    "周德海": "逃命软巾"
    },
    "seed": 2026122208,
    "plan": "P03/F03",
@@ -250,7 +250,8 @@
    "loc": "外 · 清河县街道 · 日",
    "refs": [
     "沈照夜",
-    "清河县街道"
+    "清河县街道",
+    "长剑"
    ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 剑尖抵住他的喉咙。",
    "motion": "固定机位，轻微呼吸感",
@@ -294,7 +295,7 @@
    "hook": "",
    "looks": {
     "沈照夜": "素衣医女",
-    "周德海": "青袍县令"
+    "周德海": "逃命软巾"
    },
    "seed": 2026122210,
    "plan": "P02/F02",
@@ -308,7 +309,8 @@
    "refs": [
     "沈照夜",
     "周德海",
-    "清河县街道"
+    "清河县街道",
+    "长剑"
    ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 剑尖往前一送，停在他喉结上方，没有刺下去。",
    "motion": "固定机位，稳定构图",
@@ -325,7 +327,7 @@
    "hook": "",
    "looks": {
     "沈照夜": "素衣医女",
-    "周德海": "青袍县令"
+    "周德海": "逃命软巾"
    },
    "seed": 2026122211,
    "plan": "P03/F03",
@@ -337,8 +339,6 @@
    "sec": "SC001",
    "loc": "外 · 清河县街道 · 日",
    "refs": [
-    "陈知白",
-    "沈照夜",
     "周德海",
     "清河县街道"
    ],
@@ -351,12 +351,10 @@
     "周德海的眼泪鼻涕一起下来"
    ],
    "handoff": "接 S11（中景：剑尖往前一送，停在他喉结上方，）；本镜：周德海的眼泪鼻涕一起下来。。",
-   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye, Zhou Dehai).",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Zhou Dehai).",
    "hook": "",
    "looks": {
-    "陈知白": "钦差蟒袍",
-    "沈照夜": "素衣医女",
-    "周德海": "青袍县令"
+    "周德海": "逃命软巾"
    },
    "seed": 2026122212,
    "plan": "P01/F01",
@@ -412,7 +410,7 @@
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Zhou Dehai).",
    "hook": "",
    "looks": {
-    "周德海": "青袍县令"
+    "周德海": "逃命软巾"
    },
    "seed": 2026122214,
    "plan": "P03/F03",
@@ -467,8 +465,8 @@
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhou Dehai).",
    "hook": "",
    "looks": {
-    "陈知白": "素色常服",
-    "周德海": "青袍县令"
+    "陈知白": "钦差蟒袍",
+    "周德海": "逃命软巾"
    },
    "seed": 2026122216,
    "plan": "P02/F02",
@@ -482,7 +480,6 @@
    "refs": [
     "陈知白",
     "周德海",
-    "陈父",
     "清河县街道"
    ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白走过来，一步一步，走得很慢。",
@@ -496,12 +493,11 @@
     "走得很慢"
    ],
    "handoff": "接 S16（近景：陈知白站在巷口，一身太子常服，）；本镜：陈知白走过来，一步一步，走得很慢。。",
-   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhou Dehai, Chen's father).",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhou Dehai).",
    "hook": "",
    "looks": {
     "陈知白": "钦差蟒袍",
-    "周德海": "青袍县令",
-    "陈父": "粗布短褐"
+    "周德海": "逃命软巾"
    },
    "seed": 2026122217,
    "plan": "P03/F03",
@@ -513,7 +509,6 @@
    "sec": "SC001",
    "loc": "外 · 清河县街道 · 日",
    "refs": [
-    "周德海",
     "清河县街道"
    ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 周德海的嘴张着，说不出话。",
@@ -526,11 +521,9 @@
     "说不出话"
    ],
    "handoff": "接 S17（中景：陈知白走过来，一步一步，走得很）；本镜：周德海的嘴张着，说不出话。。",
-   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Zhou Dehai).",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
    "hook": "",
-   "looks": {
-    "周德海": "青袍县令"
-   },
+   "looks": {},
    "seed": 2026122218,
    "plan": "P01/F01",
    "storyboard": false
@@ -543,7 +536,8 @@
    "refs": [
     "沈照夜",
     "周德海",
-    "清河县街道"
+    "清河县街道",
+    "长剑"
    ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 沈照夜的剑，从他背后穿了过去。周德海低头，看见胸口的剑尖。",
    "motion": "固定机位，稳定构图",
@@ -560,7 +554,7 @@
    "hook": "",
    "looks": {
     "沈照夜": "素衣医女",
-    "周德海": "青袍县令"
+    "周德海": "逃命软巾"
    },
    "seed": 2026122219,
    "plan": "P02/F02",
@@ -591,7 +585,7 @@
    "hook": "他转身往牢房走，只说了一句——“带路。”",
    "looks": {
     "陈知白": "钦差蟒袍",
-    "周德海": "青袍县令"
+    "周德海": "逃命软巾"
    },
    "seed": 2026122220,
    "plan": "P03/F03",

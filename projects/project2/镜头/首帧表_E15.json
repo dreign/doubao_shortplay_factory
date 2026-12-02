@@ -130,8 +130,7 @@
    "loc": "内 · 县衙大堂 · 日",
    "refs": [
     "陈知白",
-    "县衙前堂",
-    "银票"
+    "县衙前堂"
    ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白起身，缓步走下堂阶。",
    "motion": "横移跟拍，保持人物在中轴",
@@ -215,9 +214,7 @@
    "loc": "内 · 县衙大堂 · 日",
    "refs": [
     "陈知白",
-    "太后",
-    "县衙前堂",
-    "圣旨（黄绫）"
+    "县衙前堂"
    ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白俯身，声音低得只有两人能听见。",
    "motion": "固定机位，极缓推近",
@@ -229,11 +226,10 @@
     "声音低得只有两人能听见"
    ],
    "handoff": "接 S07（中景：陈知白停在他面前，影子罩住他。）；本镜：陈知白俯身，声音低得只有两人能听见。。",
-   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, the Empress Dowager).",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
    "looks": {
-    "陈知白": "钦差蟒袍",
-    "太后": "朝服"
+    "陈知白": "钦差蟒袍"
    },
    "seed": 2026121508,
    "plan": "P03/F03",
@@ -246,7 +242,6 @@
    "loc": "内 · 县衙大堂 · 日",
    "refs": [
     "周德海",
-    "太后",
     "县衙前堂"
    ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 周德海整个人瘫下去，像一袋卸了口的米。",
@@ -259,11 +254,10 @@
     "像一袋卸了口的米"
    ],
    "handoff": "接 S08（特写：陈知白俯身，声音低得只有两人能）；本镜：周德海整个人瘫下去，像一袋卸了口的米。。",
-   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Zhou Dehai, the Empress Dowager).",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Zhou Dehai).",
    "hook": "",
    "looks": {
-    "周德海": "青袍县令",
-    "太后": "朝服"
+    "周德海": "青袍县令"
    },
    "seed": 2026121509,
    "plan": "P01/F01",
@@ -304,7 +298,6 @@
    "loc": "内 · 县衙大堂 · 日",
    "refs": [
     "周德海",
-    "太后",
     "县衙前堂"
    ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 周德海抬起头，眼神发直。",
@@ -317,11 +310,10 @@
     "眼神发直"
    ],
    "handoff": "接 S10（中景：陈知白直起身，转面向堂下百姓。）；本镜：周德海抬起头，眼神发直。。",
-   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Zhou Dehai, the Empress Dowager).",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Zhou Dehai).",
    "hook": "",
    "looks": {
-    "周德海": "青袍县令",
-    "太后": "朝服"
+    "周德海": "青袍县令"
    },
    "seed": 2026121511,
    "plan": "P03/F03",
@@ -335,8 +327,7 @@
    "refs": [
     "陈知白",
     "周德海",
-    "县衙前堂",
-    "夹带纸条"
+    "县衙前堂"
    ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白袖中的手，攥成了拳。",
    "motion": "固定机位，极缓推近",
@@ -364,7 +355,6 @@
    "sec": "SC001",
    "loc": "内 · 县衙大堂 · 日",
    "refs": [
-    "太后",
     "县衙前堂"
    ],
    "frame": "9:16 vertical, wide shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 堂下炸了锅。百姓往前挤，被衙役用棍子拦住。",
@@ -378,11 +368,9 @@
     "被衙役用棍子拦住"
    ],
    "handoff": "接 S12（特写：陈知白袖中的手，攥成了拳。）；本镜：堂下炸了锅。百姓往前挤，被衙役用棍子拦住。。",
-   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (the Empress Dowager).",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
    "hook": "",
-   "looks": {
-    "太后": "朝服"
-   },
+   "looks": {},
    "seed": 2026121513,
    "plan": "P02/F02",
    "storyboard": false
@@ -449,7 +437,6 @@
    "loc": "内 · 县衙大堂 · 日",
    "refs": [
     "陈知白",
-    "周德海",
     "县衙前堂"
    ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白转身，回到案后。",
@@ -462,11 +449,10 @@
     "回到案后"
    ],
    "handoff": "接 S15（特写：堂下死一般的静。有人悄悄往后退）；本镜：陈知白转身，回到案后。。",
-   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhou Dehai).",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
    "looks": {
-    "陈知白": "钦差蟒袍",
-    "周德海": "青袍县令"
+    "陈知白": "钦差蟒袍"
    },
    "seed": 2026121516,
    "plan": "P02/F02",

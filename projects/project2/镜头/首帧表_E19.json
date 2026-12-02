@@ -29,7 +29,7 @@
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Li Chong).",
    "hook": "",
    "looks": {
-    "李大人（李崇）": "绯袍"
+    "李大人（李崇）": "绯袍下狱"
    },
    "seed": 2026121901,
    "plan": "P02/F02",
@@ -62,7 +62,7 @@
    "looks": {
     "陈知白": "钦差蟒袍",
     "沈照夜": "素衣医女",
-    "李大人（李崇）": "绯袍"
+    "李大人（李崇）": "绯袍下狱"
    },
    "seed": 2026121902,
    "plan": "P03/F03",
@@ -75,8 +75,6 @@
    "loc": "内 · 县衙大牢 · 夜",
    "refs": [
     "陈知白",
-    "周德海",
-    "李大人（李崇）",
     "县衙大牢"
    ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白在他对面坐下，隔着一道栅栏。",
@@ -89,12 +87,10 @@
     "隔着一道栅栏"
    ],
    "handoff": "接 S02（中景：陈知白走进来，身后跟着沈照夜。）；本镜：陈知白在他对面坐下，隔着一道栅栏。。",
-   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhou Dehai, Li Chong).",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
    "looks": {
-    "陈知白": "钦差蟒袍",
-    "周德海": "青袍县令",
-    "李大人（李崇）": "绯袍"
+    "陈知白": "钦差蟒袍"
    },
    "seed": 2026121903,
    "plan": "P01/F01",
@@ -107,7 +103,6 @@
    "loc": "内 · 县衙大牢 · 夜",
    "refs": [
     "陈知白",
-    "李大人（李崇）",
     "县衙大牢"
    ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 李大人的眼皮，抬了一下。",
@@ -120,11 +115,10 @@
     "抬了一下"
    ],
    "handoff": "接 S03（近景：陈知白在他对面坐下，隔着一道栅）；本镜：李大人的眼皮，抬了一下。。",
-   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Li Chong).",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
    "looks": {
-    "陈知白": "钦差蟒袍",
-    "李大人（李崇）": "绯袍"
+    "陈知白": "钦差蟒袍"
    },
    "seed": 2026121904,
    "plan": "P02/F02",
@@ -137,11 +131,7 @@
    "loc": "内 · 县衙大牢 · 夜",
    "refs": [
     "陈知白",
-    "周德海",
-    "太后",
-    "县衙大牢",
-    "半块玉",
-    "钦差服（玄色蟒袍）"
+    "县衙大牢"
    ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白往后靠，声音很平。",
    "motion": "固定机位，稳定构图",
@@ -153,12 +143,10 @@
     "声音很平"
    ],
    "handoff": "接 S04（特写：李大人的眼皮，抬了一下。）；本镜：陈知白往后靠，声音很平。。",
-   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhou Dehai, the Empress Dowager).",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
    "looks": {
-    "陈知白": "钦差蟒袍",
-    "周德海": "青袍县令",
-    "太后": "朝服"
+    "陈知白": "钦差蟒袍"
    },
    "seed": 2026121905,
    "plan": "P03/F03",
@@ -171,8 +159,6 @@
    "loc": "内 · 县衙大牢 · 夜",
    "refs": [
     "陈知白",
-    "李大人（李崇）",
-    "太后",
     "县衙大牢"
    ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 李大人的手指，抠进草堆里。",
@@ -185,12 +171,10 @@
     "抠进草堆里"
    ],
    "handoff": "接 S05（中景：陈知白往后靠，声音很平。）；本镜：李大人的手指，抠进草堆里。。",
-   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Li Chong, the Empress Dowager).",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
    "looks": {
-    "陈知白": "钦差蟒袍",
-    "李大人（李崇）": "绯袍",
-    "太后": "朝服"
+    "陈知白": "钦差蟒袍"
    },
    "seed": 2026121906,
    "plan": "P01/F01",
@@ -246,7 +230,7 @@
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Li Chong).",
    "hook": "",
    "looks": {
-    "李大人（李崇）": "绯袍"
+    "李大人（李崇）": "绯袍下狱"
    },
    "seed": 2026121908,
    "plan": "P03/F03",
@@ -259,7 +243,6 @@
    "loc": "内 · 县衙大牢 · 夜",
    "refs": [
     "陈知白",
-    "周德海",
     "县衙大牢"
    ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白靠回椅背。",
@@ -271,11 +254,10 @@
     "陈知白靠回椅背"
    ],
    "handoff": "接 S08（近景：李大人闭上眼，没否认。）；本镜：陈知白靠回椅背。。",
-   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhou Dehai).",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
    "looks": {
-    "陈知白": "钦差蟒袍",
-    "周德海": "青袍县令"
+    "陈知白": "钦差蟒袍"
    },
    "seed": 2026121909,
    "plan": "P01/F01",
@@ -304,7 +286,7 @@
    "hook": "",
    "looks": {
     "陈知白": "钦差蟒袍",
-    "李大人（李崇）": "绯袍"
+    "李大人（李崇）": "绯袍下狱"
    },
    "seed": 2026121910,
    "plan": "P02/F02",
@@ -317,9 +299,7 @@
    "loc": "内 · 县衙大牢 · 夜",
    "refs": [
     "陈知白",
-    "周德海",
     "李大人（李崇）",
-    "太后",
     "县衙大牢"
    ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 李大人的脸，白了。",
@@ -332,13 +312,11 @@
     "白了"
    ],
    "handoff": "接 S10（特写：李大人猛地睁眼。）；本镜：李大人的脸，白了。。",
-   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhou Dehai, Li Chong, the Empress Dowager).",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Li Chong).",
    "hook": "",
    "looks": {
     "陈知白": "钦差蟒袍",
-    "周德海": "青袍县令",
-    "李大人（李崇）": "绯袍",
-    "太后": "朝服"
+    "李大人（李崇）": "绯袍下狱"
    },
    "seed": 2026121911,
    "plan": "P03/F03",
@@ -351,7 +329,6 @@
    "loc": "内 · 县衙大牢 · 夜",
    "refs": [
     "陈知白",
-    "太后",
     "县衙大牢"
    ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 牢房里静了一瞬。油灯的火苗，跳了一下。",
@@ -365,11 +342,10 @@
     "跳了一下"
    ],
    "handoff": "接 S11（近景：李大人的脸，白了。）；本镜：牢房里静了一瞬。油灯的火苗，跳了一下。。",
-   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, the Empress Dowager).",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
    "looks": {
-    "陈知白": "钦差蟒袍",
-    "太后": "朝服"
+    "陈知白": "钦差蟒袍"
    },
    "seed": 2026121912,
    "plan": "P01/F01",
@@ -383,7 +359,6 @@
    "refs": [
     "陈知白",
     "李大人（李崇）",
-    "太后",
     "县衙大牢"
    ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 李大人张了张嘴，说不出话。",
@@ -396,12 +371,11 @@
     "说不出话"
    ],
    "handoff": "接 S12（特写：牢房里静了一瞬。油灯的火苗，跳）；本镜：李大人张了张嘴，说不出话。。",
-   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Li Chong, the Empress Dowager).",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Li Chong).",
    "hook": "",
    "looks": {
     "陈知白": "钦差蟒袍",
-    "李大人（李崇）": "绯袍",
-    "太后": "朝服"
+    "李大人（李崇）": "绯袍下狱"
    },
    "seed": 2026121913,
    "plan": "P02/F02",
@@ -414,7 +388,6 @@
    "loc": "内 · 县衙大牢 · 夜",
    "refs": [
     "陈知白",
-    "摄政王",
     "县衙大牢"
    ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白起身，在牢房里踱了两步。",
@@ -427,11 +400,10 @@
     "在牢房里踱了两步"
    ],
    "handoff": "接 S13（近景：李大人张了张嘴，说不出话。）；本镜：陈知白起身，在牢房里踱了两步。。",
-   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, the Regent).",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
    "looks": {
-    "陈知白": "钦差蟒袍",
-    "摄政王": "蟒袍"
+    "陈知白": "钦差蟒袍"
    },
    "seed": 2026121914,
    "plan": "P03/F03",
@@ -445,8 +417,6 @@
    "refs": [
     "陈知白",
     "李大人（李崇）",
-    "太后",
-    "摄政王",
     "县衙大牢"
    ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 李大人的呼吸，粗重起来。",
@@ -459,13 +429,11 @@
     "粗重起来"
    ],
    "handoff": "接 S14（中景：陈知白起身，在牢房里踱了两步。）；本镜：李大人的呼吸，粗重起来。。",
-   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Li Chong, the Empress Dowager, the Regent).",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Li Chong).",
    "hook": "",
    "looks": {
     "陈知白": "钦差蟒袍",
-    "李大人（李崇）": "绯袍",
-    "太后": "朝服",
-    "摄政王": "蟒袍"
+    "李大人（李崇）": "绯袍下狱"
    },
    "seed": 2026121915,
    "plan": "P01/F01",
@@ -478,9 +446,6 @@
    "loc": "内 · 县衙大牢 · 夜",
    "refs": [
     "陈知白",
-    "李大人（李崇）",
-    "太后",
-    "摄政王",
     "县衙大牢"
    ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 他停下脚步，转回身。",
@@ -493,13 +458,10 @@
     "转回身"
    ],
    "handoff": "接 S15（特写：李大人的呼吸，粗重起来。）；本镜：他停下脚步，转回身。。",
-   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Li Chong, the Empress Dowager, the Regent).",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
    "looks": {
-    "陈知白": "钦差蟒袍",
-    "李大人（李崇）": "绯袍",
-    "太后": "朝服",
-    "摄政王": "蟒袍"
+    "陈知白": "钦差蟒袍"
    },
    "seed": 2026121916,
    "plan": "P02/F02",
@@ -529,7 +491,7 @@
    "hook": "",
    "looks": {
     "陈知白": "钦差蟒袍",
-    "李大人（李崇）": "绯袍"
+    "李大人（李崇）": "绯袍下狱"
    },
    "seed": 2026121917,
    "plan": "P03/F03",
@@ -559,7 +521,7 @@
    "hook": "李大人盯着他——“写了，我就能活？” “写了，你才配活着。”",
    "looks": {
     "陈知白": "钦差蟒袍",
-    "李大人（李崇）": "绯袍"
+    "李大人（李崇）": "绯袍下狱"
    },
    "seed": 2026121918,
    "plan": "P01/F01",

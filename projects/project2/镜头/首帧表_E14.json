@@ -76,7 +76,6 @@
    "refs": [
     "陈知白",
     "沈照夜",
-    "周德海",
     "县衙东厢客房",
     "通缉画像"
    ],
@@ -90,12 +89,11 @@
     "对着她"
    ],
    "handoff": "接 S02（中景：沈照夜推门进来，把冷掉的茶换掉）；本镜：他把画像转过来，对着她。。",
-   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye, Zhou Dehai).",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
    "hook": "",
    "looks": {
     "陈知白": "钦差蟒袍",
-    "沈照夜": "素衣医女",
-    "周德海": "青袍县令"
+    "沈照夜": "素衣医女"
    },
    "seed": 2026121403,
    "plan": "P01/F01",
@@ -109,7 +107,6 @@
    "refs": [
     "陈知白",
     "沈照夜",
-    "太后",
     "县衙东厢客房"
    ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 沈照夜的手，停在茶盏上。",
@@ -122,12 +119,11 @@
     "停在茶盏上"
    ],
    "handoff": "接 S03（近景：他把画像转过来，对着她。）；本镜：沈照夜的手，停在茶盏上。。",
-   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye, the Empress Dowager).",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
    "hook": "",
    "looks": {
     "陈知白": "钦差蟒袍",
-    "沈照夜": "素衣医女",
-    "太后": "朝服"
+    "沈照夜": "素衣医女"
    },
    "seed": 2026121404,
    "plan": "P02/F02",
@@ -140,7 +136,6 @@
    "loc": "内 · 县衙客房 · 日",
    "refs": [
     "陈知白",
-    "周德海",
     "县衙东厢客房",
     "拓片"
    ],
@@ -154,11 +149,10 @@
     "递给她"
    ],
    "handoff": "接 S04（特写：沈照夜的手，停在茶盏上。）；本镜：他把拓片折好，递给她。。",
-   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhou Dehai).",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
    "looks": {
-    "陈知白": "钦差蟒袍",
-    "周德海": "青袍县令"
+    "陈知白": "钦差蟒袍"
    },
    "seed": 2026121405,
    "plan": "P03/F03",
@@ -172,7 +166,6 @@
    "refs": [
     "陈知白",
     "沈照夜",
-    "周德海",
     "县衙东厢客房",
     "拓片"
    ],
@@ -186,12 +179,11 @@
     "指尖停在纸边"
    ],
    "handoff": "接 S05（中景：他把拓片折好，递给她。）；本镜：沈照夜接过拓片，指尖停在纸边。。",
-   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye, Zhou Dehai).",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
    "hook": "",
    "looks": {
     "陈知白": "钦差蟒袍",
-    "沈照夜": "素衣医女",
-    "周德海": "青袍县令"
+    "沈照夜": "素衣医女"
    },
    "seed": 2026121406,
    "plan": "P01/F01",
@@ -205,9 +197,7 @@
    "refs": [
     "陈知白",
     "沈照夜",
-    "太后",
-    "县衙东厢客房",
-    "夹带纸条"
+    "县衙东厢客房"
    ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白的眼睛，在灯下很亮。",
    "motion": "固定机位，极缓推近",
@@ -219,12 +209,11 @@
     "在灯下很亮"
    ],
    "handoff": "接 S06（近景：沈照夜接过拓片，指尖停在纸边。）；本镜：陈知白的眼睛，在灯下很亮。。",
-   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye, the Empress Dowager).",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
    "hook": "",
    "looks": {
     "陈知白": "钦差蟒袍",
-    "沈照夜": "素衣医女",
-    "太后": "朝服"
+    "沈照夜": "素衣医女"
    },
    "seed": 2026121407,
    "plan": "P02/F02",
@@ -268,8 +257,7 @@
    "refs": [
     "沈照夜",
     "周德海",
-    "县衙书房",
-    "半块玉"
+    "县衙书房"
    ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 沈照夜给周德海斟茶，手腕一低，茶汤注满。",
    "motion": "固定机位，稳定构图",
@@ -300,8 +288,7 @@
    "refs": [
     "沈照夜",
     "周德海",
-    "县衙书房",
-    "半块玉"
+    "县衙书房"
    ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 周德海的手一抖，茶洒在袍子上。",
    "motion": "固定机位，极缓推近",
@@ -330,9 +317,7 @@
    "loc": "内 · 周德海书房 · 日",
    "refs": [
     "周德海",
-    "太后",
-    "县衙书房",
-    "半块玉"
+    "县衙书房"
    ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 周德海站起来，来回踱步，靴底在地砖上蹭出响。",
    "motion": "固定机位，稳定构图",
@@ -345,11 +330,10 @@
     "靴底在地砖上蹭出响"
    ],
    "handoff": "接 S10（特写：周德海的手一抖，茶洒在袍子上。）；本镜：周德海站起来，来回踱步，靴底在地砖上蹭出响。。",
-   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Zhou Dehai, the Empress Dowager).",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Zhou Dehai).",
    "hook": "",
    "looks": {
-    "周德海": "青袍县令",
-    "太后": "朝服"
+    "周德海": "青袍县令"
    },
    "seed": 2026121411,
    "plan": "P03/F03",
@@ -391,7 +375,6 @@
    "sec": "SC002",
    "loc": "内 · 周德海书房 · 日",
    "refs": [
-    "周德海",
     "县衙书房"
    ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 周德海的手，扶住桌沿，指节发白。",
@@ -405,11 +388,9 @@
     "指节发白"
    ],
    "handoff": "接 S12（近景：他猛地停住，脸色变了。）；本镜：周德海的手，扶住桌沿，指节发白。。",
-   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Zhou Dehai).",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
    "hook": "",
-   "looks": {
-    "周德海": "青袍县令"
-   },
+   "looks": {},
    "seed": 2026121413,
    "plan": "P02/F02",
    "storyboard": false
@@ -510,7 +491,6 @@
    "loc": "内 · 县衙大堂 · 日",
    "refs": [
     "周德海",
-    "太后",
     "县衙前堂"
    ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 周德海扑通跪下，额头磕在地砖上。",
@@ -523,11 +503,10 @@
     "额头磕在地砖上"
    ],
    "handoff": "接 S16（特写：周德海的腿，肉眼可见地软了一下）；本镜：周德海扑通跪下，额头磕在地砖上。。",
-   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Zhou Dehai, the Empress Dowager).",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Zhou Dehai).",
    "hook": "",
    "looks": {
-    "周德海": "青袍县令",
-    "太后": "朝服"
+    "周德海": "青袍县令"
    },
    "seed": 2026121417,
    "plan": "P03/F03",

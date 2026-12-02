@@ -164,7 +164,6 @@
    "refs": [
     "陈知白",
     "沈照夜",
-    "太后",
     "城外乱坟（陈父坟）"
    ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 沈照夜站在旁边，风把她的头发吹到脸上。",
@@ -177,12 +176,11 @@
     "风把她的头发吹到脸上"
    ],
    "handoff": "接 S05（特写：他把半块玉放进土里，一捧一捧盖）；本镜：沈照夜站在旁边，风把她的头发吹到脸上。。",
-   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye, the Empress Dowager).",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
    "hook": "",
    "looks": {
     "陈知白": "素色常服",
-    "沈照夜": "暗卫窄袖",
-    "太后": "朝服"
+    "沈照夜": "暗卫窄袖"
    },
    "seed": 2026123006,
    "plan": "P01/F01",
@@ -280,7 +278,6 @@
    "refs": [
     "陈知白",
     "沈照夜",
-    "陈父",
     "城外乱坟（陈父坟）"
    ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 远处传来马蹄声，是侍卫找来了。",
@@ -293,12 +290,11 @@
     "是侍卫找来了"
    ],
    "handoff": "接 S09（全景：夕阳照在乱葬岗上，把那些土包都）；本镜：远处传来马蹄声，是侍卫找来了。。",
-   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye, Chen's father).",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
    "hook": "",
    "looks": {
     "陈知白": "素色常服",
-    "沈照夜": "暗卫窄袖",
-    "陈父": "粗布短褐"
+    "沈照夜": "暗卫窄袖"
    },
    "seed": 2026123010,
    "plan": "P02/F02",
@@ -372,7 +368,6 @@
    "loc": "外 · 乱葬岗 · 黄昏",
    "refs": [
     "陈知白",
-    "太后",
     "城外乱坟（陈父坟）"
    ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 草丛里，一个人影暴起，手里一柄短匕，直扑陈知白后心。",
@@ -386,11 +381,10 @@
     "手里一柄短匕"
    ],
    "handoff": "接 S12（近景：陈知白的眼睛，眯了一下。他慢慢）；本镜：草丛里，一个人影暴起，手里一柄短匕，直扑陈知白后心。。",
-   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, the Empress Dowager).",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
    "looks": {
-    "陈知白": "素色常服",
-    "太后": "朝服"
+    "陈知白": "素色常服"
    },
    "seed": 2026123013,
    "plan": "P02/F02",
@@ -464,9 +458,7 @@
    "loc": "外 · 乱葬岗 · 黄昏",
    "refs": [
     "陈知白",
-    "太后",
     "城外乱坟（陈父坟）",
-    "半块玉",
     "匕首"
    ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 两个人扭在一起，匕首离他的喉咙只有半尺。",
@@ -479,11 +471,10 @@
     "匕首离他的喉咙只有半尺"
    ],
    "handoff": "接 S15（中景：陈知白一把把她拉到身后，自己迎）；本镜：两个人扭在一起，匕首离他的喉咙只有半尺。。",
-   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, the Empress Dowager).",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
    "looks": {
-    "陈知白": "素色常服",
-    "太后": "朝服"
+    "陈知白": "素色常服"
    },
    "seed": 2026123016,
    "plan": "P02/F02",

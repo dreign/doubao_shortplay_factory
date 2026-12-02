@@ -14,8 +14,7 @@
    "refs": [
     "陈知白",
     "县衙东厢客房",
-    "半块玉",
-    "钦差服（玄色蟒袍）"
+    "半块玉"
    ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白坐在床沿，就着烛光看那半块玉。龙纹缺了半边，断口泛白。",
    "motion": "固定机位，轻微呼吸感",
@@ -43,8 +42,7 @@
    "sec": "SC001",
    "loc": "内 · 县衙东厢客房 · 夜",
    "refs": [
-    "县衙东厢客房",
-    "匕首"
+    "县衙东厢客房"
    ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 窗外，一道人影晃过，很快没了。",
    "motion": "固定机位，极缓推近",
@@ -71,7 +69,6 @@
    "loc": "内 · 县衙东厢客房 · 夜",
    "refs": [
     "沈照夜",
-    "周德海",
     "县衙东厢客房"
    ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 门被推开一条缝，月光在地上画出一道银线。",
@@ -84,11 +81,10 @@
     "月光在地上画出一道银线"
    ],
    "handoff": "接 S02（特写：窗外，一道人影晃过，很快没了。）；本镜：门被推开一条缝，月光在地上画出一道银线。。",
-   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Shen Zhaoye, Zhou Dehai).",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Shen Zhaoye).",
    "hook": "",
    "looks": {
-    "沈照夜": "素衣医女",
-    "周德海": "青袍县令"
+    "沈照夜": "素衣医女"
    },
    "seed": 2026120603,
    "plan": "P01/F01",
@@ -117,7 +113,7 @@
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
    "looks": {
-    "陈知白": "青衫书生"
+    "陈知白": "钦差蟒袍"
    },
    "seed": 2026120604,
    "plan": "P02/F02",
@@ -131,7 +127,6 @@
    "refs": [
     "陈知白",
     "沈照夜",
-    "周德海",
     "县衙东厢客房"
    ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 门外，她的手指在盏沿上轻轻一叩。",
@@ -144,12 +139,11 @@
     "她的手指在盏沿上轻轻一叩"
    ],
    "handoff": "接 S04（近景：门缝里，一只手端着茶盏，停在半）；本镜：门外，她的手指在盏沿上轻轻一叩。。",
-   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye, Zhou Dehai).",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
    "hook": "",
    "looks": {
-    "陈知白": "青衫书生",
-    "沈照夜": "素衣医女",
-    "周德海": "青袍县令"
+    "陈知白": "钦差蟒袍",
+    "沈照夜": "素衣医女"
    },
    "seed": 2026120605,
    "plan": "P03/F03",
@@ -178,7 +172,7 @@
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
    "hook": "",
    "looks": {
-    "陈知白": "青衫书生",
+    "陈知白": "钦差蟒袍",
     "沈照夜": "素衣医女"
    },
    "seed": 2026120606,
@@ -220,7 +214,6 @@
    "loc": "内 · 县衙东厢客房 · 夜",
    "refs": [
     "陈知白",
-    "周德海",
     "县衙东厢客房",
     "匕首"
    ],
@@ -234,11 +227,10 @@
     "坐直了"
    ],
    "handoff": "接 S07（特写：门外，一声很轻的笑。）；本镜：陈知白把匕首往枕下推了推，坐直了。。",
-   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhou Dehai).",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
    "looks": {
-    "陈知白": "青衫书生",
-    "周德海": "青袍县令"
+    "陈知白": "钦差蟒袍"
    },
    "seed": 2026120608,
    "plan": "P03/F03",
@@ -295,7 +287,7 @@
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
    "hook": "",
    "looks": {
-    "陈知白": "青衫书生",
+    "陈知白": "钦差蟒袍",
     "沈照夜": "素衣医女"
    },
    "seed": 2026120610,
@@ -310,8 +302,7 @@
    "refs": [
     "陈知白",
     "沈照夜",
-    "县衙东厢客房",
-    "夹带纸条"
+    "县衙东厢客房"
    ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白从床上坐起，手指攥住被角。",
    "motion": "固定机位，稳定构图",
@@ -326,7 +317,7 @@
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
    "hook": "",
    "looks": {
-    "陈知白": "青衫书生",
+    "陈知白": "钦差蟒袍",
     "沈照夜": "素衣医女"
    },
    "seed": 2026120611,
@@ -355,7 +346,7 @@
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
    "hook": "",
    "looks": {
-    "陈知白": "青衫书生",
+    "陈知白": "钦差蟒袍",
     "沈照夜": "素衣医女"
    },
    "seed": 2026120612,
@@ -384,7 +375,7 @@
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
    "looks": {
-    "陈知白": "青衫书生"
+    "陈知白": "钦差蟒袍"
    },
    "seed": 2026120613,
    "plan": "P02/F02",
@@ -397,7 +388,6 @@
    "loc": "内 · 县衙东厢客房 · 夜",
    "refs": [
     "沈照夜",
-    "陈母",
     "县衙东厢客房"
    ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 门外安静了一下。",
@@ -409,11 +399,10 @@
     "门外安静了一下"
    ],
    "handoff": "接 S13（特写：陈知白的手，慢慢攥紧。）；本镜：门外安静了一下。。",
-   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Shen Zhaoye, Chen's mother).",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Shen Zhaoye).",
    "hook": "",
    "looks": {
-    "沈照夜": "素衣医女",
-    "陈母": "囚服"
+    "沈照夜": "素衣医女"
    },
    "seed": 2026120614,
    "plan": "P03/F03",
@@ -442,7 +431,7 @@
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
    "hook": "",
    "looks": {
-    "陈知白": "青衫书生",
+    "陈知白": "钦差蟒袍",
     "沈照夜": "素衣医女"
    },
    "seed": 2026120615,
@@ -472,7 +461,7 @@
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
    "looks": {
-    "陈知白": "青衫书生"
+    "陈知白": "钦差蟒袍"
    },
    "seed": 2026120616,
    "plan": "P02/F02",
@@ -485,9 +474,7 @@
    "loc": "内 · 县衙东厢客房 · 夜",
    "refs": [
     "陈知白",
-    "周德海",
-    "县衙东厢客房",
-    "半块玉"
+    "县衙东厢客房"
    ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 他重新点灯，发现自己的手在抖。",
    "motion": "固定机位，轻微呼吸感",
@@ -499,11 +486,10 @@
     "发现自己的手在抖"
    ],
    "handoff": "接 S16（中景：脚步声远去。陈知白站在门后，没）；本镜：他重新点灯，发现自己的手在抖。。",
-   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhou Dehai).",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
    "looks": {
-    "陈知白": "青衫书生",
-    "周德海": "青袍县令"
+    "陈知白": "钦差蟒袍"
    },
    "seed": 2026120617,
    "plan": "P03/F03",
@@ -516,8 +502,7 @@
    "loc": "内 · 县衙东厢客房 · 夜",
    "refs": [
     "陈知白",
-    "县衙东厢客房",
-    "夹带纸条"
+    "县衙东厢客房"
    ],
    "frame": "9:16 vertical, wide shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 他走到窗边。月亮挂在树梢，庭院里一片白，廊下已经没有影子了。",
    "motion": "横移跟拍，保持人物在中轴",
@@ -533,7 +518,7 @@
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "牢里，一个书生抬起头——“大人，您也是寒门吧？”",
    "looks": {
-    "陈知白": "青衫书生"
+    "陈知白": "钦差蟒袍"
    },
    "seed": 2026120618,
    "plan": "P01/F01",

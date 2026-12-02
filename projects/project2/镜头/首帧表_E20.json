@@ -69,7 +69,6 @@
    "refs": [
     "陈知白",
     "沈照夜",
-    "李大人（李崇）",
     "县衙庭院"
    ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 沈照夜走过来，在他旁边坐下，隔着半个身位。",
@@ -83,12 +82,11 @@
     "隔着半个身位"
    ],
    "handoff": "接 S02（近景：他仰头灌下一口，辛辣的酒液顺着）；本镜：沈照夜走过来，在他旁边坐下，隔着半个身位。。",
-   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye, Li Chong).",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
    "hook": "",
    "looks": {
     "陈知白": "钦差蟒袍",
-    "沈照夜": "素衣医女",
-    "李大人（李崇）": "绯袍"
+    "沈照夜": "素衣医女"
    },
    "seed": 2026122003,
    "plan": "P01/F01",
@@ -102,9 +100,8 @@
    "refs": [
     "陈知白",
     "沈照夜",
-    "周德海",
-    "摄政王",
-    "县衙庭院"
+    "县衙庭院",
+    "酒壶"
    ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白晃了晃酒壶。",
    "motion": "固定机位，轻微呼吸感",
@@ -115,13 +112,11 @@
     "陈知白晃了晃酒壶"
    ],
    "handoff": "接 S03（中景：沈照夜走过来，在他旁边坐下，隔）；本镜：陈知白晃了晃酒壶。。",
-   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye, Zhou Dehai, the Regent).",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
    "hook": "",
    "looks": {
     "陈知白": "钦差蟒袍",
-    "沈照夜": "素衣医女",
-    "周德海": "青袍县令",
-    "摄政王": "蟒袍"
+    "沈照夜": "素衣医女"
    },
    "seed": 2026122004,
    "plan": "P02/F02",
@@ -163,9 +158,7 @@
    "refs": [
     "陈知白",
     "沈照夜",
-    "县衙庭院",
-    "半块玉",
-    "拓片"
+    "县衙庭院"
    ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 沈照夜愣住。",
    "motion": "固定机位，轻微呼吸感",
@@ -282,7 +275,8 @@
    "refs": [
     "陈知白",
     "沈照夜",
-    "县衙庭院"
+    "县衙庭院",
+    "酒壶"
    ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 她伸手，拿过他的酒壶，自己喝了一口。",
    "motion": "固定机位，稳定构图",
@@ -341,7 +335,8 @@
    "loc": "外 · 县衙庭院 · 夜",
    "refs": [
     "沈照夜",
-    "县衙庭院"
+    "县衙庭院",
+    "酒壶"
    ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 她把酒壶放回他手里，手却没有立刻松开。",
    "motion": "固定机位，极缓推近",
@@ -399,8 +394,7 @@
    "loc": "外 · 县衙庭院 · 夜",
    "refs": [
     "陈知白",
-    "县衙庭院",
-    "夹带纸条"
+    "县衙庭院"
    ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 他转过身，正对着她。",
    "motion": "固定机位，轻微呼吸感",
@@ -544,7 +538,8 @@
    "loc": "外 · 县衙庭院 · 夜",
    "refs": [
     "陈知白",
-    "县衙庭院"
+    "县衙庭院",
+    "酒壶"
    ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白坐在原地，握着酒壶，很久没动。",
    "motion": "固定机位，轻微呼吸感",

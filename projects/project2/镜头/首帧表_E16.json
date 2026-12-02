@@ -38,7 +38,6 @@
    "sec": "SC001",
    "loc": "外 · 县衙门口 · 日",
    "refs": [
-    "李大人（李崇）",
     "县衙门口"
    ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 随行的差官上前一步，高声唱名，嗓门把檐上的灰都震下来。",
@@ -52,11 +51,9 @@
     "嗓门把檐上的灰都震下来"
    ],
    "handoff": "接 S01（全景：八抬大轿停在阶下。仪仗鲜明，旗）；本镜：随行的差官上前一步，高声唱名，嗓门把檐上的灰都震下来。",
-   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Li Chong).",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
    "hook": "",
-   "looks": {
-    "李大人（李崇）": "绯袍"
-   },
+   "looks": {},
    "seed": 2026121602,
    "plan": "P03/F03",
    "storyboard": false
@@ -67,8 +64,7 @@
    "sec": "SC001",
    "loc": "外 · 县衙门口 · 日",
    "refs": [
-    "县衙门口",
-    "钦差服（玄色蟒袍）"
+    "县衙门口"
    ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 街两边的百姓跪了一地。只有阶上那个人，站着。",
    "motion": "固定机位，轻微呼吸感",
@@ -181,7 +177,6 @@
    "refs": [
     "陈知白",
     "李大人（李崇）",
-    "太后",
     "县衙门口"
    ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 李大人笑了，笑得很有教养，像在笑一个不懂事的孩子。",
@@ -195,12 +190,11 @@
     "像在笑一个不懂事的孩子"
    ],
    "handoff": "接 S06（中景：陈知白没有下行礼，也没有让路。）；本镜：李大人笑了，笑得很有教养，像在笑一个不懂事的孩子。。",
-   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Li Chong, the Empress Dowager).",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Li Chong).",
    "hook": "",
    "looks": {
     "陈知白": "钦差蟒袍",
-    "李大人（李崇）": "绯袍",
-    "太后": "朝服"
+    "李大人（李崇）": "绯袍"
    },
    "seed": 2026121607,
    "plan": "P02/F02",
@@ -268,7 +262,6 @@
    "loc": "外 · 县衙门口 · 日",
    "refs": [
     "李大人（李崇）",
-    "太后",
     "县衙门口"
    ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 李大人的脚步，停了。停了足足三息。",
@@ -282,11 +275,10 @@
     "停了足足三息"
    ],
    "handoff": "接 S09（特写：掌心摊开，半块白玉，断口朝天。）；本镜：李大人的脚步，停了。停了足足三息。。",
-   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Li Chong, the Empress Dowager).",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Li Chong).",
    "hook": "",
    "looks": {
-    "李大人（李崇）": "绯袍",
-    "太后": "朝服"
+    "李大人（李崇）": "绯袍"
    },
    "seed": 2026121610,
    "plan": "P02/F02",
@@ -300,8 +292,7 @@
    "refs": [
     "陈知白",
     "李大人（李崇）",
-    "县衙门口",
-    "半块玉"
+    "县衙门口"
    ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 他很快镇定下来，拢了拢袖子。",
    "motion": "固定机位，稳定构图",
@@ -360,8 +351,6 @@
    "loc": "外 · 县衙门口 · 日",
    "refs": [
     "陈知白",
-    "李大人（李崇）",
-    "太后",
     "县衙门口"
    ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白的瞳孔，缩了一下。",
@@ -374,12 +363,10 @@
     "缩了一下"
    ],
    "handoff": "接 S12（特写：他也从袖中摸出半块玉，举在胸前）；本镜：陈知白的瞳孔，缩了一下。。",
-   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Li Chong, the Empress Dowager).",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
    "looks": {
-    "陈知白": "钦差蟒袍",
-    "李大人（李崇）": "绯袍",
-    "太后": "朝服"
+    "陈知白": "钦差蟒袍"
    },
    "seed": 2026121613,
    "plan": "P02/F02",
@@ -393,7 +380,6 @@
    "refs": [
     "陈知白",
     "李大人（李崇）",
-    "太后",
     "县衙门口"
    ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 李大人往前一步，声音压低。",
@@ -406,12 +392,11 @@
     "声音压低"
    ],
    "handoff": "接 S13（近景：陈知白的瞳孔，缩了一下。）；本镜：李大人往前一步，声音压低。。",
-   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Li Chong, the Empress Dowager).",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Li Chong).",
    "hook": "",
    "looks": {
     "陈知白": "钦差蟒袍",
-    "李大人（李崇）": "绯袍",
-    "太后": "朝服"
+    "李大人（李崇）": "绯袍"
    },
    "seed": 2026121614,
    "plan": "P03/F03",
@@ -425,7 +410,6 @@
    "refs": [
     "陈知白",
     "李大人（李崇）",
-    "太后",
     "县衙门口"
    ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白没答。他盯着对方手里那半块，忽然笑了。",
@@ -439,12 +423,11 @@
     "忽然笑了"
    ],
    "handoff": "接 S14（中景：李大人往前一步，声音压低。）；本镜：陈知白没答。他盯着对方手里那半块，忽然笑了。。",
-   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Li Chong, the Empress Dowager).",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Li Chong).",
    "hook": "",
    "looks": {
     "陈知白": "钦差蟒袍",
-    "李大人（李崇）": "绯袍",
-    "太后": "朝服"
+    "李大人（李崇）": "绯袍"
    },
    "seed": 2026121615,
    "plan": "P01/F01",
@@ -488,7 +471,6 @@
    "refs": [
     "陈知白",
     "李大人（李崇）",
-    "太后",
     "县衙门口"
    ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 李大人不说话。他的手，慢慢移到腰侧。",
@@ -502,12 +484,11 @@
     "慢慢移到腰侧"
    ],
    "handoff": "接 S16（特写：李大人的眼皮，跳了一下。）；本镜：李大人不说话。他的手，慢慢移到腰侧。。",
-   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Li Chong, the Empress Dowager).",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Li Chong).",
    "hook": "",
    "looks": {
     "陈知白": "钦差蟒袍",
-    "李大人（李崇）": "绯袍",
-    "太后": "朝服"
+    "李大人（李崇）": "绯袍"
    },
    "seed": 2026121617,
    "plan": "P03/F03",

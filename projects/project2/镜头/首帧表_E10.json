@@ -12,7 +12,8 @@
    "sec": "SC001",
    "loc": "内 · 梦境 · 贡院 · 日",
    "refs": [
-    "梦境·贡院"
+    "梦境·贡院",
+    "红榜"
    ],
    "frame": "9:16 vertical, wide shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 红榜贴出来，人群欢呼。阳光亮得晃眼，纸上的墨还是湿的。",
    "motion": "缓拉远，带出空间关系",
@@ -66,9 +67,9 @@
    "sec": "SC001",
    "loc": "内 · 梦境 · 贡院 · 日",
    "refs": [
-    "陈知白",
     "陈父",
-    "梦境·贡院"
+    "梦境·贡院",
+    "酒坛"
    ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 人群外，一个瘦削的老头踮着脚往里看，笑得满脸褶子，手里提着一只旧酒坛。",
    "motion": "固定机位，稳定构图",
@@ -81,10 +82,9 @@
     "笑得满脸褶子"
    ],
    "handoff": "接 S02（特写：榜上第一行——会元，陈知白。）；本镜：人群外，一个瘦削的老头踮着脚往里看，笑得满脸褶子，手。",
-   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Chen's father).",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen's father).",
    "hook": "",
    "looks": {
-    "陈知白": "钦差蟒袍",
     "陈父": "粗布短褐"
    },
    "seed": 2026121003,
@@ -295,8 +295,7 @@
    "loc": "内 · 县衙客房 · 夜",
    "refs": [
     "陈知白",
-    "县衙东厢客房",
-    "夹带纸条"
+    "县衙东厢客房"
    ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白猛地睁眼，胸口起伏，冷汗浸透中衣。",
    "motion": "固定机位，轻微呼吸感",
@@ -325,9 +324,7 @@
    "loc": "内 · 县衙客房 · 夜",
    "refs": [
     "陈知白",
-    "赵文远",
-    "县衙东厢客房",
-    "夹带纸条"
+    "县衙东厢客房"
    ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 窗外一弯残月。屋里静得能听见自己的心跳。",
    "motion": "固定机位，极缓推近",
@@ -339,11 +336,10 @@
     "屋里静得能听见自己的心跳"
    ],
    "handoff": "接 S11（近景：陈知白猛地睁眼，胸口起伏，冷汗）；本镜：窗外一弯残月。屋里静得能听见自己的心跳。。",
-   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhao Wenyuan).",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
    "looks": {
-    "陈知白": "钦差蟒袍",
-    "赵文远": "驿丞皂衣"
+    "陈知白": "钦差蟒袍"
    },
    "seed": 2026121012,
    "plan": "P01/F01",
@@ -502,7 +498,6 @@
    "loc": "内 · 县衙客房 · 夜",
    "refs": [
     "陈知白",
-    "陈父",
     "县衙东厢客房"
    ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 他靠着门框，声音很平，平得不像在说自己的事。",
@@ -516,11 +511,10 @@
     "平得不像在说自己的事"
    ],
    "handoff": "接 S17（特写：陈知白的脸，在月光下白了一下。）；本镜：他靠着门框，声音很平，平得不像在说自己的事。。",
-   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Chen's father).",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
    "looks": {
-    "陈知白": "钦差蟒袍",
-    "陈父": "粗布短褐"
+    "陈知白": "钦差蟒袍"
    },
    "seed": 2026121018,
    "plan": "P01/F01",

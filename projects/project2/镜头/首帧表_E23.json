@@ -126,8 +126,7 @@
    "loc": "外 · 乱葬岗 · 日",
    "refs": [
     "陈知白",
-    "城外乱坟（陈父坟）",
-    "夹带纸条"
+    "城外乱坟（陈父坟）"
    ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 风吹过草叶，沙沙响。",
    "motion": "固定机位，极缓推近",
@@ -240,9 +239,6 @@
    "loc": "外 · 乱葬岗 · 日",
    "refs": [
     "陈知白",
-    "周德海",
-    "李大人（李崇）",
-    "太后",
     "城外乱坟（陈父坟）"
    ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 他伸出手，一根一根数。",
@@ -255,13 +251,10 @@
     "一根一根数"
    ],
    "handoff": "接 S08（近景：他笑了，笑着笑着，眼睛红了。）；本镜：他伸出手，一根一根数。。",
-   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhou Dehai, Li Chong, the Empress Dowager).",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
    "looks": {
-    "陈知白": "钦差蟒袍",
-    "周德海": "青袍县令",
-    "李大人（李崇）": "绯袍",
-    "太后": "朝服"
+    "陈知白": "钦差蟒袍"
    },
    "seed": 2026122309,
    "plan": "P01/F01",
@@ -382,7 +375,6 @@
    "loc": "外 · 乱葬岗 · 日",
    "refs": [
     "陈知白",
-    "陈父",
     "城外乱坟（陈父坟）",
     "旧布鞋"
    ],
@@ -397,11 +389,10 @@
     "鞋底磨穿了"
    ],
    "handoff": "接 S13（中景：他跪直身子，双手往下扒。土很松）；本镜：土里没有尸骨。只有一只旧布鞋，鞋底磨穿了，鞋帮上补着。",
-   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Chen's father).",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
    "looks": {
-    "陈知白": "钦差蟒袍",
-    "陈父": "粗布短褐"
+    "陈知白": "钦差蟒袍"
    },
    "seed": 2026122314,
    "plan": "P03/F03",
@@ -585,7 +576,6 @@
    "sec": "SC002",
    "loc": "内 · 县衙大牢 · 日",
    "refs": [
-    "陈知白",
     "陈母",
     "县衙大牢"
    ],
@@ -600,10 +590,9 @@
     "停在半空"
    ],
    "handoff": "接 S20（近景：陈知白在她面前跪下，膝盖砸在湿）；本镜：婆子的手，抖着抬起来，停在半空。。",
-   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Chen's mother).",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen's mother).",
    "hook": "婆子慢慢抬起头。她的眼睛浑浊，看了他很久，忽然伸出手，摸他的脸。",
    "looks": {
-    "陈知白": "钦差蟒袍",
     "陈母": "囚服"
    },
    "seed": 2026122321,

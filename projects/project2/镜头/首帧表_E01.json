@@ -72,7 +72,8 @@
    "loc": "外 · 贡院门口 · 清晨",
    "refs": [
     "陈知白",
-    "贡院门口"
+    "贡院门口",
+    "圣旨（黄绫）"
    ],
    "frame": "9:16 vertical medium shot, 35mm lens at chest height with a slight low angle, deep perspective. A vermilion palace wall two stories high fills the upper frame, grey tile coping along its top. On wet flagstones below, a herald in dark official robe stands at frame center-left, both hands gripping the upper edge of a yellow silk scroll that is only one foot unrolled, the rest still furled around a wooden rod. Behind him two rows of black-armored guards stand at attention, spears vertical, their line receding into morning mist. In the near foreground, the blurred shoulder and black-cap silhouette of a scholar stands with his back to camera on frame right, out of focus. Cold dawn light rakes from frame left, the wall warm-toned, the men's faces cool. Realistic cinematic keyframe, fine grain, muted palette, no legible text, no watermark.",
    "motion": "横移，跟着差官展开黄绫的手从左向右扫过队列",
@@ -347,8 +348,8 @@
   {
    "name": "EP001_S13",
    "len": 192,
-   "sec": "SC001",
-   "loc": "外 · 贡院门口 · 清晨",
+   "sec": "SC002",
+   "loc": "外 · 乱葬岗土坑 · 清晨",
    "refs": [
     "陈知白",
     "乱葬岗土坑"
@@ -376,8 +377,8 @@
   {
    "name": "EP001_S14",
    "len": 192,
-   "sec": "SC001",
-   "loc": "外 · 贡院门口 · 清晨",
+   "sec": "SC002",
+   "loc": "外 · 乱葬岗土坑 · 清晨",
    "refs": [
     "陈知白",
     "乱葬岗土坑",
@@ -406,8 +407,8 @@
   {
    "name": "EP001_S15",
    "len": 192,
-   "sec": "SC001",
-   "loc": "外 · 贡院门口 · 清晨",
+   "sec": "SC002",
+   "loc": "外 · 乱葬岗土坑 · 清晨",
    "refs": [
     "陈知白",
     "钦差服（玄色蟒袍）"
@@ -435,8 +436,8 @@
   {
    "name": "EP001_S16",
    "len": 192,
-   "sec": "SC001",
-   "loc": "外 · 贡院门口 · 清晨",
+   "sec": "SC002",
+   "loc": "外 · 乱葬岗土坑 · 清晨",
    "refs": [
     "陈知白",
     "半块玉",

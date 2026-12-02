@@ -54,7 +54,7 @@
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
    "looks": {
-    "陈知白": "钦差蟒袍"
+    "陈知白": "太子常服"
    },
    "seed": 2026122602,
    "plan": "P03/F03",
@@ -68,7 +68,8 @@
    "refs": [
     "陈知白",
     "沈照夜",
-    "宫墙夹道"
+    "宫墙夹道",
+    "酒壶"
    ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 沈照夜走上来，站在他旁边，手里拎着一壶酒。",
    "motion": "横移跟拍，保持人物在中轴",
@@ -84,8 +85,8 @@
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
    "hook": "",
    "looks": {
-    "陈知白": "钦差蟒袍",
-    "沈照夜": "素衣医女"
+    "陈知白": "太子常服",
+    "沈照夜": "暗卫窄袖"
    },
    "seed": 2026122603,
    "plan": "P01/F01",
@@ -112,7 +113,7 @@
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
    "looks": {
-    "陈知白": "钦差蟒袍"
+    "陈知白": "太子常服"
    },
    "seed": 2026122604,
    "plan": "P02/F02",
@@ -141,8 +142,8 @@
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
    "hook": "",
    "looks": {
-    "陈知白": "钦差蟒袍",
-    "沈照夜": "素衣医女"
+    "陈知白": "太子常服",
+    "沈照夜": "暗卫窄袖"
    },
    "seed": 2026122605,
    "plan": "P03/F03",
@@ -170,8 +171,8 @@
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
    "hook": "",
    "looks": {
-    "陈知白": "钦差蟒袍",
-    "沈照夜": "素衣医女"
+    "陈知白": "太子常服",
+    "沈照夜": "暗卫窄袖"
    },
    "seed": 2026122606,
    "plan": "P01/F01",
@@ -200,8 +201,8 @@
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
    "hook": "",
    "looks": {
-    "陈知白": "钦差蟒袍",
-    "沈照夜": "素衣医女"
+    "陈知白": "太子常服",
+    "沈照夜": "暗卫窄袖"
    },
    "seed": 2026122607,
    "plan": "P02/F02",
@@ -229,7 +230,7 @@
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Shen Zhaoye).",
    "hook": "",
    "looks": {
-    "沈照夜": "素衣医女"
+    "沈照夜": "暗卫窄袖"
    },
    "seed": 2026122608,
    "plan": "P03/F03",
@@ -257,7 +258,7 @@
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Shen Zhaoye).",
    "hook": "",
    "looks": {
-    "沈照夜": "素衣医女"
+    "沈照夜": "暗卫窄袖"
    },
    "seed": 2026122609,
    "plan": "P01/F01",
@@ -284,7 +285,7 @@
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
    "looks": {
-    "陈知白": "钦差蟒袍"
+    "陈知白": "太子常服"
    },
    "seed": 2026122610,
    "plan": "P02/F02",
@@ -296,7 +297,6 @@
    "sec": "SC001",
    "loc": "外 · 宫墙 · 夜",
    "refs": [
-    "陈知白",
     "沈照夜",
     "宫墙夹道"
    ],
@@ -310,11 +310,10 @@
     "第一次叫他的名字"
    ],
    "handoff": "接 S10（近景：陈知白愣住。）；本镜：沈照夜往前走了一步，第一次叫他的名字。。",
-   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Shen Zhaoye).",
    "hook": "",
    "looks": {
-    "陈知白": "钦差蟒袍",
-    "沈照夜": "素衣医女"
+    "沈照夜": "暗卫窄袖"
    },
    "seed": 2026122611,
    "plan": "P03/F03",
@@ -341,7 +340,7 @@
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Shen Zhaoye).",
    "hook": "",
    "looks": {
-    "沈照夜": "素衣医女"
+    "沈照夜": "暗卫窄袖"
    },
    "seed": 2026122612,
    "plan": "P01/F01",
@@ -370,8 +369,8 @@
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
    "hook": "",
    "looks": {
-    "陈知白": "钦差蟒袍",
-    "沈照夜": "素衣医女"
+    "陈知白": "太子常服",
+    "沈照夜": "暗卫窄袖"
    },
    "seed": 2026122613,
    "plan": "P02/F02",
@@ -384,7 +383,6 @@
    "loc": "外 · 宫墙 · 夜",
    "refs": [
     "陈知白",
-    "沈照夜",
     "宫墙夹道"
    ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 沈照夜的笑，慢慢收了。",
@@ -397,11 +395,10 @@
     "慢慢收了"
    ],
    "handoff": "接 S13（特写：陈知白看着她，忽然笑不出来了。）；本镜：沈照夜的笑，慢慢收了。。",
-   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
    "looks": {
-    "陈知白": "钦差蟒袍",
-    "沈照夜": "素衣医女"
+    "陈知白": "太子常服"
    },
    "seed": 2026122614,
    "plan": "P03/F03",
@@ -430,7 +427,7 @@
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
    "looks": {
-    "陈知白": "钦差蟒袍"
+    "陈知白": "太子常服"
    },
    "seed": 2026122615,
    "plan": "P01/F01",
@@ -459,8 +456,8 @@
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
    "hook": "",
    "looks": {
-    "陈知白": "钦差蟒袍",
-    "沈照夜": "素衣医女"
+    "陈知白": "太子常服",
+    "沈照夜": "暗卫窄袖"
    },
    "seed": 2026122616,
    "plan": "P02/F02",
@@ -489,8 +486,8 @@
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
    "hook": "",
    "looks": {
-    "陈知白": "钦差蟒袍",
-    "沈照夜": "素衣医女"
+    "陈知白": "太子常服",
+    "沈照夜": "暗卫窄袖"
    },
    "seed": 2026122617,
    "plan": "P03/F03",
@@ -518,7 +515,7 @@
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "天亮，就是登基大典。",
    "looks": {
-    "陈知白": "钦差蟒袍"
+    "陈知白": "太子常服"
    },
    "seed": 2026122618,
    "plan": "P01/F01",

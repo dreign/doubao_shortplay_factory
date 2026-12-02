@@ -287,14 +287,14 @@ def _prop_alias(p):
 
 
 def vs_entries(p):
-    """视觉设定里的条目 -> [("人物"|"场景"|"道具", 名字)]，供资产库无图时先列出条目。"""
+    """视觉设定里的条目 -> [("人物"|"造型"|"场景"|"道具", 名字)]，供资产库无图时先列出条目。"""
     fp = os.path.join(pdir(p), "项目设定", "视觉设定.md")
     out = []
     if not os.path.exists(fp):
         return out
-    km = {"人物": "人物", "地点": "场景", "道具": "道具"}
+    km = {"人物": "人物", "造型": "造型", "地点": "场景", "道具": "道具"}
     for ln in open(fp, encoding="utf-8"):
-        m = re.match(r"^##\s+(人物|地点|道具)\s*·\s*(.+?)\s*$", ln)
+        m = re.match(r"^##\s+(人物|造型|地点|道具)\s*·\s*(.+?)\s*$", ln)
         if m and (km[m.group(1)], m.group(2)) not in out:
             out.append((km[m.group(1)], m.group(2)))
     return out
@@ -325,6 +325,12 @@ def refs_index(p):
                     continue
                 if any(a in fr for a in als):
                     idx.setdefault(nm, []).append({"ep": ep, "shot": s.get("name"), "refs": "frame"})
+            for who, style in (s.get("looks") or {}).items():
+                rec = {"ep": ep, "shot": s.get("name"), "refs": "looks"}
+                idx.setdefault(f"{who}·{style}", []).append(rec)
+                short = who.split("（")[0]
+                if short != who:
+                    idx.setdefault(f"{short}·{style}", []).append(rec)
     return idx
 
 
@@ -883,9 +889,9 @@ def build_overview(p):
         vsc[kind] = vsc.get(kind, 0) + 1
     assets_img = {k: len([f for f in os.listdir(os.path.join(pdir(p), "资产", k))
                           if f.lower().endswith((".png", ".jpg", ".jpeg"))]) if os.path.isdir(os.path.join(pdir(p), "资产", k)) else 0
-                  for k in ("人物", "场景", "道具")}
-    # 有定妆图按图数，没有图时按视觉设定条目数——保证“这个项目要多少角色/场景”看得见
-    assets = {k: max(assets_img[k], vsc.get(k, 0)) for k in ("人物", "场景", "道具")}
+                  for k in ("人物", "造型", "场景", "道具")}
+    # 有定妆图按图数，没有图时按视觉设定条目数——保证“这个项目要多少角色/场景/造型”看得见
+    assets = {k: max(assets_img.get(k, 0), vsc.get(k, 0)) for k in ("人物", "造型", "场景", "道具")}
     total = sum(e["shots"] for e in eps)
     done = {k: sum(e[k] for e in eps) for k in ("frames", "preview", "final")}
     return {"project": meta, "episodes": eps, "total_shots": total, "assets": assets,

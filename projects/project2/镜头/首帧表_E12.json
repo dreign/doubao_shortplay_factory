@@ -302,9 +302,7 @@
    "refs": [
     "陈知白",
     "沈照夜",
-    "太后",
-    "县衙回廊",
-    "半块玉"
+    "县衙回廊"
    ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白的手，慢慢探进怀里。",
    "motion": "固定机位，轻微呼吸感",
@@ -316,12 +314,11 @@
     "慢慢探进怀里"
    ],
    "handoff": "接 S10（中景：沈照夜的手指，抚过拓片的边。）；本镜：陈知白的手，慢慢探进怀里。。",
-   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye, the Empress Dowager).",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
    "hook": "",
    "looks": {
     "陈知白": "钦差蟒袍",
-    "沈照夜": "素衣医女",
-    "太后": "朝服"
+    "沈照夜": "素衣医女"
    },
    "seed": 2026121211,
    "plan": "P03/F03",
@@ -419,8 +416,7 @@
    "refs": [
     "陈知白",
     "县衙回廊",
-    "拓片",
-    "钦差服（玄色蟒袍）"
+    "拓片"
    ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白的手指，在半玉和拓片之间来回摩挲。",
    "motion": "固定机位，稳定构图",
@@ -477,7 +473,6 @@
    "loc": "外 · 县衙回廊 · 夜",
    "refs": [
     "沈照夜",
-    "周德海",
     "县衙回廊"
    ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 她的手，在袖口上攥紧，指节泛白。",
@@ -491,11 +486,10 @@
     "指节泛白"
    ],
    "handoff": "接 S16（近景：沈照夜抬起头。月光照着她的脸，）；本镜：她的手，在袖口上攥紧，指节泛白。。",
-   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Shen Zhaoye, Zhou Dehai).",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Shen Zhaoye).",
    "hook": "",
    "looks": {
-    "沈照夜": "素衣医女",
-    "周德海": "青袍县令"
+    "沈照夜": "素衣医女"
    },
    "seed": 2026121217,
    "plan": "P03/F03",
@@ -538,8 +532,7 @@
    "refs": [
     "陈知白",
     "沈照夜",
-    "县衙回廊",
-    "夹带纸条"
+    "县衙回廊"
    ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 她往前一步，忽然说了一句别的话。",
    "motion": "固定机位，稳定构图",
@@ -569,7 +562,6 @@
    "refs": [
     "陈知白",
     "沈照夜",
-    "周德海",
     "县衙回廊"
    ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白的呼吸，停住了。廊下的风，也停了。",
@@ -583,12 +575,11 @@
     "廊下的风"
    ],
    "handoff": "接 S19（中景：她往前一步，忽然说了一句别的话）；本镜：陈知白的呼吸，停住了。廊下的风，也停了。。",
-   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye, Zhou Dehai).",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
    "hook": "陈知白盯着她——“那你为什么，现在又说？”",
    "looks": {
     "陈知白": "钦差蟒袍",
-    "沈照夜": "素衣医女",
-    "周德海": "青袍县令"
+    "沈照夜": "素衣医女"
    },
    "seed": 2026121220,
    "plan": "P03/F03",

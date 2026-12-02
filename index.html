@@ -780,7 +780,7 @@ function epState(){
   };
   const sub = {
     script: e.script?'已导入':'待导入',
-    assets: `人物 ${a['人物']||0} · 场景 ${a['场景']||0}`+(((ai['人物']||0)+(ai['场景']||0))===0?'（未出图）':''),
+    assets: `人物 ${a['人物']||0} · 造型 ${a['造型']||0} · 场景 ${a['场景']||0}`+(((ai['人物']||0)+(ai['场景']||0))===0?'（未出图）':''),
     frames: `${e.frames}/${e.shots}`,
     preview: `${e.preview}/${e.shots}`,
     review: `通过 ${e.accepted}/${e.shots}`,
@@ -1294,7 +1294,7 @@ function openShotEditor(s0){
     const s = sd.shot || s0;
     EDIT_REFS = (s.refs||[]).slice();
     const list = ar.assets||[];
-    const refHtml = ['人物','场景','道具'].map(kind=>{
+    const refHtml = ['人物','造型','场景','道具'].map(kind=>{
       const items = list.filter(a=>a.kind===kind);
       if(!items.length) return '';
       return '<div class="refgrp"><h4>'+kind+'</h4>'+items.map(a=>{
@@ -2368,7 +2368,7 @@ function openAssetsPage(){
     const wrap=document.getElementById('aWrap'); wrap.innerHTML='';
     if(!list.length){ wrap.appendChild(el('div','muted','这个项目还没有资产')); return; }
     let n=0;
-    ['人物','场景','道具'].forEach(kind=>{
+    ['人物','造型','场景','道具'].forEach(kind=>{
       const items=list.filter(a=>a.kind===kind);
       if(!items.length) return; n+=items.length;
       const g=el('div','agroup'); g.appendChild(el('h3','',kind+' · '+items.length));

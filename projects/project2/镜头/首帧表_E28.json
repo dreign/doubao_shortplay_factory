@@ -399,7 +399,6 @@
    "sec": "SC001",
    "loc": "内 · 大殿 · 日",
    "refs": [
-    "陈知白",
     "金銮大殿"
    ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白的眼睛，红了一下。",
@@ -412,11 +411,9 @@
     "红了一下"
    ],
    "handoff": "接 S14（全景：殿下一片死寂。随即，有人重重叩）；本镜：陈知白的眼睛，红了一下。。",
-   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
    "hook": "",
-   "looks": {
-    "陈知白": "明黄龙袍"
-   },
+   "looks": {},
    "seed": 2026122815,
    "plan": "P01/F01",
    "storyboard": false
@@ -559,7 +556,7 @@
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Shen Zhaoye).",
    "hook": "",
    "looks": {
-    "沈照夜": "素衣医女"
+    "沈照夜": "宫装"
    },
    "seed": 2026122820,
    "plan": "P03/F03",

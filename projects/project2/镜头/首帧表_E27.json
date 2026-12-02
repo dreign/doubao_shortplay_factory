@@ -12,7 +12,8 @@
    "sec": "SC001",
    "loc": "外 · 贡院 · 日",
    "refs": [
-    "贡院门口"
+    "贡院门口",
+    "红榜"
    ],
    "frame": "9:16 vertical, wide shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 贡院的红墙还是那道红墙。墙下的红榜已经旧了，边角卷起，被风掀起又落下。",
    "motion": "缓拉远，带出空间关系",
@@ -166,7 +167,7 @@
    "hook": "",
    "looks": {
     "陈知白": "素色常服",
-    "沈照夜": "素衣医女"
+    "沈照夜": "宫装"
    },
    "seed": 2026122706,
    "plan": "P01/F01",
@@ -197,8 +198,8 @@
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
    "hook": "",
    "looks": {
-    "陈知白": "钦差蟒袍",
-    "沈照夜": "素衣医女"
+    "陈知白": "素色常服",
+    "沈照夜": "宫装"
    },
    "seed": 2026122707,
    "plan": "P02/F02",
@@ -229,7 +230,7 @@
    "hook": "",
    "looks": {
     "陈知白": "素色常服",
-    "沈照夜": "素衣医女"
+    "沈照夜": "宫装"
    },
    "seed": 2026122708,
    "plan": "P03/F03",
@@ -258,7 +259,7 @@
    "hook": "",
    "looks": {
     "陈知白": "素色常服",
-    "沈照夜": "素衣医女"
+    "沈照夜": "宫装"
    },
    "seed": 2026122709,
    "plan": "P01/F01",
@@ -287,7 +288,7 @@
    "hook": "",
    "looks": {
     "陈知白": "素色常服",
-    "沈照夜": "素衣医女"
+    "沈照夜": "宫装"
    },
    "seed": 2026122710,
    "plan": "P02/F02",
@@ -317,7 +318,7 @@
    "hook": "",
    "looks": {
     "陈知白": "素色常服",
-    "沈照夜": "素衣医女"
+    "沈照夜": "宫装"
    },
    "seed": 2026122711,
    "plan": "P03/F03",
@@ -347,7 +348,7 @@
    "hook": "",
    "looks": {
     "陈知白": "素色常服",
-    "沈照夜": "素衣医女"
+    "沈照夜": "宫装"
    },
    "seed": 2026122712,
    "plan": "P01/F01",
@@ -404,7 +405,7 @@
    "hook": "",
    "looks": {
     "陈知白": "素色常服",
-    "沈照夜": "素衣医女"
+    "沈照夜": "宫装"
    },
    "seed": 2026122714,
    "plan": "P03/F03",
@@ -461,7 +462,7 @@
    "hook": "",
    "looks": {
     "陈知白": "素色常服",
-    "沈照夜": "素衣医女"
+    "沈照夜": "宫装"
    },
    "seed": 2026122716,
    "plan": "P02/F02",
@@ -491,7 +492,7 @@
    "hook": "",
    "looks": {
     "陈知白": "素色常服",
-    "沈照夜": "素衣医女"
+    "沈照夜": "宫装"
    },
    "seed": 2026122717,
    "plan": "P03/F03",
@@ -503,7 +504,6 @@
    "sec": "SC001",
    "loc": "外 · 贡院 · 日",
    "refs": [
-    "陈知白",
     "贡院门口"
    ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白的呼吸，停了一拍。他没有动。",
@@ -517,11 +517,9 @@
     "他没有动"
    ],
    "handoff": "接 S17（近景：他把折子塞回怀里，塞得很深。）；本镜：陈知白的呼吸，停了一拍。他没有动。。",
-   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
    "hook": "",
-   "looks": {
-    "陈知白": "素色常服"
-   },
+   "looks": {},
    "seed": 2026122718,
    "plan": "P01/F01",
    "storyboard": false
@@ -548,7 +546,7 @@
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Shen Zhaoye).",
    "hook": "",
    "looks": {
-    "沈照夜": "素衣医女"
+    "沈照夜": "宫装"
    },
    "seed": 2026122719,
    "plan": "P02/F02",

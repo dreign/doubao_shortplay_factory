@@ -12,7 +12,6 @@
    "sec": "SC001",
    "loc": "内 · 清河县茶馆 · 日",
    "refs": [
-    "陈知白",
     "清河茶馆"
    ],
    "frame": "9:16 vertical, wide shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 茶馆里坐满了人，长条凳，粗瓷碗。台上说书人一拍醒木。",
@@ -26,11 +25,9 @@
     "粗瓷碗"
    ],
    "handoff": "开场：茶馆里坐满了人，长条凳，粗瓷碗。台上说书人一拍醒木。。",
-   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
    "hook": "",
-   "looks": {
-    "陈知白": "素色常服"
-   },
+   "looks": {},
    "seed": 2026122901,
    "plan": "P02/F02",
    "storyboard": false
@@ -66,6 +63,7 @@
    "sec": "SC001",
    "loc": "内 · 清河县茶馆 · 日",
    "refs": [
+    "陈知白",
     "清河茶馆"
    ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 台下角落，一个青衫书生听得入神，茶都凉了，筷子停在半空。",
@@ -79,9 +77,11 @@
     "茶都凉了"
    ],
    "handoff": "接 S02（中景：台下一片叫好声，有人把铜钱扔上）；本镜：台下角落，一个青衫书生听得入神，茶都凉了，筷子停在半。",
-   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
-   "looks": {},
+   "looks": {
+    "陈知白": "素色常服"
+   },
    "seed": 2026122903,
    "plan": "P01/F01",
    "storyboard": false
@@ -92,8 +92,7 @@
    "sec": "SC001",
    "loc": "内 · 清河县茶馆 · 日",
    "refs": [
-    "清河茶馆",
-    "钦差服（玄色蟒袍）"
+    "清河茶馆"
    ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 旁边的人凑过来，压低声音。",
    "motion": "固定机位，稳定构图",
@@ -142,7 +141,6 @@
    "sec": "SC001",
    "loc": "内 · 清河县茶馆 · 日",
    "refs": [
-    "太后",
     "清河茶馆"
    ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 台上，说书人一拍醒木，越说越起劲。",
@@ -156,11 +154,9 @@
     "越说越起劲"
    ],
    "handoff": "接 S05（近景：邻座追问。）；本镜：台上，说书人一拍醒木，越说越起劲。。",
-   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (the Empress Dowager).",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
    "hook": "",
-   "looks": {
-    "太后": "朝服"
-   },
+   "looks": {},
    "seed": 2026122906,
    "plan": "P01/F01",
    "storyboard": false
@@ -189,7 +185,7 @@
    "hook": "",
    "looks": {
     "陈知白": "素色常服",
-    "沈照夜": "素衣医女"
+    "沈照夜": "宫装"
    },
    "seed": 2026122907,
    "plan": "P02/F02",
@@ -227,7 +223,6 @@
    "sec": "SC001",
    "loc": "内 · 清河县茶馆 · 日",
    "refs": [
-    "太后",
     "清河茶馆"
    ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 满堂的人，都朝他看过来。",
@@ -240,11 +235,9 @@
     "都朝他看过来"
    ],
    "handoff": "接 S08（近景：他放下茶碗，开口，声音不大，却）；本镜：满堂的人，都朝他看过来。。",
-   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (the Empress Dowager).",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
    "hook": "",
-   "looks": {
-    "太后": "朝服"
-   },
+   "looks": {},
    "seed": 2026122909,
    "plan": "P01/F01",
    "storyboard": false
@@ -303,10 +296,10 @@
   {
    "name": "EP029_S12",
    "len": 192,
-   "sec": "SC001",
-   "loc": "内 · 清河县茶馆 · 日",
+   "sec": "SC002",
+   "loc": "外 · 清河县街道 · 日",
    "refs": [
-    "清河茶馆"
+    "清河县街道"
    ],
    "frame": "9:16 vertical, wide shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 街角，一辆不起眼的马车等着。车帘掀开一角。",
    "motion": "缓拉远，带出空间关系",
@@ -329,12 +322,13 @@
   {
    "name": "EP029_S13",
    "len": 192,
-   "sec": "SC001",
-   "loc": "内 · 清河县茶馆 · 日",
+   "sec": "SC002",
+   "loc": "外 · 清河县街道 · 日",
    "refs": [
     "陈知白",
     "沈照夜",
-    "清河茶馆"
+    "清河县街道",
+    "团扇"
    ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 书生走到车前，帘子掀开——沈照夜坐在里面，手里拿着一把团扇。",
    "motion": "横移跟拍，保持人物在中轴",
@@ -351,7 +345,7 @@
    "hook": "",
    "looks": {
     "陈知白": "素色常服",
-    "沈照夜": "素衣医女"
+    "沈照夜": "宫装"
    },
    "seed": 2026122913,
    "plan": "P02/F02",
@@ -360,13 +354,12 @@
   {
    "name": "EP029_S14",
    "len": 192,
-   "sec": "SC001",
-   "loc": "内 · 清河县茶馆 · 日",
+   "sec": "SC003",
+   "loc": "内 · 马车 · 日",
    "refs": [
     "陈知白",
     "沈照夜",
-    "清河茶馆",
-    "夹带纸条"
+    "马车（车厢）"
    ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白爬上马车，在她身边坐下。",
    "motion": "固定机位，轻微呼吸感",
@@ -382,7 +375,7 @@
    "hook": "",
    "looks": {
     "陈知白": "素色常服",
-    "沈照夜": "素衣医女"
+    "沈照夜": "宫装"
    },
    "seed": 2026122914,
    "plan": "P03/F03",
@@ -391,12 +384,12 @@
   {
    "name": "EP029_S15",
    "len": 192,
-   "sec": "SC002",
+   "sec": "SC003",
    "loc": "内 · 马车 · 日",
    "refs": [
     "陈知白",
     "沈照夜",
-    "回京马车"
+    "马车（车厢）"
    ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 马车驶出城门，车轮碾过青石板，咯噔一下。",
    "motion": "固定机位，稳定构图",
@@ -413,7 +406,7 @@
    "hook": "",
    "looks": {
     "陈知白": "素色常服",
-    "沈照夜": "素衣医女"
+    "沈照夜": "宫装"
    },
    "seed": 2026122915,
    "plan": "P01/F01",
@@ -422,12 +415,12 @@
   {
    "name": "EP029_S16",
    "len": 192,
-   "sec": "SC002",
+   "sec": "SC003",
    "loc": "内 · 马车 · 日",
    "refs": [
     "陈知白",
     "沈照夜",
-    "回京马车"
+    "马车（车厢）"
    ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白想了想，认真地想。",
    "motion": "固定机位，轻微呼吸感",
@@ -443,7 +436,7 @@
    "hook": "",
    "looks": {
     "陈知白": "素色常服",
-    "沈照夜": "素衣医女"
+    "沈照夜": "宫装"
    },
    "seed": 2026122916,
    "plan": "P02/F02",
@@ -452,12 +445,12 @@
   {
    "name": "EP029_S17",
    "len": 192,
-   "sec": "SC002",
+   "sec": "SC003",
    "loc": "内 · 马车 · 日",
    "refs": [
     "陈知白",
     "沈照夜",
-    "回京马车"
+    "马车（车厢）"
    ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 沈照夜笑出声，笑得肩膀都在抖。",
    "motion": "固定机位，稳定构图",
@@ -473,7 +466,7 @@
    "hook": "",
    "looks": {
     "陈知白": "素色常服",
-    "沈照夜": "素衣医女"
+    "沈照夜": "宫装"
    },
    "seed": 2026122917,
    "plan": "P03/F03",
@@ -482,12 +475,11 @@
   {
    "name": "EP029_S18",
    "len": 192,
-   "sec": "SC002",
+   "sec": "SC003",
    "loc": "内 · 马车 · 日",
    "refs": [
-    "陈知白",
     "沈照夜",
-    "回京马车"
+    "马车（车厢）"
    ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 沈照夜忽然伸手，把他的手拉过来，按在自己小腹上。",
    "motion": "固定机位，极缓推近",
@@ -500,11 +492,10 @@
     "按在自己小腹上"
    ],
    "handoff": "接 S17（中景：沈照夜笑出声，笑得肩膀都在抖。）；本镜：沈照夜忽然伸手，把他的手拉过来，按在自己小腹上。。",
-   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Shen Zhaoye).",
    "hook": "",
    "looks": {
-    "陈知白": "素色常服",
-    "沈照夜": "素衣医女"
+    "沈照夜": "宫装"
    },
    "seed": 2026122918,
    "plan": "P01/F01",
@@ -513,12 +504,12 @@
   {
    "name": "EP029_S19",
    "len": 192,
-   "sec": "SC002",
+   "sec": "SC003",
    "loc": "内 · 马车 · 日",
    "refs": [
     "陈知白",
     "沈照夜",
-    "回京马车"
+    "马车（车厢）"
    ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白愣住，眼睛慢慢睁大。",
    "motion": "固定机位，轻微呼吸感",
@@ -534,7 +525,7 @@
    "hook": "马车拐上一条小路。路的尽头，是乱葬岗。",
    "looks": {
     "陈知白": "素色常服",
-    "沈照夜": "素衣医女"
+    "沈照夜": "宫装"
    },
    "seed": 2026122919,
    "plan": "P02/F02",

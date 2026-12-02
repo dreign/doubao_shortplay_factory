@@ -103,8 +103,7 @@
    "loc": "内 · 清河县衙后堂 · 日",
    "refs": [
     "周德海",
-    "县衙二堂",
-    "钦差服（玄色蟒袍）"
+    "县衙二堂"
    ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 周德海跳起来，撞翻椅子，一把抓着师爷的领子。",
    "motion": "固定机位，轻微呼吸感",
@@ -133,8 +132,7 @@
    "loc": "内 · 清河县衙后堂 · 日",
    "refs": [
     "周德海",
-    "县衙二堂",
-    "钦差服（玄色蟒袍）"
+    "县衙二堂"
    ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 周德海的脸，脸色一点点退下去。",
    "motion": "横移跟拍，保持人物在中轴",
@@ -246,7 +244,6 @@
    "loc": "外 · 县衙门口 · 日",
    "refs": [
     "陈知白",
-    "陈父",
     "县衙门口"
    ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白没转身。他在看墙上的青苔，斑驳一片。",
@@ -260,11 +257,10 @@
     "斑驳一片"
    ],
    "handoff": "接 S08（中景：周德海小跑出来，被门槛绊了一下）；本镜：陈知白没转身。他在看墙上的青苔，斑驳一片。。",
-   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Chen's father).",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
    "looks": {
-    "陈知白": "青衫书生",
-    "陈父": "粗布短褐"
+    "陈知白": "钦差蟒袍"
    },
    "seed": 2026120409,
    "plan": "P01/F01",
@@ -294,7 +290,7 @@
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhou Dehai).",
    "hook": "",
    "looks": {
-    "陈知白": "青衫书生",
+    "陈知白": "钦差蟒袍",
     "周德海": "青袍县令"
    },
    "seed": 2026120410,
@@ -324,7 +320,7 @@
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhou Dehai).",
    "hook": "",
    "looks": {
-    "陈知白": "青衫书生",
+    "陈知白": "钦差蟒袍",
     "周德海": "青袍县令"
    },
    "seed": 2026120411,
@@ -353,7 +349,7 @@
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
    "looks": {
-    "陈知白": "青衫书生"
+    "陈知白": "钦差蟒袍"
    },
    "seed": 2026120412,
    "plan": "P01/F01",
@@ -410,7 +406,7 @@
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
    "looks": {
-    "陈知白": "青衫书生"
+    "陈知白": "钦差蟒袍"
    },
    "seed": 2026120414,
    "plan": "P03/F03",
@@ -440,7 +436,7 @@
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhou Dehai).",
    "hook": "",
    "looks": {
-    "陈知白": "青衫书生",
+    "陈知白": "钦差蟒袍",
     "周德海": "青袍县令"
    },
    "seed": 2026120415,
@@ -455,8 +451,7 @@
    "refs": [
     "陈知白",
     "周德海",
-    "县衙门口",
-    "账册"
+    "县衙门口"
    ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 周德海的脸，白透了。",
    "motion": "固定机位，极缓推近",
@@ -471,7 +466,7 @@
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhou Dehai).",
    "hook": "",
    "looks": {
-    "陈知白": "青衫书生",
+    "陈知白": "钦差蟒袍",
     "周德海": "青袍县令"
    },
    "seed": 2026120416,
@@ -501,7 +496,7 @@
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
    "looks": {
-    "陈知白": "青衫书生"
+    "陈知白": "钦差蟒袍"
    },
    "seed": 2026120417,
    "plan": "P03/F03",
@@ -513,7 +508,6 @@
    "sec": "SC002",
    "loc": "外 · 县衙门口 · 日",
    "refs": [
-    "陈知白",
     "周德海",
     "县衙门口"
    ],
@@ -528,10 +522,9 @@
     "挤出一个笑"
    ],
    "handoff": "接 S17（中景：陈知白抬脚往门里走，走了两步，）；本镜：周德海跟在后面，忽然抢上一步，挤出一个笑。。",
-   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhou Dehai).",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Zhou Dehai).",
    "hook": "后堂的门推开，桌上的银票还没来得及收。",
    "looks": {
-    "陈知白": "青衫书生",
     "周德海": "青袍县令"
    },
    "seed": 2026120418,

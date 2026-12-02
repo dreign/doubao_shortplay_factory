@@ -58,7 +58,7 @@
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhou Dehai).",
    "hook": "",
    "looks": {
-    "陈知白": "青衫书生",
+    "陈知白": "钦差蟒袍",
     "周德海": "青袍县令"
    },
    "seed": 2026120502,
@@ -88,7 +88,7 @@
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhou Dehai).",
    "hook": "",
    "looks": {
-    "陈知白": "青衫书生",
+    "陈知白": "钦差蟒袍",
     "周德海": "青袍县令"
    },
    "seed": 2026120503,
@@ -130,7 +130,6 @@
    "sec": "SC001",
    "loc": "内 · 县衙后堂 · 夜",
    "refs": [
-    "沈照夜",
     "周德海",
     "县衙二堂"
    ],
@@ -145,10 +144,9 @@
     "眉眼低垂"
    ],
    "handoff": "接 S04（中景：周德海放下杯子，拍了拍手，脸上）；本镜：两个女子进来。红衣的走在前头，眉眼低垂，腰肢软得像柳。",
-   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Shen Zhaoye, Zhou Dehai).",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Zhou Dehai).",
    "hook": "",
    "looks": {
-    "沈照夜": "素衣医女",
     "周德海": "青袍县令"
    },
    "seed": 2026120505,
@@ -179,7 +177,7 @@
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
    "hook": "",
    "looks": {
-    "陈知白": "青衫书生",
+    "陈知白": "钦差蟒袍",
     "沈照夜": "素衣医女"
    },
    "seed": 2026120506,
@@ -192,7 +190,6 @@
    "sec": "SC001",
    "loc": "内 · 县衙后堂 · 夜",
    "refs": [
-    "沈照夜",
     "周德海",
     "县衙二堂"
    ],
@@ -207,10 +204,9 @@
     "却像在打量一件货物——或"
    ],
    "handoff": "接 S06（近景：沈照夜福身。抬头，目光与陈知白）；本镜：她的眼睛。平静无波，却像在打量一件货物——或者说，在。",
-   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Shen Zhaoye, Zhou Dehai).",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Zhou Dehai).",
    "hook": "",
    "looks": {
-    "沈照夜": "素衣医女",
     "周德海": "青袍县令"
    },
    "seed": 2026120507,
@@ -240,7 +236,7 @@
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
    "looks": {
-    "陈知白": "青衫书生"
+    "陈知白": "钦差蟒袍"
    },
    "seed": 2026120508,
    "plan": "P03/F03",
@@ -270,7 +266,7 @@
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhou Dehai).",
    "hook": "",
    "looks": {
-    "陈知白": "青衫书生",
+    "陈知白": "钦差蟒袍",
     "周德海": "青袍县令"
    },
    "seed": 2026120509,
@@ -300,7 +296,7 @@
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
    "hook": "",
    "looks": {
-    "陈知白": "青衫书生",
+    "陈知白": "钦差蟒袍",
     "沈照夜": "素衣医女"
    },
    "seed": 2026120510,
@@ -356,7 +352,7 @@
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
    "looks": {
-    "陈知白": "青衫书生"
+    "陈知白": "钦差蟒袍"
    },
    "seed": 2026120512,
    "plan": "P01/F01",
@@ -385,7 +381,7 @@
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
    "looks": {
-    "陈知白": "青衫书生"
+    "陈知白": "钦差蟒袍"
    },
    "seed": 2026120513,
    "plan": "P02/F02",
@@ -414,7 +410,7 @@
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
    "hook": "",
    "looks": {
-    "陈知白": "青衫书生",
+    "陈知白": "钦差蟒袍",
     "沈照夜": "素衣医女"
    },
    "seed": 2026120514,
@@ -428,7 +424,6 @@
    "loc": "内 · 县衙后堂 · 夜",
    "refs": [
     "陈知白",
-    "周德海",
     "县衙二堂"
    ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 他抬眼，目光像刀。",
@@ -441,11 +436,10 @@
     "目光像刀"
    ],
    "handoff": "接 S14（特写：沈照夜的指尖，断了半拍。）；本镜：他抬眼，目光像刀。。",
-   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhou Dehai).",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
    "looks": {
-    "陈知白": "青衫书生",
-    "周德海": "青袍县令"
+    "陈知白": "钦差蟒袍"
    },
    "seed": 2026120515,
    "plan": "P01/F01",
@@ -476,7 +470,7 @@
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye, Zhou Dehai).",
    "hook": "",
    "looks": {
-    "陈知白": "青衫书生",
+    "陈知白": "钦差蟒袍",
     "沈照夜": "素衣医女",
     "周德海": "青袍县令"
    },
@@ -491,7 +485,6 @@
    "loc": "内 · 县衙后堂 · 夜",
    "refs": [
     "陈知白",
-    "沈照夜",
     "周德海",
     "县衙二堂"
    ],
@@ -504,11 +497,10 @@
     "陈知白起身"
    ],
    "handoff": "接 S16（中景：沈照夜垂下眼，长睫遮住情绪。周）；本镜：陈知白起身。。",
-   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye, Zhou Dehai).",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhou Dehai).",
    "hook": "",
    "looks": {
-    "陈知白": "青衫书生",
-    "沈照夜": "素衣医女",
+    "陈知白": "钦差蟒袍",
     "周德海": "青袍县令"
    },
    "seed": 2026120517,
@@ -539,7 +531,7 @@
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
    "hook": "她提灯走在前头，忽然问——“大人，您见过死人吗？”",
    "looks": {
-    "陈知白": "青衫书生",
+    "陈知白": "钦差蟒袍",
     "沈照夜": "素衣医女"
    },
    "seed": 2026120518,
