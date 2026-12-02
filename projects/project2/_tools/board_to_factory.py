@@ -123,6 +123,135 @@ ANGLE_EN = [("俯拍", "high angle"), ("仰拍", "low angle"), ("跟拍", "track
 FALLBACK = ("9:16 vertical, %s, cinematic realism, cold desaturated palette, fine film grain, "
             "practical light. %s")
 
+# 剧本场景名 -> 视觉设定 地点条目
+PLACE_MAP = {
+    "贡院门口": "贡院门口", "贡院": "贡院门口", "梦境": "梦境·贡院",
+    "乱葬岗土坑": "乱葬岗土坑", "乱葬岗": "城外乱坟（陈父坟）",
+    "驿道": "驿亭", "驿亭": "驿亭",
+    "清河县城门": "清河县城门", "城中街市": "城中街市", "清河县街道": "清河县街道",
+    "县衙门口": "县衙门口", "县衙大堂": "县衙前堂",
+    "清河县衙后堂": "县衙二堂", "县衙后堂": "县衙二堂",
+    "周德海书房": "县衙书房", "县衙客房": "县衙东厢客房", "县衙东厢客房": "县衙东厢客房",
+    "县衙大牢": "县衙大牢", "县衙证物房": "县衙证物房", "县衙外": "县衙门口",
+    "县衙回廊": "县衙回廊", "县衙庭院": "县衙庭院",
+    "客栈雅间": "清河客栈", "清河县茶馆": "清河茶馆",
+    "宫墙": "宫墙夹道", "太后宫殿": "太后宫殿",
+    "大殿": "金銮大殿", "大殿侧门": "金銮大殿",
+    "回京马车": "回京马车", "马车": "回京马车",
+}
+
+# 人物条目 + 别名（顺序即 refs 顺序）
+CAST = [("陈知白", ["陈知白", "知白", "本宫"]),
+        ("沈照夜", ["沈照夜", "照夜", "沈姑娘", "沈医女"]),
+        ("周德海", ["周德海", "周县令", "周大人"]),
+        ("李大人（李崇）", ["李大人", "李崇"]),
+        ("太后", ["太后"]),
+        ("摄政王", ["摄政王", "王叔"]),
+        ("赵文远", ["赵文远"]),
+        ("陈母", ["陈母", "疯婆子"]),
+        ("陈父", ["陈父", "我爹", "爹这辈子"])]
+
+PROPS = [("半块玉", ["半块玉", "那块玉", "白玉", "龙纹", "断口"]),
+         ("夹带纸条", ["纸条", "那张纸"]),
+         ("兵部铜牌", ["铜牌"]),
+         ("拓片", ["拓片"]),
+         ("木牌", ["木牌"]),
+         ("旧布鞋", ["布鞋"]),
+         ("圣旨（黄绫）", ["圣旨", "密旨", "黄绫", "诏书"]),
+         ("钦差服（玄色蟒袍）", ["蟒袍", "钦差服"]),
+         ("银票", ["银票"]),
+         ("账册", ["账册", "账本"]),
+         ("通缉画像", ["画像"]),
+         ("匕首", ["匕首"]),
+         ("路引", ["路引"])]
+
+CHAR_EN = {"陈知白": "Chen Zhibai", "沈照夜": "Shen Zhaoye", "周德海": "Zhou Dehai",
+           "李大人（李崇）": "Li Chong", "太后": "the Empress Dowager", "摄政王": "the Regent",
+           "赵文远": "Zhao Wenyuan", "陈母": "Chen's mother", "陈父": "Chen's father"}
+
+
+def vs_titles():
+    p = os.path.join(ROOT, "项目设定", "视觉设定.md")
+    out = set()
+    for ln in open(p, encoding="utf-8"):
+        m = re.match(r"^##\s+(人物|造型|地点|道具)\s*·\s*(.+?)\s*$", ln)
+        if m:
+            out.add((m.group(1), m.group(2)))
+    return out
+
+
+def wardrobe(epn, who, text):
+    """按集数区间 + 文本线索定造型；返回造型后缀名或空"""
+    if who == "陈知白":
+        if "龙袍" in text or "明黄" in text:
+            return "明黄龙袍"
+        if "蟒袍" in text or "钦差服" in text:
+            return "钦差蟒袍"
+        if "青衫" in text:
+            return "青衫书生"
+        if "素色常服" in text or "常服" in text:
+            return "素色常服"
+        if epn <= 9:
+            return "青衫书生"
+        if epn == 28:
+            return "明黄龙袍"
+        if epn in (27, 29, 30):
+            return "素色常服"
+        return "钦差蟒袍"
+    if who == "沈照夜":
+        if "窄袖" in text or "暗卫" in text or "短打" in text:
+            return "暗卫窄袖"
+        if epn in (1, 30):
+            return "暗卫窄袖"
+        return "素衣医女"
+    return {"周德海": "青袍县令", "李大人（李崇）": "绯袍", "太后": "朝服",
+            "摄政王": "蟒袍", "赵文远": "驿丞皂衣",
+            "陈母": "囚服", "陈父": "粗布短褐"}.get(who, "")
+
+
+def infer_cast(s, scn, epn, VST):
+    text = s["desc"] + " " + " ".join(s["line"]) + " " + " ".join(s["vo"])
+    chars = set()
+    for canon, aliases in CAST:
+        if any(a in text for a in aliases):
+            chars.add(canon)
+    for ln in s["line"]:
+        sp = re.split(r"[：:]", ln, 1)[0].strip()
+        for canon, aliases in CAST:
+            if sp == canon or sp in aliases:
+                chars.add(canon)
+    place = PLACE_MAP.get(scn["place"], "")
+    if not place or ("地点", place) not in VST:
+        place = scn["place"] if ("地点", scn["place"]) in VST else ""
+    props = [nm for nm, kws in PROPS if any(k in text for k in kws) and ("道具", nm) in VST]
+    refs = [c for c, _ in CAST if c in chars]
+    if place:
+        refs.append(place)
+    refs += props[:2]
+    looks = {}
+    for c in refs:
+        if c in CHAR_EN:
+            w = wardrobe(epn, c, text)
+            short = c.split("（")[0]
+            if w and (("造型", c + "·" + w) in VST or ("造型", short + "·" + w) in VST):
+                looks[c] = w
+    return refs, looks
+
+
+def fallback_motion(raw, sen):
+    """兜底运镜：按动作动词 + 景别给可执行的机位描述"""
+    if any(k in raw for k in ("追", "冲", "跑", "扑", "抢", "摔")):
+        return "手持跟拍，轻微晃动"
+    if any(k in raw for k in ("转身", "起身", "退", "跪下", "走")):
+        return "横移跟拍，保持人物在中轴"
+    if sen in ("extreme close-up", "close-up"):
+        return "固定机位，极缓推近"
+    if sen == "close shot":
+        return "固定机位，轻微呼吸感"
+    if sen in ("wide shot", "extreme wide shot"):
+        return "缓拉远，带出空间关系"
+    return "固定机位，稳定构图"
+
 
 def build(ep_short, force=False):
     """ep_short: E01 -> EP001；无分镜时按剧本镜头描述兜底，标记 storyboard=false"""
@@ -130,6 +259,7 @@ def build(ep_short, force=False):
     ep = "EP%03d" % n
     sc = parse_script(ep)
     bd = parse_board(ep)
+    VST = vs_titles()
     shots = []
     prev_end, prev_sid = "", ""
     order = sorted(sc.keys(), key=lambda s: int(s[1:]))
@@ -171,11 +301,27 @@ def build(ep_short, force=False):
             ang = next((v for k, v in ANGLE_EN if k in raw[:6]), "")
             dsc = re.sub(r"^(大特写|特写|近景|中景|全景|大全景|跟拍|俯拍)[：:]\s*", "", raw)
             frame = FALLBACK % (sen + (", " + ang if ang else ""), dsc)
-            mzh = ""
-            refs, looks, anchors = [], {}, [clip(x, 12) for x in re.split(r"[，；。：]", dsc) if x.strip()][:3]
+            mzh = fallback_motion(raw, sen)
+            anchors = [clip(x, 12) for x in re.split(r"[，；。：]", dsc) if x.strip()][:3]
             hand = (f"接 {prev_sid}（{clip(prev_end, 18)}）；本镜：{clip(dsc, 26)}。" if prev_end
                     else f"开场：{clip(dsc, 30)}。")
             sb = False
+            refs, looks = infer_cast(s, scn, n, VST)
+        if sb and not looks:
+            # 分镜只写了局部/背影、没点造型的镜，按出场人物补默认造型，保持与项目1 同构
+            txt = s["desc"] + " " + " ".join(s["line"])
+            for c_ in refs:
+                if c_ not in CHAR_EN:
+                    continue
+                w = wardrobe(n, c_, txt)
+                short = c_.split("（")[0]
+                if w and (("造型", c_ + "·" + w) in VST or ("造型", short + "·" + w) in VST):
+                    looks[c_] = w
+        # 兜底补齐项目1 同款字段
+        idx = int(sid[1:])
+        cast_en = ", ".join(CHAR_EN[c] for c in refs if c in CHAR_EN)
+        cont = ("Continuity: same location, light and wardrobe as the previous shot"
+                + ("; positions and props carried over (%s)." % cast_en if cast_en else "."))
         shots.append({
             "name": key,
             "len": 192,
@@ -189,10 +335,11 @@ def build(ep_short, force=False):
             "vo": "  ".join(s["vo"]),
             "anchors": anchors[:3],
             "handoff": hand,
-            "continuity_en": "",
+            "continuity_en": cont,
             "hook": "",
             "looks": looks,
-            "plan": "P01/F01",
+            "seed": 2026120000 + n * 100 + idx,
+            "plan": ["P01/F01", "P02/F02", "P03/F03"][idx % 3],
             "storyboard": sb,
         })
         prev_sid = sid

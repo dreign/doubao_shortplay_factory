@@ -11,10 +11,13 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 太后宫殿 · 日",
-   "refs": [],
+   "refs": [
+    "太后",
+    "太后宫殿"
+   ],
    "frame": "9:16 vertical, wide shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 殿门大开。太后坐在上首，凤冠沉重，手指上戴着长长的护甲，护甲在案上敲出轻响。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "缓拉远，带出空间关系",
+   "motion_en": "Slow pull-back.",
    "line": "",
    "vo": "",
    "anchors": [
@@ -23,10 +26,13 @@
     "凤冠沉重"
    ],
    "handoff": "开场：殿门大开。太后坐在上首，凤冠沉重，手指上戴着长长的护甲，护甲。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (the Empress Dowager).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "太后": "朝服"
+   },
+   "seed": 2026122501,
+   "plan": "P02/F02",
    "storyboard": false
   },
   {
@@ -34,10 +40,13 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 太后宫殿 · 日",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "太后宫殿"
+   ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白一个人走进来，太子常服，手里托着那只漆盒，走得不快。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "横移跟拍，保持人物在中轴",
+   "motion_en": "Lateral truck.",
    "line": "",
    "vo": "",
    "anchors": [
@@ -46,10 +55,13 @@
     "手里托着那只漆盒"
    ],
    "handoff": "接 S01（全景：殿门大开。太后坐在上首，凤冠沉）；本镜：陈知白一个人走进来，太子常服，手里托着那只漆盒，走得。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "素色常服"
+   },
+   "seed": 2026122502,
+   "plan": "P03/F03",
    "storyboard": false
   },
   {
@@ -57,19 +69,25 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 太后宫殿 · 日",
-   "refs": [],
+   "refs": [
+    "太后",
+    "太后宫殿"
+   ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 太后拍案而起。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
    "line": "太后：孽种！  太后：你以为凭一块玉，就能……",
    "vo": "",
    "anchors": [
     "太后拍案而起"
    ],
    "handoff": "接 S02（中景：陈知白一个人走进来，太子常服，）；本镜：太后拍案而起。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (the Empress Dowager).",
    "hook": "",
-   "looks": {},
+   "looks": {
+    "太后": "朝服"
+   },
+   "seed": 2026122503,
    "plan": "P01/F01",
    "storyboard": false
   },
@@ -78,10 +96,13 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 太后宫殿 · 日",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "太后宫殿"
+   ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白停下脚步，抬头看她。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，稳定构图",
+   "motion_en": "Static camera, no movement.",
    "line": "陈知白：就能什么？  陈知白：就能坐皇位？就能号令天下？",
    "vo": "",
    "anchors": [
@@ -89,10 +110,13 @@
     "抬头看她"
    ],
    "handoff": "接 S03（近景：太后拍案而起。）；本镜：陈知白停下脚步，抬头看她。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "钦差蟒袍"
+   },
+   "seed": 2026122504,
+   "plan": "P02/F02",
    "storyboard": false
   },
   {
@@ -100,10 +124,14 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 太后宫殿 · 日",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "太后",
+    "太后宫殿"
+   ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 他往前走，一步，一步。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "横移跟拍，保持人物在中轴",
+   "motion_en": "Lateral truck.",
    "line": "太后：你不想坐皇位？  陈知白：想。  陈知白：可我想坐着，不想跪着。  陈知白：太后，本宫不想坐皇位。",
    "vo": "",
    "anchors": [
@@ -112,10 +140,14 @@
     "一步"
    ],
    "handoff": "接 S04（中景：陈知白停下脚步，抬头看她。）；本镜：他往前走，一步，一步。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, the Empress Dowager).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "太后": "朝服"
+   },
+   "seed": 2026122505,
+   "plan": "P03/F03",
    "storyboard": false
   },
   {
@@ -123,10 +155,14 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 太后宫殿 · 日",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "太后",
+    "太后宫殿"
+   ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 太后的手，僵在护甲上。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
    "line": "太后：那你想要什么？  陈知白：想要您认错。",
    "vo": "",
    "anchors": [
@@ -134,9 +170,13 @@
     "僵在护甲上"
    ],
    "handoff": "接 S05（近景：他往前走，一步，一步。）；本镜：太后的手，僵在护甲上。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, the Empress Dowager).",
    "hook": "",
-   "looks": {},
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "太后": "朝服"
+   },
+   "seed": 2026122506,
    "plan": "P01/F01",
    "storyboard": false
   },
@@ -145,20 +185,28 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 太后宫殿 · 日",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "太后",
+    "太后宫殿"
+   ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 他的声音忽然冷下来。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，稳定构图",
+   "motion_en": "Static camera, no movement.",
    "line": "太后：本宫没有毒杀先皇！  陈知白：二十年前，您毒杀先皇。  陈知白：追杀太子，把忠臣一个个贬的贬、杀的杀。  陈知白：您以为，坐上那把椅子，就能把这些都盖过去？",
    "vo": "",
    "anchors": [
     "他的声音忽然冷下来"
    ],
    "handoff": "接 S06（特写：太后的手，僵在护甲上。）；本镜：他的声音忽然冷下来。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, the Empress Dowager).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "太后": "朝服"
+   },
+   "seed": 2026122507,
+   "plan": "P02/F02",
    "storyboard": false
   },
   {
@@ -166,10 +214,13 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 太后宫殿 · 日",
-   "refs": [],
+   "refs": [
+    "太后",
+    "太后宫殿"
+   ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 太后后退半步，凤冠上的珠子乱晃。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "横移跟拍，保持人物在中轴",
+   "motion_en": "Lateral truck.",
    "line": "太后：你……你想怎样？",
    "vo": "",
    "anchors": [
@@ -177,10 +228,13 @@
     "凤冠上的珠子乱晃"
    ],
    "handoff": "接 S07（中景：他的声音忽然冷下来。）；本镜：太后后退半步，凤冠上的珠子乱晃。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (the Empress Dowager).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "太后": "朝服"
+   },
+   "seed": 2026122508,
+   "plan": "P03/F03",
    "storyboard": false
   },
   {
@@ -188,10 +242,13 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 太后宫殿 · 日",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "太后宫殿"
+   ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白转身，指向殿外。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "横移跟拍，保持人物在中轴",
+   "motion_en": "Lateral truck.",
    "line": "陈知白：本宫想让您看看。  陈知白：看看外面。",
    "vo": "",
    "anchors": [
@@ -199,9 +256,12 @@
     "指向殿外"
    ],
    "handoff": "接 S08（近景：太后后退半步，凤冠上的珠子乱晃）；本镜：陈知白转身，指向殿外。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
-   "looks": {},
+   "looks": {
+    "陈知白": "钦差蟒袍"
+   },
+   "seed": 2026122509,
    "plan": "P01/F01",
    "storyboard": false
   },
@@ -210,10 +270,13 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 太后宫殿 · 日",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "太后宫殿"
+   ],
    "frame": "9:16 vertical, wide shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 殿外，文武百官跪了一地。日头照在他们的脊背上，一片沉甸甸的静。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "缓拉远，带出空间关系",
+   "motion_en": "Slow pull-back.",
    "line": "陈知白：他们中间，有当年被您贬黜的老臣。  陈知白：有您杀掉的忠臣的子孙。  陈知白：有您以为，早就死绝了的……",
    "vo": "",
    "anchors": [
@@ -222,10 +285,13 @@
     "日头照在他们的脊背上"
    ],
    "handoff": "接 S09（中景：陈知白转身，指向殿外。）；本镜：殿外，文武百官跪了一地。日头照在他们的脊背上，一片沉。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "钦差蟒袍"
+   },
+   "seed": 2026122510,
+   "plan": "P02/F02",
    "storyboard": false
   },
   {
@@ -233,10 +299,14 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 太后宫殿 · 日",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "太后",
+    "太后宫殿"
+   ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 他回头，看着太后。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
    "line": "陈知白：太子党。",
    "vo": "",
    "anchors": [
@@ -244,10 +314,14 @@
     "看着太后"
    ],
    "handoff": "接 S10（全景：殿外，文武百官跪了一地。日头照）；本镜：他回头，看着太后。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, the Empress Dowager).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "太后": "朝服"
+   },
+   "seed": 2026122511,
+   "plan": "P03/F03",
    "storyboard": false
   },
   {
@@ -255,10 +329,13 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 太后宫殿 · 日",
-   "refs": [],
+   "refs": [
+    "太后",
+    "太后宫殿"
+   ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 太后的脸，一点一点灰下去。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
    "line": "太后：根？  太后：那些根，是我一根一根拔过的。",
    "vo": "太后（心声）：完了。  太后（心声）：我以为斩草除根了。  太后（心声）：可根还在。二十年了，根还在。",
    "anchors": [
@@ -266,9 +343,12 @@
     "一点一点灰下去"
    ],
    "handoff": "接 S11（特写：他回头，看着太后。）；本镜：太后的脸，一点一点灰下去。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (the Empress Dowager).",
    "hook": "",
-   "looks": {},
+   "looks": {
+    "太后": "朝服"
+   },
+   "seed": 2026122512,
    "plan": "P01/F01",
    "storyboard": false
   },
@@ -277,10 +357,13 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 太后宫殿 · 日",
-   "refs": [],
+   "refs": [
+    "太后",
+    "太后宫殿"
+   ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 她忽然笑了，笑得很尖。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，稳定构图",
+   "motion_en": "Static camera, no movement.",
    "line": "太后：太子党？  太后：你以为那些人是忠于你？  太后：他们只是恨我。恨我的人，谁坐那把椅子都行。",
    "vo": "",
    "anchors": [
@@ -288,10 +371,13 @@
     "笑得很尖"
    ],
    "handoff": "接 S12（近景：太后的脸，一点一点灰下去。）；本镜：她忽然笑了，笑得很尖。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (the Empress Dowager).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "太后": "朝服"
+   },
+   "seed": 2026122513,
+   "plan": "P02/F02",
    "storyboard": false
   },
   {
@@ -299,20 +385,26 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 太后宫殿 · 日",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "太后宫殿"
+   ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白没有反驳。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
    "line": "陈知白：您也一样。  陈知白：本宫知道。  陈知白：可他们至少，不会在背后捅我一刀。  陈知白：您会。",
    "vo": "",
    "anchors": [
     "陈知白没有反驳"
    ],
    "handoff": "接 S13（中景：她忽然笑了，笑得很尖。）；本镜：陈知白没有反驳。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "钦差蟒袍"
+   },
+   "seed": 2026122514,
+   "plan": "P03/F03",
    "storyboard": false
   },
   {
@@ -320,10 +412,14 @@
    "len": 192,
    "sec": "SC002",
    "loc": "内 · 大殿 · 日",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "太后",
+    "金銮大殿"
+   ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 太后被两名内侍扶着，站在殿中，凤冠歪了。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，稳定构图",
+   "motion_en": "Static camera, no movement.",
    "line": "太后：陈知白！你以为你赢了？  太后：你以为你是太子？",
    "vo": "",
    "anchors": [
@@ -332,9 +428,13 @@
     "凤冠歪了"
    ],
    "handoff": "接 S14（近景：陈知白没有反驳。）；本镜：太后被两名内侍扶着，站在殿中，凤冠歪了。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, the Empress Dowager).",
    "hook": "",
-   "looks": {},
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "太后": "朝服"
+   },
+   "seed": 2026122515,
    "plan": "P01/F01",
    "storyboard": false
   },
@@ -343,10 +443,14 @@
    "len": 192,
    "sec": "SC002",
    "loc": "内 · 大殿 · 日",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "太后",
+    "金銮大殿"
+   ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白站在阶上，声音很平静。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
    "line": "陈知白：本宫是。  太后：你拿什么证明？  陈知白：本宫不需要证明。  陈知白：本宫是。",
    "vo": "",
    "anchors": [
@@ -354,10 +458,14 @@
     "声音很平静"
    ],
    "handoff": "接 S15（中景：太后被两名内侍扶着，站在殿中，）；本镜：陈知白站在阶上，声音很平静。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, the Empress Dowager).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "太后": "朝服"
+   },
+   "seed": 2026122516,
+   "plan": "P02/F02",
    "storyboard": false
   },
   {
@@ -365,10 +473,13 @@
    "len": 192,
    "sec": "SC002",
    "loc": "内 · 大殿 · 日",
-   "refs": [],
+   "refs": [
+    "太后",
+    "金銮大殿"
+   ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 太后笑起来，笑得眼泪都出来了。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
    "line": "太后：你不是。  太后：你连你自己是谁都不知道！  太后：你是我让人养了二十年的一个东西！",
    "vo": "",
    "anchors": [
@@ -376,10 +487,13 @@
     "笑得眼泪都出来了"
    ],
    "handoff": "接 S16（近景：陈知白站在阶上，声音很平静。）；本镜：太后笑起来，笑得眼泪都出来了。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (the Empress Dowager).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "太后": "朝服"
+   },
+   "seed": 2026122517,
+   "plan": "P03/F03",
    "storyboard": false
   },
   {
@@ -387,10 +501,14 @@
    "len": 192,
    "sec": "SC002",
    "loc": "内 · 大殿 · 日",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "太后",
+    "金銮大殿"
+   ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 殿里死一般地静。百官低着头，没人敢抬眼。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，稳定构图",
+   "motion_en": "Static camera, no movement.",
    "line": "陈知白：那您更该怕本宫。  太后：为什么？  陈知白：因为您造出来的东西，现在要吃了您。",
    "vo": "",
    "anchors": [
@@ -399,9 +517,13 @@
     "没人敢抬眼"
    ],
    "handoff": "接 S17（特写：太后笑起来，笑得眼泪都出来了。）；本镜：殿里死一般地静。百官低着头，没人敢抬眼。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, the Empress Dowager).",
    "hook": "",
-   "looks": {},
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "太后": "朝服"
+   },
+   "seed": 2026122518,
    "plan": "P01/F01",
    "storyboard": false
   },
@@ -410,10 +532,14 @@
    "len": 192,
    "sec": "SC002",
    "loc": "内 · 大殿 · 日",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "太后",
+    "金銮大殿"
+   ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 太后的笑，僵在脸上。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
    "line": "太后：你会后悔的。  陈知白：太后年老体衰，神志不清。  陈知白：即日起，移居冷宫，颐养天年。",
    "vo": "",
    "anchors": [
@@ -421,10 +547,14 @@
     "僵在脸上"
    ],
    "handoff": "接 S18（中景：殿里死一般地静。百官低着头，没）；本镜：太后的笑，僵在脸上。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, the Empress Dowager).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "太后": "朝服"
+   },
+   "seed": 2026122519,
+   "plan": "P02/F02",
    "storyboard": false
   },
   {
@@ -432,10 +562,14 @@
    "len": 192,
    "sec": "SC002",
    "loc": "内 · 大殿 · 日",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "太后",
+    "金銮大殿"
+   ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 太后挣开内侍，往前扑了一步，被内侍死死架住。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "手持跟拍，轻微晃动",
+   "motion_en": "Follow shot. Handheld drift.",
    "line": "太后：你敢！  陈知白：本宫敢。  陈知白：因为本宫是太子。因为本宫手里有玉。  陈知白：因为……  陈知白：本宫比您更会骗人。",
    "vo": "",
    "anchors": [
@@ -444,10 +578,14 @@
     "被内侍死死架住"
    ],
    "handoff": "接 S19（近景：太后的笑，僵在脸上。）；本镜：太后挣开内侍，往前扑了一步，被内侍死死架住。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, the Empress Dowager).",
    "hook": "太后被拖下去，回头看他，眼神像淬了毒。",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "太后": "朝服"
+   },
+   "seed": 2026122520,
+   "plan": "P03/F03",
    "storyboard": false
   }
  ]

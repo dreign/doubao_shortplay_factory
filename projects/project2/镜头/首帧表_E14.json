@@ -11,10 +11,15 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 县衙客房 · 日",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "县衙东厢客房",
+    "半块玉",
+    "拓片"
+   ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 桌上摊着画像、拓片、半块玉。陈知白盯了一夜，眼下发青，烛台只剩半截。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
    "line": "",
    "vo": "",
    "anchors": [
@@ -23,10 +28,13 @@
     "眼下发青"
    ],
    "handoff": "开场：桌上摊着画像、拓片、半块玉。陈知白盯了一夜，眼下发青，烛台只。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "钦差蟒袍"
+   },
+   "seed": 2026121401,
+   "plan": "P02/F02",
    "storyboard": false
   },
   {
@@ -34,10 +42,14 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 县衙客房 · 日",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "沈照夜",
+    "县衙东厢客房"
+   ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 沈照夜推门进来，把冷掉的茶换掉，放下一盏新的。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，稳定构图",
+   "motion_en": "Static camera, no movement.",
    "line": "沈照夜：大人一夜没睡？  陈知白：睡不着。  沈照夜：怕死？  陈知白：怕死得不明不白。",
    "vo": "",
    "anchors": [
@@ -46,10 +58,14 @@
     "放下一盏新的"
    ],
    "handoff": "接 S01（近景：桌上摊着画像、拓片、半块玉。陈）；本镜：沈照夜推门进来，把冷掉的茶换掉，放下一盏新的。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "沈照夜": "素衣医女"
+   },
+   "seed": 2026121402,
+   "plan": "P03/F03",
    "storyboard": false
   },
   {
@@ -57,10 +73,16 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 县衙客房 · 日",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "沈照夜",
+    "周德海",
+    "县衙东厢客房",
+    "通缉画像"
+   ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 他把画像转过来，对着她。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
    "line": "陈知白：沈照夜，我要做一件事。  沈照夜：什么事？  陈知白：让周德海相信，我就是太子。",
    "vo": "",
    "anchors": [
@@ -68,9 +90,14 @@
     "对着她"
    ],
    "handoff": "接 S02（中景：沈照夜推门进来，把冷掉的茶换掉）；本镜：他把画像转过来，对着她。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye, Zhou Dehai).",
    "hook": "",
-   "looks": {},
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "沈照夜": "素衣医女",
+    "周德海": "青袍县令"
+   },
+   "seed": 2026121403,
    "plan": "P01/F01",
    "storyboard": false
   },
@@ -79,10 +106,15 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 县衙客房 · 日",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "沈照夜",
+    "太后",
+    "县衙东厢客房"
+   ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 沈照夜的手，停在茶盏上。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
    "line": "沈照夜：为什么？  陈知白：真钦差是太后的人。  陈知白：他来，是确认太子在不在清河县。  陈知白：在，就杀。",
    "vo": "",
    "anchors": [
@@ -90,10 +122,15 @@
     "停在茶盏上"
    ],
    "handoff": "接 S03（近景：他把画像转过来，对着她。）；本镜：沈照夜的手，停在茶盏上。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye, the Empress Dowager).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "沈照夜": "素衣医女",
+    "太后": "朝服"
+   },
+   "seed": 2026121404,
+   "plan": "P02/F02",
    "storyboard": false
   },
   {
@@ -101,10 +138,15 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 县衙客房 · 日",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "周德海",
+    "县衙东厢客房",
+    "拓片"
+   ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 他把拓片折好，递给她。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，稳定构图",
+   "motion_en": "Static camera, no movement.",
    "line": "陈知白：拓片你收着。玉我带着。  陈知白：我要让周德海信，太子在清河。  陈知白：但不是陈知白。",
    "vo": "",
    "anchors": [
@@ -112,10 +154,14 @@
     "递给她"
    ],
    "handoff": "接 S04（特写：沈照夜的手，停在茶盏上。）；本镜：他把拓片折好，递给她。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhou Dehai).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "周德海": "青袍县令"
+   },
+   "seed": 2026121405,
+   "plan": "P03/F03",
    "storyboard": false
   },
   {
@@ -123,10 +169,16 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 县衙客房 · 日",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "沈照夜",
+    "周德海",
+    "县衙东厢客房",
+    "拓片"
+   ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 沈照夜接过拓片，指尖停在纸边。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
    "line": "沈照夜：是周德海。  陈知白：以其人之道，还治其人之身。  沈照夜：你要把他，做成太子？",
    "vo": "",
    "anchors": [
@@ -134,9 +186,14 @@
     "指尖停在纸边"
    ],
    "handoff": "接 S05（中景：他把拓片折好，递给她。）；本镜：沈照夜接过拓片，指尖停在纸边。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye, Zhou Dehai).",
    "hook": "",
-   "looks": {},
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "沈照夜": "素衣医女",
+    "周德海": "青袍县令"
+   },
+   "seed": 2026121406,
    "plan": "P01/F01",
    "storyboard": false
   },
@@ -145,10 +202,16 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 县衙客房 · 日",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "沈照夜",
+    "太后",
+    "县衙东厢客房",
+    "夹带纸条"
+   ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白的眼睛，在灯下很亮。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
    "line": "陈知白：他给我塞了一张纸条。  陈知白：我还他一张。  沈照夜：什么纸条？  陈知白：太后的密令。  陈知白：说他私藏太子，图谋不轨。",
    "vo": "",
    "anchors": [
@@ -156,10 +219,15 @@
     "在灯下很亮"
    ],
    "handoff": "接 S06（近景：沈照夜接过拓片，指尖停在纸边。）；本镜：陈知白的眼睛，在灯下很亮。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye, the Empress Dowager).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "沈照夜": "素衣医女",
+    "太后": "朝服"
+   },
+   "seed": 2026121407,
+   "plan": "P02/F02",
    "storyboard": false
   },
   {
@@ -167,10 +235,14 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 县衙客房 · 日",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "沈照夜",
+    "县衙东厢客房"
+   ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 沈照夜看了他很久，忽然笑了。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，稳定构图",
+   "motion_en": "Static camera, no movement.",
    "line": "沈照夜：你学得快。  陈知白：我死过一次。  陈知白：死过一次的人，学得都快。",
    "vo": "",
    "anchors": [
@@ -178,10 +250,14 @@
     "忽然笑了"
    ],
    "handoff": "接 S07（特写：陈知白的眼睛，在灯下很亮。）；本镜：沈照夜看了他很久，忽然笑了。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "沈照夜": "素衣医女"
+   },
+   "seed": 2026121408,
+   "plan": "P03/F03",
    "storyboard": false
   },
   {
@@ -189,10 +265,15 @@
    "len": 192,
    "sec": "SC002",
    "loc": "内 · 周德海书房 · 日",
-   "refs": [],
+   "refs": [
+    "沈照夜",
+    "周德海",
+    "县衙书房",
+    "半块玉"
+   ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 沈照夜给周德海斟茶，手腕一低，茶汤注满。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，稳定构图",
+   "motion_en": "Static camera, no movement.",
    "line": "沈照夜：大人今日在房里，对着一块玉，看了半宿。  周德海：玉？  沈照夜：半块。上面有龙纹，断口是新的。",
    "vo": "",
    "anchors": [
@@ -201,9 +282,13 @@
     "茶汤注满"
    ],
    "handoff": "接 S08（中景：沈照夜看了他很久，忽然笑了。）；本镜：沈照夜给周德海斟茶，手腕一低，茶汤注满。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Shen Zhaoye, Zhou Dehai).",
    "hook": "",
-   "looks": {},
+   "looks": {
+    "沈照夜": "素衣医女",
+    "周德海": "青袍县令"
+   },
+   "seed": 2026121409,
    "plan": "P01/F01",
    "storyboard": false
   },
@@ -212,10 +297,15 @@
    "len": 192,
    "sec": "SC002",
    "loc": "内 · 周德海书房 · 日",
-   "refs": [],
+   "refs": [
+    "沈照夜",
+    "周德海",
+    "县衙书房",
+    "半块玉"
+   ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 周德海的手一抖，茶洒在袍子上。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
    "line": "周德海：龙纹？  周德海：你确定是龙纹？五爪的？  沈照夜：奴家不懂。只是那玉，看着不像凡物。  沈照夜：还有一幅画。  周德海：什么画？  沈照夜：一个男人。他说，那是他爹。",
    "vo": "",
    "anchors": [
@@ -223,10 +313,14 @@
     "茶洒在袍子上"
    ],
    "handoff": "接 S09（中景：沈照夜给周德海斟茶，手腕一低，）；本镜：周德海的手一抖，茶洒在袍子上。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Shen Zhaoye, Zhou Dehai).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "沈照夜": "素衣医女",
+    "周德海": "青袍县令"
+   },
+   "seed": 2026121410,
+   "plan": "P02/F02",
    "storyboard": false
   },
   {
@@ -234,10 +328,15 @@
    "len": 192,
    "sec": "SC002",
    "loc": "内 · 周德海书房 · 日",
-   "refs": [],
+   "refs": [
+    "周德海",
+    "太后",
+    "县衙书房",
+    "半块玉"
+   ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 周德海站起来，来回踱步，靴底在地砖上蹭出响。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，稳定构图",
+   "motion_en": "Static camera, no movement.",
    "line": "",
    "vo": "周德海（心声）：半块龙纹玉……太后找了二十年的东西……  周德海（心声）：钦差带着它？可太后的人，不会这么藏着掖着。  周德海（心声）：除非……他根本不是太后的人。  周德海（心声）：除非，他是在自己找。",
    "anchors": [
@@ -246,10 +345,14 @@
     "靴底在地砖上蹭出响"
    ],
    "handoff": "接 S10（特写：周德海的手一抖，茶洒在袍子上。）；本镜：周德海站起来，来回踱步，靴底在地砖上蹭出响。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Zhou Dehai, the Empress Dowager).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "周德海": "青袍县令",
+    "太后": "朝服"
+   },
+   "seed": 2026121411,
+   "plan": "P03/F03",
    "storyboard": false
   },
   {
@@ -257,10 +360,14 @@
    "len": 192,
    "sec": "SC002",
    "loc": "内 · 周德海书房 · 日",
-   "refs": [],
+   "refs": [
+    "沈照夜",
+    "周德海",
+    "县衙书房"
+   ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 他猛地停住，脸色变了。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
    "line": "周德海：照夜。  沈照夜：在。  周德海：你在他房里，还看见什么？  沈照夜：一封没写完的信。  周德海：写给谁？  沈照夜：没写抬头。只有一句——‘儿已至清河，母勿念’。",
    "vo": "",
    "anchors": [
@@ -268,9 +375,13 @@
     "脸色变了"
    ],
    "handoff": "接 S11（中景：周德海站起来，来回踱步，靴底在）；本镜：他猛地停住，脸色变了。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Shen Zhaoye, Zhou Dehai).",
    "hook": "",
-   "looks": {},
+   "looks": {
+    "沈照夜": "素衣医女",
+    "周德海": "青袍县令"
+   },
+   "seed": 2026121412,
    "plan": "P01/F01",
    "storyboard": false
   },
@@ -279,10 +390,13 @@
    "len": 192,
    "sec": "SC002",
    "loc": "内 · 周德海书房 · 日",
-   "refs": [],
+   "refs": [
+    "周德海",
+    "县衙书房"
+   ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 周德海的手，扶住桌沿，指节发白。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
    "line": "",
    "vo": "",
    "anchors": [
@@ -291,10 +405,13 @@
     "指节发白"
    ],
    "handoff": "接 S12（近景：他猛地停住，脸色变了。）；本镜：周德海的手，扶住桌沿，指节发白。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Zhou Dehai).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "周德海": "青袍县令"
+   },
+   "seed": 2026121413,
+   "plan": "P02/F02",
    "storyboard": false
   },
   {
@@ -302,10 +419,14 @@
    "len": 192,
    "sec": "SC003",
    "loc": "内 · 县衙大堂 · 日",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "周德海",
+    "县衙前堂"
+   ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白坐在堂上，翻着一本卷宗，头也不抬。周德海站在阶下，不敢坐。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，稳定构图",
+   "motion_en": "Static camera, no movement.",
    "line": "陈知白：周县令，本官问你，清河县可有可疑之人？  周德海：可疑……大人指的是？",
    "vo": "",
    "anchors": [
@@ -314,10 +435,14 @@
     "头也不抬"
    ],
    "handoff": "接 S13（特写：周德海的手，扶住桌沿，指节发白）；本镜：陈知白坐在堂上，翻着一本卷宗，头也不抬。周德海站在阶。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhou Dehai).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "周德海": "青袍县令"
+   },
+   "seed": 2026121414,
+   "plan": "P03/F03",
    "storyboard": false
   },
   {
@@ -325,10 +450,13 @@
    "len": 192,
    "sec": "SC003",
    "loc": "内 · 县衙大堂 · 日",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "县衙前堂"
+   ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白合上卷宗，抬眼。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
    "line": "陈知白：本官奉先皇遗诏，巡查天下。  陈知白：寻找，流落民间的皇子。",
    "vo": "",
    "anchors": [
@@ -336,9 +464,12 @@
     "抬眼"
    ],
    "handoff": "接 S14（中景：陈知白坐在堂上，翻着一本卷宗，）；本镜：陈知白合上卷宗，抬眼。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
-   "looks": {},
+   "looks": {
+    "陈知白": "钦差蟒袍"
+   },
+   "seed": 2026121415,
    "plan": "P01/F01",
    "storyboard": false
   },
@@ -347,10 +478,14 @@
    "len": 192,
    "sec": "SC003",
    "loc": "内 · 县衙大堂 · 日",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "周德海",
+    "县衙前堂"
+   ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 周德海的腿，肉眼可见地软了一下。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
    "line": "周德海：皇、皇子？  陈知白：你脸色不好。  陈知白：是不是，隐瞒了什么？",
    "vo": "",
    "anchors": [
@@ -358,10 +493,14 @@
     "肉眼可见地软了一下"
    ],
    "handoff": "接 S15（近景：陈知白合上卷宗，抬眼。）；本镜：周德海的腿，肉眼可见地软了一下。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhou Dehai).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "周德海": "青袍县令"
+   },
+   "seed": 2026121416,
+   "plan": "P02/F02",
    "storyboard": false
   },
   {
@@ -369,10 +508,14 @@
    "len": 192,
    "sec": "SC003",
    "loc": "内 · 县衙大堂 · 日",
-   "refs": [],
+   "refs": [
+    "周德海",
+    "太后",
+    "县衙前堂"
+   ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 周德海扑通跪下，额头磕在地砖上。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "手持跟拍，轻微晃动",
+   "motion_en": "Follow shot. Handheld drift.",
    "line": "周德海：大人明鉴！下官只是奉命行事！  周德海：太后让下官监视清河县，寻访太子下落，下官不敢不从啊！  周德海：下官若有半句虚言，天打雷劈！",
    "vo": "",
    "anchors": [
@@ -380,10 +523,14 @@
     "额头磕在地砖上"
    ],
    "handoff": "接 S16（特写：周德海的腿，肉眼可见地软了一下）；本镜：周德海扑通跪下，额头磕在地砖上。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Zhou Dehai, the Empress Dowager).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "周德海": "青袍县令",
+    "太后": "朝服"
+   },
+   "seed": 2026121417,
+   "plan": "P03/F03",
    "storyboard": false
   },
   {
@@ -391,10 +538,13 @@
    "len": 192,
    "sec": "SC003",
    "loc": "内 · 县衙大堂 · 日",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "县衙前堂"
+   ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白垂着眼，看不出情绪。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
    "line": "陈知白：起来。  陈知白：本官给你一个将功赎罪的机会。",
    "vo": "陈知白（心声）：上钩了。  陈知白（心声）：他连“太子”两个字都说出来了。",
    "anchors": [
@@ -402,9 +552,12 @@
     "看不出情绪"
    ],
    "handoff": "接 S17（中景：周德海扑通跪下，额头磕在地砖上）；本镜：陈知白垂着眼，看不出情绪。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "周德海抬头——“大人请说！” “明日真钦差到，你帮本官做一件事。”",
-   "looks": {},
+   "looks": {
+    "陈知白": "钦差蟒袍"
+   },
+   "seed": 2026121418,
    "plan": "P01/F01",
    "storyboard": false
   }

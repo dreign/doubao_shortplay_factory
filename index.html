@@ -763,9 +763,10 @@ function epState(){
   const e = (OV.episodes||[]).find(x=>x.ep===EP);
   if(!e) return null;
   const a = OV.assets||{};
+  const ai = OV.assets_img||{};
   const ok = {
     script: !!e.script,
-    assets: (a['人物']||0)>0 && (a['场景']||0)>0,
+    assets: (ai['人物']||0)>0 && (ai['场景']||0)>0,
     frames: e.shots>0 && e.frames>=e.shots,
     preview: e.shots>0 && e.preview>=e.shots,
     review: !!e.gate_ok,
@@ -777,7 +778,7 @@ function epState(){
   };
   const sub = {
     script: e.script?'已导入':'待导入',
-    assets: `人物 ${a['人物']||0} · 场景 ${a['场景']||0}`,
+    assets: `人物 ${a['人物']||0} · 场景 ${a['场景']||0}`+(((ai['人物']||0)+(ai['场景']||0))===0?'（未出图）':''),
     frames: `${e.frames}/${e.shots}`,
     preview: `${e.preview}/${e.shots}`,
     review: `通过 ${e.accepted}/${e.shots}`,
@@ -1135,6 +1136,13 @@ function renderShots(){
     }
     body.appendChild(r1);
     body.appendChild(el('div','line', s.line || '（无台词）'));
+    const _rf=(s.refs||[]), _lk=(s.looks||{});
+    if(_rf.length || Object.keys(_lk).length){
+      const rw=el('div','','参考：'+_rf.join(' · ')+(Object.keys(_lk).length?'　造型：'+Object.values(_lk).join(' · '):''));
+      rw.style.cssText='font-size:10.5px;color:var(--dim);margin-top:3px;line-height:1.6;word-break:break-all';
+      rw.title=(s.anchors||[]).length?'落点：'+s.anchors.join(' / ')+'\n连续：'+(s.continuity_en||''):'';
+      body.appendChild(rw);
+    }
     const acts = el('div','acts');
     const bg = el('button','t', s.first? '改首帧' : '生成首帧');
     bg.title = '在编辑器里用 Qwen2.1 生成或重生成首帧（先出候选，采用后才覆盖）';
@@ -2365,7 +2373,14 @@ function openAssetsPage(){
       const grid=el('div','agrid');
       items.forEach(a=>{
         const c=el('div','acard');
-        const im=document.createElement('img'); im.src=a.url; im.alt=a.name; c.appendChild(im);
+        if(a.has_image!==false && a.url){
+          const im=document.createElement('img'); im.src=a.url; im.alt=a.name; c.appendChild(im);
+        }else{
+          const ph=el('div','','未出定妆图');
+          ph.style.cssText='height:130px;display:flex;align-items:center;justify-content:center;'+
+            'color:#666;font-size:12px;background:#161616;border:1px dashed #333;border-radius:6px';
+          c.appendChild(ph);
+        }
         c.appendChild(el('div','nm',a.name));
         const mt=el('div','mt');
         mt.appendChild(el('span','',a.version||'—'));
@@ -2384,7 +2399,8 @@ function openAssetDetail(kind,name){
   openModal('资产 · '+name,'<div class="muted">载入…</div>');
   j('/api/asset?p='+encodeURIComponent(P)+'&kind='+encodeURIComponent(kind)+'&name='+encodeURIComponent(name)).then(a=>{
     const refs=a.refs||[], hist=a.history||[];
-    const html='<div class="adet"><div><img src="'+a.url+'" alt="">'+
+    const html='<div class="adet"><div>'+(a.url?'<img src="'+a.url+'" alt="">':
+      '<div style="height:180px;display:flex;align-items:center;justify-content:center;color:#666;font-size:12px;background:#161616;border:1px dashed #333;border-radius:6px">未出定妆图</div>')+
       '<div class="kv" style="margin-top:10px">版本 '+esc(a.version||'—')+'<br>sha1 '+esc(a.sha1||'—')+'<br>被用 '+refs.length+' 镜</div></div>'+
       '<div><div class="kv">版本历史</div><div class="refs">'+
       (hist.length?hist.map(h=>esc(h.v)+' · '+esc(h.at||'')+' · '+esc(h.sha1||'')).join('<br>'):'无')+

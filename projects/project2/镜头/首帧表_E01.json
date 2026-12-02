@@ -27,12 +27,13 @@
     "手已退出画外"
    ],
    "handoff": "开场：一只手已从人群缝隙里探出，指间捏着一张折成小方的纸，距青衫前襟还有半寸。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
    "looks": {
     "陈知白": "青衫书生"
    },
-   "plan": "P01/F01",
+   "seed": 2026120101,
+   "plan": "P02/F02",
    "storyboard": true
   },
   {
@@ -55,12 +56,13 @@
     "手仍按在胸口"
    ],
    "handoff": "接 S01：手已退出画外，青衫前襟微微鼓起一处，人群缝隙合拢；本镜起点：陈知白低头，右手按在胸口鼓起处，眉头刚起。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
    "looks": {
     "陈知白": "青衫书生"
    },
-   "plan": "P01/F01",
+   "seed": 2026120102,
+   "plan": "P03/F03",
    "storyboard": true
   },
   {
@@ -83,9 +85,12 @@
     "黄绫垂定在身前"
    ],
    "handoff": "接 S02：手仍按在胸口，视线从缝隙收回，落回自己手背；本镜起点：差官双手握着黄绫卷轴上缘，绫只展开一尺，身后禁军分列成两排。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
-   "looks": {},
+   "looks": {
+    "陈知白": "青衫书生"
+   },
+   "seed": 2026120103,
    "plan": "P01/F01",
    "storyboard": true
   },
@@ -108,12 +113,13 @@
     "脸仍朝着差官方向"
    ],
    "handoff": "接 S03：黄绫垂定在身前，差官站定，队列静止；本镜起点：陈知白的脸，眼未眨，嘴唇闭合，右手仍按在胸口。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
    "looks": {
     "陈知白": "青衫书生"
    },
-   "plan": "P01/F01",
+   "seed": 2026120104,
+   "plan": "P02/F02",
    "storyboard": true
   },
   {
@@ -135,10 +141,11 @@
     "他指尖沾墨"
    ],
    "handoff": "接 S04：脸仍朝着差官方向，眼珠却已斜到画右，下颌绷起一道线；本镜起点：红榜贴在木栅上，榜首三个字已被一道浓墨黑杠划穿，墨还没干透，反一点光。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
    "hook": "",
    "looks": {},
-   "plan": "P01/F01",
+   "seed": 2026120105,
+   "plan": "P03/F03",
    "storyboard": true
   },
   {
@@ -160,11 +167,12 @@
     "睫毛尖的水珠将落未落"
    ],
    "handoff": "接 S05：他指尖沾墨，愣着，手慢慢缩回；本镜起点：陈知白的侧脸，睫毛上结着一层细白霜，霜在晨光里发亮。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
    "looks": {
     "陈知白": "青衫书生"
    },
+   "seed": 2026120106,
    "plan": "P01/F01",
    "storyboard": true
   },
@@ -187,10 +195,11 @@
     "马队冲到画右出画"
    ],
    "handoff": "接 S06：睫毛尖的水珠将落未落，眼睛重新睁开，视线越过画面；本镜起点：马队从晨雾里冲出，第一匹马前蹄将落未落，马背上挑着一卷画像。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
    "hook": "",
    "looks": {},
-   "plan": "P01/F01",
+   "seed": 2026120107,
+   "plan": "P02/F02",
    "storyboard": true
   },
   {
@@ -212,10 +221,11 @@
     "画纸落回"
    ],
    "handoff": "接 S07：马队冲到画右出画，只留下翻飞的雾与人影；本镜起点：画像正面，墨绘的一张狰狞面孔，额上一道粗疤，眼睛画成铜铃。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
    "hook": "",
    "looks": {},
-   "plan": "P01/F01",
+   "seed": 2026120108,
+   "plan": "P03/F03",
    "storyboard": true
   },
   {
@@ -238,11 +248,12 @@
     "他退进人堆深处"
    ],
    "handoff": "接 S08：画纸落回，疤正好压在画面正中；本镜起点：陈知白站在人堆边缘，右脚已后撤半步，重心不稳。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
    "looks": {
     "陈知白": "青衫书生"
    },
+   "seed": 2026120109,
    "plan": "P01/F01",
    "storyboard": true
   },
@@ -266,12 +277,13 @@
     "他半跪在地"
    ],
    "handoff": "接 S09：他退进人堆深处，只剩半张脸从两个肩膀之间露出来；本镜起点：陈知白转身，第一步已迈出，脚掌刚落在湿石板上。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
    "looks": {
     "陈知白": "青衫书生"
    },
-   "plan": "P01/F01",
+   "seed": 2026120110,
+   "plan": "P02/F02",
    "storyboard": true
   },
   {
@@ -294,10 +306,13 @@
     "掌心仍贴地"
    ],
    "handoff": "接 S10：他半跪在地，右掌撑住，掌心已破，血珠刚冒出来；本镜起点：右掌撑在石缝上，一道口子从虎口斜划到掌根，一线红正从伤口边缘渗出。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "青衫书生"
+   },
+   "seed": 2026120111,
+   "plan": "P03/F03",
    "storyboard": true
   },
   {
@@ -320,11 +335,12 @@
     "墙头只剩一片被挂住的青布角"
    ],
    "handoff": "接 S11：掌心仍贴地，红在石缝里散开；本镜起点：陈知白双手已扒住矮墙墙头，一只脚蹬在墙缝里，身体悬着。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
    "looks": {
     "陈知白": "青衫书生"
    },
+   "seed": 2026120112,
    "plan": "P01/F01",
    "storyboard": true
   },
@@ -348,12 +364,13 @@
     "他趴在坑底"
    ],
    "handoff": "接 S12：墙头只剩一片被挂住的青布角，随风抖；本镜起点：陈知白翻过墙脊，身体已越过墙沿，双脚悬空。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
    "looks": {
     "陈知白": "青衫书生"
    },
-   "plan": "P01/F01",
+   "seed": 2026120113,
+   "plan": "P02/F02",
    "storyboard": true
   },
   {
@@ -377,10 +394,13 @@
     "手指扣住绸缎一角"
    ],
    "handoff": "接 S13：他趴在坑底，半天没动，一只手撑在泥里；本镜起点：坑底一具尸首，脸朝下趴在泥里，一身泥，左脚赤着，右脚一只黑靴。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "青衫书生"
+   },
+   "seed": 2026120114,
+   "plan": "P03/F03",
    "storyboard": true
   },
   {
@@ -403,11 +423,12 @@
     "整件蟒袍垂在他手里"
    ],
    "handoff": "接 S14：手指扣住绸缎一角，泥从指缝里挤出来；本镜起点：陈知白半跪在泥里，右手攥着绸缎一角，泥水滴落。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
    "looks": {
     "陈知白": "青衫书生"
    },
+   "seed": 2026120115,
    "plan": "P01/F01",
    "storyboard": true
   },
@@ -432,10 +453,13 @@
     "画面焦点上移到坑沿——一双玄"
    ],
    "handoff": "接 S15：整件蟒袍垂在他手里，下摆拖在泥上，他仰头看着蟒首；本镜起点：坑边泥里滚着半块白玉，龙纹朝上，断口平直；他的右手正伸过去，指尖距玉半寸。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "坑外，一双玄色靴子停下。靴底沾着湿泥。",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "青衫书生"
+   },
+   "seed": 2026120116,
+   "plan": "P02/F02",
    "storyboard": true
   }
  ]

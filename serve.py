@@ -286,6 +286,20 @@ def _prop_alias(p):
     return out
 
 
+def vs_entries(p):
+    """视觉设定里的条目 -> [("人物"|"场景"|"道具", 名字)]，供资产库无图时先列出条目。"""
+    fp = os.path.join(pdir(p), "项目设定", "视觉设定.md")
+    out = []
+    if not os.path.exists(fp):
+        return out
+    km = {"人物": "人物", "地点": "场景", "道具": "道具"}
+    for ln in open(fp, encoding="utf-8"):
+        m = re.match(r"^##\s+(人物|地点|道具)\s*·\s*(.+?)\s*$", ln)
+        if m and (km[m.group(1)], m.group(2)) not in out:
+            out.append((km[m.group(1)], m.group(2)))
+    return out
+
+
 def refs_index(p):
     """一次性扫描全部首帧表，返回 name -> 引用镜头列表（人物/场景看 refs，道具看别名+refs）。"""
     idx = {}
@@ -326,8 +340,15 @@ def shots_meta(p, ep):
     spec = os.path.join(pdir(p), "镜头", f"首帧表_{ep}.json")
     if os.path.exists(spec):
         d = json.load(open(spec, encoding="utf-8"))
-        return [{"name": s["name"], "len": s.get("len", 124), "line": s.get("line", ""), "frame": s.get("frame", ""),
-                 "motion": s.get("motion", "")} for s in d["shots"]]
+        out = []
+        for s in d["shots"]:
+            x = dict(s)          # 全字段透传：refs/looks/anchors/handoff/continuity_en/seed/plan 前端都要用
+            x.setdefault("len", 124)
+            x.setdefault("line", "")
+            x.setdefault("frame", "")
+            x.setdefault("motion", "")
+            out.append(x)
+        return out
     sp = os.path.join(pdir(p), "镜头", f"shots_{ep}.json")
     if os.path.exists(sp):
         d = json.load(open(sp, encoding="utf-8"))
@@ -850,12 +871,18 @@ def build_overview(p):
                     "asr_ok": asrm.get("ok", 0), "asr_checked": asrm.get("checked", 0),
                     "cost_min": cost.get("total_min", 0), "cost_attempts": cost.get("total_attempts", 0),
                     "burn": burn_ok})
-    assets = {k: len([f for f in os.listdir(os.path.join(pdir(p), "资产", k))
-                      if f.lower().endswith((".png", ".jpg", ".jpeg"))]) if os.path.isdir(os.path.join(pdir(p), "资产", k)) else 0
-              for k in ("人物", "场景", "道具")}
+    vsc = {}
+    for kind, _nm in vs_entries(p):
+        vsc[kind] = vsc.get(kind, 0) + 1
+    assets_img = {k: len([f for f in os.listdir(os.path.join(pdir(p), "资产", k))
+                          if f.lower().endswith((".png", ".jpg", ".jpeg"))]) if os.path.isdir(os.path.join(pdir(p), "资产", k)) else 0
+                  for k in ("人物", "场景", "道具")}
+    # 有定妆图按图数，没有图时按视觉设定条目数——保证“这个项目要多少角色/场景”看得见
+    assets = {k: max(assets_img[k], vsc.get(k, 0)) for k in ("人物", "场景", "道具")}
     total = sum(e["shots"] for e in eps)
     done = {k: sum(e[k] for e in eps) for k in ("frames", "preview", "final")}
     return {"project": meta, "episodes": eps, "total_shots": total, "assets": assets,
+            "assets_img": assets_img,
             "preview_done": done["preview"], "final_done": done["final"], "frames_done": done["frames"],
             "totals": {"shots": total, "frames": {"done": done["frames"], "left": total - done["frames"]},
                        "preview": {"done": done["preview"], "left": total - done["preview"]},
@@ -1034,6 +1061,16 @@ class H(BaseHTTPRequestHandler):
                 nm2 = os.path.splitext(r["name"])[0]
                 key = nm2 if nm2 in rdx else nm2.replace("_定妆底图", "")
                 r["used"] = len(rdx.get(key, []))
+                r["has_image"] = True
+            # 无定妆图时先按视觉设定条目列出，保证资产库能看到全剧要用的角色/场景/道具
+            have = {(r["kind"], os.path.splitext(r["name"])[0]) for r in rows}
+            for kind, nm in vs_entries(p):
+                if (kind, nm) in have:
+                    continue
+                rows.append({"kind": kind, "name": nm + ".png", "url": "",
+                             "version": "", "versions": 0, "sha1": "", "has_image": False,
+                             "used": len(rdx.get(nm, []))})
+                sidx[nm] = len(rows) - 1
             return self.send_json({"assets": rows, "index": sidx})
         if u.path == "/api/comfy":
             if not p:

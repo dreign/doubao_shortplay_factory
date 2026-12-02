@@ -11,10 +11,12 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 回京马车 · 日",
-   "refs": [],
+   "refs": [
+    "回京马车"
+   ],
    "frame": "9:16 vertical, wide shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 官道笔直，马车颠簸。车帘半卷，外面是荒草和界碑，一块一块往后退。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "横移跟拍，保持人物在中轴",
+   "motion_en": "Lateral truck.",
    "line": "",
    "vo": "",
    "anchors": [
@@ -23,10 +25,11 @@
     "车帘半卷"
    ],
    "handoff": "开场：官道笔直，马车颠簸。车帘半卷，外面是荒草和界碑，一块一块往后。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
    "hook": "",
    "looks": {},
-   "plan": "P01/F01",
+   "seed": 2026122401,
+   "plan": "P02/F02",
    "storyboard": false
   },
   {
@@ -34,10 +37,15 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 回京马车 · 日",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "太后",
+    "摄政王",
+    "回京马车"
+   ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 摄政王与陈知白同乘。两人之间，隔着一只漆盒。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，稳定构图",
+   "motion_en": "Static camera, no movement.",
    "line": "摄政王：殿下，到了京城，要当殿验亲。  陈知白：本宫知道。  摄政王：太后的宗室，不会承认一个来历不明的……",
    "vo": "",
    "anchors": [
@@ -46,10 +54,15 @@
     "隔着一只漆盒"
    ],
    "handoff": "接 S01（全景：官道笔直，马车颠簸。车帘半卷，）；本镜：摄政王与陈知白同乘。两人之间，隔着一只漆盒。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, the Empress Dowager, the Regent).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "太后": "朝服",
+    "摄政王": "蟒袍"
+   },
+   "seed": 2026122402,
+   "plan": "P03/F03",
    "storyboard": false
   },
   {
@@ -57,10 +70,13 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 回京马车 · 日",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "回京马车"
+   ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白抬手，打断他。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
    "line": "陈知白：本宫也知道。  陈知白：所以本宫带了别的。",
    "vo": "",
    "anchors": [
@@ -68,9 +84,12 @@
     "打断他"
    ],
    "handoff": "接 S02（中景：摄政王与陈知白同乘。两人之间，）；本镜：陈知白抬手，打断他。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
-   "looks": {},
+   "looks": {
+    "陈知白": "钦差蟒袍"
+   },
+   "seed": 2026122403,
    "plan": "P01/F01",
    "storyboard": false
   },
@@ -79,10 +98,15 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 回京马车 · 日",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "摄政王",
+    "回京马车",
+    "半块玉"
+   ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 他打开漆盒，里面是那半块玉，还有一卷纸。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
    "line": "摄政王：这半块玉，您带了多久？  陈知白：一个月。  摄政王：一个月，够久了。  摄政王：玉只能证明先皇。  摄政王：不能证明您是太子。",
    "vo": "",
    "anchors": [
@@ -91,10 +115,14 @@
     "还有一卷纸"
    ],
    "handoff": "接 S03（近景：陈知白抬手，打断他。）；本镜：他打开漆盒，里面是那半块玉，还有一卷纸。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, the Regent).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "摄政王": "蟒袍"
+   },
+   "seed": 2026122404,
+   "plan": "P02/F02",
    "storyboard": false
   },
   {
@@ -102,10 +130,14 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 回京马车 · 日",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "摄政王",
+    "回京马车"
+   ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白把那卷纸展开，是一份科考试卷，纸边磨得起了毛。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，稳定构图",
+   "motion_en": "Static camera, no movement.",
    "line": "陈知白：王叔，您知道，本宫为什么会被诬陷舞弊吗？",
    "vo": "",
    "anchors": [
@@ -114,10 +146,14 @@
     "纸边磨得起了毛"
    ],
    "handoff": "接 S04（特写：他打开漆盒，里面是那半块玉，还）；本镜：陈知白把那卷纸展开，是一份科考试卷，纸边磨得起了毛。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, the Regent).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "摄政王": "蟒袍"
+   },
+   "seed": 2026122405,
+   "plan": "P03/F03",
    "storyboard": false
   },
   {
@@ -125,10 +161,14 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 回京马车 · 日",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "摄政王",
+    "回京马车"
+   ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 摄政王看着试卷上的字，眉头皱起。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
    "line": "摄政王：寒门出不了这样的字。  摄政王：因为……您是寒门？  陈知白：不。",
    "vo": "",
    "anchors": [
@@ -136,9 +176,13 @@
     "眉头皱起"
    ],
    "handoff": "接 S05（中景：陈知白把那卷纸展开，是一份科考）；本镜：摄政王看着试卷上的字，眉头皱起。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, the Regent).",
    "hook": "",
-   "looks": {},
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "摄政王": "蟒袍"
+   },
+   "seed": 2026122406,
    "plan": "P01/F01",
    "storyboard": false
   },
@@ -147,20 +191,26 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 回京马车 · 日",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "回京马车"
+   ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 他指着试卷上密密麻麻的墨字。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
    "line": "陈知白：因为本宫的字。",
    "vo": "",
    "anchors": [
     "他指着试卷上密密麻麻的墨"
    ],
    "handoff": "接 S06（近景：摄政王看着试卷上的字，眉头皱起）；本镜：他指着试卷上密密麻麻的墨字。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "钦差蟒袍"
+   },
+   "seed": 2026122407,
+   "plan": "P02/F02",
    "storyboard": false
   },
   {
@@ -168,10 +218,13 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 回京马车 · 日",
-   "refs": [],
+   "refs": [
+    "摄政王",
+    "回京马车"
+   ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 摄政王凑近，脸色一点一点变了。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
    "line": "",
    "vo": "摄政王（心声）：这笔画……  摄政王（心声）：这结构……  摄政王（心声）：这不是模仿。  摄政王（心声）：这是长在骨头里的。",
    "anchors": [
@@ -179,10 +232,13 @@
     "脸色一点一点变了"
    ],
    "handoff": "接 S07（特写：他指着试卷上密密麻麻的墨字。）；本镜：摄政王凑近，脸色一点一点变了。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (the Regent).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "摄政王": "蟒袍"
+   },
+   "seed": 2026122408,
+   "plan": "P03/F03",
    "storyboard": false
   },
   {
@@ -190,19 +246,27 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 回京马车 · 日",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "摄政王",
+    "回京马车"
+   ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白的声音很平。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，稳定构图",
+   "motion_en": "Static camera, no movement.",
    "line": "摄政王：殿下的字，是谁教的？  陈知白：一个先生。教了十年。  陈知白：后来他走了，没要束脩。  陈知白：先皇是书法大家。  陈知白：太子三岁起，临摹先皇的字。  陈知白：临了二十年。  陈知白：临到最后，笔锋长进了骨头里。",
    "vo": "",
    "anchors": [
     "陈知白的声音很平"
    ],
    "handoff": "接 S08（近景：摄政王凑近，脸色一点一点变了。）；本镜：陈知白的声音很平。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, the Regent).",
    "hook": "",
-   "looks": {},
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "摄政王": "蟒袍"
+   },
+   "seed": 2026122409,
    "plan": "P01/F01",
    "storyboard": false
   },
@@ -211,10 +275,14 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 回京马车 · 日",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "摄政王",
+    "回京马车"
+   ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 摄政王的手，按在试卷上，指腹压着那个“陈”字。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
    "line": "陈知白：所以本宫不能输。  摄政王：殿下。  摄政王：这字，臣见过。",
    "vo": "",
    "anchors": [
@@ -223,10 +291,14 @@
     "指腹压着那个“陈”字"
    ],
    "handoff": "接 S09（中景：陈知白的声音很平。）；本镜：摄政王的手，按在试卷上，指腹压着那个“陈”字。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, the Regent).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "摄政王": "蟒袍"
+   },
+   "seed": 2026122410,
+   "plan": "P02/F02",
    "storyboard": false
   },
   {
@@ -234,10 +306,13 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 回京马车 · 日",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "回京马车"
+   ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白的眼睛，动了一下。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
    "line": "陈知白：在哪见过？",
    "vo": "",
    "anchors": [
@@ -245,10 +320,13 @@
     "动了一下"
    ],
    "handoff": "接 S10（近景：摄政王的手，按在试卷上，指腹压）；本镜：陈知白的眼睛，动了一下。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "钦差蟒袍"
+   },
+   "seed": 2026122411,
+   "plan": "P03/F03",
    "storyboard": false
   },
   {
@@ -256,10 +334,14 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 回京马车 · 日",
-   "refs": [],
+   "refs": [
+    "摄政王",
+    "回京马车",
+    "圣旨（黄绫）"
+   ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 摄政王抬起头，眼神很复杂。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，稳定构图",
+   "motion_en": "Static camera, no movement.",
    "line": "摄政王：二十年前，先皇驾崩那夜。  摄政王：宫里传出过一道传位诏书。  摄政王：诏书上，就是这个字。",
    "vo": "",
    "anchors": [
@@ -267,9 +349,12 @@
     "眼神很复杂"
    ],
    "handoff": "接 S11（特写：陈知白的眼睛，动了一下。）；本镜：摄政王抬起头，眼神很复杂。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (the Regent).",
    "hook": "",
-   "looks": {},
+   "looks": {
+    "摄政王": "蟒袍"
+   },
+   "seed": 2026122412,
    "plan": "P01/F01",
    "storyboard": false
   },
@@ -278,10 +363,16 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 回京马车 · 日",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "太后",
+    "摄政王",
+    "回京马车",
+    "圣旨（黄绫）"
+   ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 马车晃了一下，车帘外的光扫过两人的脸。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
    "line": "陈知白：那道诏书，写的什么？  摄政王：传位皇长子，着摄政王辅政。  陈知白：传位诏书？  摄政王：诏书上写，传位皇长子。  陈知白：那诏书，现在在哪？  摄政王：烧了。  摄政王：太后烧的。臣看着她烧的。",
    "vo": "",
    "anchors": [
@@ -289,10 +380,15 @@
     "车帘外的光扫过两人的脸"
    ],
    "handoff": "接 S12（中景：摄政王抬起头，眼神很复杂。）；本镜：马车晃了一下，车帘外的光扫过两人的脸。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, the Empress Dowager, the Regent).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "太后": "朝服",
+    "摄政王": "蟒袍"
+   },
+   "seed": 2026122413,
+   "plan": "P02/F02",
    "storyboard": false
   },
   {
@@ -300,10 +396,15 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 回京马车 · 日",
-   "refs": [],
+   "refs": [
+    "太后",
+    "摄政王",
+    "回京马车",
+    "圣旨（黄绫）"
+   ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 摄政王的声音，低下去。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
    "line": "摄政王：可第二天，太后拿出另一道诏书。  摄政王：说先皇临终改立，传位幼弟，由她摄政。  摄政王：两道诏书，同一个笔迹。",
    "vo": "",
    "anchors": [
@@ -311,10 +412,14 @@
     "低下去"
    ],
    "handoff": "接 S13（特写：马车晃了一下，车帘外的光扫过两）；本镜：摄政王的声音，低下去。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (the Empress Dowager, the Regent).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "太后": "朝服",
+    "摄政王": "蟒袍"
+   },
+   "seed": 2026122414,
+   "plan": "P03/F03",
    "storyboard": false
   },
   {
@@ -322,10 +427,15 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 回京马车 · 日",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "太后",
+    "摄政王",
+    "回京马车"
+   ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白的手，慢慢攥紧。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
    "line": "陈知白：太后说，哪一道是假的？  摄政王：她说，传位皇长子的那道，是伪造的。  摄政王：她说，是太子党伪造的。",
    "vo": "",
    "anchors": [
@@ -333,9 +443,14 @@
     "慢慢攥紧"
    ],
    "handoff": "接 S14（近景：摄政王的声音，低下去。）；本镜：陈知白的手，慢慢攥紧。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, the Empress Dowager, the Regent).",
    "hook": "",
-   "looks": {},
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "太后": "朝服",
+    "摄政王": "蟒袍"
+   },
+   "seed": 2026122415,
    "plan": "P01/F01",
    "storyboard": false
   },
@@ -344,10 +459,14 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 回京马车 · 日",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "摄政王",
+    "回京马车"
+   ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 车厢里静了很久。只有车轮碾过石子的声音。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，稳定构图",
+   "motion_en": "Static camera, no movement.",
    "line": "陈知白：王叔。  陈知白：您信哪一道？",
    "vo": "",
    "anchors": [
@@ -355,10 +474,14 @@
     "只有车轮碾过石子的声音"
    ],
    "handoff": "接 S15（特写：陈知白的手，慢慢攥紧。）；本镜：车厢里静了很久。只有车轮碾过石子的声音。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, the Regent).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "摄政王": "蟒袍"
+   },
+   "seed": 2026122416,
+   "plan": "P02/F02",
    "storyboard": false
   },
   {
@@ -366,10 +489,13 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 回京马车 · 日",
-   "refs": [],
+   "refs": [
+    "摄政王",
+    "回京马车"
+   ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 摄政王看着他，没有立刻回答。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
    "line": "摄政王：臣信，能坐稳的那一道。",
    "vo": "",
    "anchors": [
@@ -377,10 +503,13 @@
     "没有立刻回答"
    ],
    "handoff": "接 S16（中景：车厢里静了很久。只有车轮碾过石）；本镜：摄政王看着他，没有立刻回答。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (the Regent).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "摄政王": "蟒袍"
+   },
+   "seed": 2026122417,
+   "plan": "P03/F03",
    "storyboard": false
   },
   {
@@ -388,10 +517,14 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 回京马车 · 日",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "摄政王",
+    "回京马车"
+   ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白笑了，笑得很淡。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
    "line": "陈知白：王叔，您真是个实在人。  陈知白：那本宫就让你看看，本宫坐不坐得稳。",
    "vo": "",
    "anchors": [
@@ -399,9 +532,13 @@
     "笑得很淡"
    ],
    "handoff": "接 S17（近景：摄政王看着他，没有立刻回答。）；本镜：陈知白笑了，笑得很淡。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, the Regent).",
    "hook": "马车外，京城城墙的轮廓，从地平线上压了过来。",
-   "looks": {},
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "摄政王": "蟒袍"
+   },
+   "seed": 2026122418,
    "plan": "P01/F01",
    "storyboard": false
   }

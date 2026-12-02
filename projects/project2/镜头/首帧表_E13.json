@@ -11,10 +11,14 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 县衙回廊 · 夜",
-   "refs": [],
+   "refs": [
+    "县衙回廊",
+    "半块玉",
+    "拓片"
+   ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 半块玉压在拓片上。玉的正面，断口处的笔画缺了一半。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
    "line": "",
    "vo": "",
    "anchors": [
@@ -23,10 +27,11 @@
     "断口处的笔画缺了一半"
    ],
    "handoff": "开场：半块玉压在拓片上。玉的正面，断口处的笔画缺了一半。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
    "hook": "",
    "looks": {},
-   "plan": "P01/F01",
+   "seed": 2026121301,
+   "plan": "P02/F02",
    "storyboard": false
   },
   {
@@ -34,10 +39,14 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 县衙回廊 · 夜",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "县衙回廊",
+    "拓片"
+   ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 拓片露出的那一半——承天启运。四字俱全，笔笔饱满。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
    "line": "",
    "vo": "陈知白（心声）：拓片上是整四个字。  陈知白（心声）：我手里这块，只剩残笔。",
    "anchors": [
@@ -46,10 +55,13 @@
     "笔笔饱满"
    ],
    "handoff": "接 S01（特写：半块玉压在拓片上。玉的正面，断）；本镜：拓片露出的那一半——承天启运。四字俱全，笔笔饱满。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "钦差蟒袍"
+   },
+   "seed": 2026121302,
+   "plan": "P03/F03",
    "storyboard": false
   },
   {
@@ -57,10 +69,12 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 县衙回廊 · 夜",
-   "refs": [],
+   "refs": [
+    "县衙回廊"
+   ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 他把玉翻过来，对着月光。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
    "line": "",
    "vo": "",
    "anchors": [
@@ -68,9 +82,10 @@
     "对着月光"
    ],
    "handoff": "接 S02（特写：拓片露出的那一半——承天启运。）；本镜：他把玉翻过来，对着月光。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
    "hook": "",
    "looks": {},
+   "seed": 2026121303,
    "plan": "P01/F01",
    "storyboard": false
   },
@@ -79,10 +94,14 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 县衙回廊 · 夜",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "太后",
+    "县衙回廊"
+   ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 背面凹刻，只有几道断开的笔画，认不出是什么字。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
    "line": "",
    "vo": "陈知白（心声）：背面还有字。  陈知白（心声）：可这半块看不出全貌。另一半，在太后手里。",
    "anchors": [
@@ -91,10 +110,14 @@
     "认不出是什么字"
    ],
    "handoff": "接 S03（近景：他把玉翻过来，对着月光。）；本镜：背面凹刻，只有几道断开的笔画，认不出是什么字。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, the Empress Dowager).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "太后": "朝服"
+   },
+   "seed": 2026121304,
+   "plan": "P02/F02",
    "storyboard": false
   },
   {
@@ -102,10 +125,15 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 县衙回廊 · 夜",
-   "refs": [],
+   "refs": [
+    "沈照夜",
+    "太后",
+    "县衙回廊",
+    "拓片"
+   ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 沈照夜的手指，点在拓片的边缘。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，稳定构图",
+   "motion_en": "Static camera, no movement.",
    "line": "沈照夜：正面是国号，背面是储君之位。  沈照夜：太后手里那半块，只有正面的半截字。  沈照夜：她能临朝，却始终名不正。",
    "vo": "",
    "anchors": [
@@ -113,10 +141,14 @@
     "点在拓片的边缘"
    ],
    "handoff": "接 S04（特写：背面凹刻，只有几道断开的笔画，）；本镜：沈照夜的手指，点在拓片的边缘。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Shen Zhaoye, the Empress Dowager).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "沈照夜": "素衣医女",
+    "太后": "朝服"
+   },
+   "seed": 2026121305,
+   "plan": "P03/F03",
    "storyboard": false
   },
   {
@@ -124,19 +156,27 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 县衙回廊 · 夜",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "沈照夜",
+    "县衙回廊"
+   ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白把玉握紧。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
    "line": "陈知白：找了二十年，死了多少人？  沈照夜：数不清。  陈知白：所以她要找另一半。  沈照夜：找了二十年。  陈知白：找得死人。  沈照夜：不止死人。死的是知道这玉存在的人。",
    "vo": "",
    "anchors": [
     "陈知白把玉握紧"
    ],
    "handoff": "接 S05（中景：沈照夜的手指，点在拓片的边缘。）；本镜：陈知白把玉握紧。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
    "hook": "",
-   "looks": {},
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "沈照夜": "素衣医女"
+   },
+   "seed": 2026121306,
    "plan": "P01/F01",
    "storyboard": false
   },
@@ -145,10 +185,15 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 县衙回廊 · 夜",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "沈照夜",
+    "县衙回廊",
+    "半块玉"
+   ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 他抬起头，月光落在他脸上。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，稳定构图",
+   "motion_en": "Static camera, no movement.",
    "line": "陈知白：你说我是太子。  沈照夜：我没说。  沈照夜：是这半块玉说的。",
    "vo": "",
    "anchors": [
@@ -156,10 +201,14 @@
     "月光落在他脸上"
    ],
    "handoff": "接 S06（近景：陈知白把玉握紧。）；本镜：他抬起头，月光落在他脸上。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "沈照夜": "素衣医女"
+   },
+   "seed": 2026121307,
+   "plan": "P02/F02",
    "storyboard": false
   },
   {
@@ -167,10 +216,13 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 县衙回廊 · 夜",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "县衙回廊"
+   ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白的脸，一半在月里，一半在暗处。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
    "line": "陈知白：荒唐。",
    "vo": "陈知白（心声）：一个被通缉的穷秀才，是太子？  陈知白（心声）：荒唐。",
    "anchors": [
@@ -179,10 +231,13 @@
     "一半在暗处"
    ],
    "handoff": "接 S07（中景：他抬起头，月光落在他脸上。）；本镜：陈知白的脸，一半在月里，一半在暗处。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "钦差蟒袍"
+   },
+   "seed": 2026121308,
+   "plan": "P03/F03",
    "storyboard": false
   },
   {
@@ -190,10 +245,13 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 县衙回廊 · 夜",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "县衙回廊"
+   ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 可他的手，一直没松开。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
    "line": "",
    "vo": "陈知白（心声）：可如果我真是……  陈知白（心声）：那诬我舞弊的人，就不是怕我中举。",
    "anchors": [
@@ -201,9 +259,12 @@
     "一直没松开"
    ],
    "handoff": "接 S08（特写：陈知白的脸，一半在月里，一半在）；本镜：可他的手，一直没松开。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
-   "looks": {},
+   "looks": {
+    "陈知白": "钦差蟒袍"
+   },
+   "seed": 2026121309,
    "plan": "P01/F01",
    "storyboard": false
   },
@@ -212,10 +273,14 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 县衙回廊 · 夜",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "沈照夜",
+    "县衙回廊"
+   ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 他忽然笑了，笑得发冷。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，稳定构图",
+   "motion_en": "Static camera, no movement.",
    "line": "沈照夜：你笑什么？  陈知白：笑我自己。  陈知白：他们是怕我活着。  沈照夜：寒门会元，年年都有。  沈照夜：可长得像先皇的寒门会元，二十年出一个。",
    "vo": "",
    "anchors": [
@@ -223,10 +288,14 @@
     "笑得发冷"
    ],
    "handoff": "接 S09（近景：可他的手，一直没松开。）；本镜：他忽然笑了，笑得发冷。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "沈照夜": "素衣医女"
+   },
+   "seed": 2026121310,
+   "plan": "P02/F02",
    "storyboard": false
   },
   {
@@ -234,20 +303,28 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 县衙回廊 · 夜",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "沈照夜",
+    "县衙回廊"
+   ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白的手一僵。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
    "line": "陈知白：我娘没见过先皇。  陈知白：她要是见过，会不会早告诉我？  陈知白：像先皇？  沈照夜：你没照过镜子吗？  陈知白：照过。  陈知白：我娘不让照。  陈知白：她说，镜子这东西，会把穷照得更清楚。",
    "vo": "",
    "anchors": [
     "陈知白的手一僵"
    ],
    "handoff": "接 S10（中景：他忽然笑了，笑得发冷。）；本镜：陈知白的手一僵。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "沈照夜": "素衣医女"
+   },
+   "seed": 2026121311,
+   "plan": "P03/F03",
    "storyboard": false
   },
   {
@@ -255,10 +332,13 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 县衙回廊 · 夜",
-   "refs": [],
+   "refs": [
+    "沈照夜",
+    "县衙回廊"
+   ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 沈照夜沉默了一下，从怀里又取出一卷旧画，缓缓展开。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，稳定构图",
+   "motion_en": "Static camera, no movement.",
    "line": "",
    "vo": "",
    "anchors": [
@@ -267,9 +347,12 @@
     "缓缓展开"
    ],
    "handoff": "接 S11（特写：陈知白的手一僵。）；本镜：沈照夜沉默了一下，从怀里又取出一卷旧画，缓缓展开。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Shen Zhaoye).",
    "hook": "",
-   "looks": {},
+   "looks": {
+    "沈照夜": "素衣医女"
+   },
+   "seed": 2026121312,
    "plan": "P01/F01",
    "storyboard": false
   },
@@ -278,10 +361,14 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 县衙回廊 · 夜",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "沈照夜",
+    "县衙回廊"
+   ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 画上是个年轻男子，眉眼清瘦，穿一件半旧的常服，手里握着一卷书。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
    "line": "沈照夜：先皇。二十岁时的先皇。  沈照夜：画是他自己画的。他画自己，画了三十七张。",
    "vo": "陈知白（心声）：这是……",
    "anchors": [
@@ -290,10 +377,14 @@
     "穿一件半旧的常服"
    ],
    "handoff": "接 S12（中景：沈照夜沉默了一下，从怀里又取出）；本镜：画上是个年轻男子，眉眼清瘦，穿一件半旧的常服，手里握。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "素色常服",
+    "沈照夜": "素衣医女"
+   },
+   "seed": 2026121313,
+   "plan": "P02/F02",
    "storyboard": false
   },
   {
@@ -301,10 +392,15 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 县衙回廊 · 夜",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "沈照夜",
+    "县衙回廊",
+    "夹带纸条"
+   ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白后退半步，扶住廊柱。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "横移跟拍，保持人物在中轴",
+   "motion_en": "Lateral truck.",
    "line": "陈知白：巧合。  沈照夜：巧合会让你被人塞纸条？  沈照夜：巧合会让你被通缉？  沈照夜：巧合会让一个兵部的人，带着玉死在你脚下？",
    "vo": "",
    "anchors": [
@@ -312,10 +408,14 @@
     "扶住廊柱"
    ],
    "handoff": "接 S13（特写：画上是个年轻男子，眉眼清瘦，穿）；本镜：陈知白后退半步，扶住廊柱。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "沈照夜": "素衣医女"
+   },
+   "seed": 2026121314,
+   "plan": "P03/F03",
    "storyboard": false
   },
   {
@@ -323,10 +423,15 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 县衙回廊 · 夜",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "沈照夜",
+    "县衙回廊",
+    "拓片"
+   ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 她把画卷起，连同拓片一起塞进他手里。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，稳定构图",
+   "motion_en": "Static camera, no movement.",
    "line": "沈照夜：大人，您怕吗？  陈知白：怕。  陈知白：可怕也得走。  沈照夜：大人，三日后，你要么是太子，要么是死囚。  沈照夜：没有第三条路。",
    "vo": "",
    "anchors": [
@@ -334,9 +439,13 @@
     "连同拓片一起塞进他手里"
    ],
    "handoff": "接 S14（近景：陈知白后退半步，扶住廊柱。）；本镜：她把画卷起，连同拓片一起塞进他手里。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
    "hook": "",
-   "looks": {},
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "沈照夜": "素衣医女"
+   },
+   "seed": 2026121315,
    "plan": "P01/F01",
    "storyboard": false
   },
@@ -345,10 +454,16 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 县衙回廊 · 夜",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "沈照夜",
+    "县衙回廊",
+    "半块玉",
+    "拓片"
+   ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白低头看手里的东西——一卷画，一张拓片，半块玉。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
    "line": "陈知白：那你说，我该选哪条？  沈照夜：你早就选了。  沈照夜：从你穿上那身衣服开始。",
    "vo": "",
    "anchors": [
@@ -357,10 +472,14 @@
     "半块玉"
    ],
    "handoff": "接 S15（中景：她把画卷起，连同拓片一起塞进他）；本镜：陈知白低头看手里的东西——一卷画，一张拓片，半块玉。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "沈照夜": "素衣医女"
+   },
+   "seed": 2026121316,
+   "plan": "P02/F02",
    "storyboard": false
   },
   {
@@ -368,10 +487,12 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 县衙回廊 · 夜",
-   "refs": [],
+   "refs": [
+    "县衙回廊"
+   ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 他的手，把三样东西一样一样收进怀里，收得很慢，很稳。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
    "line": "",
    "vo": "",
    "anchors": [
@@ -380,10 +501,11 @@
     "收得很慢"
    ],
    "handoff": "接 S16（近景：陈知白低头看手里的东西——一卷）；本镜：他的手，把三样东西一样一样收进怀里，收得很慢，很稳。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
    "hook": "",
    "looks": {},
-   "plan": "P01/F01",
+   "seed": 2026121317,
+   "plan": "P03/F03",
    "storyboard": false
   },
   {
@@ -391,10 +513,15 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 县衙回廊 · 夜",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "沈照夜",
+    "县衙回廊",
+    "夹带纸条"
+   ],
    "frame": "9:16 vertical, wide shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 天边泛白。廊下的灯，始终没点。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "缓拉远，带出空间关系",
+   "motion_en": "Slow pull-back.",
    "line": "陈知白：沈照夜。  沈照夜：嗯？  陈知白：那张纸条，你为什么塞得那么稳？",
    "vo": "她没有回答，转身走了。",
    "anchors": [
@@ -403,9 +530,13 @@
     "始终没点"
    ],
    "handoff": "接 S17（特写：他的手，把三样东西一样一样收进）；本镜：天边泛白。廊下的灯，始终没点。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
    "hook": "明日，真钦差到。",
-   "looks": {},
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "沈照夜": "素衣医女"
+   },
+   "seed": 2026121318,
    "plan": "P01/F01",
    "storyboard": false
   }

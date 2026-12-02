@@ -11,10 +11,12 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 乱葬岗 · 日",
-   "refs": [],
+   "refs": [
+    "城外乱坟（陈父坟）"
+   ],
    "frame": "9:16 vertical, wide shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 荒草齐腰，风一过，草浪一层层翻。坟包一个挨一个，没有碑。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "缓拉远，带出空间关系",
+   "motion_en": "Slow pull-back.",
    "line": "",
    "vo": "",
    "anchors": [
@@ -23,10 +25,11 @@
     "草浪一层层翻"
    ],
    "handoff": "开场：荒草齐腰，风一过，草浪一层层翻。坟包一个挨一个，没有碑。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
    "hook": "",
    "looks": {},
-   "plan": "P01/F01",
+   "seed": 2026122301,
+   "plan": "P02/F02",
    "storyboard": false
   },
   {
@@ -34,10 +37,13 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 乱葬岗 · 日",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "城外乱坟（陈父坟）"
+   ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白提着酒，走到一个新一点的土包前，停下。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "横移跟拍，保持人物在中轴",
+   "motion_en": "Lateral truck.",
    "line": "",
    "vo": "",
    "anchors": [
@@ -46,10 +52,13 @@
     "停下"
    ],
    "handoff": "接 S01（全景：荒草齐腰，风一过，草浪一层层翻）；本镜：陈知白提着酒，走到一个新一点的土包前，停下。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "钦差蟒袍"
+   },
+   "seed": 2026122302,
+   "plan": "P03/F03",
    "storyboard": false
   },
   {
@@ -57,10 +66,14 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 乱葬岗 · 日",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "城外乱坟（陈父坟）",
+    "木牌"
+   ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 土包上插着一块木牌，字被雨水泡花了，只剩一个“陈”字。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
    "line": "陈知白：这块牌子，是谁插的？  陈知白：字都泡花了。",
    "vo": "",
    "anchors": [
@@ -69,9 +82,12 @@
     "只剩一个“陈”字"
    ],
    "handoff": "接 S02（中景：陈知白提着酒，走到一个新一点的）；本镜：土包上插着一块木牌，字被雨水泡花了，只剩一个“陈”字。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
-   "looks": {},
+   "looks": {
+    "陈知白": "钦差蟒袍"
+   },
+   "seed": 2026122303,
    "plan": "P01/F01",
    "storyboard": false
   },
@@ -80,10 +96,13 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 乱葬岗 · 日",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "城外乱坟（陈父坟）"
+   ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 他跪下，把酒洒在土上。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "横移跟拍，保持人物在中轴",
+   "motion_en": "Lateral truck.",
    "line": "陈知白：这酒，是您爱喝的那种。  陈知白：我记着。  陈知白：爹，儿子中了会元。  陈知白：三场考完，放榜第一。  陈知白：您要是看见了，准得把那半坛酒喝光。",
    "vo": "",
    "anchors": [
@@ -91,10 +110,13 @@
     "把酒洒在土上"
    ],
    "handoff": "接 S03（近景：土包上插着一块木牌，字被雨水泡）；本镜：他跪下，把酒洒在土上。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "钦差蟒袍"
+   },
+   "seed": 2026122304,
+   "plan": "P02/F02",
    "storyboard": false
   },
   {
@@ -102,10 +124,14 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 乱葬岗 · 日",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "城外乱坟（陈父坟）",
+    "夹带纸条"
+   ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 风吹过草叶，沙沙响。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
    "line": "陈知白：儿子给您带酒了。  陈知白：可儿子的会元，是假的。  陈知白：一张纸条，把我从榜上划了下来。  陈知白：那天我跑出贡院，鞋都跑丢了一只。",
    "vo": "",
    "anchors": [
@@ -113,10 +139,13 @@
     "沙沙响"
    ],
    "handoff": "接 S04（中景：他跪下，把酒洒在土上。）；本镜：风吹过草叶，沙沙响。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "钦差蟒袍"
+   },
+   "seed": 2026122305,
+   "plan": "P03/F03",
    "storyboard": false
   },
   {
@@ -124,10 +153,13 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 乱葬岗 · 日",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "城外乱坟（陈父坟）"
+   ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 他低下头，声音有点哑。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
    "line": "陈知白：您信吗？  陈知白：我知道您不信。  陈知白：现在，儿子是真的太子了。  陈知白：您信吗？",
    "vo": "",
    "anchors": [
@@ -135,9 +167,12 @@
     "声音有点哑"
    ],
    "handoff": "接 S05（特写：风吹过草叶，沙沙响。）；本镜：他低下头，声音有点哑。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
-   "looks": {},
+   "looks": {
+    "陈知白": "钦差蟒袍"
+   },
+   "seed": 2026122306,
    "plan": "P01/F01",
    "storyboard": false
   },
@@ -146,10 +181,13 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 乱葬岗 · 日",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "城外乱坟（陈父坟）"
+   ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 草叶贴着他的膝盖，一动不动。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
    "line": "",
    "vo": "陈知白（心声）：不信。  陈知白（心声）：爹一辈子老实，最恨骗子。",
    "anchors": [
@@ -157,10 +195,13 @@
     "一动不动"
    ],
    "handoff": "接 S06（近景：他低下头，声音有点哑。）；本镜：草叶贴着他的膝盖，一动不动。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "钦差蟒袍"
+   },
+   "seed": 2026122307,
+   "plan": "P02/F02",
    "storyboard": false
   },
   {
@@ -168,10 +209,13 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 乱葬岗 · 日",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "城外乱坟（陈父坟）"
+   ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 他笑了，笑着笑着，眼睛红了。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
    "line": "陈知白：爹，儿子知道您不信。  陈知白：可儿子想告诉您，那些害您的人，儿子一个一个，都收拾了。",
    "vo": "",
    "anchors": [
@@ -180,10 +224,13 @@
     "眼睛红了"
    ],
    "handoff": "接 S07（特写：草叶贴着他的膝盖，一动不动。）；本镜：他笑了，笑着笑着，眼睛红了。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "钦差蟒袍"
+   },
+   "seed": 2026122308,
+   "plan": "P03/F03",
    "storyboard": false
   },
   {
@@ -191,10 +238,16 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 乱葬岗 · 日",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "周德海",
+    "李大人（李崇）",
+    "太后",
+    "城外乱坟（陈父坟）"
+   ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 他伸出手，一根一根数。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，稳定构图",
+   "motion_en": "Static camera, no movement.",
    "line": "陈知白：儿子数给您听。  陈知白：一个一个，都数给您听。  陈知白：周德海死了。  陈知白：李大人关着。  陈知白：太后……也快了。  陈知白：还有一个人，儿子还没找着。  陈知白：让周德海塞字条的那个“中丞”。",
    "vo": "",
    "anchors": [
@@ -202,9 +255,15 @@
     "一根一根数"
    ],
    "handoff": "接 S08（近景：他笑了，笑着笑着，眼睛红了。）；本镜：他伸出手，一根一根数。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhou Dehai, Li Chong, the Empress Dowager).",
    "hook": "",
-   "looks": {},
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "周德海": "青袍县令",
+    "李大人（李崇）": "绯袍",
+    "太后": "朝服"
+   },
+   "seed": 2026122309,
    "plan": "P01/F01",
    "storyboard": false
   },
@@ -213,10 +272,13 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 乱葬岗 · 日",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "城外乱坟（陈父坟）"
+   ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 他的手停在半空，慢慢收回。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
    "line": "陈知白：您教我的，读书是为了明理，明理是为了做人。  陈知白：儿子没忘。  陈知白：儿子只是……换了一种方式做人。  陈知白：爹，您别怪我。",
    "vo": "",
    "anchors": [
@@ -224,10 +286,13 @@
     "慢慢收回"
    ],
    "handoff": "接 S09（中景：他伸出手，一根一根数。）；本镜：他的手停在半空，慢慢收回。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "钦差蟒袍"
+   },
+   "seed": 2026122310,
+   "plan": "P02/F02",
    "storyboard": false
   },
   {
@@ -235,10 +300,13 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 乱葬岗 · 日",
-   "refs": [],
+   "refs": [
+    "城外乱坟（陈父坟）",
+    "木牌"
+   ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 他伸手去扶那块木牌，手指碰到土。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
    "line": "",
    "vo": "",
    "anchors": [
@@ -246,10 +314,11 @@
     "手指碰到土"
    ],
    "handoff": "接 S10（特写：他的手停在半空，慢慢收回。）；本镜：他伸手去扶那块木牌，手指碰到土。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
    "hook": "",
    "looks": {},
-   "plan": "P01/F01",
+   "seed": 2026122311,
+   "plan": "P03/F03",
    "storyboard": false
   },
   {
@@ -257,10 +326,13 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 乱葬岗 · 日",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "城外乱坟（陈父坟）"
+   ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 他的手停住了。土是松的。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
    "line": "陈知白：这土，去年还是实的。",
    "vo": "陈知白（心声）：这土……  陈知白（心声）：这土被人翻过。  陈知白（心声）：翻了不止一次。",
    "anchors": [
@@ -268,9 +340,12 @@
     "土是松的"
    ],
    "handoff": "接 S11（近景：他伸手去扶那块木牌，手指碰到土）；本镜：他的手停住了。土是松的。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
-   "looks": {},
+   "looks": {
+    "陈知白": "钦差蟒袍"
+   },
+   "seed": 2026122312,
    "plan": "P01/F01",
    "storyboard": false
   },
@@ -279,10 +354,12 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 乱葬岗 · 日",
-   "refs": [],
+   "refs": [
+    "城外乱坟（陈父坟）"
+   ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 他跪直身子，双手往下扒。土很松，一扒就开。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，稳定构图",
+   "motion_en": "Static camera, no movement.",
    "line": "",
    "vo": "",
    "anchors": [
@@ -291,10 +368,11 @@
     "土很松"
    ],
    "handoff": "接 S12（特写：他的手停住了。土是松的。）；本镜：他跪直身子，双手往下扒。土很松，一扒就开。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
    "hook": "",
    "looks": {},
-   "plan": "P01/F01",
+   "seed": 2026122313,
+   "plan": "P02/F02",
    "storyboard": false
   },
   {
@@ -302,10 +380,15 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 乱葬岗 · 日",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "陈父",
+    "城外乱坟（陈父坟）",
+    "旧布鞋"
+   ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 土里没有尸骨。只有一只旧布鞋，鞋底磨穿了，鞋帮上补着一块青布。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
    "line": "",
    "vo": "陈知白（心声）：这只鞋……  陈知白（心声）：我爹的鞋。  陈知白（心声）：梦里那只，也是这一只。",
    "anchors": [
@@ -314,10 +397,14 @@
     "鞋底磨穿了"
    ],
    "handoff": "接 S13（中景：他跪直身子，双手往下扒。土很松）；本镜：土里没有尸骨。只有一只旧布鞋，鞋底磨穿了，鞋帮上补着。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Chen's father).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "陈父": "粗布短褐"
+   },
+   "seed": 2026122314,
+   "plan": "P03/F03",
    "storyboard": false
   },
   {
@@ -325,10 +412,13 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 乱葬岗 · 日",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "城外乱坟（陈父坟）"
+   ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 他把鞋捧起来，手在抖。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
    "line": "陈知白：鞋在这儿，人呢？  陈知白：爹，您留下鞋，是让我找您，还是让我别找？  陈知白：爹。  陈知白：您在哪儿？",
    "vo": "",
    "anchors": [
@@ -336,9 +426,12 @@
     "手在抖"
    ],
    "handoff": "接 S14（特写：土里没有尸骨。只有一只旧布鞋，）；本镜：他把鞋捧起来，手在抖。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
-   "looks": {},
+   "looks": {
+    "陈知白": "钦差蟒袍"
+   },
+   "seed": 2026122315,
    "plan": "P01/F01",
    "storyboard": false
   },
@@ -347,10 +440,14 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 乱葬岗 · 日",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "城外乱坟（陈父坟）",
+    "木牌"
+   ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 木牌被他扒出来，翻过来。背面刻着一行字，刻得很深，一笔一划。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
    "line": "陈知白：爹，您写字的手，我认得。",
    "vo": "",
    "anchors": [
@@ -359,10 +456,13 @@
     "背面刻着一行字"
    ],
    "handoff": "接 S15（近景：他把鞋捧起来，手在抖。）；本镜：木牌被他扒出来，翻过来。背面刻着一行字，刻得很深，一。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "钦差蟒袍"
+   },
+   "seed": 2026122316,
+   "plan": "P02/F02",
    "storyboard": false
   },
   {
@@ -370,10 +470,13 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 乱葬岗 · 日",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "城外乱坟（陈父坟）"
+   ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白的脸，一点一点白了。他张了张嘴，没有声音。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
    "line": "陈知白：爹。  陈知白：您还活着？  陈知白：那您为什么不回来？",
    "vo": "",
    "anchors": [
@@ -382,10 +485,13 @@
     "他张了张嘴"
    ],
    "handoff": "接 S16（特写：木牌被他扒出来，翻过来。背面刻）；本镜：陈知白的脸，一点一点白了。他张了张嘴，没有声音。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "钦差蟒袍"
+   },
+   "seed": 2026122317,
+   "plan": "P03/F03",
    "storyboard": false
   },
   {
@@ -393,10 +499,12 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 乱葬岗 · 日",
-   "refs": [],
+   "refs": [
+    "城外乱坟（陈父坟）"
+   ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 他站起来，把鞋塞进怀里，转身就往县城跑，袍角在草里拖出一道痕。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "手持跟拍，轻微晃动",
+   "motion_en": "Follow shot. Handheld drift.",
    "line": "",
    "vo": "",
    "anchors": [
@@ -405,9 +513,10 @@
     "转身就往县城跑"
    ],
    "handoff": "接 S17（特写：陈知白的脸，一点一点白了。他张）；本镜：他站起来，把鞋塞进怀里，转身就往县城跑，袍角在草里拖。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
    "hook": "",
    "looks": {},
+   "seed": 2026122318,
    "plan": "P01/F01",
    "storyboard": false
   },
@@ -416,10 +525,14 @@
    "len": 192,
    "sec": "SC002",
    "loc": "内 · 县衙大牢 · 日",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "陈母",
+    "县衙大牢"
+   ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 牢道尽头，那个披头散发的婆子还蹲在角落里，抱着膝盖，一遍一遍地哼。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，稳定构图",
+   "motion_en": "Static camera, no movement.",
    "line": "陈知白：娘，儿子来接您了。  陈知白：儿子有钱了，有衣裳了。  疯婆子：原来姹紫嫣红开遍……似这般都付与断井颓垣……",
    "vo": "",
    "anchors": [
@@ -428,10 +541,14 @@
     "抱着膝盖"
    ],
    "handoff": "接 S18（中景：他站起来，把鞋塞进怀里，转身就）；本镜：牢道尽头，那个披头散发的婆子还蹲在角落里，抱着膝盖，。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Chen's mother).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "陈母": "囚服"
+   },
+   "seed": 2026122319,
+   "plan": "P02/F02",
    "storyboard": false
   },
   {
@@ -439,10 +556,13 @@
    "len": 192,
    "sec": "SC002",
    "loc": "内 · 县衙大牢 · 日",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "县衙大牢"
+   ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白在她面前跪下，膝盖砸在湿地上。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "横移跟拍，保持人物在中轴",
+   "motion_en": "Lateral truck.",
    "line": "陈知白：娘。  陈知白：娘，是我。  陈知白：我是知白。  陈知白：我回来了。  陈知白：我穿着新衣裳回来的。",
    "vo": "哼唱停了。",
    "anchors": [
@@ -450,10 +570,13 @@
     "膝盖砸在湿地上"
    ],
    "handoff": "接 S19（中景：牢道尽头，那个披头散发的婆子还）；本镜：陈知白在她面前跪下，膝盖砸在湿地上。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "钦差蟒袍"
+   },
+   "seed": 2026122320,
+   "plan": "P03/F03",
    "storyboard": false
   },
   {
@@ -461,10 +584,14 @@
    "len": 192,
    "sec": "SC002",
    "loc": "内 · 县衙大牢 · 日",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "陈母",
+    "县衙大牢"
+   ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 婆子的手，抖着抬起来，停在半空。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
    "line": "疯婆子：知白？  疯婆子：知白今年，该考了。",
    "vo": "",
    "anchors": [
@@ -473,9 +600,13 @@
     "停在半空"
    ],
    "handoff": "接 S20（近景：陈知白在她面前跪下，膝盖砸在湿）；本镜：婆子的手，抖着抬起来，停在半空。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Chen's mother).",
    "hook": "婆子慢慢抬起头。她的眼睛浑浊，看了他很久，忽然伸出手，摸他的脸。",
-   "looks": {},
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "陈母": "囚服"
+   },
+   "seed": 2026122321,
    "plan": "P01/F01",
    "storyboard": false
   }

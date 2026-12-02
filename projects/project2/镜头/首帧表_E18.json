@@ -11,10 +11,13 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 县衙门口 · 日",
-   "refs": [],
+   "refs": [
+    "李大人（李崇）",
+    "县衙门口"
+   ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 李大人握住剑柄，猛地抽出。剑光在日光下一闪，像一条白蛇。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
    "line": "",
    "vo": "",
    "anchors": [
@@ -23,10 +26,13 @@
     "剑光在日光下一闪"
    ],
    "handoff": "开场：李大人握住剑柄，猛地抽出。剑光在日光下一闪，像一条白蛇。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Li Chong).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "李大人（李崇）": "绯袍"
+   },
+   "seed": 2026121801,
+   "plan": "P02/F02",
    "storyboard": false
   },
   {
@@ -34,10 +40,13 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 县衙门口 · 日",
-   "refs": [],
+   "refs": [
+    "李大人（李崇）",
+    "县衙门口"
+   ],
    "frame": "9:16 vertical, wide shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 衙役后退，百姓惊呼，跪着的人连连往后爬。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "横移跟拍，保持人物在中轴",
+   "motion_en": "Lateral truck.",
    "line": "百姓甲：要杀人了！  百姓乙：快躲开！  李大人：伪称皇嗣，妖言惑众！  李大人：本官奉懿旨，就地正法！",
    "vo": "",
    "anchors": [
@@ -46,10 +55,13 @@
     "跪着的人连连往后爬"
    ],
    "handoff": "接 S01（特写：李大人握住剑柄，猛地抽出。剑光）；本镜：衙役后退，百姓惊呼，跪着的人连连往后爬。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Li Chong).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "李大人（李崇）": "绯袍"
+   },
+   "seed": 2026121802,
+   "plan": "P03/F03",
    "storyboard": false
   },
   {
@@ -57,10 +69,14 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 县衙门口 · 日",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "李大人（李崇）",
+    "县衙门口"
+   ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 剑尖指向陈知白的咽喉。陈知白没有躲。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
    "line": "李大人：跪！  陈知白：不跪。  李大人：你想死？  陈知白：想活着。可跪着活，我试过二十年。",
    "vo": "",
    "anchors": [
@@ -68,9 +84,13 @@
     "陈知白没有躲"
    ],
    "handoff": "接 S02（全景：衙役后退，百姓惊呼，跪着的人连）；本镜：剑尖指向陈知白的咽喉。陈知白没有躲。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Li Chong).",
    "hook": "",
-   "looks": {},
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "李大人（李崇）": "绯袍"
+   },
+   "seed": 2026121803,
    "plan": "P01/F01",
    "storyboard": false
   },
@@ -79,10 +99,13 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 县衙门口 · 日",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "县衙门口"
+   ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 他的眼睛，平静得吓人。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
    "line": "",
    "vo": "陈知白（心声）：上一次，也是一把剑指着我。  陈知白（心声）：那次我跑了，像条狗。  陈知白（心声）：这次不跑了。",
    "anchors": [
@@ -90,10 +113,13 @@
     "平静得吓人"
    ],
    "handoff": "接 S03（近景：剑尖指向陈知白的咽喉。陈知白没）；本镜：他的眼睛，平静得吓人。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "钦差蟒袍"
+   },
+   "seed": 2026121804,
+   "plan": "P02/F02",
    "storyboard": false
   },
   {
@@ -101,10 +127,14 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 县衙门口 · 日",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "李大人（李崇）",
+    "县衙门口"
+   ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 他往前走了半步。剑尖离咽喉只剩三寸。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "横移跟拍，保持人物在中轴",
+   "motion_en": "Lateral truck.",
    "line": "陈知白：你退一步，我进一步。  李大人：站住！  陈知白：李大人。  陈知白：你这一剑下去，杀的是先皇嫡子。",
    "vo": "",
    "anchors": [
@@ -112,10 +142,14 @@
     "剑尖离咽喉只剩三寸"
    ],
    "handoff": "接 S04（特写：他的眼睛，平静得吓人。）；本镜：他往前走了半步。剑尖离咽喉只剩三寸。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Li Chong).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "李大人（李崇）": "绯袍"
+   },
+   "seed": 2026121805,
+   "plan": "P03/F03",
    "storyboard": false
   },
   {
@@ -123,10 +157,15 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 县衙门口 · 日",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "李大人（李崇）",
+    "太后",
+    "县衙门口"
+   ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 李大人的手腕，僵了一下。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
    "line": "陈知白：你杀了我，太后会赏你。  陈知白：可你夜里睡不着。  陈知白：杀先皇嫡子，叫什么？",
    "vo": "",
    "anchors": [
@@ -134,9 +173,14 @@
     "僵了一下"
    ],
    "handoff": "接 S05（中景：他往前走了半步。剑尖离咽喉只剩）；本镜：李大人的手腕，僵了一下。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Li Chong, the Empress Dowager).",
    "hook": "",
-   "looks": {},
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "李大人（李崇）": "绯袍",
+    "太后": "朝服"
+   },
+   "seed": 2026121806,
    "plan": "P01/F01",
    "storyboard": false
   },
@@ -145,10 +189,13 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 县衙门口 · 日",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "县衙门口"
+   ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白的嘴唇，慢慢吐出两个字。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
    "line": "陈知白：弑君。",
    "vo": "",
    "anchors": [
@@ -156,10 +203,13 @@
     "慢慢吐出两个字"
    ],
    "handoff": "接 S06（近景：李大人的手腕，僵了一下。）；本镜：陈知白的嘴唇，慢慢吐出两个字。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "钦差蟒袍"
+   },
+   "seed": 2026121807,
+   "plan": "P02/F02",
    "storyboard": false
   },
   {
@@ -167,10 +217,12 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 县衙门口 · 日",
-   "refs": [],
+   "refs": [
+    "县衙门口"
+   ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 剑尖抖了一下，往前递了半寸，刺破皮肤。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，稳定构图",
+   "motion_en": "Static camera, no movement.",
    "line": "",
    "vo": "",
    "anchors": [
@@ -179,10 +231,11 @@
     "刺破皮肤"
    ],
    "handoff": "接 S07（特写：陈知白的嘴唇，慢慢吐出两个字。）；本镜：剑尖抖了一下，往前递了半寸，刺破皮肤。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
    "hook": "",
    "looks": {},
-   "plan": "P01/F01",
+   "seed": 2026121808,
+   "plan": "P03/F03",
    "storyboard": false
   },
   {
@@ -190,10 +243,13 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 县衙门口 · 日",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "县衙门口"
+   ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 一线红，从颈侧滚下来，滴进玄色衣领，看不见了。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
    "line": "陈知白：这一刀，你划得深一点。  陈知白：别让我半死不活地回去。",
    "vo": "",
    "anchors": [
@@ -202,9 +258,12 @@
     "滴进玄色衣领"
    ],
    "handoff": "接 S08（中景：剑尖抖了一下，往前递了半寸，刺）；本镜：一线红，从颈侧滚下来，滴进玄色衣领，看不见了。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
-   "looks": {},
+   "looks": {
+    "陈知白": "钦差蟒袍"
+   },
+   "seed": 2026121809,
    "plan": "P01/F01",
    "storyboard": false
   },
@@ -213,10 +272,13 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 县衙门口 · 日",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "县衙门口"
+   ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白没有后退。他又往前走了半步。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "横移跟拍，保持人物在中轴",
+   "motion_en": "Lateral truck.",
    "line": "陈知白：来。  陈知白：弑君。  陈知白：你杀了我，回去就能交差。",
    "vo": "",
    "anchors": [
@@ -224,10 +286,13 @@
     "他又往前走了半步"
    ],
    "handoff": "接 S09（特写：一线红，从颈侧滚下来，滴进玄色）；本镜：陈知白没有后退。他又往前走了半步。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "钦差蟒袍"
+   },
+   "seed": 2026121810,
+   "plan": "P02/F02",
    "storyboard": false
   },
   {
@@ -235,10 +300,14 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 县衙门口 · 日",
-   "refs": [],
+   "refs": [
+    "李大人（李崇）",
+    "太后",
+    "县衙门口"
+   ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 李大人的手，抖得剑身都在颤。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
    "line": "",
    "vo": "李大人（心声）：如果他是真的……  李大人（心声）：太后只让我查，没让我杀。  李大人（心声）：杀错了，我就是千古罪人。",
    "anchors": [
@@ -246,10 +315,14 @@
     "抖得剑身都在颤"
    ],
    "handoff": "接 S10（近景：陈知白没有后退。他又往前走了半）；本镜：李大人的手，抖得剑身都在颤。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Li Chong, the Empress Dowager).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "李大人（李崇）": "绯袍",
+    "太后": "朝服"
+   },
+   "seed": 2026121811,
+   "plan": "P03/F03",
    "storyboard": false
   },
   {
@@ -257,10 +330,13 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 县衙门口 · 日",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "县衙门口"
+   ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白盯着他的眼睛，声音很轻。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，稳定构图",
+   "motion_en": "Static camera, no movement.",
    "line": "陈知白：你在怕。  陈知白：你的手在抖。  陈知白：你也在怀疑，对不对？",
    "vo": "",
    "anchors": [
@@ -268,9 +344,12 @@
     "声音很轻"
    ],
    "handoff": "接 S11（特写：李大人的手，抖得剑身都在颤。）；本镜：陈知白盯着他的眼睛，声音很轻。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
-   "looks": {},
+   "looks": {
+    "陈知白": "钦差蟒袍"
+   },
+   "seed": 2026121812,
    "plan": "P01/F01",
    "storyboard": false
   },
@@ -279,20 +358,30 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 县衙门口 · 日",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "李大人（李崇）",
+    "太后",
+    "县衙门口"
+   ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 李大人的呼吸乱了。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
    "line": "陈知白：你怀疑我就是太子。  陈知白：你怀疑太后骗了你。  陈知白：你怀疑这二十年，你效忠的，是个篡位的人。",
    "vo": "",
    "anchors": [
     "李大人的呼吸乱了"
    ],
    "handoff": "接 S12（中景：陈知白盯着他的眼睛，声音很轻。）；本镜：李大人的呼吸乱了。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Li Chong, the Empress Dowager).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "李大人（李崇）": "绯袍",
+    "太后": "朝服"
+   },
+   "seed": 2026121813,
+   "plan": "P02/F02",
    "storyboard": false
   },
   {
@@ -300,20 +389,28 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 县衙门口 · 日",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "李大人（李崇）",
+    "县衙门口"
+   ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 李大人猛地吼出来。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
    "line": "李大人：你逼我……  陈知白：我没逼你。是你自己在逼自己。  李大人：闭嘴！",
    "vo": "",
    "anchors": [
     "李大人猛地吼出来"
    ],
    "handoff": "接 S13（近景：李大人的呼吸乱了。）；本镜：李大人猛地吼出来。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Li Chong).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "李大人（李崇）": "绯袍"
+   },
+   "seed": 2026121814,
+   "plan": "P03/F03",
    "storyboard": false
   },
   {
@@ -321,10 +418,15 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 县衙门口 · 日",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "李大人（李崇）",
+    "太后",
+    "县衙门口"
+   ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白的脖子，又往前送了半寸。剑锋陷进皮肉。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，稳定构图",
+   "motion_en": "Static camera, no movement.",
    "line": "陈知白：李大人，你在太后手下十七年。  陈知白：十七年，你替她杀过多少人？",
    "vo": "",
    "anchors": [
@@ -333,9 +435,14 @@
     "剑锋陷进皮肉"
    ],
    "handoff": "接 S14（特写：李大人猛地吼出来。）；本镜：陈知白的脖子，又往前送了半寸。剑锋陷进皮肉。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Li Chong, the Empress Dowager).",
    "hook": "",
-   "looks": {},
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "李大人（李崇）": "绯袍",
+    "太后": "朝服"
+   },
+   "seed": 2026121815,
    "plan": "P01/F01",
    "storyboard": false
   },
@@ -344,20 +451,28 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 县衙门口 · 日",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "李大人（李崇）",
+    "县衙门口"
+   ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 李大人不说话。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
    "line": "李大人：别说了。  李大人：别再说了。  陈知白：记不清了，是不是？  陈知白：记不清，是因为你早就知道——  陈知白：她让你杀的人，都是干净的。",
    "vo": "",
    "anchors": [
     "李大人不说话"
    ],
    "handoff": "接 S15（中景：陈知白的脖子，又往前送了半寸。）；本镜：李大人不说话。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Li Chong).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "李大人（李崇）": "绯袍"
+   },
+   "seed": 2026121816,
+   "plan": "P02/F02",
    "storyboard": false
   },
   {
@@ -365,10 +480,14 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 县衙门口 · 日",
-   "refs": [],
+   "refs": [
+    "李大人（李崇）",
+    "太后",
+    "县衙门口"
+   ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 李大人的脸，垮了。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
    "line": "李大人：那个孩子……才十四岁。  李大人：他哭着喊娘。",
    "vo": "李大人（心声）：他说得对。  李大人（心声）：我杀的第一个，是个十四岁的孩子。  李大人（心声）：太后说，那是太子的替身。",
    "anchors": [
@@ -376,10 +495,14 @@
     "垮了"
    ],
    "handoff": "接 S16（近景：李大人不说话。）；本镜：李大人的脸，垮了。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Li Chong, the Empress Dowager).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "李大人（李崇）": "绯袍",
+    "太后": "朝服"
+   },
+   "seed": 2026121817,
+   "plan": "P03/F03",
    "storyboard": false
   },
   {
@@ -387,10 +510,15 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 县衙门口 · 日",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "李大人（李崇）",
+    "太后",
+    "县衙门口"
+   ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白的声音，忽然软了一寸。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
    "line": "陈知白：你杀了我，这玉就断了。  陈知白：太后永远拿不到完整的那一半。  陈知白：她这辈子，都坐不上那把椅子。  陈知白：李大人，你想清楚。  陈知白：你这一剑，是替太后杀的，还是替你自己杀的？",
    "vo": "",
    "anchors": [
@@ -398,9 +526,14 @@
     "忽然软了一寸"
    ],
    "handoff": "接 S17（特写：李大人的脸，垮了。）；本镜：陈知白的声音，忽然软了一寸。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Li Chong, the Empress Dowager).",
    "hook": "",
-   "looks": {},
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "李大人（李崇）": "绯袍",
+    "太后": "朝服"
+   },
+   "seed": 2026121818,
    "plan": "P01/F01",
    "storyboard": false
   },
@@ -409,10 +542,13 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 县衙门口 · 日",
-   "refs": [],
+   "refs": [
+    "李大人（李崇）",
+    "县衙门口"
+   ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 李大人的眼神，开始散。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
    "line": "",
    "vo": "",
    "anchors": [
@@ -420,10 +556,13 @@
     "开始散"
    ],
    "handoff": "接 S18（近景：陈知白的声音，忽然软了一寸。）；本镜：李大人的眼神，开始散。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Li Chong).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "李大人（李崇）": "绯袍"
+   },
+   "seed": 2026121819,
+   "plan": "P02/F02",
    "storyboard": false
   },
   {
@@ -431,10 +570,13 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 县衙门口 · 日",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "县衙门口"
+   ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 剑，掉在地上。当啷一声，很脆。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，稳定构图",
+   "motion_en": "Static camera, no movement.",
    "line": "陈知白：拿下。",
    "vo": "",
    "anchors": [
@@ -443,10 +585,13 @@
     "当啷一声"
    ],
    "handoff": "接 S19（特写：李大人的眼神，开始散。）；本镜：剑，掉在地上。当啷一声，很脆。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "侍卫扑上去按住李大人——“我是真钦差！我有太后手谕！”",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "钦差蟒袍"
+   },
+   "seed": 2026121820,
+   "plan": "P03/F03",
    "storyboard": false
   }
  ]

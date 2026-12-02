@@ -11,10 +11,13 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 县衙庭院 · 夜",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "县衙庭院"
+   ],
    "frame": "9:16 vertical, wide shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 庭院里一棵老槐树，月光从叶缝里漏下来。陈知白坐在石阶上喝酒。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "缓拉远，带出空间关系",
+   "motion_en": "Slow pull-back.",
    "line": "",
    "vo": "",
    "anchors": [
@@ -23,10 +26,13 @@
     "陈知白坐在石阶上喝酒"
    ],
    "handoff": "开场：庭院里一棵老槐树，月光从叶缝里漏下来。陈知白坐在石阶上喝酒。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "钦差蟒袍"
+   },
+   "seed": 2026122001,
+   "plan": "P02/F02",
    "storyboard": false
   },
   {
@@ -34,10 +40,12 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 县衙庭院 · 夜",
-   "refs": [],
+   "refs": [
+    "县衙庭院"
+   ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 他仰头灌下一口，辛辣的酒液顺着喉咙下去，皱了皱眉。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
    "line": "",
    "vo": "",
    "anchors": [
@@ -46,10 +54,11 @@
     "皱了皱眉"
    ],
    "handoff": "接 S01（全景：庭院里一棵老槐树，月光从叶缝里）；本镜：他仰头灌下一口，辛辣的酒液顺着喉咙下去，皱了皱眉。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
    "hook": "",
    "looks": {},
-   "plan": "P01/F01",
+   "seed": 2026122002,
+   "plan": "P03/F03",
    "storyboard": false
   },
   {
@@ -57,10 +66,15 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 县衙庭院 · 夜",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "沈照夜",
+    "李大人（李崇）",
+    "县衙庭院"
+   ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 沈照夜走过来，在他旁边坐下，隔着半个身位。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "横移跟拍，保持人物在中轴",
+   "motion_en": "Lateral truck.",
    "line": "陈知白：怕我？  沈照夜：怕。  沈照夜：怕你变成真的。  沈照夜：你今天，很可怕。  陈知白：哪部分？  沈照夜：全部。  沈照夜：你骗李大人的时候，眼睛都不眨。",
    "vo": "",
    "anchors": [
@@ -69,9 +83,14 @@
     "隔着半个身位"
    ],
    "handoff": "接 S02（近景：他仰头灌下一口，辛辣的酒液顺着）；本镜：沈照夜走过来，在他旁边坐下，隔着半个身位。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye, Li Chong).",
    "hook": "",
-   "looks": {},
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "沈照夜": "素衣医女",
+    "李大人（李崇）": "绯袍"
+   },
+   "seed": 2026122003,
    "plan": "P01/F01",
    "storyboard": false
   },
@@ -80,20 +99,32 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 县衙庭院 · 夜",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "沈照夜",
+    "周德海",
+    "摄政王",
+    "县衙庭院"
+   ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白晃了晃酒壶。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
    "line": "陈知白：我没骗他。  陈知白：摄政王确实想夺权，周德海确实两头下注。  沈照夜：但太子的事，是你编的。",
    "vo": "",
    "anchors": [
     "陈知白晃了晃酒壶"
    ],
    "handoff": "接 S03（中景：沈照夜走过来，在他旁边坐下，隔）；本镜：陈知白晃了晃酒壶。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye, Zhou Dehai, the Regent).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "沈照夜": "素衣医女",
+    "周德海": "青袍县令",
+    "摄政王": "蟒袍"
+   },
+   "seed": 2026122004,
+   "plan": "P02/F02",
    "storyboard": false
   },
   {
@@ -101,10 +132,13 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 县衙庭院 · 夜",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "县衙庭院"
+   ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白转头看她，眼神很认真。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
    "line": "陈知白：不。  陈知白：太子的事，是你编的。",
    "vo": "",
    "anchors": [
@@ -112,10 +146,13 @@
     "眼神很认真"
    ],
    "handoff": "接 S04（近景：陈知白晃了晃酒壶。）；本镜：陈知白转头看她，眼神很认真。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "钦差蟒袍"
+   },
+   "seed": 2026122005,
+   "plan": "P03/F03",
    "storyboard": false
   },
   {
@@ -123,19 +160,29 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 县衙庭院 · 夜",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "沈照夜",
+    "县衙庭院",
+    "半块玉",
+    "拓片"
+   ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 沈照夜愣住。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
    "line": "陈知白：拓片是你娘的。画像也是你拿出来的。  陈知白：你说我像先皇。  陈知白：你说这半块玉，该在太子身上。  陈知白：我只是在你的戏本上，加了几句词。",
    "vo": "",
    "anchors": [
     "沈照夜愣住"
    ],
    "handoff": "接 S05（特写：陈知白转头看她，眼神很认真。）；本镜：沈照夜愣住。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
    "hook": "",
-   "looks": {},
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "沈照夜": "素衣医女"
+   },
+   "seed": 2026122006,
    "plan": "P01/F01",
    "storyboard": false
   },
@@ -144,10 +191,14 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 县衙庭院 · 夜",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "沈照夜",
+    "县衙庭院"
+   ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 沈照夜沉默了很久，久到月亮挪了半尺。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，稳定构图",
+   "motion_en": "Static camera, no movement.",
    "line": "沈照夜：那你演到什么时候？  陈知白：演到没人敢问。  沈照夜：那你为什么要演下去？  陈知白：因为我想活。",
    "vo": "",
    "anchors": [
@@ -155,10 +206,14 @@
     "久到月亮挪了半尺"
    ],
    "handoff": "接 S06（近景：沈照夜愣住。）；本镜：沈照夜沉默了很久，久到月亮挪了半尺。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "沈照夜": "素衣医女"
+   },
+   "seed": 2026122007,
+   "plan": "P02/F02",
    "storyboard": false
   },
   {
@@ -166,10 +221,14 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 县衙庭院 · 夜",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "沈照夜",
+    "县衙庭院"
+   ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 他低下头，看壶底的残酒。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
    "line": "陈知白：如果这场戏，能一直演下去呢？  沈照夜：什么意思？  陈知白：如果我能变成真的呢？",
    "vo": "",
    "anchors": [
@@ -177,10 +236,14 @@
     "看壶底的残酒"
    ],
    "handoff": "接 S07（中景：沈照夜沉默了很久，久到月亮挪了）；本镜：他低下头，看壶底的残酒。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "沈照夜": "素衣医女"
+   },
+   "seed": 2026122008,
+   "plan": "P03/F03",
    "storyboard": false
   },
   {
@@ -188,10 +251,13 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 县衙庭院 · 夜",
-   "refs": [],
+   "refs": [
+    "沈照夜",
+    "县衙庭院"
+   ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 沈照夜看着他，眼神变了。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
    "line": "",
    "vo": "沈照夜（心声）：他想当太子。  沈照夜（心声）：不，他想当皇帝。",
    "anchors": [
@@ -199,9 +265,12 @@
     "眼神变了"
    ],
    "handoff": "接 S08（特写：他低下头，看壶底的残酒。）；本镜：沈照夜看着他，眼神变了。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Shen Zhaoye).",
    "hook": "",
-   "looks": {},
+   "looks": {
+    "沈照夜": "素衣医女"
+   },
+   "seed": 2026122009,
    "plan": "P01/F01",
    "storyboard": false
   },
@@ -210,10 +279,14 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 县衙庭院 · 夜",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "沈照夜",
+    "县衙庭院"
+   ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 她伸手，拿过他的酒壶，自己喝了一口。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，稳定构图",
+   "motion_en": "Static camera, no movement.",
    "line": "沈照夜：陈知白。  陈知白：嗯？  沈照夜：如果你是太子，我陪你演到底。",
    "vo": "",
    "anchors": [
@@ -222,10 +295,14 @@
     "自己喝了一口"
    ],
    "handoff": "接 S09（近景：沈照夜看着他，眼神变了。）；本镜：她伸手，拿过他的酒壶，自己喝了一口。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "沈照夜": "素衣医女"
+   },
+   "seed": 2026122010,
+   "plan": "P02/F02",
    "storyboard": false
   },
   {
@@ -233,20 +310,28 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 县衙庭院 · 夜",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "沈照夜",
+    "县衙庭院"
+   ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白愣住。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
    "line": "陈知白：陪我演到什么时候？  沈照夜：演到你不用演。  陈知白：如果我不是……  沈照夜：我也陪你。",
    "vo": "",
    "anchors": [
     "陈知白愣住"
    ],
    "handoff": "接 S10（中景：她伸手，拿过他的酒壶，自己喝了）；本镜：陈知白愣住。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "沈照夜": "素衣医女"
+   },
+   "seed": 2026122011,
+   "plan": "P03/F03",
    "storyboard": false
   },
   {
@@ -254,10 +339,13 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 县衙庭院 · 夜",
-   "refs": [],
+   "refs": [
+    "沈照夜",
+    "县衙庭院"
+   ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 她把酒壶放回他手里，手却没有立刻松开。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
    "line": "沈照夜：反正，我也是骗子。",
    "vo": "",
    "anchors": [
@@ -265,9 +353,12 @@
     "手却没有立刻松开"
    ],
    "handoff": "接 S11（近景：陈知白愣住。）；本镜：她把酒壶放回他手里，手却没有立刻松开。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Shen Zhaoye).",
    "hook": "",
-   "looks": {},
+   "looks": {
+    "沈照夜": "素衣医女"
+   },
+   "seed": 2026122012,
    "plan": "P01/F01",
    "storyboard": false
   },
@@ -276,10 +367,14 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 县衙庭院 · 夜",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "沈照夜",
+    "县衙庭院"
+   ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白忽然笑了一下，笑得很难看。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，稳定构图",
+   "motion_en": "Static camera, no movement.",
    "line": "陈知白：沈照夜，你恨我吗？  沈照夜：恨过。  陈知白：现在呢？  沈照夜：现在……说不清。  陈知白：骗子。  陈知白：沈照夜，我问你一句话。  沈照夜：你问。",
    "vo": "",
    "anchors": [
@@ -287,10 +382,14 @@
     "笑得很难看"
    ],
    "handoff": "接 S12（特写：她把酒壶放回他手里，手却没有立）；本镜：陈知白忽然笑了一下，笑得很难看。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "沈照夜": "素衣医女"
+   },
+   "seed": 2026122013,
+   "plan": "P02/F02",
    "storyboard": false
   },
   {
@@ -298,10 +397,14 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 县衙庭院 · 夜",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "县衙庭院",
+    "夹带纸条"
+   ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 他转过身，正对着她。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
    "line": "陈知白：那张纸条，你塞的时候，手为什么那么稳？  陈知白：你是不是想过——我可能活不过三天？",
    "vo": "",
    "anchors": [
@@ -309,10 +412,13 @@
     "正对着她"
    ],
    "handoff": "接 S13（中景：陈知白忽然笑了一下，笑得很难看）；本镜：他转过身，正对着她。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "钦差蟒袍"
+   },
+   "seed": 2026122014,
+   "plan": "P03/F03",
    "storyboard": false
   },
   {
@@ -320,10 +426,14 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 县衙庭院 · 夜",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "沈照夜",
+    "县衙庭院"
+   ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 沈照夜的手，停在他的手背上。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
    "line": "沈照夜：我知道你恨我。  陈知白：我不恨你。  陈知白：我恨我自己，还是信你。  沈照夜：想过。  陈知白：那你还是塞了。  沈照夜：塞了。",
    "vo": "",
    "anchors": [
@@ -331,9 +441,13 @@
     "停在他的手背上"
    ],
    "handoff": "接 S14（近景：他转过身，正对着她。）；本镜：沈照夜的手，停在他的手背上。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
    "hook": "",
-   "looks": {},
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "沈照夜": "素衣医女"
+   },
+   "seed": 2026122015,
    "plan": "P01/F01",
    "storyboard": false
   },
@@ -342,10 +456,14 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 县衙庭院 · 夜",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "沈照夜",
+    "县衙庭院"
+   ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 她的声音很轻，却没有躲。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，稳定构图",
+   "motion_en": "Static camera, no movement.",
    "line": "沈照夜：我练过。  陈知白：练过什么？  沈照夜：练过把一个活人，推进坑里。  沈照夜：练了十年。",
    "vo": "",
    "anchors": [
@@ -353,10 +471,14 @@
     "却没有躲"
    ],
    "handoff": "接 S15（特写：沈照夜的手，停在他的手背上。）；本镜：她的声音很轻，却没有躲。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "沈照夜": "素衣医女"
+   },
+   "seed": 2026122016,
+   "plan": "P02/F02",
    "storyboard": false
   },
   {
@@ -364,10 +486,14 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 县衙庭院 · 夜",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "沈照夜",
+    "县衙庭院"
+   ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白看着她，很久没说话。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
    "line": "陈知白：那你今天，为什么把我拉出来？  沈照夜：因为你掉进坑里，还在往上爬。  沈照夜：我推过很多人。只有你，爬上来了。",
    "vo": "",
    "anchors": [
@@ -375,10 +501,14 @@
     "很久没说话"
    ],
    "handoff": "接 S16（中景：她的声音很轻，却没有躲。）；本镜：陈知白看着她，很久没说话。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "沈照夜": "素衣医女"
+   },
+   "seed": 2026122017,
+   "plan": "P03/F03",
    "storyboard": false
   },
   {
@@ -386,10 +516,12 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 县衙庭院 · 夜",
-   "refs": [],
+   "refs": [
+    "县衙庭院"
+   ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 她站起身，走进夜色里，背影很瘦。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "横移跟拍，保持人物在中轴",
+   "motion_en": "Lateral truck.",
    "line": "",
    "vo": "",
    "anchors": [
@@ -398,9 +530,10 @@
     "背影很瘦"
    ],
    "handoff": "接 S17（近景：陈知白看着她，很久没说话。）；本镜：她站起身，走进夜色里，背影很瘦。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
    "hook": "",
    "looks": {},
+   "seed": 2026122018,
    "plan": "P01/F01",
    "storyboard": false
   },
@@ -409,10 +542,13 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 县衙庭院 · 夜",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "县衙庭院"
+   ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白坐在原地，握着酒壶，很久没动。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
    "line": "陈知白：两个骗子。  陈知白：一个敢骗天下，一个敢信他。",
    "vo": "陈知白（心声）：两个骗子。  陈知白（心声）：骗了天下人。  陈知白（心声）：可刚才那句话，我信了。",
    "anchors": [
@@ -421,10 +557,13 @@
     "很久没动"
    ],
    "handoff": "接 S18（中景：她站起身，走进夜色里，背影很瘦）；本镜：陈知白坐在原地，握着酒壶，很久没动。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "钦差蟒袍"
+   },
+   "seed": 2026122019,
+   "plan": "P02/F02",
    "storyboard": false
   },
   {
@@ -432,10 +571,12 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 县衙庭院 · 夜",
-   "refs": [],
+   "refs": [
+    "县衙庭院"
+   ],
    "frame": "9:16 vertical, wide shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 院墙外，一骑快马奔过，蹄声急促，直奔城门方向。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "缓拉远，带出空间关系",
+   "motion_en": "Slow pull-back.",
    "line": "",
    "vo": "",
    "anchors": [
@@ -444,10 +585,11 @@
     "蹄声急促"
    ],
    "handoff": "接 S19（近景：陈知白坐在原地，握着酒壶，很久）；本镜：院墙外，一骑快马奔过，蹄声急促，直奔城门方向。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
    "hook": "天亮时，城外扬起漫天尘土。十万大军，到了。",
    "looks": {},
-   "plan": "P01/F01",
+   "seed": 2026122020,
+   "plan": "P03/F03",
    "storyboard": false
   }
  ]

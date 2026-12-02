@@ -11,10 +11,13 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 清河县茶馆 · 日",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "清河茶馆"
+   ],
    "frame": "9:16 vertical, wide shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 茶馆里坐满了人，长条凳，粗瓷碗。台上说书人一拍醒木。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "缓拉远，带出空间关系",
+   "motion_en": "Slow pull-back.",
    "line": "说书人：话说那陈知白，本是穷秀才，被诬陷舞弊，走投无路——",
    "vo": "",
    "anchors": [
@@ -23,10 +26,13 @@
     "粗瓷碗"
    ],
    "handoff": "开场：茶馆里坐满了人，长条凳，粗瓷碗。台上说书人一拍醒木。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "素色常服"
+   },
+   "seed": 2026122901,
+   "plan": "P02/F02",
    "storyboard": false
   },
   {
@@ -34,10 +40,12 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 清河县茶馆 · 日",
-   "refs": [],
+   "refs": [
+    "清河茶馆"
+   ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 台下一片叫好声，有人把铜钱扔上台。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，稳定构图",
+   "motion_en": "Static camera, no movement.",
    "line": "说书人：他捡了件死人衣裳，假扮钦差，一路唬到清河县！  说书人：那县令跪得啊，比孙子还快！",
    "vo": "",
    "anchors": [
@@ -45,10 +53,11 @@
     "有人把铜钱扔上台"
    ],
    "handoff": "接 S01（全景：茶馆里坐满了人，长条凳，粗瓷碗）；本镜：台下一片叫好声，有人把铜钱扔上台。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
    "hook": "",
    "looks": {},
-   "plan": "P01/F01",
+   "seed": 2026122902,
+   "plan": "P03/F03",
    "storyboard": false
   },
   {
@@ -56,10 +65,12 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 清河县茶馆 · 日",
-   "refs": [],
+   "refs": [
+    "清河茶馆"
+   ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 台下角落，一个青衫书生听得入神，茶都凉了，筷子停在半空。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
    "line": "",
    "vo": "",
    "anchors": [
@@ -68,9 +79,10 @@
     "茶都凉了"
    ],
    "handoff": "接 S02（中景：台下一片叫好声，有人把铜钱扔上）；本镜：台下角落，一个青衫书生听得入神，茶都凉了，筷子停在半。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
    "hook": "",
    "looks": {},
+   "seed": 2026122903,
    "plan": "P01/F01",
    "storyboard": false
   },
@@ -79,10 +91,13 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 清河县茶馆 · 日",
-   "refs": [],
+   "refs": [
+    "清河茶馆",
+    "钦差服（玄色蟒袍）"
+   ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 旁边的人凑过来，压低声音。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，稳定构图",
+   "motion_en": "Static camera, no movement.",
    "line": "邻座：兄台，你觉得这故事是真的吗？  书生：假的。  书生：哪有那么多巧合？钦差服刚好掉在乱葬岗？玉玺刚好被他捡到？",
    "vo": "",
    "anchors": [
@@ -90,10 +105,11 @@
     "压低声音"
    ],
    "handoff": "接 S03（近景：台下角落，一个青衫书生听得入神）；本镜：旁边的人凑过来，压低声音。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
    "hook": "",
    "looks": {},
-   "plan": "P01/F01",
+   "seed": 2026122904,
+   "plan": "P02/F02",
    "storyboard": false
   },
   {
@@ -101,20 +117,23 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 清河县茶馆 · 日",
-   "refs": [],
+   "refs": [
+    "清河茶馆"
+   ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 邻座追问。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "手持跟拍，轻微晃动",
+   "motion_en": "Follow shot. Handheld drift.",
    "line": "邻座：假得好听，也是本事。  书生：是本事。  邻座：那您还来听？  书生：因为假得好听。",
    "vo": "",
    "anchors": [
     "邻座追问"
    ],
    "handoff": "接 S04（中景：旁边的人凑过来，压低声音。）；本镜：邻座追问。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
    "hook": "",
    "looks": {},
-   "plan": "P01/F01",
+   "seed": 2026122905,
+   "plan": "P03/F03",
    "storyboard": false
   },
   {
@@ -122,10 +141,13 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 清河县茶馆 · 日",
-   "refs": [],
+   "refs": [
+    "太后",
+    "清河茶馆"
+   ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 台上，说书人一拍醒木，越说越起劲。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，稳定构图",
+   "motion_en": "Static camera, no movement.",
    "line": "说书人：后来他就当了皇帝！  说书人：说到最后，那太子一怒，举起玉玺，把太后砸死在金銮殿上！  说书人：溅了一地的红！百官叫好！",
    "vo": "",
    "anchors": [
@@ -134,9 +156,12 @@
     "越说越起劲"
    ],
    "handoff": "接 S05（近景：邻座追问。）；本镜：台上，说书人一拍醒木，越说越起劲。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (the Empress Dowager).",
    "hook": "",
-   "looks": {},
+   "looks": {
+    "太后": "朝服"
+   },
+   "seed": 2026122906,
    "plan": "P01/F01",
    "storyboard": false
   },
@@ -145,10 +170,14 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 清河县茶馆 · 日",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "沈照夜",
+    "清河茶馆"
+   ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 台下的书生，眉头皱起来。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
    "line": "沈照夜：说书人又说错了？  陈知白：说错了一句。",
    "vo": "",
    "anchors": [
@@ -156,10 +185,14 @@
     "眉头皱起来"
    ],
    "handoff": "接 S06（中景：台上，说书人一拍醒木，越说越起）；本镜：台下的书生，眉头皱起来。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "素色常服",
+    "沈照夜": "素衣医女"
+   },
+   "seed": 2026122907,
+   "plan": "P02/F02",
    "storyboard": false
   },
   {
@@ -167,10 +200,12 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 清河县茶馆 · 日",
-   "refs": [],
+   "refs": [
+    "清河茶馆"
+   ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 他放下茶碗，开口，声音不大，却让前排几个人回过头。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
    "line": "书生：错了。  说书人：这位客官，哪错了？",
    "vo": "",
    "anchors": [
@@ -179,10 +214,11 @@
     "声音不大"
    ],
    "handoff": "接 S07（特写：台下的书生，眉头皱起来。）；本镜：他放下茶碗，开口，声音不大，却让前排几个人回过头。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
    "hook": "",
    "looks": {},
-   "plan": "P01/F01",
+   "seed": 2026122908,
+   "plan": "P03/F03",
    "storyboard": false
   },
   {
@@ -190,10 +226,13 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 清河县茶馆 · 日",
-   "refs": [],
+   "refs": [
+    "太后",
+    "清河茶馆"
+   ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 满堂的人，都朝他看过来。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，稳定构图",
+   "motion_en": "Static camera, no movement.",
    "line": "书生：太后没死。  书生：她在冷宫，还活着。  书生：玉也没砸人。  书生：那玉，被他埋了。",
    "vo": "",
    "anchors": [
@@ -201,9 +240,12 @@
     "都朝他看过来"
    ],
    "handoff": "接 S08（近景：他放下茶碗，开口，声音不大，却）；本镜：满堂的人，都朝他看过来。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (the Empress Dowager).",
    "hook": "",
-   "looks": {},
+   "looks": {
+    "太后": "朝服"
+   },
+   "seed": 2026122909,
    "plan": "P01/F01",
    "storyboard": false
   },
@@ -212,10 +254,12 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 清河县茶馆 · 日",
-   "refs": [],
+   "refs": [
+    "清河茶馆"
+   ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 说书人愣了半天，随即笑了。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
    "line": "说书人：客官懂行。  书生：我不懂。我只知道，那个坑里，真的死过人。  说书人：客官，说书的嘛，总得有点彩头。  说书人：您这么懂，您上去说？  书生：我说不好。  书生：我只是，听过一遍。",
    "vo": "",
    "anchors": [
@@ -223,10 +267,11 @@
     "随即笑了"
    ],
    "handoff": "接 S09（中景：满堂的人，都朝他看过来。）；本镜：说书人愣了半天，随即笑了。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
    "hook": "",
    "looks": {},
-   "plan": "P01/F01",
+   "seed": 2026122910,
+   "plan": "P02/F02",
    "storyboard": false
   },
   {
@@ -234,10 +279,12 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 清河县茶馆 · 日",
-   "refs": [],
+   "refs": [
+    "清河茶馆"
+   ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 他放下茶钱，起身，往外走。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "横移跟拍，保持人物在中轴",
+   "motion_en": "Lateral truck.",
    "line": "",
    "vo": "",
    "anchors": [
@@ -246,10 +293,11 @@
     "往外走"
    ],
    "handoff": "接 S10（近景：说书人愣了半天，随即笑了。）；本镜：他放下茶钱，起身，往外走。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
    "hook": "",
    "looks": {},
-   "plan": "P01/F01",
+   "seed": 2026122911,
+   "plan": "P03/F03",
    "storyboard": false
   },
   {
@@ -257,10 +305,12 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 清河县茶馆 · 日",
-   "refs": [],
+   "refs": [
+    "清河茶馆"
+   ],
    "frame": "9:16 vertical, wide shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 街角，一辆不起眼的马车等着。车帘掀开一角。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "缓拉远，带出空间关系",
+   "motion_en": "Slow pull-back.",
    "line": "",
    "vo": "",
    "anchors": [
@@ -269,9 +319,10 @@
     "车帘掀开一角"
    ],
    "handoff": "接 S11（中景：他放下茶钱，起身，往外走。）；本镜：街角，一辆不起眼的马车等着。车帘掀开一角。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
    "hook": "",
    "looks": {},
+   "seed": 2026122912,
    "plan": "P01/F01",
    "storyboard": false
   },
@@ -280,10 +331,14 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 清河县茶馆 · 日",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "沈照夜",
+    "清河茶馆"
+   ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 书生走到车前，帘子掀开——沈照夜坐在里面，手里拿着一把团扇。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "横移跟拍，保持人物在中轴",
+   "motion_en": "Lateral truck.",
    "line": "沈照夜：怎么样？  陈知白：他们说，故事是假的。  沈照夜：本来就是假的。",
    "vo": "",
    "anchors": [
@@ -292,10 +347,14 @@
     "手里拿着一把团扇"
    ],
    "handoff": "接 S12（全景：街角，一辆不起眼的马车等着。车）；本镜：书生走到车前，帘子掀开——沈照夜坐在里面，手里拿着一。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "素色常服",
+    "沈照夜": "素衣医女"
+   },
+   "seed": 2026122913,
+   "plan": "P02/F02",
    "storyboard": false
   },
   {
@@ -303,10 +362,15 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 清河县茶馆 · 日",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "沈照夜",
+    "清河茶馆",
+    "夹带纸条"
+   ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白爬上马车，在她身边坐下。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
    "line": "陈知白：你还记得那年，你塞给我的纸条吗？  沈照夜：记得。  陈知白：那你为什么每年都来听？  沈照夜：为了记住。  陈知白：记住什么？  沈照夜：记住你是从哪里开始的。",
    "vo": "",
    "anchors": [
@@ -314,10 +378,14 @@
     "在她身边坐下"
    ],
    "handoff": "接 S13（中景：书生走到车前，帘子掀开——沈照）；本镜：陈知白爬上马车，在她身边坐下。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "素色常服",
+    "沈照夜": "素衣医女"
+   },
+   "seed": 2026122914,
+   "plan": "P03/F03",
    "storyboard": false
   },
   {
@@ -325,10 +393,14 @@
    "len": 192,
    "sec": "SC002",
    "loc": "内 · 马车 · 日",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "沈照夜",
+    "回京马车"
+   ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 马车驶出城门，车轮碾过青石板，咯噔一下。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，稳定构图",
+   "motion_en": "Static camera, no movement.",
    "line": "沈照夜：陈知白。  陈知白：嗯？  沈照夜：你后悔吗？  陈知白：后悔什么？  沈照夜：后悔当皇帝。",
    "vo": "",
    "anchors": [
@@ -337,9 +409,13 @@
     "咯噔一下"
    ],
    "handoff": "接 S14（近景：陈知白爬上马车，在她身边坐下。）；本镜：马车驶出城门，车轮碾过青石板，咯噔一下。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
    "hook": "",
-   "looks": {},
+   "looks": {
+    "陈知白": "素色常服",
+    "沈照夜": "素衣医女"
+   },
+   "seed": 2026122915,
    "plan": "P01/F01",
    "storyboard": false
   },
@@ -348,10 +424,14 @@
    "len": 192,
    "sec": "SC002",
    "loc": "内 · 马车 · 日",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "沈照夜",
+    "回京马车"
+   ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白想了想，认真地想。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
    "line": "陈知白：有时候。  沈照夜：什么时候？  陈知白：每天早上上朝的时候。",
    "vo": "",
    "anchors": [
@@ -359,10 +439,14 @@
     "认真地想"
    ],
    "handoff": "接 S15（中景：马车驶出城门，车轮碾过青石板，）；本镜：陈知白想了想，认真地想。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "素色常服",
+    "沈照夜": "素衣医女"
+   },
+   "seed": 2026122916,
+   "plan": "P02/F02",
    "storyboard": false
   },
   {
@@ -370,10 +454,14 @@
    "len": 192,
    "sec": "SC002",
    "loc": "内 · 马车 · 日",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "沈照夜",
+    "回京马车"
+   ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 沈照夜笑出声，笑得肩膀都在抖。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，稳定构图",
+   "motion_en": "Static camera, no movement.",
    "line": "陈知白：但大多数时候，不后悔。  沈照夜：为什么？  陈知白：因为可以和你一起微服私访。  沈照夜：就因为这个？  陈知白：就因为这个。",
    "vo": "",
    "anchors": [
@@ -381,10 +469,14 @@
     "笑得肩膀都在抖"
    ],
    "handoff": "接 S16（近景：陈知白想了想，认真地想。）；本镜：沈照夜笑出声，笑得肩膀都在抖。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "素色常服",
+    "沈照夜": "素衣医女"
+   },
+   "seed": 2026122917,
+   "plan": "P03/F03",
    "storyboard": false
   },
   {
@@ -392,10 +484,14 @@
    "len": 192,
    "sec": "SC002",
    "loc": "内 · 马车 · 日",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "沈照夜",
+    "回京马车"
+   ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 沈照夜忽然伸手，把他的手拉过来，按在自己小腹上。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
    "line": "沈照夜：陈知白。  沈照夜：这次，是真的太子来了。",
    "vo": "",
    "anchors": [
@@ -404,9 +500,13 @@
     "按在自己小腹上"
    ],
    "handoff": "接 S17（中景：沈照夜笑出声，笑得肩膀都在抖。）；本镜：沈照夜忽然伸手，把他的手拉过来，按在自己小腹上。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
    "hook": "",
-   "looks": {},
+   "looks": {
+    "陈知白": "素色常服",
+    "沈照夜": "素衣医女"
+   },
+   "seed": 2026122918,
    "plan": "P01/F01",
    "storyboard": false
   },
@@ -415,10 +515,14 @@
    "len": 192,
    "sec": "SC002",
    "loc": "内 · 马车 · 日",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "沈照夜",
+    "回京马车"
+   ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白愣住，眼睛慢慢睁大。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
    "line": "陈知白：你……  沈照夜：三个月了。  陈知白：你怎么不早说？  沈照夜：想看你什么时候能发现。",
    "vo": "",
    "anchors": [
@@ -426,10 +530,14 @@
     "眼睛慢慢睁大"
    ],
    "handoff": "接 S18（特写：沈照夜忽然伸手，把他的手拉过来）；本镜：陈知白愣住，眼睛慢慢睁大。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
    "hook": "马车拐上一条小路。路的尽头，是乱葬岗。",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "素色常服",
+    "沈照夜": "素衣医女"
+   },
+   "seed": 2026122919,
+   "plan": "P02/F02",
    "storyboard": false
   }
  ]

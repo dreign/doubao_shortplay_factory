@@ -11,10 +11,12 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 乱葬岗 · 黄昏",
-   "refs": [],
+   "refs": [
+    "城外乱坟（陈父坟）"
+   ],
    "frame": "9:16 vertical, wide shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 夕阳把荒草染成金色。坟包一个接一个，一直铺到天边。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "缓拉远，带出空间关系",
+   "motion_en": "Slow pull-back.",
    "line": "",
    "vo": "",
    "anchors": [
@@ -23,10 +25,11 @@
     "一直铺到天边"
    ],
    "handoff": "开场：夕阳把荒草染成金色。坟包一个接一个，一直铺到天边。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
    "hook": "",
    "looks": {},
-   "plan": "P01/F01",
+   "seed": 2026123001,
+   "plan": "P02/F02",
    "storyboard": false
   },
   {
@@ -34,10 +37,14 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 乱葬岗 · 黄昏",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "城外乱坟（陈父坟）",
+    "半块玉"
+   ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 马车停在坡下。陈知白下车，手里托着半块玉，走得不急。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "横移跟拍，保持人物在中轴",
+   "motion_en": "Lateral truck.",
    "line": "",
    "vo": "",
    "anchors": [
@@ -46,10 +53,13 @@
     "手里托着半块玉"
    ],
    "handoff": "接 S01（全景：夕阳把荒草染成金色。坟包一个接）；本镜：马车停在坡下。陈知白下车，手里托着半块玉，走得不急。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "素色常服"
+   },
+   "seed": 2026123002,
+   "plan": "P03/F03",
    "storyboard": false
   },
   {
@@ -57,10 +67,14 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 乱葬岗 · 黄昏",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "沈照夜",
+    "城外乱坟（陈父坟）"
+   ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 他走到那个土坑前。坑还在，长满了草，坑底积着落叶。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "横移跟拍，保持人物在中轴",
+   "motion_en": "Lateral truck.",
    "line": "陈知白：这坑，比三年前小了。  沈照夜：是草长高了。",
    "vo": "",
    "anchors": [
@@ -69,9 +83,13 @@
     "长满了草"
    ],
    "handoff": "接 S02（中景：马车停在坡下。陈知白下车，手里）；本镜：他走到那个土坑前。坑还在，长满了草，坑底积着落叶。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
    "hook": "",
-   "looks": {},
+   "looks": {
+    "陈知白": "素色常服",
+    "沈照夜": "暗卫窄袖"
+   },
+   "seed": 2026123003,
    "plan": "P01/F01",
    "storyboard": false
   },
@@ -80,10 +98,15 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 乱葬岗 · 黄昏",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "沈照夜",
+    "城外乱坟（陈父坟）",
+    "半块玉"
+   ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 他蹲下去，把玉放在掌心看了看。断口在夕阳里泛着暖光。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，稳定构图",
+   "motion_en": "Static camera, no movement.",
    "line": "沈照夜：你每年都这么说。  陈知白：留在这吧。  沈照夜：什么？  陈知白：这半块。  陈知白：本来就不是我的。  陈知白：我捡到它的时候，这坑里还有一个人。  陈知白：他穿着我后来穿的衣裳。",
    "vo": "",
    "anchors": [
@@ -92,10 +115,14 @@
     "断口在夕阳里泛着暖光"
    ],
    "handoff": "接 S03（近景：他走到那个土坑前。坑还在，长满）；本镜：他蹲下去，把玉放在掌心看了看。断口在夕阳里泛着暖光。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "素色常服",
+    "沈照夜": "暗卫窄袖"
+   },
+   "seed": 2026123004,
+   "plan": "P02/F02",
    "storyboard": false
   },
   {
@@ -103,10 +130,15 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 乱葬岗 · 黄昏",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "沈照夜",
+    "城外乱坟（陈父坟）",
+    "半块玉"
+   ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 他把半块玉放进土里，一捧一捧盖上。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
    "line": "沈照夜：你舍得？  陈知白：拿着它，我就是太子，是皇帝。  陈知白：放下它，我才是陈知白。  陈知白：我当了三年皇帝，够了。  陈知白：剩下的日子，我想当人。",
    "vo": "",
    "anchors": [
@@ -114,10 +146,14 @@
     "一捧一捧盖上"
    ],
    "handoff": "接 S04（中景：他蹲下去，把玉放在掌心看了看。）；本镜：他把半块玉放进土里，一捧一捧盖上。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "素色常服",
+    "沈照夜": "暗卫窄袖"
+   },
+   "seed": 2026123005,
+   "plan": "P03/F03",
    "storyboard": false
   },
   {
@@ -125,10 +161,15 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 乱葬岗 · 黄昏",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "沈照夜",
+    "太后",
+    "城外乱坟（陈父坟）"
+   ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 沈照夜站在旁边，风把她的头发吹到脸上。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
    "line": "陈知白：太后那半块，她抱得住吗？  沈照夜：抱得住。她连睡觉都抱着。  陈知白：另外半块，太后那半，你也埋了？  沈照夜：没有。  沈照夜：太后带进冷宫了。她说，死也要抱着。",
    "vo": "",
    "anchors": [
@@ -136,9 +177,14 @@
     "风把她的头发吹到脸上"
    ],
    "handoff": "接 S05（特写：他把半块玉放进土里，一捧一捧盖）；本镜：沈照夜站在旁边，风把她的头发吹到脸上。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye, the Empress Dowager).",
    "hook": "",
-   "looks": {},
+   "looks": {
+    "陈知白": "素色常服",
+    "沈照夜": "暗卫窄袖",
+    "太后": "朝服"
+   },
+   "seed": 2026123006,
    "plan": "P01/F01",
    "storyboard": false
   },
@@ -147,10 +193,15 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 乱葬岗 · 黄昏",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "沈照夜",
+    "城外乱坟（陈父坟）",
+    "拓片"
+   ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 她从脖子上摘下一根红绳，绳上系着一方折小的黄纸——是那张拓片。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
    "line": "陈知白：你还是戴着它。  沈照夜：戴着安心。  沈照夜：我留着。  沈照夜：当护身符。  陈知白：不怕被人认出来？  沈照夜：怕什么？  沈照夜：现在，谁还敢查我？",
    "vo": "",
    "anchors": [
@@ -158,10 +209,14 @@
     "绳上系着一方折小的黄纸—"
    ],
    "handoff": "接 S06（近景：沈照夜站在旁边，风把她的头发吹）；本镜：她从脖子上摘下一根红绳，绳上系着一方折小的黄纸——是。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "素色常服",
+    "沈照夜": "暗卫窄袖"
+   },
+   "seed": 2026123007,
+   "plan": "P02/F02",
    "storyboard": false
   },
   {
@@ -169,10 +224,12 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 乱葬岗 · 黄昏",
-   "refs": [],
+   "refs": [
+    "城外乱坟（陈父坟）"
+   ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 两人对视，都笑了。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，稳定构图",
+   "motion_en": "Static camera, no movement.",
    "line": "",
    "vo": "",
    "anchors": [
@@ -180,10 +237,11 @@
     "都笑了"
    ],
    "handoff": "接 S07（特写：她从脖子上摘下一根红绳，绳上系）；本镜：两人对视，都笑了。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
    "hook": "",
    "looks": {},
-   "plan": "P01/F01",
+   "seed": 2026123008,
+   "plan": "P03/F03",
    "storyboard": false
   },
   {
@@ -191,10 +249,13 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 乱葬岗 · 黄昏",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "城外乱坟（陈父坟）"
+   ],
    "frame": "9:16 vertical, wide shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 夕阳照在乱葬岗上，把那些土包都染成金色。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "缓拉远，带出空间关系",
+   "motion_en": "Slow pull-back.",
    "line": "陈知白：三年了。  陈知白：这地方，还是这个味道。",
    "vo": "",
    "anchors": [
@@ -202,9 +263,12 @@
     "把那些土包都染成金色"
    ],
    "handoff": "接 S08（中景：两人对视，都笑了。）；本镜：夕阳照在乱葬岗上，把那些土包都染成金色。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
-   "looks": {},
+   "looks": {
+    "陈知白": "素色常服"
+   },
+   "seed": 2026123009,
    "plan": "P01/F01",
    "storyboard": false
   },
@@ -213,10 +277,15 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 乱葬岗 · 黄昏",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "沈照夜",
+    "陈父",
+    "城外乱坟（陈父坟）"
+   ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 远处传来马蹄声，是侍卫找来了。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，稳定构图",
+   "motion_en": "Static camera, no movement.",
    "line": "陈知白：该回去了。  沈照夜：嗯。  陈知白：明年还来吗？  沈照夜：来。每年都来。  陈知白：我爹还没找着。  沈照夜：会找着的。  陈知白：他躲了十年，躲得比谁都好。  沈照夜：那就再找十年。",
    "vo": "",
    "anchors": [
@@ -224,10 +293,15 @@
     "是侍卫找来了"
    ],
    "handoff": "接 S09（全景：夕阳照在乱葬岗上，把那些土包都）；本镜：远处传来马蹄声，是侍卫找来了。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye, Chen's father).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "素色常服",
+    "沈照夜": "暗卫窄袖",
+    "陈父": "粗布短褐"
+   },
+   "seed": 2026123010,
+   "plan": "P02/F02",
    "storyboard": false
   },
   {
@@ -235,10 +309,14 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 乱葬岗 · 黄昏",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "沈照夜",
+    "城外乱坟（陈父坟）"
+   ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 草叶忽然动了一下。不是风。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
    "line": "陈知白：这地方，埋过一个人。  沈照夜：也埋过一套衣服。",
    "vo": "",
    "anchors": [
@@ -246,10 +324,14 @@
     "不是风"
    ],
    "handoff": "接 S10（中景：远处传来马蹄声，是侍卫找来了。）；本镜：草叶忽然动了一下。不是风。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "素色常服",
+    "沈照夜": "暗卫窄袖"
+   },
+   "seed": 2026123011,
+   "plan": "P03/F03",
    "storyboard": false
   },
   {
@@ -257,10 +339,14 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 乱葬岗 · 黄昏",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "沈照夜",
+    "城外乱坟（陈父坟）"
+   ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白的眼睛，眯了一下。他慢慢站起来。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
    "line": "陈知白：有人。  陈知白：沈照夜。  沈照夜：我看见了。",
    "vo": "",
    "anchors": [
@@ -269,9 +355,13 @@
     "他慢慢站起来"
    ],
    "handoff": "接 S11（特写：草叶忽然动了一下。不是风。）；本镜：陈知白的眼睛，眯了一下。他慢慢站起来。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
    "hook": "",
-   "looks": {},
+   "looks": {
+    "陈知白": "素色常服",
+    "沈照夜": "暗卫窄袖"
+   },
+   "seed": 2026123012,
    "plan": "P01/F01",
    "storyboard": false
   },
@@ -280,10 +370,14 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 乱葬岗 · 黄昏",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "太后",
+    "城外乱坟（陈父坟）"
+   ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 草丛里，一个人影暴起，手里一柄短匕，直扑陈知白后心。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "手持跟拍，轻微晃动",
+   "motion_en": "Follow shot. Handheld drift.",
    "line": "刺客：太后待我恩重如山！  刺客：你把她关进冷宫，你不得好死！",
    "vo": "",
    "anchors": [
@@ -292,10 +386,14 @@
     "手里一柄短匕"
    ],
    "handoff": "接 S12（近景：陈知白的眼睛，眯了一下。他慢慢）；本镜：草丛里，一个人影暴起，手里一柄短匕，直扑陈知白后心。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, the Empress Dowager).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "素色常服",
+    "太后": "朝服"
+   },
+   "seed": 2026123013,
+   "plan": "P02/F02",
    "storyboard": false
   },
   {
@@ -303,10 +401,15 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 乱葬岗 · 黄昏",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "沈照夜",
+    "城外乱坟（陈父坟）",
+    "匕首"
+   ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 沈照夜横身挡上去。匕首划过她的手臂，一道红淌下来。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
    "line": "陈知白：沈照夜！",
    "vo": "",
    "anchors": [
@@ -315,10 +418,14 @@
     "一道红淌下来"
    ],
    "handoff": "接 S13（中景：草丛里，一个人影暴起，手里一柄）；本镜：沈照夜横身挡上去。匕首划过她的手臂，一道红淌下来。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "素色常服",
+    "沈照夜": "暗卫窄袖"
+   },
+   "seed": 2026123014,
+   "plan": "P03/F03",
    "storyboard": false
   },
   {
@@ -326,10 +433,13 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 乱葬岗 · 黄昏",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "城外乱坟（陈父坟）"
+   ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白一把把她拉到身后，自己迎上去，抓住刺客的手腕。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，稳定构图",
+   "motion_en": "Static camera, no movement.",
    "line": "",
    "vo": "",
    "anchors": [
@@ -338,9 +448,12 @@
     "抓住刺客的手腕"
    ],
    "handoff": "接 S14（特写：沈照夜横身挡上去。匕首划过她的）；本镜：陈知白一把把她拉到身后，自己迎上去，抓住刺客的手腕。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
-   "looks": {},
+   "looks": {
+    "陈知白": "素色常服"
+   },
+   "seed": 2026123015,
    "plan": "P01/F01",
    "storyboard": false
   },
@@ -349,10 +462,16 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 乱葬岗 · 黄昏",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "太后",
+    "城外乱坟（陈父坟）",
+    "半块玉",
+    "匕首"
+   ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 两个人扭在一起，匕首离他的喉咙只有半尺。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
    "line": "刺客：你杀了太后……  陈知白：太后没死。  陈知白：她在冷宫，活得比你好。  陈知白：她连自己那半块玉，都抱不住。",
    "vo": "",
    "anchors": [
@@ -360,10 +479,14 @@
     "匕首离他的喉咙只有半尺"
    ],
    "handoff": "接 S15（中景：陈知白一把把她拉到身后，自己迎）；本镜：两个人扭在一起，匕首离他的喉咙只有半尺。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, the Empress Dowager).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "素色常服",
+    "太后": "朝服"
+   },
+   "seed": 2026123016,
+   "plan": "P02/F02",
    "storyboard": false
   },
   {
@@ -371,10 +494,12 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 乱葬岗 · 黄昏",
-   "refs": [],
+   "refs": [
+    "城外乱坟（陈父坟）"
+   ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 刺客愣了一瞬。就这一瞬，侍卫的刀到了。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
    "line": "",
    "vo": "",
    "anchors": [
@@ -383,10 +508,11 @@
     "侍卫的刀到了"
    ],
    "handoff": "接 S16（近景：两个人扭在一起，匕首离他的喉咙）；本镜：刺客愣了一瞬。就这一瞬，侍卫的刀到了。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
    "hook": "",
    "looks": {},
-   "plan": "P01/F01",
+   "seed": 2026123017,
+   "plan": "P03/F03",
    "storyboard": false
   },
   {
@@ -394,10 +520,14 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 乱葬岗 · 黄昏",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "沈照夜",
+    "城外乱坟（陈父坟）"
+   ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 刺客被按在地上。陈知白转身，扶住沈照夜。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "横移跟拍，保持人物在中轴",
+   "motion_en": "Lateral truck.",
    "line": "陈知白：你疯了？  陈知白：你挡什么？  沈照夜：我说过。",
    "vo": "",
    "anchors": [
@@ -406,9 +536,13 @@
     "扶住沈照夜"
    ],
    "handoff": "接 S17（特写：刺客愣了一瞬。就这一瞬，侍卫的）；本镜：刺客被按在地上。陈知白转身，扶住沈照夜。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
    "hook": "",
-   "looks": {},
+   "looks": {
+    "陈知白": "素色常服",
+    "沈照夜": "暗卫窄袖"
+   },
+   "seed": 2026123018,
    "plan": "P01/F01",
    "storyboard": false
   },
@@ -417,10 +551,14 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 乱葬岗 · 黄昏",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "沈照夜",
+    "城外乱坟（陈父坟）"
+   ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 她抬起受伤的手臂，一线红顺着指尖滴在草上。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
    "line": "沈照夜：疼。  陈知白：知道疼，就还活着。  沈照夜：我陪你。  沈照夜：不是说说的。",
    "vo": "",
    "anchors": [
@@ -428,10 +566,14 @@
     "一线红顺着指尖滴在草上"
    ],
    "handoff": "接 S18（中景：刺客被按在地上。陈知白转身，扶）；本镜：她抬起受伤的手臂，一线红顺着指尖滴在草上。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "素色常服",
+    "沈照夜": "暗卫窄袖"
+   },
+   "seed": 2026123019,
+   "plan": "P02/F02",
    "storyboard": false
   },
   {
@@ -439,10 +581,14 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 乱葬岗 · 黄昏",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "沈照夜",
+    "城外乱坟（陈父坟）"
+   ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白看着她，很久，忽然把她抱进怀里。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
    "line": "陈知白：下次别挡。  沈照夜：下次还挡。  陈知白：沈照夜。  沈照夜：嗯？  陈知白：我这条命，本来是在坑里就该没的。  陈知白：是你给的。  陈知白：你不能自己又收回去。",
    "vo": "陈知白（心声）：从这里开始。  陈知白（心声）：在这里结束。  陈知白（心声）：不，不是结束。  陈知白（心声）：是新的开始。",
    "anchors": [
@@ -451,10 +597,14 @@
     "忽然把她抱进怀里"
    ],
    "handoff": "接 S19（近景：她抬起受伤的手臂，一线红顺着指）；本镜：陈知白看着她，很久，忽然把她抱进怀里。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "素色常服",
+    "沈照夜": "暗卫窄袖"
+   },
+   "seed": 2026123020,
+   "plan": "P03/F03",
    "storyboard": false
   },
   {
@@ -462,10 +612,14 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 乱葬岗 · 黄昏",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "沈照夜",
+    "城外乱坟（陈父坟）"
+   ],
    "frame": "9:16 vertical, wide shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 两个人的影子，在夕阳下拉得很长，慢慢并成一个。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "缓拉远，带出空间关系",
+   "motion_en": "Slow pull-back.",
    "line": "陈知白：走吧。  沈照夜：去哪？  陈知白：回家。",
    "vo": "",
    "anchors": [
@@ -474,9 +628,13 @@
     "慢慢并成一个"
    ],
    "handoff": "接 S20（特写：陈知白看着她，很久，忽然把她抱）；本镜：两个人的影子，在夕阳下拉得很长，慢慢并成一个。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
    "hook": "",
-   "looks": {},
+   "looks": {
+    "陈知白": "素色常服",
+    "沈照夜": "暗卫窄袖"
+   },
+   "seed": 2026123021,
    "plan": "P01/F01",
    "storyboard": false
   },
@@ -485,10 +643,12 @@
    "len": 192,
    "sec": "SC001",
    "loc": "外 · 乱葬岗 · 黄昏",
-   "refs": [],
+   "refs": [
+    "城外乱坟（陈父坟）"
+   ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 字幕：两个骗子，骗了全天下，却骗出了真心。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，稳定构图",
+   "motion_en": "Static camera, no movement.",
    "line": "",
    "vo": "",
    "anchors": [
@@ -497,10 +657,11 @@
     "骗了全天下"
    ],
    "handoff": "接 S21（全景：两个人的影子，在夕阳下拉得很长）；本镜：字幕：两个骗子，骗了全天下，却骗出了真心。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
    "hook": "全剧终。",
    "looks": {},
-   "plan": "P01/F01",
+   "seed": 2026123022,
+   "plan": "P02/F02",
    "storyboard": false
   }
  ]

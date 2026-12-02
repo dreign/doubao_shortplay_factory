@@ -11,10 +11,13 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 县衙后堂 · 夜",
-   "refs": [],
+   "refs": [
+    "周德海",
+    "县衙二堂"
+   ],
    "frame": "9:16 vertical, wide shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 红木圆桌，燕窝鱼翅熊掌，一坛花雕。烛火把影子拉得老长。周德海坐在下首，酒杯端得比眼睛还高。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "缓拉远，带出空间关系",
+   "motion_en": "Slow pull-back.",
    "line": "周德海：大人，这是下官的一点心意。都是本地土产，不值钱，不值钱。",
    "vo": "",
    "anchors": [
@@ -23,10 +26,13 @@
     "一坛花雕"
    ],
    "handoff": "开场：红木圆桌，燕窝鱼翅熊掌，一坛花雕。烛火把影子拉得老长。周德海。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Zhou Dehai).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "周德海": "青袍县令"
+   },
+   "seed": 2026120501,
+   "plan": "P02/F02",
    "storyboard": false
   },
   {
@@ -34,10 +40,14 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 县衙后堂 · 夜",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "周德海",
+    "县衙二堂"
+   ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白扫了一眼桌面，筷子没动。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
    "line": "陈知白：土产？  陈知白：燕窝是土产？熊掌也是土产？  周德海：这……这是……  陈知白：周县令，你一年俸禄多少？",
    "vo": "",
    "anchors": [
@@ -45,10 +55,14 @@
     "筷子没动"
    ],
    "handoff": "接 S01（全景：红木圆桌，燕窝鱼翅熊掌，一坛花）；本镜：陈知白扫了一眼桌面，筷子没动。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhou Dehai).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "青衫书生",
+    "周德海": "青袍县令"
+   },
+   "seed": 2026120502,
+   "plan": "P03/F03",
    "storyboard": false
   },
   {
@@ -56,10 +70,14 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 县衙后堂 · 夜",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "周德海",
+    "县衙二堂"
+   ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 周德海端着酒杯的手，抖了一下。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
    "line": "周德海：回大人，四十五两。  陈知白：这一桌，多少？  周德海：这……是下官自己贴的……  陈知白：自己贴的。  陈知白：那你贴完这一桌，还剩多少给百姓？",
    "vo": "",
    "anchors": [
@@ -67,9 +85,13 @@
     "抖了一下"
    ],
    "handoff": "接 S02（近景：陈知白扫了一眼桌面，筷子没动。）；本镜：周德海端着酒杯的手，抖了一下。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhou Dehai).",
    "hook": "",
-   "looks": {},
+   "looks": {
+    "陈知白": "青衫书生",
+    "周德海": "青袍县令"
+   },
+   "seed": 2026120503,
    "plan": "P01/F01",
    "storyboard": false
   },
@@ -78,10 +100,13 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 县衙后堂 · 夜",
-   "refs": [],
+   "refs": [
+    "周德海",
+    "县衙二堂"
+   ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 周德海放下杯子，拍了拍手，脸上的笑重新堆起来。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，稳定构图",
+   "motion_en": "Static camera, no movement.",
    "line": "周德海：大人，菜是死的，人是活的。  周德海：下官有个侄女，琴棋书画，略通一二，让她来给大人斟杯酒。",
    "vo": "",
    "anchors": [
@@ -90,10 +115,13 @@
     "脸上的笑重新堆起来"
    ],
    "handoff": "接 S03（特写：周德海端着酒杯的手，抖了一下。）；本镜：周德海放下杯子，拍了拍手，脸上的笑重新堆起来。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Zhou Dehai).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "周德海": "青袍县令"
+   },
+   "seed": 2026120504,
+   "plan": "P02/F02",
    "storyboard": false
   },
   {
@@ -101,10 +129,14 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 县衙后堂 · 夜",
-   "refs": [],
+   "refs": [
+    "沈照夜",
+    "周德海",
+    "县衙二堂"
+   ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 两个女子进来。红衣的走在前头，眉眼低垂，腰肢软得像柳条。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "横移跟拍，保持人物在中轴",
+   "motion_en": "Lateral truck.",
    "line": "周德海：这是下官的侄女，沈照夜。  周德海：照夜，见过钦差大人。",
    "vo": "",
    "anchors": [
@@ -113,10 +145,14 @@
     "眉眼低垂"
    ],
    "handoff": "接 S04（中景：周德海放下杯子，拍了拍手，脸上）；本镜：两个女子进来。红衣的走在前头，眉眼低垂，腰肢软得像柳。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Shen Zhaoye, Zhou Dehai).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "沈照夜": "素衣医女",
+    "周德海": "青袍县令"
+   },
+   "seed": 2026120505,
+   "plan": "P03/F03",
    "storyboard": false
   },
   {
@@ -124,10 +160,14 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 县衙后堂 · 夜",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "沈照夜",
+    "县衙二堂"
+   ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 沈照夜福身。抬头，目光与陈知白撞上。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
    "line": "",
    "vo": "陈知白（心声）：太漂亮了。  陈知白（心声）：漂亮得不像县令的侄女。",
    "anchors": [
@@ -136,9 +176,13 @@
     "目光与陈知白撞上"
    ],
    "handoff": "接 S05（中景：两个女子进来。红衣的走在前头，）；本镜：沈照夜福身。抬头，目光与陈知白撞上。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
    "hook": "",
-   "looks": {},
+   "looks": {
+    "陈知白": "青衫书生",
+    "沈照夜": "素衣医女"
+   },
+   "seed": 2026120506,
    "plan": "P01/F01",
    "storyboard": false
   },
@@ -147,10 +191,14 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 县衙后堂 · 夜",
-   "refs": [],
+   "refs": [
+    "沈照夜",
+    "周德海",
+    "县衙二堂"
+   ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 她的眼睛。平静无波，却像在打量一件货物——或者说，在打量一件工具。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
    "line": "周德海：照夜，给大人斟酒。  周德海：这丫头从小在我身边长大，最是懂事。",
    "vo": "",
    "anchors": [
@@ -159,10 +207,14 @@
     "却像在打量一件货物——或"
    ],
    "handoff": "接 S06（近景：沈照夜福身。抬头，目光与陈知白）；本镜：她的眼睛。平静无波，却像在打量一件货物——或者说，在。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Shen Zhaoye, Zhou Dehai).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "沈照夜": "素衣医女",
+    "周德海": "青袍县令"
+   },
+   "seed": 2026120507,
+   "plan": "P02/F02",
    "storyboard": false
   },
   {
@@ -170,10 +222,13 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 县衙后堂 · 夜",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "县衙二堂"
+   ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 她走近，袖口一抹沉水香的香气飘过来。陈知白的鼻翼，动了一下。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "横移跟拍，保持人物在中轴",
+   "motion_en": "Lateral truck.",
    "line": "",
    "vo": "陈知白（心声）：沉水香。  陈知白（心声）：这香，县令家烧不起。  陈知白（心声）：这香味……我在哪儿闻过？",
    "anchors": [
@@ -182,10 +237,13 @@
     "陈知白的鼻翼"
    ],
    "handoff": "接 S07（特写：她的眼睛。平静无波，却像在打量）；本镜：她走近，袖口一抹沉水香的香气飘过来。陈知白的鼻翼，动。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "青衫书生"
+   },
+   "seed": 2026120508,
+   "plan": "P03/F03",
    "storyboard": false
   },
   {
@@ -193,10 +251,14 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 县衙后堂 · 夜",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "周德海",
+    "县衙二堂"
+   ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白端起酒杯，闻了闻，放下。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
    "line": "陈知白：周县令。  周德海：下官在。  陈知白：本官不喝来路不明的酒。",
    "vo": "周德海的笑僵在脸上，像被人当众掴了一掌。",
    "anchors": [
@@ -205,9 +267,13 @@
     "放下"
    ],
    "handoff": "接 S08（近景：她走近，袖口一抹沉水香的香气飘）；本镜：陈知白端起酒杯，闻了闻，放下。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhou Dehai).",
    "hook": "",
-   "looks": {},
+   "looks": {
+    "陈知白": "青衫书生",
+    "周德海": "青袍县令"
+   },
+   "seed": 2026120509,
    "plan": "P01/F01",
    "storyboard": false
   },
@@ -216,10 +282,14 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 县衙后堂 · 夜",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "沈照夜",
+    "县衙二堂"
+   ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白转向沈照夜，手指在桌面轻叩。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，稳定构图",
+   "motion_en": "Static camera, no movement.",
    "line": "陈知白：你会什么？  沈照夜：回大人，奴家会唱曲儿。  陈知白：唱。  陈知白：唱你最喜欢的。",
    "vo": "",
    "anchors": [
@@ -227,10 +297,14 @@
     "手指在桌面轻叩"
    ],
    "handoff": "接 S09（特写：陈知白端起酒杯，闻了闻，放下。）；本镜：陈知白转向沈照夜，手指在桌面轻叩。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "青衫书生",
+    "沈照夜": "素衣医女"
+   },
+   "seed": 2026120510,
+   "plan": "P02/F02",
    "storyboard": false
   },
   {
@@ -238,10 +312,13 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 县衙后堂 · 夜",
-   "refs": [],
+   "refs": [
+    "沈照夜",
+    "县衙二堂"
+   ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 沈照夜启唇，烛光在她睫毛上跳。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
    "line": "沈照夜：原来姹紫嫣红开遍，似这般都付与断井颓垣……  沈照夜：良辰美景奈何天，赏心乐事谁家院……",
    "vo": "",
    "anchors": [
@@ -249,10 +326,13 @@
     "烛光在她睫毛上跳"
    ],
    "handoff": "接 S10（中景：陈知白转向沈照夜，手指在桌面轻）；本镜：沈照夜启唇，烛光在她睫毛上跳。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Shen Zhaoye).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "沈照夜": "素衣医女"
+   },
+   "seed": 2026120511,
+   "plan": "P03/F03",
    "storyboard": false
   },
   {
@@ -260,19 +340,25 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 县衙后堂 · 夜",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "县衙二堂"
+   ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白的手指忽然停住。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
    "line": "",
    "vo": "陈知白（心声）：《牡丹亭》。  陈知白（心声）：我娘生前，最爱唱这个。  陈知白（心声）：她一边缝补，一边哼。油灯昏黄，我在旁边读书，觉得那是世上最暖的地方。",
    "anchors": [
     "陈知白的手指忽然停住"
    ],
    "handoff": "接 S11（近景：沈照夜启唇，烛光在她睫毛上跳。）；本镜：陈知白的手指忽然停住。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
-   "looks": {},
+   "looks": {
+    "陈知白": "青衫书生"
+   },
+   "seed": 2026120512,
    "plan": "P01/F01",
    "storyboard": false
   },
@@ -281,10 +367,13 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 县衙后堂 · 夜",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "县衙二堂"
+   ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 他低下头，假装饮酒，喉结动了一下。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
    "line": "陈知白：唱得好。  陈知白：你娘教你的？",
    "vo": "一曲终了，满堂寂静。烛芯爆了个灯花。",
    "anchors": [
@@ -293,10 +382,13 @@
     "喉结动了一下"
    ],
    "handoff": "接 S12（特写：陈知白的手指忽然停住。）；本镜：他低下头，假装饮酒，喉结动了一下。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "青衫书生"
+   },
+   "seed": 2026120513,
+   "plan": "P02/F02",
    "storyboard": false
   },
   {
@@ -304,10 +396,14 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 县衙后堂 · 夜",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "沈照夜",
+    "县衙二堂"
+   ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 沈照夜的指尖，断了半拍。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
    "line": "沈照夜：奴家……自己学的。  陈知白：自己学的。  陈知白：一个县令的侄女，自己学会《牡丹亭》。",
    "vo": "陈知白（心声）：她慌了。  陈知白（心声）：只有一瞬。",
    "anchors": [
@@ -315,10 +411,14 @@
     "断了半拍"
    ],
    "handoff": "接 S13（近景：他低下头，假装饮酒，喉结动了一）；本镜：沈照夜的指尖，断了半拍。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "青衫书生",
+    "沈照夜": "素衣医女"
+   },
+   "seed": 2026120514,
+   "plan": "P03/F03",
    "storyboard": false
   },
   {
@@ -326,10 +426,14 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 县衙后堂 · 夜",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "周德海",
+    "县衙二堂"
+   ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 他抬眼，目光像刀。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
    "line": "陈知白：周德海这种人，养不出你这样的眼睛。  陈知白：也养不出你这样的手。",
    "vo": "",
    "anchors": [
@@ -337,9 +441,13 @@
     "目光像刀"
    ],
    "handoff": "接 S14（特写：沈照夜的指尖，断了半拍。）；本镜：他抬眼，目光像刀。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhou Dehai).",
    "hook": "",
-   "looks": {},
+   "looks": {
+    "陈知白": "青衫书生",
+    "周德海": "青袍县令"
+   },
+   "seed": 2026120515,
    "plan": "P01/F01",
    "storyboard": false
   },
@@ -348,10 +456,15 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 县衙后堂 · 夜",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "沈照夜",
+    "周德海",
+    "县衙二堂"
+   ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 沈照夜垂下眼，长睫遮住情绪。周德海在一旁擦汗，手帕都湿透了。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，稳定构图",
+   "motion_en": "Static camera, no movement.",
    "line": "沈照夜：大人慧眼。  周德海：大人，丫头不懂规矩，您别见怪！  陈知白：本官没见怪。  陈知白：本官只是好奇。",
    "vo": "",
    "anchors": [
@@ -360,10 +473,15 @@
     "周德海在一旁擦汗"
    ],
    "handoff": "接 S15（近景：他抬眼，目光像刀。）；本镜：沈照夜垂下眼，长睫遮住情绪。周德海在一旁擦汗，手帕都。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye, Zhou Dehai).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "青衫书生",
+    "沈照夜": "素衣医女",
+    "周德海": "青袍县令"
+   },
+   "seed": 2026120516,
+   "plan": "P02/F02",
    "storyboard": false
   },
   {
@@ -371,20 +489,30 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 县衙后堂 · 夜",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "沈照夜",
+    "周德海",
+    "县衙二堂"
+   ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白起身。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "横移跟拍，保持人物在中轴",
+   "motion_en": "Lateral truck.",
    "line": "陈知白：本官累了。客房在哪？  周德海：在东厢房！下官这就带大人去！  陈知白：不必。  陈知白：让沈姑娘带路。",
    "vo": "",
    "anchors": [
     "陈知白起身"
    ],
    "handoff": "接 S16（中景：沈照夜垂下眼，长睫遮住情绪。周）；本镜：陈知白起身。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye, Zhou Dehai).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "青衫书生",
+    "沈照夜": "素衣医女",
+    "周德海": "青袍县令"
+   },
+   "seed": 2026120517,
+   "plan": "P03/F03",
    "storyboard": false
   },
   {
@@ -392,10 +520,14 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 县衙后堂 · 夜",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "沈照夜",
+    "县衙二堂"
+   ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 沈照夜抬眼，与他对视。灯影在两人之间晃了一下。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，稳定构图",
+   "motion_en": "Static camera, no movement.",
    "line": "沈照夜：大人请。",
    "vo": "陈知白（心声）：试探。  沈照夜（心声）：这是试探。",
    "anchors": [
@@ -404,9 +536,13 @@
     "灯影在两人之间晃了一下"
    ],
    "handoff": "接 S17（近景：陈知白起身。）；本镜：沈照夜抬眼，与他对视。灯影在两人之间晃了一下。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
    "hook": "她提灯走在前头，忽然问——“大人，您见过死人吗？”",
-   "looks": {},
+   "looks": {
+    "陈知白": "青衫书生",
+    "沈照夜": "素衣医女"
+   },
+   "seed": 2026120518,
    "plan": "P01/F01",
    "storyboard": false
   }

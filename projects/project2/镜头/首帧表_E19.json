@@ -11,10 +11,13 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 县衙大牢 · 夜",
-   "refs": [],
+   "refs": [
+    "李大人（李崇）",
+    "县衙大牢"
+   ],
    "frame": "9:16 vertical, wide shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 牢房里只点了一盏油灯。李大人坐在草堆上，官帽没了，头发散着，绯袍上全是草屑。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "缓拉远，带出空间关系",
+   "motion_en": "Slow pull-back.",
    "line": "",
    "vo": "",
    "anchors": [
@@ -23,10 +26,13 @@
     "官帽没了"
    ],
    "handoff": "开场：牢房里只点了一盏油灯。李大人坐在草堆上，官帽没了，头发散着，。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Li Chong).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "李大人（李崇）": "绯袍"
+   },
+   "seed": 2026121901,
+   "plan": "P02/F02",
    "storyboard": false
   },
   {
@@ -34,10 +40,15 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 县衙大牢 · 夜",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "沈照夜",
+    "李大人（李崇）",
+    "县衙大牢"
+   ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白走进来，身后跟着沈照夜。牢头搬来一张凳子，退了出去。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "横移跟拍，保持人物在中轴",
+   "motion_en": "Lateral truck.",
    "line": "李大人：来看本官的笑话？  陈知白：来看一个人，怎么把自己活成笑话。",
    "vo": "",
    "anchors": [
@@ -46,10 +57,15 @@
     "牢头搬来一张凳子"
    ],
    "handoff": "接 S01（全景：牢房里只点了一盏油灯。李大人坐）；本镜：陈知白走进来，身后跟着沈照夜。牢头搬来一张凳子，退了。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye, Li Chong).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "沈照夜": "素衣医女",
+    "李大人（李崇）": "绯袍"
+   },
+   "seed": 2026121902,
+   "plan": "P03/F03",
    "storyboard": false
   },
   {
@@ -57,10 +73,15 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 县衙大牢 · 夜",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "周德海",
+    "李大人（李崇）",
+    "县衙大牢"
+   ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白在他对面坐下，隔着一道栅栏。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
    "line": "陈知白：李大人，本官问你。  陈知白：是谁告诉你，太子在清河县？  陈知白：是周德海？",
    "vo": "李大人不说话。",
    "anchors": [
@@ -68,9 +89,14 @@
     "隔着一道栅栏"
    ],
    "handoff": "接 S02（中景：陈知白走进来，身后跟着沈照夜。）；本镜：陈知白在他对面坐下，隔着一道栅栏。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhou Dehai, Li Chong).",
    "hook": "",
-   "looks": {},
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "周德海": "青袍县令",
+    "李大人（李崇）": "绯袍"
+   },
+   "seed": 2026121903,
    "plan": "P01/F01",
    "storyboard": false
   },
@@ -79,10 +105,14 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 县衙大牢 · 夜",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "李大人（李崇）",
+    "县衙大牢"
+   ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 李大人的眼皮，抬了一下。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
    "line": "",
    "vo": "陈知白（心声）：猜对了。  陈知白（心声）：他连装都懒得装，说明他心里已经塌了。",
    "anchors": [
@@ -90,10 +120,14 @@
     "抬了一下"
    ],
    "handoff": "接 S03（近景：陈知白在他对面坐下，隔着一道栅）；本镜：李大人的眼皮，抬了一下。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Li Chong).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "李大人（李崇）": "绯袍"
+   },
+   "seed": 2026121904,
+   "plan": "P02/F02",
    "storyboard": false
   },
   {
@@ -101,10 +135,17 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 县衙大牢 · 夜",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "周德海",
+    "太后",
+    "县衙大牢",
+    "半块玉",
+    "钦差服（玄色蟒袍）"
+   ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白往后靠，声音很平。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，稳定构图",
+   "motion_en": "Static camera, no movement.",
    "line": "陈知白：周德海是太后的眼线，每年往京城送情报。  陈知白：今年他送的消息是——清河县出现可疑人物。  陈知白：穿钦差服，拿半块玉。",
    "vo": "",
    "anchors": [
@@ -112,10 +153,15 @@
     "声音很平"
    ],
    "handoff": "接 S04（特写：李大人的眼皮，抬了一下。）；本镜：陈知白往后靠，声音很平。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhou Dehai, the Empress Dowager).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "周德海": "青袍县令",
+    "太后": "朝服"
+   },
+   "seed": 2026121905,
+   "plan": "P03/F03",
    "storyboard": false
   },
   {
@@ -123,10 +169,15 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 县衙大牢 · 夜",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "李大人（李崇）",
+    "太后",
+    "县衙大牢"
+   ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 李大人的手指，抠进草堆里。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
    "line": "陈知白：所以太后派你来。  陈知白：是真的太子，杀。  陈知白：是假的，也杀。  陈知白：杀完，把玉带回去。",
    "vo": "",
    "anchors": [
@@ -134,9 +185,14 @@
     "抠进草堆里"
    ],
    "handoff": "接 S05（中景：陈知白往后靠，声音很平。）；本镜：李大人的手指，抠进草堆里。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Li Chong, the Empress Dowager).",
    "hook": "",
-   "looks": {},
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "李大人（李崇）": "绯袍",
+    "太后": "朝服"
+   },
+   "seed": 2026121906,
    "plan": "P01/F01",
    "storyboard": false
   },
@@ -145,10 +201,13 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 县衙大牢 · 夜",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "县衙大牢"
+   ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白俯身，声音放低。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
    "line": "陈知白：对不对？",
    "vo": "",
    "anchors": [
@@ -156,10 +215,13 @@
     "声音放低"
    ],
    "handoff": "接 S06（近景：李大人的手指，抠进草堆里。）；本镜：陈知白俯身，声音放低。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "钦差蟒袍"
+   },
+   "seed": 2026121907,
+   "plan": "P02/F02",
    "storyboard": false
   },
   {
@@ -167,10 +229,13 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 县衙大牢 · 夜",
-   "refs": [],
+   "refs": [
+    "李大人（李崇）",
+    "县衙大牢"
+   ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 李大人闭上眼，没否认。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
    "line": "",
    "vo": "",
    "anchors": [
@@ -178,10 +243,13 @@
     "没否认"
    ],
    "handoff": "接 S07（特写：陈知白俯身，声音放低。）；本镜：李大人闭上眼，没否认。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Li Chong).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "李大人（李崇）": "绯袍"
+   },
+   "seed": 2026121908,
+   "plan": "P03/F03",
    "storyboard": false
   },
   {
@@ -189,19 +257,27 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 县衙大牢 · 夜",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "周德海",
+    "县衙大牢"
+   ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白靠回椅背。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，稳定构图",
+   "motion_en": "Static camera, no movement.",
    "line": "陈知白：可你没想到，周德海骗了你。",
    "vo": "",
    "anchors": [
     "陈知白靠回椅背"
    ],
    "handoff": "接 S08（近景：李大人闭上眼，没否认。）；本镜：陈知白靠回椅背。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhou Dehai).",
    "hook": "",
-   "looks": {},
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "周德海": "青袍县令"
+   },
+   "seed": 2026121909,
    "plan": "P01/F01",
    "storyboard": false
   },
@@ -210,20 +286,28 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 县衙大牢 · 夜",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "李大人（李崇）",
+    "县衙大牢"
+   ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 李大人猛地睁眼。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
    "line": "李大人：什么意思？  陈知白：他让你来，不是为了让你杀太子。  陈知白：是为了让你，死在这里。",
    "vo": "",
    "anchors": [
     "李大人猛地睁眼"
    ],
    "handoff": "接 S09（中景：陈知白靠回椅背。）；本镜：李大人猛地睁眼。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Li Chong).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "李大人（李崇）": "绯袍"
+   },
+   "seed": 2026121910,
+   "plan": "P02/F02",
    "storyboard": false
   },
   {
@@ -231,10 +315,16 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 县衙大牢 · 夜",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "周德海",
+    "李大人（李崇）",
+    "太后",
+    "县衙大牢"
+   ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 李大人的脸，白了。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
    "line": "李大人：胡说！  陈知白：周德海贪的银子，一半送给了太后。  李大人：不可能！  李大人：太后从不收外官的银子！",
    "vo": "",
    "anchors": [
@@ -242,10 +332,16 @@
     "白了"
    ],
    "handoff": "接 S10（特写：李大人猛地睁眼。）；本镜：李大人的脸，白了。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhou Dehai, Li Chong, the Empress Dowager).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "周德海": "青袍县令",
+    "李大人（李崇）": "绯袍",
+    "太后": "朝服"
+   },
+   "seed": 2026121911,
+   "plan": "P03/F03",
    "storyboard": false
   },
   {
@@ -253,10 +349,14 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 县衙大牢 · 夜",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "太后",
+    "县衙大牢"
+   ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 牢房里静了一瞬。油灯的火苗，跳了一下。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
    "line": "陈知白：哦？  陈知白：你怎么知道，太后从不收外官的银子？",
    "vo": "",
    "anchors": [
@@ -265,9 +365,13 @@
     "跳了一下"
    ],
    "handoff": "接 S11（近景：李大人的脸，白了。）；本镜：牢房里静了一瞬。油灯的火苗，跳了一下。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, the Empress Dowager).",
    "hook": "",
-   "looks": {},
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "太后": "朝服"
+   },
+   "seed": 2026121912,
    "plan": "P01/F01",
    "storyboard": false
   },
@@ -276,10 +380,15 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 县衙大牢 · 夜",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "李大人（李崇）",
+    "太后",
+    "县衙大牢"
+   ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 李大人张了张嘴，说不出话。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
    "line": "",
    "vo": "陈知白（心声）：他自己说出来了。  陈知白（心声）：他知道太后的规矩，知道得比一个四品官该知道的，多得多。",
    "anchors": [
@@ -287,10 +396,15 @@
     "说不出话"
    ],
    "handoff": "接 S12（特写：牢房里静了一瞬。油灯的火苗，跳）；本镜：李大人张了张嘴，说不出话。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Li Chong, the Empress Dowager).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "李大人（李崇）": "绯袍",
+    "太后": "朝服"
+   },
+   "seed": 2026121913,
+   "plan": "P02/F02",
    "storyboard": false
   },
   {
@@ -298,10 +412,14 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 县衙大牢 · 夜",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "摄政王",
+    "县衙大牢"
+   ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白起身，在牢房里踱了两步。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "横移跟拍，保持人物在中轴",
+   "motion_en": "Lateral truck.",
    "line": "陈知白：那银子，是给了摄政王。  陈知白：摄政王要夺权，需要一个由头。  陈知白：钦差被杀，太子现身——这是最好的由头。",
    "vo": "",
    "anchors": [
@@ -309,10 +427,14 @@
     "在牢房里踱了两步"
    ],
    "handoff": "接 S13（近景：李大人张了张嘴，说不出话。）；本镜：陈知白起身，在牢房里踱了两步。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, the Regent).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "摄政王": "蟒袍"
+   },
+   "seed": 2026121914,
+   "plan": "P03/F03",
    "storyboard": false
   },
   {
@@ -320,10 +442,16 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 县衙大牢 · 夜",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "李大人（李崇）",
+    "太后",
+    "摄政王",
+    "县衙大牢"
+   ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 李大人的呼吸，粗重起来。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
    "line": "李大人：你……你怎么知道摄政王和太后……  陈知白：面和心不和？  陈知白：本官知道的，比你想的多。",
    "vo": "",
    "anchors": [
@@ -331,9 +459,15 @@
     "粗重起来"
    ],
    "handoff": "接 S14（中景：陈知白起身，在牢房里踱了两步。）；本镜：李大人的呼吸，粗重起来。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Li Chong, the Empress Dowager, the Regent).",
    "hook": "",
-   "looks": {},
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "李大人（李崇）": "绯袍",
+    "太后": "朝服",
+    "摄政王": "蟒袍"
+   },
+   "seed": 2026121915,
    "plan": "P01/F01",
    "storyboard": false
   },
@@ -342,10 +476,16 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 县衙大牢 · 夜",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "李大人（李崇）",
+    "太后",
+    "摄政王",
+    "县衙大牢"
+   ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 他停下脚步，转回身。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
    "line": "陈知白：李大人，你效忠的太后，和你要防的摄政王，  陈知白：他们早就不是一条船上的人了。  陈知白：而你，是那条船上，最先被扔下去的人。",
    "vo": "",
    "anchors": [
@@ -353,10 +493,16 @@
     "转回身"
    ],
    "handoff": "接 S15（特写：李大人的呼吸，粗重起来。）；本镜：他停下脚步，转回身。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Li Chong, the Empress Dowager, the Regent).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "李大人（李崇）": "绯袍",
+    "太后": "朝服",
+    "摄政王": "蟒袍"
+   },
+   "seed": 2026121916,
+   "plan": "P02/F02",
    "storyboard": false
   },
   {
@@ -364,10 +510,14 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 县衙大牢 · 夜",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "李大人（李崇）",
+    "县衙大牢"
+   ],
    "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 李大人瘫在草堆上，喃喃。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，稳定构图",
+   "motion_en": "Static camera, no movement.",
    "line": "李大人：我……我只是奉命行事……  陈知白：奉命？  陈知白：你奉的命，是让你死。",
    "vo": "",
    "anchors": [
@@ -375,10 +525,14 @@
     "喃喃"
    ],
    "handoff": "接 S16（近景：他停下脚步，转回身。）；本镜：李大人瘫在草堆上，喃喃。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Li Chong).",
    "hook": "",
-   "looks": {},
-   "plan": "P01/F01",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "李大人（李崇）": "绯袍"
+   },
+   "seed": 2026121917,
+   "plan": "P03/F03",
    "storyboard": false
   },
   {
@@ -386,10 +540,14 @@
    "len": 192,
    "sec": "SC001",
    "loc": "内 · 县衙大牢 · 夜",
-   "refs": [],
+   "refs": [
+    "陈知白",
+    "李大人（李崇）",
+    "县衙大牢"
+   ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白蹲下来，与他平视。",
-   "motion": "",
-   "motion_en": "Static camera.",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
    "line": "陈知白：现在，本官给你一条活路。  李大人：什么活路？  陈知白：写供词。  陈知白：把你知道的，一个字一个字，写下来。",
    "vo": "",
    "anchors": [
@@ -397,9 +555,13 @@
     "与他平视"
    ],
    "handoff": "接 S17（中景：李大人瘫在草堆上，喃喃。）；本镜：陈知白蹲下来，与他平视。。",
-   "continuity_en": "",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Li Chong).",
    "hook": "李大人盯着他——“写了，我就能活？” “写了，你才配活着。”",
-   "looks": {},
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "李大人（李崇）": "绯袍"
+   },
+   "seed": 2026121918,
    "plan": "P01/F01",
    "storyboard": false
   }
