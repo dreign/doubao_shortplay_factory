@@ -1,63 +1,269 @@
 {
  "ep": "EP015",
  "doc": "剧本",
- "title": "真钦差登场",
- "score": 49.5,
- "grade": "D",
+ "title": "审周德海",
+ "score": 68.5,
+ "grade": "C",
  "structure": {
   "scenes": 1,
-  "shots": 0,
-  "est_sec": 46.1,
+  "shots": 16,
+  "est_sec": 66.6,
   "target_sec": 75.0,
-  "dialogue_lines": 3,
-  "dialogue_chars": 50,
-  "action_chars": 289,
+  "dialogue_lines": 29,
+  "dialogue_chars": 314,
+  "action_chars": 0,
   "open_hook": {
    "strength": "none",
    "hit": "",
-   "text": "第二天，真钦差到了。 八抬大轿，仪仗鲜明。从京城来的李大人，穿着正四品官服，带着太后的手谕，威风凛凛。 他在县衙门口下轿，看见陈知白穿着钦差服，站在台阶上。 两人四目相对。"
+   "text": "全景：堂鼓三响。百姓挤满堂下，水火棍两列排开，「肃静」牌立在案前。 中景：周德海跪在堂中，官帽歪了，青袍上全是褶。 周德海，你可知罪？ 大人，下官冤枉……"
   },
   "end_hook": {
    "strength": "strong",
-   "hit": "秘密",
-   "text": "李大人的脸，僵住了。 （心声）他怎么会知道？ （心声）太后都不知道！ （本集钩子）陈知白怎么知道玉玺的秘密？"
+   "hit": "明天",
+   "text": "暂押大牢，待查明真相，再行处置。 特写：夜深。堂上只剩他一人，半块玉放在案上，烛光里断口泛白。 明天。 要么是太子，要么是死囚。"
   }
  },
  "timeline": [
   {
-   "kind": "scene",
+   "kind": "shot",
    "scene": "EP015-SC001",
-   "shot": "",
-   "desc": "清河县衙门口",
-   "sec": 46.1,
+   "shot": "S01",
+   "desc": "全景：堂鼓三响。百姓挤满堂下，水火棍两列排开，「肃静」牌立在案前。",
+   "sec": 2.0,
    "at": 0.0,
    "clock": null,
    "time": "日",
    "line": 5
+  },
+  {
+   "kind": "shot",
+   "scene": "EP015-SC001",
+   "shot": "S02",
+   "desc": "中景：周德海跪在堂中，官帽歪了，青袍上全是褶。",
+   "sec": 2.6,
+   "at": 2.0,
+   "clock": null,
+   "time": "日",
+   "line": 7
+  },
+  {
+   "kind": "shot",
+   "scene": "EP015-SC001",
+   "shot": "S03",
+   "desc": "近景：陈知白手一扬，一叠纸摔在他面前。",
+   "sec": 4.4,
+   "at": 4.6,
+   "clock": null,
+   "time": "日",
+   "line": 12
+  },
+  {
+   "kind": "shot",
+   "scene": "EP015-SC001",
+   "shot": "S04",
+   "desc": "特写：纸页散开，密密写着供词、名字、日期。",
+   "sec": 2.8,
+   "at": 9.0,
+   "clock": null,
+   "time": "日",
+   "line": 16
+  },
+  {
+   "kind": "shot",
+   "scene": "EP015-SC001",
+   "shot": "S05",
+   "desc": "中景：周德海捡起一张，手抖得纸页哗哗响。",
+   "sec": 2.6,
+   "at": 11.8,
+   "clock": null,
+   "time": "日",
+   "line": 21
+  },
+  {
+   "kind": "shot",
+   "scene": "EP015-SC001",
+   "shot": "S06",
+   "desc": "近景：陈知白起身，缓步走下堂阶。",
+   "sec": 2.8,
+   "at": 14.4,
+   "clock": null,
+   "time": "日",
+   "line": 26
+  },
+  {
+   "kind": "shot",
+   "scene": "EP015-SC001",
+   "shot": "S07",
+   "desc": "特写：周德海的脸，彻底白了。",
+   "sec": 3.2,
+   "at": 17.2,
+   "clock": null,
+   "time": "日",
+   "line": 30
+  },
+  {
+   "kind": "shot",
+   "scene": "EP015-SC001",
+   "shot": "S08",
+   "desc": "中景：陈知白停在他面前，影子罩住他。",
+   "sec": 6.8,
+   "at": 20.4,
+   "clock": null,
+   "time": "日",
+   "line": 34
+  },
+  {
+   "kind": "shot",
+   "scene": "EP015-SC001",
+   "shot": "S09",
+   "desc": "特写：陈知白俯身，声音低得只有两人能听见。",
+   "sec": 1.5,
+   "at": 27.2,
+   "clock": null,
+   "time": "日",
+   "line": 39
+  },
+  {
+   "kind": "shot",
+   "scene": "EP015-SC001",
+   "shot": "S10",
+   "desc": "近景：周德海整个人瘫下去，像一袋卸了口的米。",
+   "sec": 7.8,
+   "at": 28.7,
+   "clock": null,
+   "time": "日",
+   "line": 43
+  },
+  {
+   "kind": "shot",
+   "scene": "EP015-SC001",
+   "shot": "S11",
+   "desc": "中景：陈知白直起身，转面向堂下百姓。",
+   "sec": 1.5,
+   "at": 36.5,
+   "clock": null,
+   "time": "日",
+   "line": 50
+  },
+  {
+   "kind": "shot",
+   "scene": "EP015-SC001",
+   "shot": "S12",
+   "desc": "近景：周德海抬起头，眼神发直。",
+   "sec": 8.2,
+   "at": 38.0,
+   "clock": null,
+   "time": "日",
+   "line": 54
+  },
+  {
+   "kind": "shot",
+   "scene": "EP015-SC001",
+   "shot": "S13",
+   "desc": "特写：陈知白袖中的手，攥成了拳。",
+   "sec": 7.6,
+   "at": 46.2,
+   "clock": null,
+   "time": "日",
+   "line": 59
+  },
+  {
+   "kind": "shot",
+   "scene": "EP015-SC001",
+   "shot": "S14",
+   "desc": "全景：堂下炸了锅。百姓往前挤，被衙役用棍子拦住。",
+   "sec": 4.8,
+   "at": 53.8,
+   "clock": null,
+   "time": "日",
+   "line": 67
+  },
+  {
+   "kind": "shot",
+   "scene": "EP015-SC001",
+   "shot": "S15",
+   "desc": "中景：陈知白抬手，堂下渐渐静下来。",
+   "sec": 5.6,
+   "at": 58.6,
+   "clock": null,
+   "time": "日",
+   "line": 73
+  },
+  {
+   "kind": "shot",
+   "scene": "EP015-SC001",
+   "shot": "S16",
+   "desc": "特写：夜深。堂上只剩他一人，半块玉放在案上，烛光里断口泛白。",
+   "sec": 2.4,
+   "at": 64.2,
+   "clock": null,
+   "time": "日",
+   "line": 78
   }
  ],
  "payoff": {
   "beats": [
    {
+    "type": "危机/悬念",
+    "line": 14,
+    "text": "去年科举，你冤枉寒门书生十二人。其中三人，死于狱中。",
+    "weight": 5
+   },
+   {
     "type": "反转/揭示",
-    "line": 59,
-    "text": "（本集钩子）陈知白怎么知道玉玺的秘密？",
+    "line": 48,
+    "text": "大人！下官愿意戴罪立功！下官知道太后的秘密！",
     "weight": 6
+   },
+   {
+    "type": "偏爱/护短",
+    "line": 62,
+    "text": "一张纸条，一条人命。",
+    "weight": 7
+   },
+   {
+    "type": "危机/悬念",
+    "line": 81,
+    "text": "要么是太子，要么是死囚。",
+    "weight": 5
    }
   ],
-  "types": 1,
-  "density": 7.8,
-  "max_gap_lines": 58,
+  "types": 3,
+  "density": 20.7,
+  "max_gap_lines": 34,
   "first_third": 0,
-  "last_third": 1,
-  "score": 2.5
+  "last_third": 3,
+  "score": 11.5
  },
  "foreshadow": {
-  "items": [],
+  "items": [
+   {
+    "motif": "房",
+    "status": "跨集埋点",
+    "count": 22,
+    "first": {
+     "ep": "EP005",
+     "line": 77,
+     "text": "陈知白：本官累了。客房在哪？"
+    },
+    "last": {
+     "ep": "EP019",
+     "line": 50,
+     "text": "**S11｜中景：陈知白起身，在牢房里踱了两步。**"
+    },
+    "current": [
+     {
+      "ep": "EP015",
+      "line": 28,
+      "text": "陈知白：你书房暗格里，那箱银票，从何而来？"
+     }
+    ]
+   }
+  ],
   "unresolved": [],
   "explicit": [],
-  "cross_pairs": 0,
-  "score": 0
+  "cross_pairs": 1,
+  "score": 5.0
  },
  "world": {
   "locked": true,
@@ -78,20 +284,12 @@
    "禁忌边界"
   ],
   "score": 10,
-  "issues": [
-   {
-    "level": "error",
-    "cat": "世界观",
-    "line": 51,
-    "msg": "出现时代锁定禁用词「满文」",
-    "fix": "改成当代器物/服装；或更新 项目设定/世界锁定.json"
-   }
-  ]
+  "issues": []
  },
  "dialogue": {
-  "lines": 3,
-  "avg_chars": 16.7,
-  "max_chars": 19,
+  "lines": 29,
+  "avg_chars": 10.8,
+  "max_chars": 25,
   "long": [],
   "on_nose": [],
   "written": [],
@@ -99,37 +297,30 @@
   "static": [],
   "characters": [
    {
-    "name": "但他很快镇定",
-    "lines": 1,
-    "chars": 19,
-    "first": 33,
-    "last": 33
+    "name": "陈知白",
+    "lines": 17,
+    "chars": 155,
+    "first": 9,
+    "last": 81
    },
    {
-    "name": "陈知白笑了",
-    "lines": 1,
-    "chars": 16,
-    "first": 39,
-    "last": 39
+    "name": "周德海",
+    "lines": 9,
+    "chars": 135,
+    "first": 10,
+    "last": 65
    },
    {
-    "name": "李大人笑了",
+    "name": "百姓丙",
     "lines": 1,
-    "chars": 15,
-    "first": 21,
-    "last": 21
+    "chars": 10,
+    "first": 71,
+    "last": 71
    }
   ],
   "score": 15.0
  },
  "issues": [
-  {
-   "level": "error",
-   "cat": "世界观",
-   "line": 51,
-   "msg": "出现时代锁定禁用词「满文」",
-   "fix": "改成当代器物/服装；或更新 项目设定/世界锁定.json"
-  },
   {
    "level": "warn",
    "cat": "开场",
@@ -141,35 +332,21 @@
    "level": "info",
    "cat": "爽点",
    "line": 0,
-   "msg": "爽点类型只有 1 种，密度 7.8",
-   "fix": "中段补一次打脸/护短/身份揭示"
-  },
-  {
-   "level": "info",
-   "cat": "爽点",
-   "line": 0,
-   "msg": "最长 58 行没有爽点，节奏可能塌",
+   "msg": "最长 34 行没有爽点，节奏可能塌",
    "fix": "在空档处加一个信息差或小反转"
   },
   {
    "level": "info",
-   "cat": "节奏",
-   "line": 0,
-   "msg": "估算 46s，明显短于目标 75s",
-   "fix": "补一场信息场或把关键反应拉长"
-  },
-  {
-   "level": "info",
    "cat": "时间线",
-   "line": 5,
+   "line": 3,
    "msg": "场次「EP015-SC001」没有可识别的时间标识（上午/午后/夜…）",
    "fix": "在场景标题末尾补时间标识，例如「· 午后」"
   }
  ],
  "counts": {
-  "error": 1,
+  "error": 0,
   "warn": 1,
-  "info": 4
+  "info": 2
  },
- "line_count": 60
+ "line_count": 84
 }

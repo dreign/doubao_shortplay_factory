@@ -1,112 +1,253 @@
 {
  "ep": "EP007",
  "doc": "剧本",
- "title": "小爽点",
- "score": 62.5,
- "grade": "C",
+ "title": "大牢",
+ "score": 53.5,
+ "grade": "D",
  "structure": {
-  "scenes": 2,
-  "shots": 0,
-  "est_sec": 90.0,
+  "scenes": 1,
+  "shots": 16,
+  "est_sec": 54.7,
   "target_sec": 75.0,
-  "dialogue_lines": 3,
-  "dialogue_chars": 41,
-  "action_chars": 654,
+  "dialogue_lines": 29,
+  "dialogue_chars": 238,
+  "action_chars": 9,
   "open_hook": {
    "strength": "none",
    "hit": "",
-   "text": "大牢里阴暗潮湿，霉味混着屎尿的恶臭，熏得人睁不开眼。 陈知白皱着眉走进去，钦差服的袍角在污秽的地面上拖过。周德海跟在后面，点头哈腰，脸上的笑容比哭还难看。 （台词）大人，这些就是去"
+   "text": "全景：石阶一级级往下，霉味混着屎尿的恶臭涌上来，熏得人眼睛发酸。 中景：陈知白抬袖掩鼻。周德海跟在后面，点头哈腰。 大人，您慢些，这地方脏…… 闭嘴。"
   },
   "end_hook": {
    "strength": "none",
    "hit": "",
-   "text": "（心声）他也不会成为通缉犯。 （心声）但现在，他成了那个伸冤的人。 （心声）虽然是假的。 （本集钩子）纸条是谁写的？真凶浮出水面！"
+   "text": "本官也是寒门。 （周德海的笑，僵在脸上。） 全景：陈知白走出牢道。背影被铁栅切成一格一格。 十二个人。十二个我。"
   }
  },
  "timeline": [
   {
-   "kind": "scene",
+   "kind": "shot",
    "scene": "EP007-SC001",
-   "shot": "",
-   "desc": "县衙大牢",
-   "sec": 64.0,
+   "shot": "S01",
+   "desc": "全景：石阶一级级往下，霉味混着屎尿的恶臭涌上来，熏得人眼睛发酸。",
+   "sec": 2.0,
    "at": 0.0,
    "clock": null,
    "time": "日",
    "line": 5
   },
   {
-   "kind": "scene",
-   "scene": "EP007-SC002",
-   "shot": "",
-   "desc": "县衙外",
-   "sec": 26.0,
-   "at": 64.0,
+   "kind": "shot",
+   "scene": "EP007-SC001",
+   "shot": "S02",
+   "desc": "中景：陈知白抬袖掩鼻。周德海跟在后面，点头哈腰。",
+   "sec": 5.6,
+   "at": 2.0,
    "clock": null,
    "time": "日",
-   "line": 81
+   "line": 7
+  },
+  {
+   "kind": "shot",
+   "scene": "EP007-SC001",
+   "shot": "S03",
+   "desc": "跟拍：牢道两侧，一只只枯手从栅栏里伸出来，抓向他的袍角。",
+   "sec": 5.8,
+   "at": 7.6,
+   "clock": null,
+   "time": "日",
+   "line": 13
+  },
+  {
+   "kind": "shot",
+   "scene": "EP007-SC001",
+   "shot": "S04",
+   "desc": "特写：一只黑指甲的手，死死攥住他的袍角。",
+   "sec": 2.0,
+   "at": 13.4,
+   "clock": null,
+   "time": "日",
+   "line": 18
+  },
+  {
+   "kind": "shot",
+   "scene": "EP007-SC001",
+   "shot": "S05",
+   "desc": "近景：陈知白停住，低头。那只手在抖，抖得像风里的枯枝。",
+   "sec": 3.0,
+   "at": 15.4,
+   "clock": null,
+   "time": "日",
+   "line": 20
+  },
+  {
+   "kind": "shot",
+   "scene": "EP007-SC001",
+   "shot": "S06",
+   "desc": "中景：他一根一根掰开那些手指，往前走。",
+   "sec": 2.0,
+   "at": 18.4,
+   "clock": null,
+   "time": "日",
+   "line": 24
+  },
+  {
+   "kind": "shot",
+   "scene": "EP007-SC001",
+   "shot": "S07",
+   "desc": "近景：牢房深处，一个书生坐在草堆上，抬起头。",
+   "sec": 7.0,
+   "at": 20.4,
+   "clock": null,
+   "time": "日",
+   "line": 26
+  },
+  {
+   "kind": "shot",
+   "scene": "EP007-SC001",
+   "shot": "S08",
+   "desc": "特写：赵文远的手指关节肿大变形，指腹一层硬茧。",
+   "sec": 3.4,
+   "at": 27.4,
+   "clock": null,
+   "time": "日",
+   "line": 33
+  },
+  {
+   "kind": "shot",
+   "scene": "EP007-SC001",
+   "shot": "S09",
+   "desc": "中景：周德海凑上来，压低声音。",
+   "sec": 6.0,
+   "at": 30.8,
+   "clock": null,
+   "time": "日",
+   "line": 38
+  },
+  {
+   "kind": "shot",
+   "scene": "EP007-SC001",
+   "shot": "S10",
+   "desc": "近景：陈知白转身。身后，赵文远忽然开口。",
+   "sec": 1.8,
+   "at": 36.8,
+   "clock": null,
+   "time": "日",
+   "line": 45
+  },
+  {
+   "kind": "shot",
+   "scene": "EP007-SC001",
+   "shot": "S11",
+   "desc": "特写：陈知白的肩，几不可察地绷紧了一下。",
+   "sec": 5.2,
+   "at": 38.6,
+   "clock": null,
+   "time": "日",
+   "line": 51
+  },
+  {
+   "kind": "shot",
+   "scene": "EP007-SC001",
+   "shot": "S12",
+   "desc": "特写：陈知白垂在身侧的手，指节红肿，裂着口子。",
+   "sec": 2.2,
+   "at": 43.8,
+   "clock": null,
+   "time": "日",
+   "line": 58
+  },
+  {
+   "kind": "shot",
+   "scene": "EP007-SC001",
+   "shot": "S13",
+   "desc": "近景：陈知白没有回头，声音很平。",
+   "sec": 2.4,
+   "at": 46.0,
+   "clock": null,
+   "time": "日",
+   "line": 63
+  },
+  {
+   "kind": "shot",
+   "scene": "EP007-SC001",
+   "shot": "S14",
+   "desc": "中景：周德海在一旁讪笑。",
+   "sec": 2.4,
+   "at": 48.4,
+   "clock": null,
+   "time": "日",
+   "line": 68
+  },
+  {
+   "kind": "shot",
+   "scene": "EP007-SC001",
+   "shot": "S15",
+   "desc": "近景：陈知白侧过脸，看他一眼。",
+   "sec": 2.3,
+   "at": 50.8,
+   "clock": null,
+   "time": "日",
+   "line": 72
+  },
+  {
+   "kind": "shot",
+   "scene": "EP007-SC001",
+   "shot": "S16",
+   "desc": "全景：陈知白走出牢道。背影被铁栅切成一格一格。",
+   "sec": 1.6,
+   "at": 53.1,
+   "clock": null,
+   "time": "日",
+   "line": 77
   }
  ],
  "payoff": {
   "beats": [
    {
     "type": "打脸/反击",
-    "line": 13,
-    "text": "（台词）闭嘴。",
+    "line": 10,
+    "text": "闭嘴。",
     "weight": 8
-   },
-   {
-    "type": "打脸/反击",
-    "line": 77,
-    "text": "周德海腿一软，差点跪下。",
-    "weight": 8
-   },
-   {
-    "type": "反转/揭示",
-    "line": 93,
-    "text": "（心声）但这一刻，他比真正的钦差更像钦差。",
-    "weight": 6
-   },
-   {
-    "type": "危机/悬念",
-    "line": 105,
-    "text": "（心声）父亲就不会死。",
-    "weight": 5
    }
   ],
-  "types": 3,
-  "density": 18.0,
-  "max_gap_lines": 64,
+  "types": 1,
+  "density": 8.8,
+  "max_gap_lines": 20,
   "first_third": 1,
-  "last_third": 3,
-  "score": 13.5
+  "last_third": 0,
+  "score": 4.5
  },
  "foreshadow": {
   "items": [
    {
     "motif": "房",
     "status": "跨集埋点",
-    "count": 18,
+    "count": 22,
     "first": {
      "ep": "EP005",
-     "line": 87,
-     "text": "陈知白站起身：\"本官累了。客房在哪？\""
+     "line": 77,
+     "text": "陈知白：本官累了。客房在哪？"
     },
     "last": {
-     "ep": "EP014",
-     "line": 31,
-     "text": "（台词）周县令，本官问你，你书房暗格里，那箱银票从何而来？"
+     "ep": "EP019",
+     "line": 50,
+     "text": "**S11｜中景：陈知白起身，在牢房里踱了两步。**"
     },
     "current": [
      {
       "ep": "EP007",
-      "line": 29,
-      "text": "（台词）在、在证物房……"
+      "line": 26,
+      "text": "**S07｜近景：牢房深处，一个书生坐在草堆上，抬起头。**"
      },
      {
       "ep": "EP007",
-      "line": 33,
-      "text": "证物房堆满了杂物，灰尘漫天。周德海翻出一个木盒，里面是一张皱巴巴的纸条。"
+      "line": 42,
+      "text": "周德海：在、在证物房收着……"
+     },
+     {
+      "ep": "EP007",
+      "line": 81,
+      "text": "> 钩子：证物房的门推开，灰尘扑面而来。"
      }
     ]
    }
@@ -138,44 +279,35 @@
   "issues": []
  },
  "dialogue": {
-  "lines": 3,
-  "avg_chars": 13.7,
-  "max_chars": 22,
+  "lines": 29,
+  "avg_chars": 8.2,
+  "max_chars": 21,
   "long": [],
   "on_nose": [],
   "written": [],
   "repeats": [],
-  "static": [
-   {
-    "line": 55,
-    "text": "大牢里一片寂静。其他书生都抬起头，看着这一幕，眼中燃起希望的火光。"
-   },
-   {
-    "line": 101,
-    "text": "陈知白看着他的背影，想起自己。"
-   }
-  ],
+  "static": [],
   "characters": [
    {
-    "name": "陈知白逼近周德海，压低声音",
-    "lines": 1,
-    "chars": 22,
-    "first": 75,
-    "last": 75
+    "name": "陈知白",
+    "lines": 15,
+    "chars": 89,
+    "first": 10,
+    "last": 79
    },
    {
-    "name": "陈知白看向周德海。周德海擦汗",
-    "lines": 1,
-    "chars": 12,
-    "first": 25,
-    "last": 25
+    "name": "周德海",
+    "lines": 5,
+    "chars": 61,
+    "first": 9,
+    "last": 70
    },
    {
-    "name": "他转向赵文远",
-    "lines": 1,
-    "chars": 7,
-    "first": 63,
-    "last": 63
+    "name": "赵文远",
+    "lines": 7,
+    "chars": 59,
+    "first": 29,
+    "last": 66
    }
   ],
   "score": 15.0
@@ -199,42 +331,28 @@
    "level": "info",
    "cat": "爽点",
    "line": 0,
-   "msg": "最长 64 行没有爽点，节奏可能塌",
+   "msg": "爽点类型只有 1 种，密度 8.8",
+   "fix": "中段补一次打脸/护短/身份揭示"
+  },
+  {
+   "level": "info",
+   "cat": "爽点",
+   "line": 0,
+   "msg": "最长 20 行没有爽点，节奏可能塌",
    "fix": "在空档处加一个信息差或小反转"
   },
   {
    "level": "info",
    "cat": "时间线",
-   "line": 5,
+   "line": 3,
    "msg": "场次「EP007-SC001」没有可识别的时间标识（上午/午后/夜…）",
    "fix": "在场景标题末尾补时间标识，例如「· 午后」"
-  },
-  {
-   "level": "info",
-   "cat": "表演",
-   "line": 55,
-   "msg": "静态动作：大牢里一片寂静。其他书生都抬起头，看着这一幕，眼中燃起希望的火光。",
-   "fix": "给人物一个具体动作或空间变化"
-  },
-  {
-   "level": "info",
-   "cat": "时间线",
-   "line": 81,
-   "msg": "场次「EP007-SC002」没有可识别的时间标识（上午/午后/夜…）",
-   "fix": "在场景标题末尾补时间标识，例如「· 午后」"
-  },
-  {
-   "level": "info",
-   "cat": "表演",
-   "line": 101,
-   "msg": "静态动作：陈知白看着他的背影，想起自己。",
-   "fix": "给人物一个具体动作或空间变化"
   }
  ],
  "counts": {
   "error": 0,
   "warn": 2,
-  "info": 5
+  "info": 3
  },
- "line_count": 114
+ "line_count": 82
 }

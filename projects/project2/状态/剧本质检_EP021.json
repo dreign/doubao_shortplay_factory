@@ -1,75 +1,229 @@
 {
  "ep": "EP021",
  "doc": "剧本",
- "title": "计划显效",
+ "title": "摄政王入城",
  "score": 46.5,
  "grade": "D",
  "structure": {
-  "scenes": 3,
-  "shots": 0,
-  "est_sec": 59.4,
+  "scenes": 2,
+  "shots": 17,
+  "est_sec": 53.7,
   "target_sec": 75.0,
-  "dialogue_lines": 2,
-  "dialogue_chars": 21,
-  "action_chars": 442,
+  "dialogue_lines": 31,
+  "dialogue_chars": 227,
+  "action_chars": 0,
   "open_hook": {
    "strength": "none",
    "hit": "",
-   "text": "李大人的供词，被陈知白\"泄露\"了出去。 不是给百姓，是给摄政王。 三天后，摄政王的亲兵包围了清河县。 不是来抓陈知白，是来\"保护太子\"。"
+   "text": "全景：尘土遮天。黑压压的军队停在城外，旌旗一层压一层。 中景：城门大开。摄政王一身紫绯蟒袍，骑马缓入，身后是甲胄如林。 近景：百姓跪了满街，头也不敢抬。有孩子被吓哭，被母亲捂住嘴。"
   },
   "end_hook": {
    "strength": "none",
    "hit": "",
-   "text": "（心声）真假不重要。 （台词）殿下英明。 他深深一揖。 （本集钩子）摄政王会反水吗？"
+   "text": "王叔，玉是真的，就够了。 谁拿着玉，谁就是太子。 特写：摄政王的手，停在玉上。 您需要一个太子，还是一个真相？"
   }
  },
  "timeline": [
   {
-   "kind": "scene",
+   "kind": "shot",
    "scene": "EP021-SC001",
-   "shot": "",
-   "desc": "清河县衙",
-   "sec": 6.6,
+   "shot": "S01",
+   "desc": "全景：尘土遮天。黑压压的军队停在城外，旌旗一层压一层。",
+   "sec": 2.0,
    "at": 0.0,
    "clock": null,
    "time": "日",
    "line": 5
   },
   {
-   "kind": "scene",
-   "scene": "EP021-SC002",
-   "shot": "",
-   "desc": "清河县街道",
-   "sec": 18.8,
-   "at": 6.6,
+   "kind": "shot",
+   "scene": "EP021-SC001",
+   "shot": "S02",
+   "desc": "中景：城门大开。摄政王一身紫绯蟒袍，骑马缓入，身后是甲胄如林。",
+   "sec": 2.0,
+   "at": 2.0,
    "clock": null,
    "time": "日",
-   "line": 15
+   "line": 7
   },
   {
-   "kind": "scene",
-   "scene": "EP021-SC003",
-   "shot": "",
-   "desc": "县衙大堂",
-   "sec": 34.0,
-   "at": 25.4,
+   "kind": "shot",
+   "scene": "EP021-SC001",
+   "shot": "S03",
+   "desc": "近景：百姓跪了满街，头也不敢抬。有孩子被吓哭，被母亲捂住嘴。",
+   "sec": 2.0,
+   "at": 4.0,
+   "clock": null,
+   "time": "日",
+   "line": 9
+  },
+  {
+   "kind": "shot",
+   "scene": "EP021-SC001",
+   "shot": "S04",
+   "desc": "中景：县衙门口，摄政王翻身下马，走到阶前。",
+   "sec": 2.0,
+   "at": 6.0,
+   "clock": null,
+   "time": "日",
+   "line": 11
+  },
+  {
+   "kind": "shot",
+   "scene": "EP021-SC001",
+   "shot": "S05",
+   "desc": "特写：他单膝跪下，甲叶哗啦一响。",
+   "sec": 1.5,
+   "at": 8.0,
+   "clock": null,
+   "time": "日",
+   "line": 13
+  },
+  {
+   "kind": "shot",
+   "scene": "EP021-SC001",
+   "shot": "S06",
+   "desc": "近景：陈知白站在阶上，手在袖子里攥得很紧。",
+   "sec": 4.0,
+   "at": 9.5,
+   "clock": null,
+   "time": "日",
+   "line": 17
+  },
+  {
+   "kind": "shot",
+   "scene": "EP021-SC001",
+   "shot": "S07",
+   "desc": "中景：陈知白快步下阶，双手扶起他，声音哽咽。",
+   "sec": 2.4,
+   "at": 13.5,
+   "clock": null,
+   "time": "日",
+   "line": 23
+  },
+  {
+   "kind": "shot",
+   "scene": "EP021-SC001",
+   "shot": "S08",
+   "desc": "近景：摄政王抬眼，目光在他脸上停了一瞬。",
+   "sec": 4.4,
+   "at": 15.9,
+   "clock": null,
+   "time": "日",
+   "line": 28
+  },
+  {
+   "kind": "shot",
+   "scene": "EP021-SC001",
+   "shot": "S09",
+   "desc": "全景：阶下百姓，有人开始抹眼泪。",
+   "sec": 6.4,
+   "at": 20.3,
+   "clock": null,
+   "time": "日",
+   "line": 36
+  },
+  {
+   "kind": "shot",
+   "scene": "EP021-SC001",
+   "shot": "S10",
+   "desc": "近景：陈知白听着那些哭声，眼神很静。",
+   "sec": 4.8,
+   "at": 26.7,
+   "clock": null,
+   "time": "日",
+   "line": 42
+  },
+  {
+   "kind": "shot",
+   "scene": "EP021-SC002",
+   "shot": "S11",
+   "desc": "中景：堂上只点两盏灯。摄政王与陈知白对坐，中间一张案。",
+   "sec": 4.8,
+   "at": 31.5,
    "clock": 21,
    "time": "夜",
-   "line": 41
+   "line": 51
+  },
+  {
+   "kind": "shot",
+   "scene": "EP021-SC002",
+   "shot": "S12",
+   "desc": "近景：摄政王端起茶，没喝，眼睛盯着他。",
+   "sec": 3.4,
+   "at": 36.3,
+   "clock": 21,
+   "time": "夜",
+   "line": 56
+  },
+  {
+   "kind": "shot",
+   "scene": "EP021-SC002",
+   "shot": "S13",
+   "desc": "特写：陈知白的心，漏跳了一拍。",
+   "sec": 1.8,
+   "at": 39.7,
+   "clock": 21,
+   "time": "夜",
+   "line": 62
+  },
+  {
+   "kind": "shot",
+   "scene": "EP021-SC002",
+   "shot": "S14",
+   "desc": "近景：他笑了笑，从怀里摸出那半块玉，放在案上。",
+   "sec": 2.6,
+   "at": 41.5,
+   "clock": 21,
+   "time": "夜",
+   "line": 67
+  },
+  {
+   "kind": "shot",
+   "scene": "EP021-SC002",
+   "shot": "S15",
+   "desc": "中景：摄政王拿起来，对着灯看。断口、龙纹、刻字，一样样看过去。",
+   "sec": 3.4,
+   "at": 44.1,
+   "clock": 21,
+   "time": "夜",
+   "line": 71
+  },
+  {
+   "kind": "shot",
+   "scene": "EP021-SC002",
+   "shot": "S16",
+   "desc": "近景：陈知白打断他，声音很轻。",
+   "sec": 3.6,
+   "at": 47.5,
+   "clock": 21,
+   "time": "夜",
+   "line": 78
+  },
+  {
+   "kind": "shot",
+   "scene": "EP021-SC002",
+   "shot": "S17",
+   "desc": "特写：摄政王的手，停在玉上。",
+   "sec": 2.6,
+   "at": 51.1,
+   "clock": 21,
+   "time": "夜",
+   "line": 83
   }
  ],
  "payoff": {
   "beats": [
    {
     "type": "反转/揭示",
-    "line": 59,
-    "text": "（心声）真正的考验来了。",
+    "line": 65,
+    "text": "真正的考验来了。",
     "weight": 6
    }
   ],
   "types": 1,
-  "density": 6.1,
-  "max_gap_lines": 58,
+  "density": 6.7,
+  "max_gap_lines": 64,
   "first_third": 0,
   "last_third": 1,
   "score": 2.5
@@ -104,51 +258,49 @@
    {
     "level": "error",
     "cat": "世界观",
-    "line": 31,
+    "line": 44,
     "msg": "出现时代锁定禁用词「演技」",
     "fix": "改成当代器物/服装；或更新 项目设定/世界锁定.json"
    },
    {
     "level": "error",
     "cat": "世界观",
-    "line": 33,
+    "line": 45,
     "msg": "出现时代锁定禁用词「演技」",
     "fix": "改成当代器物/服装；或更新 项目设定/世界锁定.json"
    }
   ]
  },
  "dialogue": {
-  "lines": 2,
-  "avg_chars": 10.5,
-  "max_chars": 12,
+  "lines": 31,
+  "avg_chars": 7.3,
+  "max_chars": 20,
   "long": [],
   "on_nose": [],
   "written": [],
   "repeats": [],
-  "static": [
-   {
-    "line": 37,
-    "text": "他们看着这个\"太子\"，从钦差变成反贼，从反贼变成正统，历经磨难，终于等到忠臣来援。"
-   },
-   {
-    "line": 81,
-    "text": "摄政王沉默了。"
-   }
-  ],
+  "static": [],
   "characters": [
    {
-    "name": "陈知白扶起他，声音哽咽",
-    "lines": 1,
-    "chars": 12,
-    "first": 29,
-    "last": 29
+    "name": "陈知白",
+    "lines": 18,
+    "chars": 119,
+    "first": 19,
+    "last": 85
    },
    {
-    "name": "摄政王盯着他的眼睛",
+    "name": "摄政王",
+    "lines": 10,
+    "chars": 76,
+    "first": 15,
+    "last": 76
+   },
+   {
+    "name": "百姓乙",
     "lines": 1,
-    "chars": 9,
-    "first": 53,
-    "last": 53
+    "chars": 19,
+    "first": 39,
+    "last": 39
    }
   ],
   "score": 15.0
@@ -157,14 +309,14 @@
   {
    "level": "error",
    "cat": "世界观",
-   "line": 31,
+   "line": 44,
    "msg": "出现时代锁定禁用词「演技」",
    "fix": "改成当代器物/服装；或更新 项目设定/世界锁定.json"
   },
   {
    "level": "error",
    "cat": "世界观",
-   "line": 33,
+   "line": 45,
    "msg": "出现时代锁定禁用词「演技」",
    "fix": "改成当代器物/服装；或更新 项目设定/世界锁定.json"
   },
@@ -186,49 +338,28 @@
    "level": "info",
    "cat": "爽点",
    "line": 0,
-   "msg": "爽点类型只有 1 种，密度 6.1",
+   "msg": "爽点类型只有 1 种，密度 6.7",
    "fix": "中段补一次打脸/护短/身份揭示"
   },
   {
    "level": "info",
    "cat": "爽点",
    "line": 0,
-   "msg": "最长 58 行没有爽点，节奏可能塌",
+   "msg": "最长 64 行没有爽点，节奏可能塌",
    "fix": "在空档处加一个信息差或小反转"
   },
   {
    "level": "info",
    "cat": "时间线",
-   "line": 5,
+   "line": 3,
    "msg": "场次「EP021-SC001」没有可识别的时间标识（上午/午后/夜…）",
    "fix": "在场景标题末尾补时间标识，例如「· 午后」"
-  },
-  {
-   "level": "info",
-   "cat": "时间线",
-   "line": 15,
-   "msg": "场次「EP021-SC002」没有可识别的时间标识（上午/午后/夜…）",
-   "fix": "在场景标题末尾补时间标识，例如「· 午后」"
-  },
-  {
-   "level": "info",
-   "cat": "表演",
-   "line": 37,
-   "msg": "静态动作：他们看着这个\"太子\"，从钦差变成反贼，从反贼变成正统，历经磨难，终于等到忠臣来援",
-   "fix": "给人物一个具体动作或空间变化"
-  },
-  {
-   "level": "info",
-   "cat": "表演",
-   "line": 81,
-   "msg": "静态动作：摄政王沉默了。",
-   "fix": "给人物一个具体动作或空间变化"
   }
  ],
  "counts": {
   "error": 2,
   "warn": 2,
-  "info": 6
+  "info": 3
  },
- "line_count": 94
+ "line_count": 88
 }

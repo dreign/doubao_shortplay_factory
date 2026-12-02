@@ -1,130 +1,275 @@
 {
  "ep": "EP010",
  "doc": "剧本",
- "title": "关键人物",
- "score": 66.0,
- "grade": "C",
+ "title": "一样的纸条",
+ "score": 51.5,
+ "grade": "D",
  "structure": {
   "scenes": 2,
-  "shots": 0,
-  "est_sec": 87.1,
+  "shots": 18,
+  "est_sec": 60.8,
   "target_sec": 75.0,
-  "dialogue_lines": 3,
-  "dialogue_chars": 28,
-  "action_chars": 652,
+  "dialogue_lines": 26,
+  "dialogue_chars": 233,
+  "action_chars": 9,
   "open_hook": {
    "strength": "none",
    "hit": "",
-   "text": "（台词）三日后，真钦差到。 周德海的声音像一道惊雷，在陈知白耳边炸响。 他的手僵在半空，脸上的表情凝固了。 （心声）三日后。"
+   "text": "全景：红榜贴出来，人群欢呼。阳光亮得晃眼。 特写：榜上第一行——会元，陈知白。 中景：人群外，一个瘦削的老头踮着脚往里看，笑得满脸褶子。 知白！好样的！爹就知道，你能行！"
   },
   "end_hook": {
-   "strength": "strong",
-   "hit": "失踪",
-   "text": "陈知白愣住。 （台词）大人，你手里有半枚玉玺。那是先皇的私玺，二十年前失踪的太子信物。 （台词）如果……\"她的眼睛在月光下闪闪发亮，\"如果你就是那个太子呢？ （本集钩子）沈照夜为什"
+   "strength": "none",
+   "hit": "",
+   "text": "近景：沈照夜沉默了一会儿。 周县令在书房等您。他说，有要事相告。 中景：她转身带路，走了两步，回头。 大人，您爹的事，节哀。"
   }
  },
  "timeline": [
   {
-   "kind": "scene",
+   "kind": "shot",
    "scene": "EP010-SC001",
-   "shot": "",
-   "desc": "周德海书房",
-   "sec": 64.3,
+   "shot": "S01",
+   "desc": "全景：红榜贴出来，人群欢呼。阳光亮得晃眼。",
+   "sec": 2.0,
    "at": 0.0,
-   "clock": 21,
-   "time": "夜",
+   "clock": null,
+   "time": "贡院 · 日",
    "line": 5
   },
   {
-   "kind": "scene",
+   "kind": "shot",
+   "scene": "EP010-SC001",
+   "shot": "S02",
+   "desc": "特写：榜上第一行——会元，陈知白。",
+   "sec": 2.0,
+   "at": 2.0,
+   "clock": null,
+   "time": "贡院 · 日",
+   "line": 7
+  },
+  {
+   "kind": "shot",
+   "scene": "EP010-SC001",
+   "shot": "S03",
+   "desc": "中景：人群外，一个瘦削的老头踮着脚往里看，笑得满脸褶子。",
+   "sec": 6.4,
+   "at": 4.0,
+   "clock": null,
+   "time": "贡院 · 日",
+   "line": 9
+  },
+  {
+   "kind": "shot",
+   "scene": "EP010-SC001",
+   "shot": "S04",
+   "desc": "近景：陈知白挤过去，笑着伸手。",
+   "sec": 1.9,
+   "at": 10.4,
+   "clock": null,
+   "time": "贡院 · 日",
+   "line": 14
+  },
+  {
+   "kind": "shot",
+   "scene": "EP010-SC001",
+   "shot": "S05",
+   "desc": "全景：禁军冲进贡院，玄甲黑马，刀枪林立。",
+   "sec": 6.8,
+   "at": 12.3,
+   "clock": null,
+   "time": "贡院 · 日",
+   "line": 19
+  },
+  {
+   "kind": "shot",
+   "scene": "EP010-SC001",
+   "shot": "S06",
+   "desc": "特写：一只戴护腕的手，从他怀里抽出一张纸条。",
+   "sec": 2.0,
+   "at": 19.1,
+   "clock": null,
+   "time": "贡院 · 日",
+   "line": 25
+  },
+  {
+   "kind": "shot",
+   "scene": "EP010-SC001",
+   "shot": "S07",
+   "desc": "近景：纸条在阳光下展开。字迹歪扭。",
+   "sec": 3.8,
+   "at": 21.1,
+   "clock": null,
+   "time": "贡院 · 日",
+   "line": 27
+  },
+  {
+   "kind": "shot",
+   "scene": "EP010-SC001",
+   "shot": "S08",
+   "desc": "中景：他回头找父亲。人群散了，只剩下地上一只掉落的布鞋。",
+   "sec": 1.5,
+   "at": 24.9,
+   "clock": null,
+   "time": "贡院 · 日",
+   "line": 32
+  },
+  {
+   "kind": "shot",
+   "scene": "EP010-SC001",
+   "shot": "S09",
+   "desc": "特写：那只布鞋，被马蹄踏进泥里。",
+   "sec": 2.0,
+   "at": 26.4,
+   "clock": null,
+   "time": "贡院 · 日",
+   "line": 37
+  },
+  {
+   "kind": "shot",
    "scene": "EP010-SC002",
-   "shot": "",
-   "desc": "县衙回廊",
-   "sec": 22.8,
-   "at": 64.3,
+   "shot": "S10",
+   "desc": "近景：陈知白猛地睁眼，胸口起伏，冷汗浸透中衣。",
+   "sec": 2.0,
+   "at": 28.4,
    "clock": 21,
    "time": "夜",
-   "line": 93
+   "line": 41
+  },
+  {
+   "kind": "shot",
+   "scene": "EP010-SC002",
+   "shot": "S11",
+   "desc": "特写：窗外一弯残月。屋里静得能听见自己的心跳。",
+   "sec": 4.4,
+   "at": 30.4,
+   "clock": 21,
+   "time": "夜",
+   "line": 43
+  },
+  {
+   "kind": "shot",
+   "scene": "EP010-SC002",
+   "shot": "S12",
+   "desc": "中景：他坐起来，双手撑在膝上，肩膀在抖。",
+   "sec": 6.6,
+   "at": 34.8,
+   "clock": 21,
+   "time": "夜",
+   "line": 49
+  },
+  {
+   "kind": "shot",
+   "scene": "EP010-SC002",
+   "shot": "S13",
+   "desc": "特写：他伸手摸向胸口，那半块玉贴着皮肉，温润。",
+   "sec": 2.6,
+   "at": 41.4,
+   "clock": 21,
+   "time": "夜",
+   "line": 54
+  },
+  {
+   "kind": "shot",
+   "scene": "EP010-SC002",
+   "shot": "S14",
+   "desc": "近景：门外，传来极轻的脚步声。",
+   "sec": 2.0,
+   "at": 44.0,
+   "clock": 21,
+   "time": "夜",
+   "line": 59
+  },
+  {
+   "kind": "shot",
+   "scene": "EP010-SC002",
+   "shot": "S15",
+   "desc": "中景：他披衣起身，推开门。廊下，沈照夜站在月光里。",
+   "sec": 4.0,
+   "at": 46.0,
+   "clock": 21,
+   "time": "夜",
+   "line": 61
+  },
+  {
+   "kind": "shot",
+   "scene": "EP010-SC002",
+   "shot": "S16",
+   "desc": "特写：陈知白的脸，在月光下白了一下。",
+   "sec": 6.2,
+   "at": 50.0,
+   "clock": 21,
+   "time": "夜",
+   "line": 67
+  },
+  {
+   "kind": "shot",
+   "scene": "EP010-SC002",
+   "shot": "S17",
+   "desc": "近景：沈照夜沉默了一会儿。",
+   "sec": 3.0,
+   "at": 56.2,
+   "clock": 21,
+   "time": "夜",
+   "line": 74
+  },
+  {
+   "kind": "shot",
+   "scene": "EP010-SC002",
+   "shot": "S18",
+   "desc": "中景：她转身带路，走了两步，回头。",
+   "sec": 1.6,
+   "at": 59.2,
+   "clock": 21,
+   "time": "夜",
+   "line": 78
   }
  ],
  "payoff": {
   "beats": [
    {
     "type": "危机/悬念",
-    "line": 19,
-    "text": "（心声）他会变成欺君之罪，凌迟处死。",
-    "weight": 5
-   },
-   {
-    "type": "反转/揭示",
-    "line": 53,
-    "text": "（台词）他来清河县，真正的目的是什么？",
-    "weight": 6
-   },
-   {
-    "type": "反转/揭示",
-    "line": 67,
-    "text": "（台词）太后找了二十年的玉玺。据说，那玉玺关系到一个天大的秘密。",
-    "weight": 6
-   },
-   {
-    "type": "反转/揭示",
     "line": 71,
-    "text": "（心声）原来如此。",
-    "weight": 6
-   },
-   {
-    "type": "危机/悬念",
-    "line": 107,
-    "text": "（台词）三日后真钦差到，你会死。除非……",
+    "text": "死在通缉令贴出来的第三天。",
     "weight": 5
-   },
-   {
-    "type": "危机/悬念",
-    "line": 115,
-    "text": "（台词）大人，你手里有半枚玉玺。那是先皇的私玺，二十年前失踪的太子信物。",
-    "weight": 5
-   },
-   {
-    "type": "反转/揭示",
-    "line": 119,
-    "text": "（本集钩子）沈照夜为什么知道玉玺的秘密？她到底是谁？",
-    "weight": 6
    }
   ],
-  "types": 2,
-  "density": 26.9,
-  "max_gap_lines": 36,
+  "types": 1,
+  "density": 4.9,
+  "max_gap_lines": 70,
   "first_third": 0,
-  "last_third": 6,
-  "score": 9.0
+  "last_third": 1,
+  "score": 2.5
  },
  "foreshadow": {
   "items": [
    {
     "motif": "房",
     "status": "跨集埋点",
-    "count": 18,
+    "count": 22,
     "first": {
      "ep": "EP005",
-     "line": 87,
-     "text": "陈知白站起身：\"本官累了。客房在哪？\""
+     "line": 77,
+     "text": "陈知白：本官累了。客房在哪？"
     },
     "last": {
-     "ep": "EP014",
-     "line": 31,
-     "text": "（台词）周县令，本官问你，你书房暗格里，那箱银票从何而来？"
+     "ep": "EP019",
+     "line": 50,
+     "text": "**S11｜中景：陈知白起身，在牢房里踱了两步。**"
     },
     "current": [
      {
       "ep": "EP010",
-      "line": 5,
-      "text": "## EP010-SC001 内 · 周德海书房 · 夜"
+      "line": 39,
+      "text": "## EP010-SC002 内 · 县衙客房 · 夜"
      },
      {
       "ep": "EP010",
-      "line": 95,
-      "text": "陈知白走出书房，看见沈照夜站在回廊下，月光把她的影子拉得很长。"
+      "line": 76,
+      "text": "沈照夜：周县令在书房等您。他说，有要事相告。"
+     },
+     {
+      "ep": "EP010",
+      "line": 82,
+      "text": "> 钩子：书房的门推开，周德海跪在地上，眼睛盯着他怀里的半块玉。"
      }
     ]
    }
@@ -156,9 +301,9 @@
   "issues": []
  },
  "dialogue": {
-  "lines": 3,
-  "avg_chars": 9.3,
-  "max_chars": 11,
+  "lines": 26,
+  "avg_chars": 9.0,
+  "max_chars": 20,
   "long": [],
   "on_nose": [],
   "written": [],
@@ -166,25 +311,25 @@
   "static": [],
   "characters": [
    {
-    "name": "周德海犹豫了一下",
-    "lines": 1,
-    "chars": 11,
-    "first": 55,
-    "last": 55
+    "name": "陈知白",
+    "lines": 18,
+    "chars": 151,
+    "first": 16,
+    "last": 72
    },
    {
-    "name": "沈照夜走近一步，压低声音",
-    "lines": 1,
-    "chars": 9,
-    "first": 111,
-    "last": 111
+    "name": "沈照夜",
+    "lines": 5,
+    "chars": 39,
+    "first": 63,
+    "last": 80
    },
    {
-    "name": "沈照夜转过身，看着他",
-    "lines": 1,
-    "chars": 8,
-    "first": 103,
-    "last": 103
+    "name": "陈父",
+    "lines": 2,
+    "chars": 32,
+    "first": 11,
+    "last": 12
    }
   ],
   "score": 15.0
@@ -198,24 +343,38 @@
    "fix": "把协议、钱、婚约、威胁或问题提到第一句"
   },
   {
+   "level": "warn",
+   "cat": "结尾",
+   "line": 0,
+   "msg": "结尾没有新问题/新信息，缺下一集钩子",
+   "fix": "最后一句改成问句、威胁、身份揭示或新人物进场"
+  },
+  {
    "level": "info",
    "cat": "爽点",
    "line": 0,
-   "msg": "爽点类型只有 2 种，密度 26.9",
+   "msg": "爽点类型只有 1 种，密度 4.9",
    "fix": "中段补一次打脸/护短/身份揭示"
   },
   {
    "level": "info",
    "cat": "爽点",
    "line": 0,
-   "msg": "最长 36 行没有爽点，节奏可能塌",
+   "msg": "最长 70 行没有爽点，节奏可能塌",
    "fix": "在空档处加一个信息差或小反转"
+  },
+  {
+   "level": "info",
+   "cat": "时间线",
+   "line": 3,
+   "msg": "场次「EP010-SC001」没有可识别的时间标识（上午/午后/夜…）",
+   "fix": "在场景标题末尾补时间标识，例如「· 午后」"
   }
  ],
  "counts": {
   "error": 0,
-  "warn": 1,
-  "info": 2
+  "warn": 2,
+  "info": 3
  },
- "line_count": 120
+ "line_count": 83
 }

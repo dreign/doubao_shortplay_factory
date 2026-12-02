@@ -1,76 +1,235 @@
 {
  "ep": "EP028",
  "doc": "剧本",
- "title": "和解",
- "score": 48.0,
+ "title": "登基",
+ "score": 53.0,
  "grade": "D",
  "structure": {
   "scenes": 2,
-  "shots": 0,
-  "est_sec": 43.0,
+  "shots": 17,
+  "est_sec": 49.1,
   "target_sec": 75.0,
-  "dialogue_lines": 0,
-  "dialogue_chars": 0,
-  "action_chars": 344,
+  "dialogue_lines": 21,
+  "dialogue_chars": 172,
+  "action_chars": 0,
   "open_hook": {
    "strength": "none",
    "hit": "",
-   "text": "登基大典。 陈知白穿着龙袍，走上台阶。 那台阶很长，九十九级，象征着九九归一，天命所归。 他一步一步往上走，每一步都像是踩在云端。"
+   "text": "全景：九十九级汉白玉台阶，从殿门一直铺到龙椅前。百官分列，鸦雀无声。 中景：陈知白一身明黄龙袍，从阶下起步。 特写：皂靴踏上第一级台阶。 这是真的吗？"
   },
   "end_hook": {
    "strength": "none",
    "hit": "",
-   "text": "（心声）没有她，他走不到这里。 （心声）两个骗子，骗了全天下。 （心声）但骗出了真心。 （本集钩子）沈照夜的身份会暴露吗？"
+   "text": "没有她，我走不到这里。 两个骗子，骗了全天下。 可骗出来的，是真的。 中景：沈照夜低下头，退进侧门的阴影里。"
   }
  },
  "timeline": [
   {
-   "kind": "scene",
+   "kind": "shot",
    "scene": "EP028-SC001",
-   "shot": "",
-   "desc": "大殿",
-   "sec": 28.0,
+   "shot": "S01",
+   "desc": "全景：九十九级汉白玉台阶，从殿门一直铺到龙椅前。百官分列，鸦雀无声。",
+   "sec": 2.0,
    "at": 0.0,
    "clock": null,
    "time": "日",
    "line": 5
   },
   {
-   "kind": "scene",
-   "scene": "EP028-SC002",
-   "shot": "",
-   "desc": "大殿侧门",
-   "sec": 15.0,
-   "at": 28.0,
+   "kind": "shot",
+   "scene": "EP028-SC001",
+   "shot": "S02",
+   "desc": "中景：陈知白一身明黄龙袍，从阶下起步。",
+   "sec": 2.0,
+   "at": 2.0,
    "clock": null,
    "time": "日",
-   "line": 49
+   "line": 7
+  },
+  {
+   "kind": "shot",
+   "scene": "EP028-SC001",
+   "shot": "S03",
+   "desc": "特写：皂靴踏上第一级台阶。",
+   "sec": 3.2,
+   "at": 4.0,
+   "clock": null,
+   "time": "日",
+   "line": 9
+  },
+  {
+   "kind": "shot",
+   "scene": "EP028-SC001",
+   "shot": "S04",
+   "desc": "中景：他一级一级往上走，每一步都很稳。",
+   "sec": 2.0,
+   "at": 7.2,
+   "clock": null,
+   "time": "日",
+   "line": 14
+  },
+  {
+   "kind": "shot",
+   "scene": "EP028-SC001",
+   "shot": "S05",
+   "desc": "特写：台阶两侧，老臣们的脸一张张掠过——有的在哭，有的在抖。",
+   "sec": 3.0,
+   "at": 9.2,
+   "clock": null,
+   "time": "日",
+   "line": 16
+  },
+  {
+   "kind": "shot",
+   "scene": "EP028-SC001",
+   "shot": "S06",
+   "desc": "近景：他走到最高处，转身，面向百官。",
+   "sec": 2.0,
+   "at": 12.2,
+   "clock": null,
+   "time": "日",
+   "line": 20
+  },
+  {
+   "kind": "shot",
+   "scene": "EP028-SC001",
+   "shot": "S07",
+   "desc": "中景：殿内静得能听见衣料摩擦的声音。",
+   "sec": 1.5,
+   "at": 14.2,
+   "clock": null,
+   "time": "日",
+   "line": 22
+  },
+  {
+   "kind": "shot",
+   "scene": "EP028-SC001",
+   "shot": "S08",
+   "desc": "特写：他的声音在大殿里撞出回声。",
+   "sec": 4.0,
+   "at": 15.7,
+   "clock": null,
+   "time": "日",
+   "line": 26
+  },
+  {
+   "kind": "shot",
+   "scene": "EP028-SC001",
+   "shot": "S09",
+   "desc": "全景：百官跪拜，山呼万岁，声浪一层层压过来。",
+   "sec": 1.8,
+   "at": 19.7,
+   "clock": null,
+   "time": "日",
+   "line": 32
+  },
+  {
+   "kind": "shot",
+   "scene": "EP028-SC001",
+   "shot": "S10",
+   "desc": "近景：陈知白站在阶顶，忽然有一瞬的出神。",
+   "sec": 4.2,
+   "at": 21.5,
+   "clock": null,
+   "time": "日",
+   "line": 36
+  },
+  {
+   "kind": "shot",
+   "scene": "EP028-SC001",
+   "shot": "S11",
+   "desc": "特写：他深吸一口气，张开双臂。",
+   "sec": 6.4,
+   "at": 25.7,
+   "clock": null,
+   "time": "日",
+   "line": 42
+  },
+  {
+   "kind": "shot",
+   "scene": "EP028-SC001",
+   "shot": "S12",
+   "desc": "全景：殿下一片死寂，随即有人重重叩首。",
+   "sec": 1.6,
+   "at": 32.1,
+   "clock": null,
+   "time": "日",
+   "line": 48
+  },
+  {
+   "kind": "shot",
+   "scene": "EP028-SC001",
+   "shot": "S13",
+   "desc": "近景：陈知白的眼睛，红了一下。",
+   "sec": 2.0,
+   "at": 33.7,
+   "clock": null,
+   "time": "日",
+   "line": 53
+  },
+  {
+   "kind": "shot",
+   "scene": "EP028-SC002",
+   "shot": "S14",
+   "desc": "中景：侧门边，沈照夜站着。凤冠霞帔，却没有人注意到她。",
+   "sec": 4.2,
+   "at": 35.7,
+   "clock": null,
+   "time": "日",
+   "line": 57
+  },
+  {
+   "kind": "shot",
+   "scene": "EP028-SC002",
+   "shot": "S15",
+   "desc": "近景：陈知白隔着人群，看向她。",
+   "sec": 2.0,
+   "at": 39.9,
+   "clock": null,
+   "time": "日",
+   "line": 62
+  },
+  {
+   "kind": "shot",
+   "scene": "EP028-SC002",
+   "shot": "S16",
+   "desc": "特写：他微微笑了一下。那笑容里，有疲惫，有释然，还有感激。",
+   "sec": 5.2,
+   "at": 41.9,
+   "clock": null,
+   "time": "日",
+   "line": 64
+  },
+  {
+   "kind": "shot",
+   "scene": "EP028-SC002",
+   "shot": "S17",
+   "desc": "中景：沈照夜低下头，退进侧门的阴影里。",
+   "sec": 2.0,
+   "at": 47.1,
+   "clock": null,
+   "time": "日",
+   "line": 70
   }
  ],
  "payoff": {
   "beats": [
    {
-    "type": "偏爱/护短",
-    "line": 11,
-    "text": "那台阶很长，九十九级，象征着九九归一，天命所归。",
-    "weight": 7
-   },
-   {
     "type": "危机/悬念",
-    "line": 37,
-    "text": "（心声）然后父亲死了。",
+    "line": 39,
+    "text": "然后父亲死了。",
     "weight": 5
    },
    {
     "type": "偏爱/护短",
-    "line": 45,
-    "text": "（台词）朕，承天命，继大统。从今往后，天下为公，选贤与能。",
+    "line": 44,
+    "text": "朕，承天命，继大统。",
     "weight": 7
    }
   ],
   "types": 2,
-  "density": 26.5,
-  "max_gap_lines": 26,
+  "density": 14.7,
+  "max_gap_lines": 38,
   "first_third": 0,
   "last_third": 2,
   "score": 9.0
@@ -104,24 +263,37 @@
   "issues": []
  },
  "dialogue": {
-  "lines": 0,
-  "avg_chars": 0,
-  "max_chars": 0,
+  "lines": 21,
+  "avg_chars": 8.2,
+  "max_chars": 17,
   "long": [],
   "on_nose": [],
   "written": [],
   "repeats": [],
-  "static": [
+  "static": [],
+  "characters": [
    {
-    "line": 33,
-    "text": "陈知白看着这一切，忽然想起那个梦。"
+    "name": "陈知白",
+    "lines": 16,
+    "chars": 134,
+    "first": 11,
+    "last": 68
    },
    {
-    "line": 51,
-    "text": "沈照夜站在侧门，看着这一幕。"
+    "name": "沈照夜",
+    "lines": 2,
+    "chars": 21,
+    "first": 59,
+    "last": 60
+   },
+   {
+    "name": "百官",
+    "lines": 2,
+    "chars": 13,
+    "first": 34,
+    "last": 51
    }
   ],
-  "characters": [],
   "score": 15.0
  },
  "issues": [
@@ -143,56 +315,42 @@
    "level": "info",
    "cat": "爽点",
    "line": 0,
-   "msg": "爽点类型只有 2 种，密度 26.5",
+   "msg": "爽点类型只有 2 种，密度 14.7",
    "fix": "中段补一次打脸/护短/身份揭示"
   },
   {
    "level": "info",
    "cat": "爽点",
    "line": 0,
-   "msg": "最长 26 行没有爽点，节奏可能塌",
+   "msg": "最长 38 行没有爽点，节奏可能塌",
    "fix": "在空档处加一个信息差或小反转"
   },
   {
    "level": "info",
-   "cat": "节奏",
+   "cat": "人物",
    "line": 0,
-   "msg": "估算 43s，明显短于目标 75s",
-   "fix": "补一场信息场或把关键反应拉长"
+   "msg": "「陈知白」独占 78% 台词，对手戏可能失衡",
+   "fix": "给对手角色一句能立住的反击"
   },
   {
    "level": "info",
    "cat": "时间线",
-   "line": 5,
+   "line": 3,
    "msg": "场次「EP028-SC001」没有可识别的时间标识（上午/午后/夜…）",
    "fix": "在场景标题末尾补时间标识，例如「· 午后」"
   },
   {
    "level": "info",
-   "cat": "表演",
-   "line": 33,
-   "msg": "静态动作：陈知白看着这一切，忽然想起那个梦。",
-   "fix": "给人物一个具体动作或空间变化"
-  },
-  {
-   "level": "info",
    "cat": "时间线",
-   "line": 49,
+   "line": 55,
    "msg": "场次「EP028-SC002」没有可识别的时间标识（上午/午后/夜…）",
    "fix": "在场景标题末尾补时间标识，例如「· 午后」"
-  },
-  {
-   "level": "info",
-   "cat": "表演",
-   "line": 51,
-   "msg": "静态动作：沈照夜站在侧门，看着这一幕。",
-   "fix": "给人物一个具体动作或空间变化"
   }
  ],
  "counts": {
   "error": 0,
   "warn": 2,
-  "info": 7
+  "info": 5
  },
- "line_count": 70
+ "line_count": 73
 }

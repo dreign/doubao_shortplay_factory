@@ -1,80 +1,227 @@
 {
  "ep": "EP001",
  "doc": "剧本",
- "title": "放榜日",
- "score": 50.5,
+ "title": "会元变死囚",
+ "score": 56.5,
  "grade": "D",
  "structure": {
   "scenes": 1,
-  "shots": 0,
-  "est_sec": 113.0,
+  "shots": 16,
+  "est_sec": 58.8,
   "target_sec": 75.0,
-  "dialogue_lines": 1,
-  "dialogue_chars": 8,
-  "action_chars": 891,
+  "dialogue_lines": 20,
+  "dialogue_chars": 253,
+  "action_chars": 11,
   "open_hook": {
    "strength": "none",
    "hit": "",
-   "text": "天还没亮透。 贡院门口的石狮子在晨雾里若隐若现，像一头沉睡的巨兽。陈知白就跪在那石狮子旁，膝盖下的青石板缝儿里结着霜，刺骨的冷透过单薄的青衫，钻进骨头里。 他已经跪了整整一夜。 手"
+   "text": "特写：一张被攥烂的告示，纸边磨出毛边，墨迹被汗浸开 画外音（宣读，冷硬）：今科会试，考生陈知白，夹带舞弊，着即通缉。 中景：陈知白跪在贡院石狮下，青衫结霜，膝盖压着青石板缝 八个字"
   },
   "end_hook": {
-   "strength": "none",
-   "hit": "",
-   "text": "（心声）钦差。钦差可以先斩后奏。钦差可以调兵。钦差……可以活命。 他脱下自己的青衫，套上那件黑袍。 大小正好。 （本集钩子）穷秀才变身钦差，这戏怎么演？"
+   "strength": "strong",
+   "hit": "滚",
+   "text": "钦差服。 钦差可以先斩后奏，可以调兵，可以让一个县令跪地求饶。 特写：坑边滚着半块白玉，龙纹，断口整齐得像刀切。 （他把玉攥进掌心，指节发白。）"
   }
  },
  "timeline": [
   {
-   "kind": "scene",
+   "kind": "shot",
    "scene": "EP001-SC001",
-   "shot": "",
-   "desc": "贡院门口",
-   "sec": 113.0,
+   "shot": "S01",
+   "desc": "特写：一张被攥烂的告示，纸边磨出毛边，墨迹被汗浸开",
+   "sec": 2.0,
    "at": 0.0,
-   "clock": null,
-   "time": "晨",
+   "clock": 6,
+   "time": "清晨",
    "line": 5
+  },
+  {
+   "kind": "shot",
+   "scene": "EP001-SC001",
+   "shot": "S02",
+   "desc": "画外音（宣读，冷硬）：今科会试，考生陈知白，夹带舞弊，着即通缉。",
+   "sec": 2.0,
+   "at": 2.0,
+   "clock": 6,
+   "time": "清晨",
+   "line": 6
+  },
+  {
+   "kind": "shot",
+   "scene": "EP001-SC001",
+   "shot": "S03",
+   "desc": "中景：陈知白跪在贡院石狮下，青衫结霜，膝盖压着青石板缝",
+   "sec": 1.6,
+   "at": 4.0,
+   "clock": 6,
+   "time": "清晨",
+   "line": 7
+  },
+  {
+   "kind": "shot",
+   "scene": "EP001-SC001",
+   "shot": "S04",
+   "desc": "近景：红墙上贴着红榜。他的名字被一道黑墨划穿，像一道疤。",
+   "sec": 10.2,
+   "at": 5.6,
+   "clock": 6,
+   "time": "清晨",
+   "line": 11
+  },
+  {
+   "kind": "shot",
+   "scene": "EP001-SC001",
+   "shot": "S05",
+   "desc": "中景：两个书生从红榜前走过，压着嗓子。",
+   "sec": 6.2,
+   "at": 15.8,
+   "clock": 6,
+   "time": "清晨",
+   "line": 16
+  },
+  {
+   "kind": "shot",
+   "scene": "EP001-SC001",
+   "shot": "S06",
+   "desc": "近景：陈知白听见了。他低下头，睫毛上结了一层白霜。",
+   "sec": 3.0,
+   "at": 22.0,
+   "clock": 6,
+   "time": "清晨",
+   "line": 22
+  },
+  {
+   "kind": "shot",
+   "scene": "EP001-SC001",
+   "shot": "S07",
+   "desc": "全景：马蹄炸响，一队玄甲禁军冲过晨雾，马背上的画像猎猎作响。",
+   "sec": 4.8,
+   "at": 25.0,
+   "clock": 6,
+   "time": "清晨",
+   "line": 26
+  },
+  {
+   "kind": "shot",
+   "scene": "EP001-SC001",
+   "shot": "S08",
+   "desc": "特写：画像上的脸——面目狰狞，额上一道疤。",
+   "sec": 4.4,
+   "at": 29.8,
+   "clock": 6,
+   "time": "清晨",
+   "line": 31
+  },
+  {
+   "kind": "shot",
+   "scene": "EP001-SC001",
+   "shot": "S09",
+   "desc": "中景：他撑地起身，腿麻得踉跄，扶住石狮底座。",
+   "sec": 1.8,
+   "at": 34.2,
+   "clock": 6,
+   "time": "清晨",
+   "line": 36
+  },
+  {
+   "kind": "shot",
+   "scene": "EP001-SC001",
+   "shot": "S10",
+   "desc": "跟拍：陈知白撞进巷子，青石板湿滑，摔了一跤，掌心擦破。",
+   "sec": 8.0,
+   "at": 36.0,
+   "clock": 6,
+   "time": "清晨",
+   "line": 40
+  },
+  {
+   "kind": "shot",
+   "scene": "EP001-SC001",
+   "shot": "S11",
+   "desc": "特写：血从掌心渗出来，滴在青砖上。他眼前一晃——一双粗糙的手，把一锭碎银塞进他书箱。",
+   "sec": 2.4,
+   "at": 44.0,
+   "clock": 6,
+   "time": "清晨",
+   "line": 45
+  },
+  {
+   "kind": "shot",
+   "scene": "EP001-SC001",
+   "shot": "S12",
+   "desc": "全景：巷子尽头一堵墙。他踩着墙缝翻上去。",
+   "sec": 2.0,
+   "at": 46.4,
+   "clock": 6,
+   "time": "清晨",
+   "line": 49
+  },
+  {
+   "kind": "shot",
+   "scene": "EP001-SC001",
+   "shot": "S13",
+   "desc": "俯拍：墙后是一片枯骨荒草。他脚下一空，摔进一个土坑。",
+   "sec": 2.2,
+   "at": 48.4,
+   "clock": 6,
+   "time": "清晨",
+   "line": 51
+  },
+  {
+   "kind": "shot",
+   "scene": "EP001-SC001",
+   "shot": "S14",
+   "desc": "特写：坑底，他的手摸到一段冰凉的绸缎。",
+   "sec": 1.5,
+   "at": 50.6,
+   "clock": 6,
+   "time": "清晨",
+   "line": 56
+  },
+  {
+   "kind": "shot",
+   "scene": "EP001-SC001",
+   "shot": "S15",
+   "desc": "近景：他拽出来抖开——玄色缎面，金线蟒纹，在灰天里泛着幽光。",
+   "sec": 5.2,
+   "at": 52.1,
+   "clock": 6,
+   "time": "清晨",
+   "line": 60
+  },
+  {
+   "kind": "shot",
+   "scene": "EP001-SC001",
+   "shot": "S16",
+   "desc": "特写：坑边滚着半块白玉，龙纹，断口整齐得像刀切。",
+   "sec": 1.5,
+   "at": 57.3,
+   "clock": 6,
+   "time": "清晨",
+   "line": 65
   }
  ],
  "payoff": {
   "beats": [
    {
     "type": "危机/悬念",
-    "line": 23,
-    "text": "（心声）今天通缉，他是死囚。",
+    "line": 14,
+    "text": "昨天放榜，我是会元。今天通缉，我是死囚。",
     "weight": 5
    },
    {
     "type": "危机/悬念",
-    "line": 43,
-    "text": "会元陈知白。死囚陈知白。",
+    "line": 47,
+    "text": "爹说，读书人，站着死，别跪着活。",
     "weight": 5
-   },
-   {
-    "type": "危机/悬念",
-    "line": 55,
-    "text": "巷子尽头是一堵墙。死胡同。",
-    "weight": 5
-   },
-   {
-    "type": "打脸/反击",
-    "line": 79,
-    "text": "旁边滚着半块玉。温润的，缺了一半，上面刻着龙纹。",
-    "weight": 8
-   },
-   {
-    "type": "偏爱/护短",
-    "line": 83,
-    "text": "（心声）钦差。钦差可以先斩后奏。钦差可以调兵。钦差……可以活命。",
-    "weight": 7
    }
   ],
-  "types": 3,
-  "density": 15.9,
-  "max_gap_lines": 24,
+  "types": 1,
+  "density": 10.2,
+  "max_gap_lines": 33,
   "first_third": 0,
-  "last_third": 4,
-  "score": 11.5
+  "last_third": 2,
+  "score": 4.5
  },
  "foreshadow": {
   "items": [],
@@ -105,9 +252,9 @@
   "issues": []
  },
  "dialogue": {
-  "lines": 1,
-  "avg_chars": 8.0,
-  "max_chars": 8,
+  "lines": 20,
+  "avg_chars": 12.7,
+  "max_chars": 35,
   "long": [],
   "on_nose": [],
   "written": [],
@@ -115,11 +262,25 @@
   "static": [],
   "characters": [
    {
-    "name": "身后传来禁军的呼喝声",
-    "lines": 1,
-    "chars": 8,
-    "first": 49,
-    "last": 49
+    "name": "陈知白",
+    "lines": 12,
+    "chars": 178,
+    "first": 9,
+    "last": 63
+   },
+   {
+    "name": "禁军乙",
+    "lines": 2,
+    "chars": 23,
+    "first": 29,
+    "last": 38
+   },
+   {
+    "name": "书生甲",
+    "lines": 2,
+    "chars": 20,
+    "first": 18,
+    "last": 20
    }
   ],
   "score": 15.0
@@ -133,38 +294,24 @@
    "fix": "把协议、钱、婚约、威胁或问题提到第一句"
   },
   {
-   "level": "warn",
-   "cat": "结尾",
+   "level": "info",
+   "cat": "爽点",
    "line": 0,
-   "msg": "结尾没有新问题/新信息，缺下一集钩子",
-   "fix": "最后一句改成问句、威胁、身份揭示或新人物进场"
-  },
-  {
-   "level": "warn",
-   "cat": "节奏",
-   "line": 0,
-   "msg": "估算 113s，超过目标 75s 的 1.45 倍",
-   "fix": "合并重复场次或删解释"
+   "msg": "爽点类型只有 1 种，密度 10.2",
+   "fix": "中段补一次打脸/护短/身份揭示"
   },
   {
    "level": "info",
-   "cat": "人物",
+   "cat": "爽点",
    "line": 0,
-   "msg": "「身后传来禁军的呼喝声」独占 100% 台词，对手戏可能失衡",
-   "fix": "给对手角色一句能立住的反击"
-  },
-  {
-   "level": "info",
-   "cat": "时间线",
-   "line": 5,
-   "msg": "场次「EP001-SC001」没有可识别的时间标识（上午/午后/夜…）",
-   "fix": "在场景标题末尾补时间标识，例如「· 午后」"
+   "msg": "最长 33 行没有爽点，节奏可能塌",
+   "fix": "在空档处加一个信息差或小反转"
   }
  ],
  "counts": {
   "error": 0,
-  "warn": 3,
+  "warn": 1,
   "info": 2
  },
- "line_count": 90
+ "line_count": 70
 }

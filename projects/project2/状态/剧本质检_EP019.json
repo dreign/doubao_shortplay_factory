@@ -1,93 +1,286 @@
 {
  "ep": "EP019",
  "doc": "剧本",
- "title": "揪出暗敌",
- "score": 55.5,
- "grade": "D",
+ "title": "审真钦差",
+ "score": 65.5,
+ "grade": "C",
  "structure": {
   "scenes": 1,
-  "shots": 0,
-  "est_sec": 54.7,
+  "shots": 16,
+  "est_sec": 59.4,
   "target_sec": 75.0,
-  "dialogue_lines": 1,
-  "dialogue_chars": 6,
-  "action_chars": 428,
+  "dialogue_lines": 27,
+  "dialogue_chars": 264,
+  "action_chars": 6,
   "open_hook": {
    "strength": "none",
    "hit": "",
-   "text": "李大人被关进大牢。 陈知白去审他，不是一个人，带着沈照夜。 （台词）李大人，本官问你，是谁告诉你，太子在清河县？ 李大人不说话。"
+   "text": "全景：牢房里只点了一盏油灯。李大人坐在草堆上，官帽没了，头发散着。 中景：陈知白走进来，身后跟着沈照夜。 李大人，本官问你，是谁告诉你，太子在清河县？ （李大人不说话。）"
   },
   "end_hook": {
-   "strength": "none",
-   "hit": "",
-   "text": "（台词）写一份供词。把太后如何篡位，如何追杀太子，如何派你灭口，全部写下来。 （台词）你……你要干什么？ \"本官要清君侧。\" （本集钩子）摄政王会出现吗？"
+   "strength": "strong",
+   "hit": "死",
+   "text": "奉命？ 你奉的命，是让你死。 中景：陈知白蹲下来，与他平视。 现在，本官给你一条活路。"
   }
  },
  "timeline": [
   {
-   "kind": "scene",
+   "kind": "shot",
    "scene": "EP019-SC001",
-   "shot": "",
-   "desc": "县衙大牢",
-   "sec": 54.7,
+   "shot": "S01",
+   "desc": "全景：牢房里只点了一盏油灯。李大人坐在草堆上，官帽没了，头发散着。",
+   "sec": 2.0,
    "at": 0.0,
    "clock": 21,
    "time": "夜",
    "line": 5
+  },
+  {
+   "kind": "shot",
+   "scene": "EP019-SC001",
+   "shot": "S02",
+   "desc": "中景：陈知白走进来，身后跟着沈照夜。",
+   "sec": 5.2,
+   "at": 2.0,
+   "clock": 21,
+   "time": "夜",
+   "line": 7
+  },
+  {
+   "kind": "shot",
+   "scene": "EP019-SC001",
+   "shot": "S03",
+   "desc": "特写：李大人的眼皮，抬了一下。",
+   "sec": 1.5,
+   "at": 7.2,
+   "clock": 21,
+   "time": "夜",
+   "line": 15
+  },
+  {
+   "kind": "shot",
+   "scene": "EP019-SC001",
+   "shot": "S04",
+   "desc": "中景：陈知白在他对面坐下，隔着一道栅栏。",
+   "sec": 8.6,
+   "at": 8.7,
+   "clock": 21,
+   "time": "夜",
+   "line": 19
+  },
+  {
+   "kind": "shot",
+   "scene": "EP019-SC001",
+   "shot": "S05",
+   "desc": "近景：李大人的手指，抠进草堆里。",
+   "sec": 5.0,
+   "at": 17.3,
+   "clock": 21,
+   "time": "夜",
+   "line": 24
+  },
+  {
+   "kind": "shot",
+   "scene": "EP019-SC001",
+   "shot": "S06",
+   "desc": "特写：陈知白俯身，声音放低。",
+   "sec": 1.5,
+   "at": 22.3,
+   "clock": 21,
+   "time": "夜",
+   "line": 29
+  },
+  {
+   "kind": "shot",
+   "scene": "EP019-SC001",
+   "shot": "S07",
+   "desc": "近景：李大人闭上眼，没否认。",
+   "sec": 2.0,
+   "at": 23.8,
+   "clock": 21,
+   "time": "夜",
+   "line": 33
+  },
+  {
+   "kind": "shot",
+   "scene": "EP019-SC001",
+   "shot": "S08",
+   "desc": "中景：陈知白靠回椅背。",
+   "sec": 2.2,
+   "at": 25.8,
+   "clock": 21,
+   "time": "夜",
+   "line": 35
+  },
+  {
+   "kind": "shot",
+   "scene": "EP019-SC001",
+   "shot": "S09",
+   "desc": "特写：李大人猛地睁眼。",
+   "sec": 5.2,
+   "at": 28.0,
+   "clock": 21,
+   "time": "夜",
+   "line": 39
+  },
+  {
+   "kind": "shot",
+   "scene": "EP019-SC001",
+   "shot": "S10",
+   "desc": "近景：李大人的脸，白了。",
+   "sec": 3.8,
+   "at": 33.2,
+   "clock": 21,
+   "time": "夜",
+   "line": 45
+  },
+  {
+   "kind": "shot",
+   "scene": "EP019-SC001",
+   "shot": "S11",
+   "desc": "中景：陈知白起身，在牢房里踱了两步。",
+   "sec": 2.4,
+   "at": 37.0,
+   "clock": 21,
+   "time": "夜",
+   "line": 50
+  },
+  {
+   "kind": "shot",
+   "scene": "EP019-SC001",
+   "shot": "S12",
+   "desc": "特写：油灯的火苗，跳了一下。",
+   "sec": 5.8,
+   "at": 39.4,
+   "clock": 21,
+   "time": "夜",
+   "line": 55
+  },
+  {
+   "kind": "shot",
+   "scene": "EP019-SC001",
+   "shot": "S13",
+   "desc": "近景：李大人盯着他，声音发干。",
+   "sec": 3.2,
+   "at": 45.2,
+   "clock": 21,
+   "time": "夜",
+   "line": 61
+  },
+  {
+   "kind": "shot",
+   "scene": "EP019-SC001",
+   "shot": "S14",
+   "desc": "中景：他停下脚步，转回身。",
+   "sec": 5.4,
+   "at": 48.4,
+   "clock": 21,
+   "time": "夜",
+   "line": 66
+  },
+  {
+   "kind": "shot",
+   "scene": "EP019-SC001",
+   "shot": "S15",
+   "desc": "近景：李大人瘫在草堆上，喃喃。",
+   "sec": 3.6,
+   "at": 53.8,
+   "clock": 21,
+   "time": "夜",
+   "line": 71
+  },
+  {
+   "kind": "shot",
+   "scene": "EP019-SC001",
+   "shot": "S16",
+   "desc": "中景：陈知白蹲下来，与他平视。",
+   "sec": 2.0,
+   "at": 57.4,
+   "clock": 21,
+   "time": "夜",
+   "line": 77
   }
  ],
  "payoff": {
   "beats": [
    {
     "type": "反转/揭示",
-    "line": 27,
-    "text": "（台词）但你没想到，周德海骗了你。",
+    "line": 37,
+    "text": "可你没想到，周德海骗了你。",
     "weight": 6
    },
    {
     "type": "危机/悬念",
-    "line": 31,
-    "text": "（台词）他让你来，不是为了让你杀太子。是为了让你死在这里。",
+    "line": 43,
+    "text": "是为了让你，死在这里。",
     "weight": 5
    },
    {
     "type": "偏爱/护短",
-    "line": 51,
-    "text": "（台词）我……我只是奉命行事……",
+    "line": 73,
+    "text": "我……我只是奉命行事……",
     "weight": 7
    },
    {
     "type": "偏爱/护短",
-    "line": 53,
-    "text": "（台词）奉命？",
+    "line": 74,
+    "text": "奉命？",
     "weight": 7
    },
    {
     "type": "偏爱/护短",
-    "line": 55,
-    "text": "陈知白站起身，\"你奉的命，是让你死。现在，本官给你一条活路。\"",
+    "line": 75,
+    "text": "你奉的命，是让你死。",
     "weight": 7
    },
    {
     "type": "危机/悬念",
-    "line": 55,
-    "text": "陈知白站起身，\"你奉的命，是让你死。现在，本官给你一条活路。\"",
+    "line": 75,
+    "text": "你奉的命，是让你死。",
     "weight": 5
    }
   ],
   "types": 3,
-  "density": 40.6,
-  "max_gap_lines": 26,
+  "density": 37.4,
+  "max_gap_lines": 36,
   "first_third": 0,
   "last_third": 6,
   "score": 11.5
  },
  "foreshadow": {
-  "items": [],
+  "items": [
+   {
+    "motif": "房",
+    "status": "本集回收",
+    "count": 22,
+    "first": {
+     "ep": "EP005",
+     "line": 77,
+     "text": "陈知白：本官累了。客房在哪？"
+    },
+    "last": {
+     "ep": "EP019",
+     "line": 50,
+     "text": "**S11｜中景：陈知白起身，在牢房里踱了两步。**"
+    },
+    "current": [
+     {
+      "ep": "EP019",
+      "line": 5,
+      "text": "**S01｜全景：牢房里只点了一盏油灯。李大人坐在草堆上，官帽没了，头发散着。**"
+     },
+     {
+      "ep": "EP019",
+      "line": 50,
+      "text": "**S11｜中景：陈知白起身，在牢房里踱了两步。**"
+     }
+    ]
+   }
+  ],
   "unresolved": [],
   "explicit": [],
-  "cross_pairs": 0,
-  "score": 0
+  "cross_pairs": 1,
+  "score": 5.0
  },
  "world": {
   "locked": true,
@@ -111,24 +304,42 @@
   "issues": []
  },
  "dialogue": {
-  "lines": 1,
-  "avg_chars": 6.0,
-  "max_chars": 6,
+  "lines": 27,
+  "avg_chars": 9.8,
+  "max_chars": 26,
   "long": [],
-  "on_nose": [],
+  "on_nose": [
+   {
+    "line": 26,
+    "text": "所以太后派你来。",
+    "word": "所以"
+   },
+   {
+    "line": 59,
+    "text": "因为他知道，摄政王和太后，早就面和心不和。",
+    "word": "因为"
+   }
+  ],
   "written": [],
   "repeats": [],
   "static": [],
   "characters": [
    {
-    "name": "陈知白笑了",
-    "lines": 1,
-    "chars": 6,
-    "first": 63,
-    "last": 63
+    "name": "陈知白",
+    "lines": 23,
+    "chars": 244,
+    "first": 9,
+    "last": 79
+   },
+   {
+    "name": "李大人",
+    "lines": 4,
+    "chars": 20,
+    "first": 41,
+    "last": 73
    }
   ],
-  "score": 15.0
+  "score": 12.0
  },
  "issues": [
   {
@@ -139,31 +350,38 @@
    "fix": "把协议、钱、婚约、威胁或问题提到第一句"
   },
   {
-   "level": "warn",
-   "cat": "结尾",
-   "line": 0,
-   "msg": "结尾没有新问题/新信息，缺下一集钩子",
-   "fix": "最后一句改成问句、威胁、身份揭示或新人物进场"
-  },
-  {
    "level": "info",
    "cat": "爽点",
    "line": 0,
-   "msg": "最长 26 行没有爽点，节奏可能塌",
+   "msg": "最长 36 行没有爽点，节奏可能塌",
    "fix": "在空档处加一个信息差或小反转"
   },
   {
    "level": "info",
    "cat": "人物",
    "line": 0,
-   "msg": "「陈知白笑了」独占 100% 台词，对手戏可能失衡",
+   "msg": "「陈知白」独占 92% 台词，对手戏可能失衡",
    "fix": "给对手角色一句能立住的反击"
+  },
+  {
+   "level": "info",
+   "cat": "台词",
+   "line": 26,
+   "msg": "解释性台词（所以）：人物在替观众说明动机",
+   "fix": "删掉解释，改成动作或反问"
+  },
+  {
+   "level": "info",
+   "cat": "台词",
+   "line": 59,
+   "msg": "解释性台词（因为）：人物在替观众说明动机",
+   "fix": "删掉解释，改成动作或反问"
   }
  ],
  "counts": {
   "error": 0,
-  "warn": 2,
-  "info": 2
+  "warn": 1,
+  "info": 4
  },
- "line_count": 66
+ "line_count": 82
 }

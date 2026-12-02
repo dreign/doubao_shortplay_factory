@@ -1,49 +1,221 @@
 {
  "ep": "EP003",
  "doc": "剧本",
- "title": "入城",
- "score": 44.0,
+ "title": "唬开城门",
+ "score": 48.5,
  "grade": "D",
  "structure": {
-  "scenes": 1,
-  "shots": 0,
-  "est_sec": 101.8,
+  "scenes": 2,
+  "shots": 16,
+  "est_sec": 51.5,
   "target_sec": 75.0,
-  "dialogue_lines": 5,
-  "dialogue_chars": 44,
-  "action_chars": 744,
+  "dialogue_lines": 25,
+  "dialogue_chars": 221,
+  "action_chars": 14,
   "open_hook": {
    "strength": "none",
    "hit": "",
-   "text": "清河县。城墙不高，青灰色的砖石在晨光中泛着冷光。城门洞开着，几个守城兵正在打哈欠，长矛斜靠在墙根，像几根枯枝。 陈知白骑着枣红马，慢慢走近。 他的心跳得厉害，像要从嗓子眼蹦出来。手"
+   "text": "全景：青灰城墙，两丈高。城门半开，几个守兵靠着长矛打哈欠。 中景：枣红马慢慢走近。马上的人一身玄色蟒袍，金线在朝阳下刺眼。 站住！什么人？ 近景：陈知白没说话。他抬起手，慢慢探进怀"
   },
   "end_hook": {
    "strength": "none",
    "hit": "",
-   "text": "（心声）另外半枚在哪里？这玉玺原本的主人是谁？为什么会出现在乱葬岗？ 无数问题在脑海中盘旋，但他没有答案。 活下去。以钦差的身份，活下去。 （本集钩子）钦差入县衙，县令会信吗？"
+   "text": "别慌。钦差不慌。 全景：巷子尽头，一顶青布小轿匆匆转过街角，往城门去了。 那是县衙的轿子。 他来了。"
   }
  },
  "timeline": [
   {
-   "kind": "scene",
+   "kind": "shot",
    "scene": "EP003-SC001",
-   "shot": "",
-   "desc": "清河县城门",
-   "sec": 101.8,
+   "shot": "S01",
+   "desc": "全景：青灰城墙，两丈高。城门半开，几个守兵靠着长矛打哈欠。",
+   "sec": 2.0,
    "at": 0.0,
-   "clock": null,
-   "time": "晨",
+   "clock": 6,
+   "time": "清晨",
    "line": 5
+  },
+  {
+   "kind": "shot",
+   "scene": "EP003-SC001",
+   "shot": "S02",
+   "desc": "中景：枣红马慢慢走近。马上的人一身玄色蟒袍，金线在朝阳下刺眼。",
+   "sec": 1.5,
+   "at": 2.0,
+   "clock": 6,
+   "time": "清晨",
+   "line": 7
+  },
+  {
+   "kind": "shot",
+   "scene": "EP003-SC001",
+   "shot": "S03",
+   "desc": "近景：陈知白没说话。他抬起手，慢慢探进怀里。",
+   "sec": 1.8,
+   "at": 3.5,
+   "clock": 6,
+   "time": "清晨",
+   "line": 11
+  },
+  {
+   "kind": "shot",
+   "scene": "EP003-SC001",
+   "shot": "S04",
+   "desc": "特写：他的手停在怀里，一动不动。",
+   "sec": 2.6,
+   "at": 5.3,
+   "clock": 6,
+   "time": "清晨",
+   "line": 15
+  },
+  {
+   "kind": "shot",
+   "scene": "EP003-SC001",
+   "shot": "S05",
+   "desc": "特写：掌心摊开，半块白玉，龙纹在日光里若隐若现。",
+   "sec": 2.2,
+   "at": 7.9,
+   "clock": 6,
+   "time": "清晨",
+   "line": 19
+  },
+  {
+   "kind": "shot",
+   "scene": "EP003-SC001",
+   "shot": "S06",
+   "desc": "中景：他合上手掌，收回玉。",
+   "sec": 7.9,
+   "at": 10.1,
+   "clock": 6,
+   "time": "清晨",
+   "line": 24
+  },
+  {
+   "kind": "shot",
+   "scene": "EP003-SC001",
+   "shot": "S07",
+   "desc": "近景：他俯下身，盯着守兵甲的眼睛。",
+   "sec": 4.8,
+   "at": 18.0,
+   "clock": 6,
+   "time": "清晨",
+   "line": 35
+  },
+  {
+   "kind": "shot",
+   "scene": "EP003-SC001",
+   "shot": "S08",
+   "desc": "全景：城门吱呀推开。枣红马小跑入城，没有回头。",
+   "sec": 2.0,
+   "at": 22.8,
+   "clock": 6,
+   "time": "清晨",
+   "line": 43
+  },
+  {
+   "kind": "shot",
+   "scene": "EP003-SC002",
+   "shot": "S09",
+   "desc": "中景：早市刚开，摊贩支起棚子。马蹄走过，百姓纷纷侧目、让路。",
+   "sec": 3.6,
+   "at": 24.8,
+   "clock": 6,
+   "time": "清晨",
+   "line": 47
+  },
+  {
+   "kind": "shot",
+   "scene": "EP003-SC002",
+   "shot": "S10",
+   "desc": "近景：一个卖炊饼的老汉，拉着孙子跪到路边，头也不敢抬。",
+   "sec": 1.5,
+   "at": 28.4,
+   "clock": 6,
+   "time": "清晨",
+   "line": 52
+  },
+  {
+   "kind": "shot",
+   "scene": "EP003-SC002",
+   "shot": "S11",
+   "desc": "特写：陈知白的手在缰绳上紧了一下。",
+   "sec": 3.6,
+   "at": 29.9,
+   "clock": 6,
+   "time": "清晨",
+   "line": 56
+  },
+  {
+   "kind": "shot",
+   "scene": "EP003-SC002",
+   "shot": "S12",
+   "desc": "中景：他拐进一条僻巷，勒住马，扶墙站住。手抖得像风里的叶子。",
+   "sec": 1.5,
+   "at": 33.5,
+   "clock": 6,
+   "time": "清晨",
+   "line": 61
+  },
+  {
+   "kind": "shot",
+   "scene": "EP003-SC002",
+   "shot": "S13",
+   "desc": "特写：他低头看自己的手，苦笑。",
+   "sec": 5.4,
+   "at": 35.0,
+   "clock": 6,
+   "time": "清晨",
+   "line": 65
+  },
+  {
+   "kind": "shot",
+   "scene": "EP003-SC002",
+   "shot": "S14",
+   "desc": "中景：巷口，一个挑担的货郎走过，瞥了他一眼，加快脚步。",
+   "sec": 7.6,
+   "at": 40.4,
+   "clock": 6,
+   "time": "清晨",
+   "line": 70
+  },
+  {
+   "kind": "shot",
+   "scene": "EP003-SC002",
+   "shot": "S15",
+   "desc": "特写：他把玉重新塞回怀里，整了整衣领。",
+   "sec": 1.5,
+   "at": 48.0,
+   "clock": 6,
+   "time": "清晨",
+   "line": 75
+  },
+  {
+   "kind": "shot",
+   "scene": "EP003-SC002",
+   "shot": "S16",
+   "desc": "全景：巷子尽头，一顶青布小轿匆匆转过街角，往城门去了。",
+   "sec": 2.0,
+   "at": 49.5,
+   "clock": 6,
+   "time": "清晨",
+   "line": 79
   }
  ],
  "payoff": {
-  "beats": [],
-  "types": 0,
-  "density": 0.0,
-  "max_gap_lines": 37,
+  "beats": [
+   {
+    "type": "偏爱/护短",
+    "line": 68,
+    "text": "通缉令上，我的人头值五百两。这身衣服，能让我活到今晚。",
+    "weight": 7
+   }
+  ],
+  "types": 1,
+  "density": 8.2,
+  "max_gap_lines": 67,
   "first_third": 0,
-  "last_third": 0,
-  "score": 0.0
+  "last_third": 1,
+  "score": 4.5
  },
  "foreshadow": {
   "items": [],
@@ -74,44 +246,35 @@
   "issues": []
  },
  "dialogue": {
-  "lines": 5,
+  "lines": 25,
   "avg_chars": 8.8,
-  "max_chars": 12,
+  "max_chars": 23,
   "long": [],
   "on_nose": [],
   "written": [],
   "repeats": [],
-  "static": [
-   {
-    "line": 27,
-    "text": "陈知白的手停住了。（他们在怕。他们怕这身衣服。这就够了。）"
-   },
-   {
-    "line": 63,
-    "text": "他低头看着自己的手，那双手还在微微颤抖，像风中的枯叶。"
-   }
-  ],
+  "static": [],
   "characters": [
    {
-    "name": "他俯下身，盯着那守城兵的眼睛",
-    "lines": 1,
-    "chars": 12,
-    "first": 47,
-    "last": 47
+    "name": "陈知白",
+    "lines": 17,
+    "chars": 173,
+    "first": 17,
+    "last": 82
    },
    {
-    "name": "现在，他只有一个目标",
-    "lines": 1,
-    "chars": 12,
-    "first": 77,
-    "last": 77
+    "name": "守兵甲",
+    "lines": 5,
+    "chars": 28,
+    "first": 9,
+    "last": 39
    },
    {
-    "name": "守城兵紧张起来，长矛对准了他",
-    "lines": 1,
-    "chars": 9,
-    "first": 25,
-    "last": 25
+    "name": "守兵乙",
+    "lines": 2,
+    "chars": 13,
+    "first": 22,
+    "last": 30
    }
   ],
   "score": 15.0
@@ -132,45 +295,31 @@
    "fix": "最后一句改成问句、威胁、身份揭示或新人物进场"
   },
   {
-   "level": "warn",
+   "level": "info",
    "cat": "爽点",
    "line": 0,
-   "msg": "没有识别到明确的爽点/反转/身份/金钱兑现",
-   "fix": "至少加一个可见的得失或身份落差"
+   "msg": "爽点类型只有 1 种，密度 8.2",
+   "fix": "中段补一次打脸/护短/身份揭示"
   },
   {
    "level": "info",
    "cat": "爽点",
    "line": 0,
-   "msg": "最长 37 行没有爽点，节奏可能塌",
+   "msg": "最长 67 行没有爽点，节奏可能塌",
    "fix": "在空档处加一个信息差或小反转"
   },
   {
    "level": "info",
-   "cat": "时间线",
-   "line": 5,
-   "msg": "场次「EP003-SC001」没有可识别的时间标识（上午/午后/夜…）",
-   "fix": "在场景标题末尾补时间标识，例如「· 午后」"
-  },
-  {
-   "level": "info",
-   "cat": "表演",
-   "line": 27,
-   "msg": "静态动作：陈知白的手停住了。（他们在怕。他们怕这身衣服。这就够了。）",
-   "fix": "给人物一个具体动作或空间变化"
-  },
-  {
-   "level": "info",
-   "cat": "表演",
-   "line": 63,
-   "msg": "静态动作：他低头看着自己的手，那双手还在微微颤抖，像风中的枯叶。",
-   "fix": "给人物一个具体动作或空间变化"
+   "cat": "人物",
+   "line": 0,
+   "msg": "「陈知白」独占 78% 台词，对手戏可能失衡",
+   "fix": "给对手角色一句能立住的反击"
   }
  ],
  "counts": {
   "error": 0,
-  "warn": 3,
-  "info": 4
+  "warn": 2,
+  "info": 3
  },
- "line_count": 80
+ "line_count": 85
 }

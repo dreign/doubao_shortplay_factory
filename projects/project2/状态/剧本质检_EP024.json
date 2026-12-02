@@ -1,64 +1,218 @@
 {
  "ep": "EP024",
  "doc": "剧本",
- "title": "身份反转",
- "score": 51.5,
+ "title": "字迹",
+ "score": 42.0,
  "grade": "D",
  "structure": {
   "scenes": 2,
-  "shots": 0,
-  "est_sec": 52.9,
+  "shots": 16,
+  "est_sec": 47.3,
   "target_sec": 75.0,
-  "dialogue_lines": 2,
-  "dialogue_chars": 4,
-  "action_chars": 417,
+  "dialogue_lines": 29,
+  "dialogue_chars": 202,
+  "action_chars": 0,
   "open_hook": {
    "strength": "none",
    "hit": "",
-   "text": "回京的路上，摄政王和陈知白同乘一辆马车。 （台词）殿下，到了京城，需要滴血验亲。 （台词）本宫知道。 （台词）太后的宗室，不会承认一个来历不明的……"
+   "text": "全景：官道笔直，马车颠簸。车帘半卷，外面是荒草和界碑。 中景：摄政王与陈知白同乘。两人之间，隔着一只漆盒。 殿下，到了京城，要滴血验亲。 本宫知道。"
   },
   "end_hook": {
    "strength": "none",
    "hit": "",
-   "text": "（台词）走吧。 （台词）去哪？ （台词）去拿回属于我们的东西。 （本集钩子）滴血验亲能过关吗？"
+   "text": "中景：两人对视，都笑了。 走吧。 去哪？ 去拿回属于我们的东西。"
   }
  },
  "timeline": [
   {
-   "kind": "scene",
+   "kind": "shot",
    "scene": "EP024-SC001",
-   "shot": "",
-   "desc": "回京马车",
-   "sec": 37.6,
+   "shot": "S01",
+   "desc": "全景：官道笔直，马车颠簸。车帘半卷，外面是荒草和界碑。",
+   "sec": 2.0,
    "at": 0.0,
    "clock": null,
    "time": "日",
    "line": 5
   },
   {
-   "kind": "scene",
-   "scene": "EP024-SC002",
-   "shot": "",
-   "desc": "京城城门外",
-   "sec": 15.3,
-   "at": 37.6,
+   "kind": "shot",
+   "scene": "EP024-SC001",
+   "shot": "S02",
+   "desc": "中景：摄政王与陈知白同乘。两人之间，隔着一只漆盒。",
+   "sec": 6.2,
+   "at": 2.0,
    "clock": null,
    "time": "日",
-   "line": 57
+   "line": 7
+  },
+  {
+   "kind": "shot",
+   "scene": "EP024-SC001",
+   "shot": "S03",
+   "desc": "近景：陈知白抬手，打断他。",
+   "sec": 2.6,
+   "at": 8.2,
+   "clock": null,
+   "time": "日",
+   "line": 13
+  },
+  {
+   "kind": "shot",
+   "scene": "EP024-SC001",
+   "shot": "S04",
+   "desc": "特写：他打开漆盒，里面是那半块玉，还有一卷纸。",
+   "sec": 3.0,
+   "at": 10.8,
+   "clock": null,
+   "time": "日",
+   "line": 18
+  },
+  {
+   "kind": "shot",
+   "scene": "EP024-SC001",
+   "shot": "S05",
+   "desc": "中景：陈知白把那卷纸展开，是一份科考试卷。",
+   "sec": 3.4,
+   "at": 13.8,
+   "clock": null,
+   "time": "日",
+   "line": 23
+  },
+  {
+   "kind": "shot",
+   "scene": "EP024-SC001",
+   "shot": "S06",
+   "desc": "近景：摄政王看着试卷上的字，眉头皱起。",
+   "sec": 1.5,
+   "at": 17.2,
+   "clock": null,
+   "time": "日",
+   "line": 27
+  },
+  {
+   "kind": "shot",
+   "scene": "EP024-SC001",
+   "shot": "S07",
+   "desc": "特写：他指着试卷角落里的一行小字，那是考生的籍贯与姓名。",
+   "sec": 1.5,
+   "at": 18.7,
+   "clock": null,
+   "time": "日",
+   "line": 32
+  },
+  {
+   "kind": "shot",
+   "scene": "EP024-SC001",
+   "shot": "S08",
+   "desc": "近景：摄政王凑近，脸色一点一点变了。",
+   "sec": 2.8,
+   "at": 20.2,
+   "clock": null,
+   "time": "日",
+   "line": 36
+  },
+  {
+   "kind": "shot",
+   "scene": "EP024-SC001",
+   "shot": "S09",
+   "desc": "中景：陈知白的声音很平。",
+   "sec": 7.0,
+   "at": 23.0,
+   "clock": null,
+   "time": "日",
+   "line": 42
+  },
+  {
+   "kind": "shot",
+   "scene": "EP024-SC001",
+   "shot": "S10",
+   "desc": "近景：他把试卷卷起来，放回漆盒。",
+   "sec": 1.8,
+   "at": 30.0,
+   "clock": null,
+   "time": "日",
+   "line": 48
+  },
+  {
+   "kind": "shot",
+   "scene": "EP024-SC001",
+   "shot": "S11",
+   "desc": "特写：摄政王沉默了很久，久到马车过了两道界碑。",
+   "sec": 2.0,
+   "at": 31.8,
+   "clock": null,
+   "time": "日",
+   "line": 52
+  },
+  {
+   "kind": "shot",
+   "scene": "EP024-SC001",
+   "shot": "S12",
+   "desc": "中景：他忽然撩袍，深深一揖。",
+   "sec": 1.5,
+   "at": 33.8,
+   "clock": null,
+   "time": "日",
+   "line": 54
+  },
+  {
+   "kind": "shot",
+   "scene": "EP024-SC002",
+   "shot": "S13",
+   "desc": "全景：城墙高得像一堵天。城门洞开，两队禁军持戟而立。",
+   "sec": 2.0,
+   "at": 35.3,
+   "clock": null,
+   "time": "日",
+   "line": 60
+  },
+  {
+   "kind": "shot",
+   "scene": "EP024-SC002",
+   "shot": "S14",
+   "desc": "中景：马车停下。陈知白下车，抬头看那座城。",
+   "sec": 5.6,
+   "at": 37.3,
+   "clock": null,
+   "time": "日",
+   "line": 62
+  },
+  {
+   "kind": "shot",
+   "scene": "EP024-SC002",
+   "shot": "S15",
+   "desc": "近景：沈照夜走到他身边。",
+   "sec": 1.6,
+   "at": 42.9,
+   "clock": null,
+   "time": "日",
+   "line": 68
+  },
+  {
+   "kind": "shot",
+   "scene": "EP024-SC002",
+   "shot": "S16",
+   "desc": "中景：两人对视，都笑了。",
+   "sec": 2.8,
+   "at": 44.5,
+   "clock": null,
+   "time": "日",
+   "line": 75
   }
  ],
  "payoff": {
   "beats": [
    {
     "type": "亲密/吃醋",
-    "line": 63,
-    "text": "（心声）二十年前，他从这里被抱出去。",
+    "line": 64,
+    "text": "二十年前，我从这里被抱出去。",
     "weight": 5
    }
   ],
   "types": 1,
-  "density": 5.7,
-  "max_gap_lines": 62,
+  "density": 6.3,
+  "max_gap_lines": 63,
   "first_third": 0,
   "last_third": 1,
   "score": 2.5
@@ -68,32 +222,32 @@
    {
     "motif": "车",
     "status": "跨集埋点",
-    "count": 12,
+    "count": 15,
     "first": {
-     "ep": "EP024",
-     "line": 5,
-     "text": "## EP024-SC001 外 · 回京马车 · 日"
+     "ep": "EP023",
+     "line": 80,
+     "text": "> 钩子：远处，一队仪仗缓缓而来。回京的车驾，到了。"
     },
     "last": {
      "ep": "EP030",
-     "line": 65,
-     "text": "他转身，走向马车。"
+     "line": 67,
+     "text": "**S14｜中景：两人走向马车。**"
     },
     "current": [
      {
       "ep": "EP024",
+      "line": 3,
+      "text": "## EP024-SC001 内 · 回京马车 · 日"
+     },
+     {
+      "ep": "EP024",
       "line": 5,
-      "text": "## EP024-SC001 外 · 回京马车 · 日"
+      "text": "**S01｜全景：官道笔直，马车颠簸。车帘半卷，外面是荒草和界碑。**"
      },
      {
       "ep": "EP024",
-      "line": 7,
-      "text": "回京的路上，摄政王和陈知白同乘一辆马车。"
-     },
-     {
-      "ep": "EP024",
-      "line": 59,
-      "text": "马车停在京城城门外。"
+      "line": 52,
+      "text": "**S11｜特写：摄政王沉默了很久，久到马车过了两道界碑。**"
      }
     ]
    }
@@ -108,6 +262,11 @@
   "era": "架空王朝「大晟」中后期，典章制度参照明中后期（约嘉靖—万历），纯汉制，不含清代元素",
   "tone": "低饱和青灰冷调、烛火暖橙主光、浅景深、电影级写实、轻颗粒胶片质感",
   "facts": {
+   "年龄": {
+    "陈知白": [
+     "三"
+    ]
+   },
    "覆盖": [
     "时代基准",
     "地理空间",
@@ -125,44 +284,54 @@
   "issues": []
  },
  "dialogue": {
-  "lines": 2,
-  "avg_chars": 2.0,
-  "max_chars": 2,
+  "lines": 29,
+  "avg_chars": 7.0,
+  "max_chars": 17,
   "long": [],
-  "on_nose": [],
+  "on_nose": [
+   {
+    "line": 16,
+    "text": "所以本宫带了别的。",
+    "word": "所以"
+   },
+   {
+    "line": 29,
+    "text": "因为……您是寒门？",
+    "word": "因为"
+   },
+   {
+    "line": 34,
+    "text": "因为本宫的字。",
+    "word": "因为"
+   }
+  ],
   "written": [],
   "repeats": [],
-  "static": [
-   {
-    "line": 49,
-    "text": "陈知白看着摄政王，眼神平静。"
-   },
-   {
-    "line": 53,
-    "text": "摄政王沉默了很久，然后深深一揖。"
-   },
-   {
-    "line": 61,
-    "text": "陈知白下车，抬头看着那高大的城墙。"
-   }
-  ],
+  "static": [],
   "characters": [
    {
-    "name": "沈照夜走到他身边",
-    "lines": 1,
-    "chars": 2,
-    "first": 71,
-    "last": 71
+    "name": "陈知白",
+    "lines": 17,
+    "chars": 129,
+    "first": 10,
+    "last": 79
    },
    {
-    "name": "陈知白笑了笑",
-    "lines": 1,
-    "chars": 2,
-    "first": 77,
-    "last": 77
+    "name": "摄政王",
+    "lines": 9,
+    "chars": 67,
+    "first": 9,
+    "last": 56
+   },
+   {
+    "name": "沈照夜",
+    "lines": 3,
+    "chars": 6,
+    "first": 70,
+    "last": 78
    }
   ],
-  "score": 15.0
+  "score": 10.5
  },
  "issues": [
   {
@@ -183,56 +352,63 @@
    "level": "info",
    "cat": "爽点",
    "line": 0,
-   "msg": "爽点类型只有 1 种，密度 5.7",
+   "msg": "爽点类型只有 1 种，密度 6.3",
    "fix": "中段补一次打脸/护短/身份揭示"
   },
   {
    "level": "info",
    "cat": "爽点",
    "line": 0,
-   "msg": "最长 62 行没有爽点，节奏可能塌",
+   "msg": "最长 63 行没有爽点，节奏可能塌",
    "fix": "在空档处加一个信息差或小反转"
   },
   {
    "level": "info",
+   "cat": "节奏",
+   "line": 0,
+   "msg": "估算 47s，明显短于目标 75s",
+   "fix": "补一场信息场或把关键反应拉长"
+  },
+  {
+   "level": "info",
    "cat": "时间线",
-   "line": 5,
+   "line": 3,
    "msg": "场次「EP024-SC001」没有可识别的时间标识（上午/午后/夜…）",
    "fix": "在场景标题末尾补时间标识，例如「· 午后」"
   },
   {
    "level": "info",
-   "cat": "表演",
-   "line": 49,
-   "msg": "静态动作：陈知白看着摄政王，眼神平静。",
-   "fix": "给人物一个具体动作或空间变化"
+   "cat": "台词",
+   "line": 16,
+   "msg": "解释性台词（所以）：人物在替观众说明动机",
+   "fix": "删掉解释，改成动作或反问"
   },
   {
    "level": "info",
-   "cat": "表演",
-   "line": 53,
-   "msg": "静态动作：摄政王沉默了很久，然后深深一揖。",
-   "fix": "给人物一个具体动作或空间变化"
+   "cat": "台词",
+   "line": 29,
+   "msg": "解释性台词（因为）：人物在替观众说明动机",
+   "fix": "删掉解释，改成动作或反问"
+  },
+  {
+   "level": "info",
+   "cat": "台词",
+   "line": 34,
+   "msg": "解释性台词（因为）：人物在替观众说明动机",
+   "fix": "删掉解释，改成动作或反问"
   },
   {
    "level": "info",
    "cat": "时间线",
-   "line": 57,
+   "line": 58,
    "msg": "场次「EP024-SC002」没有可识别的时间标识（上午/午后/夜…）",
    "fix": "在场景标题末尾补时间标识，例如「· 午后」"
-  },
-  {
-   "level": "info",
-   "cat": "表演",
-   "line": 61,
-   "msg": "静态动作：陈知白下车，抬头看着那高大的城墙。",
-   "fix": "给人物一个具体动作或空间变化"
   }
  ],
  "counts": {
   "error": 0,
   "warn": 2,
-  "info": 7
+  "info": 8
  },
- "line_count": 88
+ "line_count": 82
 }

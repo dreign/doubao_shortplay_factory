@@ -1,85 +1,244 @@
 {
  "ep": "EP022",
  "doc": "剧本",
- "title": "反派溃败",
- "score": 52.0,
+ "title": "周德海的结局",
+ "score": 50.0,
  "grade": "D",
  "structure": {
   "scenes": 2,
-  "shots": 0,
-  "est_sec": 47.2,
+  "shots": 17,
+  "est_sec": 61.7,
   "target_sec": 75.0,
-  "dialogue_lines": 3,
-  "dialogue_chars": 54,
-  "action_chars": 291,
+  "dialogue_lines": 27,
+  "dialogue_chars": 246,
+  "action_chars": 0,
   "open_hook": {
    "strength": "none",
    "hit": "",
-   "text": "太后派兵来打，被摄政王击退。 周德海想跑，被沈照夜拦住。 （台词）周大人，去哪？ （台词）沈照夜，你……你放过我，我养了你十年……"
+   "text": "全景：城外人喊马嘶。太后的兵马撞上摄政王的军阵，尘土卷到半空。 中景：一队溃兵往城里跑，丢盔弃甲。 近景：县衙后门，一个胖身影挤出来，怀里抱着包袱，官帽都扔了。 中景：周德海刚跑出"
   },
   "end_hook": {
-   "strength": "strong",
-   "hit": "死",
-   "text": "（台词）为什么？ （台词）因为你是骗子，不是恶人。 她把剑收回鞘，\"骗子骗人，是为了活。恶人害人，是为了爽。不一样。\" （本集钩子）周德海死了，太后的报复会来吗？"
+   "strength": "none",
+   "hit": "",
+   "text": "你不会。 为什么？ 因为你是骗子，不是恶人。 骗子骗人，是为了活。恶人害人，是为了爽。"
   }
  },
  "timeline": [
   {
-   "kind": "scene",
+   "kind": "shot",
    "scene": "EP022-SC001",
-   "shot": "",
-   "desc": "清河县街道",
-   "sec": 24.1,
+   "shot": "S01",
+   "desc": "全景：城外人喊马嘶。太后的兵马撞上摄政王的军阵，尘土卷到半空。",
+   "sec": 2.0,
    "at": 0.0,
    "clock": null,
    "time": "日",
    "line": 5
   },
   {
-   "kind": "scene",
-   "scene": "EP022-SC002",
-   "shot": "",
-   "desc": "县衙庭院",
-   "sec": 23.1,
-   "at": 24.1,
+   "kind": "shot",
+   "scene": "EP022-SC001",
+   "shot": "S02",
+   "desc": "中景：一队溃兵往城里跑，丢盔弃甲。",
+   "sec": 2.0,
+   "at": 2.0,
    "clock": null,
    "time": "日",
-   "line": 31
+   "line": 7
+  },
+  {
+   "kind": "shot",
+   "scene": "EP022-SC001",
+   "shot": "S03",
+   "desc": "近景：县衙后门，一个胖身影挤出来，怀里抱着包袱，官帽都扔了。",
+   "sec": 2.0,
+   "at": 4.0,
+   "clock": null,
+   "time": "日",
+   "line": 9
+  },
+  {
+   "kind": "shot",
+   "scene": "EP022-SC001",
+   "shot": "S04",
+   "desc": "中景：周德海刚跑出巷口，一把剑横在面前。",
+   "sec": 2.0,
+   "at": 6.0,
+   "clock": null,
+   "time": "日",
+   "line": 11
+  },
+  {
+   "kind": "shot",
+   "scene": "EP022-SC001",
+   "shot": "S05",
+   "desc": "特写：沈照夜站在巷子中央，一身素衣，剑尖朝地。",
+   "sec": 1.5,
+   "at": 8.0,
+   "clock": null,
+   "time": "日",
+   "line": 13
+  },
+  {
+   "kind": "shot",
+   "scene": "EP022-SC001",
+   "shot": "S06",
+   "desc": "近景：周德海后退一步，包袱掉在地上，银票散了一地。",
+   "sec": 9.0,
+   "at": 9.5,
+   "clock": null,
+   "time": "日",
+   "line": 17
+  },
+  {
+   "kind": "shot",
+   "scene": "EP022-SC001",
+   "shot": "S07",
+   "desc": "中景：她往前走一步，剑尖抬起。",
+   "sec": 6.0,
+   "at": 18.5,
+   "clock": null,
+   "time": "日",
+   "line": 23
+  },
+  {
+   "kind": "shot",
+   "scene": "EP022-SC001",
+   "shot": "S08",
+   "desc": "特写：周德海的脸，抖得不成样子。",
+   "sec": 6.6,
+   "at": 24.5,
+   "clock": null,
+   "time": "日",
+   "line": 28
+  },
+  {
+   "kind": "shot",
+   "scene": "EP022-SC001",
+   "shot": "S09",
+   "desc": "近景：剑尖抵住他的喉咙。",
+   "sec": 2.8,
+   "at": 31.1,
+   "clock": null,
+   "time": "日",
+   "line": 34
+  },
+  {
+   "kind": "shot",
+   "scene": "EP022-SC001",
+   "shot": "S10",
+   "desc": "特写：周德海张嘴，还想说什么。",
+   "sec": 4.6,
+   "at": 33.9,
+   "clock": null,
+   "time": "日",
+   "line": 40
+  },
+  {
+   "kind": "shot",
+   "scene": "EP022-SC001",
+   "shot": "S11",
+   "desc": "中景：剑光一闪。血溅在青砖墙上，像一朵开败的红花。",
+   "sec": 2.0,
+   "at": 38.5,
+   "clock": null,
+   "time": "日",
+   "line": 45
+  },
+  {
+   "kind": "shot",
+   "scene": "EP022-SC001",
+   "shot": "S12",
+   "desc": "近景：周德海倒下，眼睛还睁着。",
+   "sec": 2.0,
+   "at": 40.5,
+   "clock": null,
+   "time": "日",
+   "line": 47
+  },
+  {
+   "kind": "shot",
+   "scene": "EP022-SC002",
+   "shot": "S13",
+   "desc": "中景：陈知白站在门口，看着院里。沈照夜正在擦剑。",
+   "sec": 1.6,
+   "at": 42.5,
+   "clock": null,
+   "time": "日",
+   "line": 51
+  },
+  {
+   "kind": "shot",
+   "scene": "EP022-SC002",
+   "shot": "S14",
+   "desc": "近景：她抬起头，剑上的血擦在布上，一道一道。",
+   "sec": 5.6,
+   "at": 44.1,
+   "clock": null,
+   "time": "日",
+   "line": 57
+  },
+  {
+   "kind": "shot",
+   "scene": "EP022-SC002",
+   "shot": "S15",
+   "desc": "特写：她把剑收回鞘里，看向他。",
+   "sec": 2.0,
+   "at": 49.7,
+   "clock": null,
+   "time": "日",
+   "line": 62
+  },
+  {
+   "kind": "shot",
+   "scene": "EP022-SC002",
+   "shot": "S16",
+   "desc": "中景：陈知白沉默很久。",
+   "sec": 3.6,
+   "at": 51.7,
+   "clock": null,
+   "time": "日",
+   "line": 66
+  },
+  {
+   "kind": "shot",
+   "scene": "EP022-SC002",
+   "shot": "S17",
+   "desc": "近景：沈照夜笑了，笑得很淡。",
+   "sec": 6.4,
+   "at": 55.3,
+   "clock": null,
+   "time": "日",
+   "line": 72
   }
  ],
  "payoff": {
   "beats": [
    {
     "type": "危机/悬念",
-    "line": 17,
-    "text": "沈照夜抽出剑，\"我娘为了保护太子，死了。我为了保护你这个'养父'，伺候了多少个钦差？\"",
-    "weight": 5
-   },
-   {
-    "type": "危机/悬念",
     "line": 25,
-    "text": "（台词）现在我知道了。该活的是你。该死。",
+    "text": "我娘为了保护太子，死了。",
     "weight": 5
    },
    {
     "type": "危机/悬念",
-    "line": 29,
-    "text": "周德海倒下，眼睛还睁着，死不瞑目。",
+    "line": 38,
+    "text": "你，该死。",
     "weight": 5
    },
    {
-    "type": "危机/悬念",
-    "line": 61,
-    "text": "（本集钩子）周德海死了，太后的报复会来吗？",
-    "weight": 5
+    "type": "偏爱/护短",
+    "line": 43,
+    "text": "你给的是活路，收的是人命。",
+    "weight": 7
    }
   ],
-  "types": 1,
-  "density": 25.4,
-  "max_gap_lines": 32,
+  "types": 2,
+  "density": 16.5,
+  "max_gap_lines": 24,
   "first_third": 0,
   "last_third": 3,
-  "score": 6.5
+  "score": 9.0
  },
  "foreshadow": {
   "items": [],
@@ -110,53 +269,49 @@
   "issues": []
  },
  "dialogue": {
-  "lines": 3,
-  "avg_chars": 18.0,
-  "max_chars": 28,
+  "lines": 27,
+  "avg_chars": 9.1,
+  "max_chars": 20,
   "long": [],
   "on_nose": [
    {
-    "line": 41,
-    "text": "\"因为你需要一个人背锅。科举舞弊案，贪墨案，追杀太子案——都是他干的。\"",
+    "line": 59,
+    "text": "因为你需要一个人背锅。",
+    "word": "因为"
+   },
+   {
+    "line": 76,
+    "text": "因为你是骗子，不是恶人。",
     "word": "因为"
    }
   ],
   "written": [],
   "repeats": [],
-  "static": [
-   {
-    "line": 33,
-    "text": "陈知白站在门口，看着周德海倒下。"
-   },
-   {
-    "line": 45,
-    "text": "陈知白沉默了很久。"
-   }
-  ],
+  "static": [],
   "characters": [
    {
-    "name": "沈照夜擦着剑上的血，头也不抬",
-    "lines": 1,
-    "chars": 28,
-    "first": 41,
-    "last": 41
+    "name": "沈照夜",
+    "lines": 19,
+    "chars": 178,
+    "first": 15,
+    "last": 77
    },
    {
-    "name": "周德海后退",
-    "lines": 1,
-    "chars": 23,
+    "name": "周德海",
+    "lines": 3,
+    "chars": 43,
     "first": 19,
-    "last": 19
+    "last": 42
    },
    {
-    "name": "沈照夜笑了",
-    "lines": 1,
-    "chars": 3,
+    "name": "陈知白",
+    "lines": 5,
+    "chars": 25,
     "first": 53,
-    "last": 53
+    "last": 75
    }
   ],
-  "score": 13.5
+  "score": 12.0
  },
  "issues": [
   {
@@ -167,66 +322,66 @@
    "fix": "把协议、钱、婚约、威胁或问题提到第一句"
   },
   {
+   "level": "warn",
+   "cat": "结尾",
+   "line": 0,
+   "msg": "结尾没有新问题/新信息，缺下一集钩子",
+   "fix": "最后一句改成问句、威胁、身份揭示或新人物进场"
+  },
+  {
    "level": "info",
    "cat": "爽点",
    "line": 0,
-   "msg": "爽点类型只有 1 种，密度 25.4",
+   "msg": "爽点类型只有 2 种，密度 16.5",
    "fix": "中段补一次打脸/护短/身份揭示"
   },
   {
    "level": "info",
    "cat": "爽点",
    "line": 0,
-   "msg": "最长 32 行没有爽点，节奏可能塌",
+   "msg": "最长 24 行没有爽点，节奏可能塌",
    "fix": "在空档处加一个信息差或小反转"
   },
   {
    "level": "info",
-   "cat": "节奏",
+   "cat": "人物",
    "line": 0,
-   "msg": "估算 47s，明显短于目标 75s",
-   "fix": "补一场信息场或把关键反应拉长"
+   "msg": "「沈照夜」独占 72% 台词，对手戏可能失衡",
+   "fix": "给对手角色一句能立住的反击"
   },
   {
    "level": "info",
    "cat": "时间线",
-   "line": 5,
+   "line": 3,
    "msg": "场次「EP022-SC001」没有可识别的时间标识（上午/午后/夜…）",
    "fix": "在场景标题末尾补时间标识，例如「· 午后」"
   },
   {
    "level": "info",
    "cat": "时间线",
-   "line": 31,
+   "line": 49,
    "msg": "场次「EP022-SC002」没有可识别的时间标识（上午/午后/夜…）",
    "fix": "在场景标题末尾补时间标识，例如「· 午后」"
   },
   {
    "level": "info",
-   "cat": "表演",
-   "line": 33,
-   "msg": "静态动作：陈知白站在门口，看着周德海倒下。",
-   "fix": "给人物一个具体动作或空间变化"
-  },
-  {
-   "level": "info",
    "cat": "台词",
-   "line": 41,
+   "line": 59,
    "msg": "解释性台词（因为）：人物在替观众说明动机",
    "fix": "删掉解释，改成动作或反问"
   },
   {
    "level": "info",
-   "cat": "表演",
-   "line": 45,
-   "msg": "静态动作：陈知白沉默了很久。",
-   "fix": "给人物一个具体动作或空间变化"
+   "cat": "台词",
+   "line": 76,
+   "msg": "解释性台词（因为）：人物在替观众说明动机",
+   "fix": "删掉解释，改成动作或反问"
   }
  ],
  "counts": {
   "error": 0,
-  "warn": 1,
-  "info": 8
+  "warn": 2,
+  "info": 7
  },
- "line_count": 62
+ "line_count": 80
 }

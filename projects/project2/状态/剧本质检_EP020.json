@@ -1,46 +1,211 @@
 {
  "ep": "EP020",
  "doc": "剧本",
- "title": "情感转折",
- "score": 39.0,
+ "title": "两个骗子",
+ "score": 42.5,
  "grade": "D",
  "structure": {
   "scenes": 1,
-  "shots": 0,
-  "est_sec": 46.3,
+  "shots": 16,
+  "est_sec": 50.1,
   "target_sec": 75.0,
-  "dialogue_lines": 2,
-  "dialogue_chars": 29,
-  "action_chars": 324,
+  "dialogue_lines": 27,
+  "dialogue_chars": 210,
+  "action_chars": 0,
   "open_hook": {
    "strength": "none",
    "hit": "",
-   "text": "夜里，陈知白在院子里喝酒。 月光如水，洒在他身上，给他镀了一层银边。他仰头灌下一口酒，辛辣的液体灼烧着喉咙。 沈照夜走过来，坐在他旁边。 （台词）你今天，很可怕。"
+   "text": "全景：庭院里一棵老槐树，月光从叶缝里漏下来。陈知白坐在石阶上喝酒。 近景：他仰头灌下一口，辛辣的酒液顺着喉咙下去，皱了皱眉。 中景：沈照夜走过来，在他旁边坐下，隔着半个身位。 你今"
   },
   "end_hook": {
    "strength": "none",
    "hit": "",
-   "text": "（台词）不是什么？ （台词）我也陪你。 沈照夜站起身，走向夜色，\"反正，我也是骗子。\" （本集钩子）两个骗子，要骗到什么时候？"
+   "text": "骗了天下人。 特写：他抬头看月亮，忽然笑了。 可刚才那句话，我信了。 全景：院墙外，一骑快马奔过，蹄声急促，直奔城门方向。"
   }
  },
  "timeline": [
   {
-   "kind": "scene",
+   "kind": "shot",
    "scene": "EP020-SC001",
-   "shot": "",
-   "desc": "县衙庭院",
-   "sec": 46.3,
+   "shot": "S01",
+   "desc": "全景：庭院里一棵老槐树，月光从叶缝里漏下来。陈知白坐在石阶上喝酒。",
+   "sec": 2.0,
    "at": 0.0,
    "clock": 21,
    "time": "夜",
    "line": 5
+  },
+  {
+   "kind": "shot",
+   "scene": "EP020-SC001",
+   "shot": "S02",
+   "desc": "近景：他仰头灌下一口，辛辣的酒液顺着喉咙下去，皱了皱眉。",
+   "sec": 2.0,
+   "at": 2.0,
+   "clock": 21,
+   "time": "夜",
+   "line": 7
+  },
+  {
+   "kind": "shot",
+   "scene": "EP020-SC001",
+   "shot": "S03",
+   "desc": "中景：沈照夜走过来，在他旁边坐下，隔着半个身位。",
+   "sec": 4.8,
+   "at": 4.0,
+   "clock": 21,
+   "time": "夜",
+   "line": 9
+  },
+  {
+   "kind": "shot",
+   "scene": "EP020-SC001",
+   "shot": "S04",
+   "desc": "近景：陈知白晃了晃酒壶。",
+   "sec": 6.0,
+   "at": 8.8,
+   "clock": 21,
+   "time": "夜",
+   "line": 15
+  },
+  {
+   "kind": "shot",
+   "scene": "EP020-SC001",
+   "shot": "S05",
+   "desc": "特写：陈知白转头看她，眼神很认真。",
+   "sec": 1.8,
+   "at": 14.8,
+   "clock": 21,
+   "time": "夜",
+   "line": 21
+  },
+  {
+   "kind": "shot",
+   "scene": "EP020-SC001",
+   "shot": "S06",
+   "desc": "近景：沈照夜愣住。",
+   "sec": 9.4,
+   "at": 16.6,
+   "clock": 21,
+   "time": "夜",
+   "line": 26
+  },
+  {
+   "kind": "shot",
+   "scene": "EP020-SC001",
+   "shot": "S07",
+   "desc": "中景：沈照夜沉默了很久，久到月亮挪了半尺。",
+   "sec": 2.8,
+   "at": 26.0,
+   "clock": 21,
+   "time": "夜",
+   "line": 32
+  },
+  {
+   "kind": "shot",
+   "scene": "EP020-SC001",
+   "shot": "S08",
+   "desc": "特写：他低下头，看壶底的残酒。",
+   "sec": 5.0,
+   "at": 28.8,
+   "clock": 21,
+   "time": "夜",
+   "line": 37
+  },
+  {
+   "kind": "shot",
+   "scene": "EP020-SC001",
+   "shot": "S09",
+   "desc": "近景：沈照夜看着他，眼神变了。",
+   "sec": 2.2,
+   "at": 33.8,
+   "clock": 21,
+   "time": "夜",
+   "line": 43
+  },
+  {
+   "kind": "shot",
+   "scene": "EP020-SC001",
+   "shot": "S10",
+   "desc": "中景：她伸手，拿过他的酒壶，自己喝了一口。",
+   "sec": 3.2,
+   "at": 36.0,
+   "clock": 21,
+   "time": "夜",
+   "line": 48
+  },
+  {
+   "kind": "shot",
+   "scene": "EP020-SC001",
+   "shot": "S11",
+   "desc": "近景：陈知白愣住。",
+   "sec": 1.8,
+   "at": 39.2,
+   "clock": 21,
+   "time": "夜",
+   "line": 54
+  },
+  {
+   "kind": "shot",
+   "scene": "EP020-SC001",
+   "shot": "S12",
+   "desc": "特写：她把酒壶放回他手里，站起身。",
+   "sec": 1.5,
+   "at": 41.0,
+   "clock": 21,
+   "time": "夜",
+   "line": 59
+  },
+  {
+   "kind": "shot",
+   "scene": "EP020-SC001",
+   "shot": "S13",
+   "desc": "中景：她走进夜色里，背影很瘦。",
+   "sec": 2.0,
+   "at": 42.5,
+   "clock": 21,
+   "time": "夜",
+   "line": 63
+  },
+  {
+   "kind": "shot",
+   "scene": "EP020-SC001",
+   "shot": "S14",
+   "desc": "近景：陈知白坐在原地，握着酒壶，很久没动。",
+   "sec": 1.8,
+   "at": 44.5,
+   "clock": 21,
+   "time": "夜",
+   "line": 65
+  },
+  {
+   "kind": "shot",
+   "scene": "EP020-SC001",
+   "shot": "S15",
+   "desc": "特写：他抬头看月亮，忽然笑了。",
+   "sec": 1.8,
+   "at": 46.3,
+   "clock": 21,
+   "time": "夜",
+   "line": 70
+  },
+  {
+   "kind": "shot",
+   "scene": "EP020-SC001",
+   "shot": "S16",
+   "desc": "全景：院墙外，一骑快马奔过，蹄声急促，直奔城门方向。",
+   "sec": 2.0,
+   "at": 48.1,
+   "clock": 21,
+   "time": "夜",
+   "line": 74
   }
  ],
  "payoff": {
   "beats": [],
   "types": 0,
   "density": 0.0,
-  "max_gap_lines": 32,
+  "max_gap_lines": 27,
   "first_third": 0,
   "last_third": 0,
   "score": 0.0
@@ -71,64 +236,42 @@
    "禁忌边界"
   ],
   "score": 10,
-  "issues": [
-   {
-    "level": "error",
-    "cat": "世界观",
-    "line": 31,
-    "msg": "出现时代锁定禁用词「剧本」",
-    "fix": "改成当代器物/服装；或更新 项目设定/世界锁定.json"
-   }
-  ]
+  "issues": []
  },
  "dialogue": {
-  "lines": 2,
-  "avg_chars": 14.5,
-  "max_chars": 21,
+  "lines": 27,
+  "avg_chars": 7.8,
+  "max_chars": 18,
   "long": [],
-  "on_nose": [],
+  "on_nose": [
+   {
+    "line": 35,
+    "text": "因为我想活。",
+    "word": "因为"
+   }
+  ],
   "written": [],
   "repeats": [],
-  "static": [
-   {
-    "line": 33,
-    "text": "沈照夜沉默了很久。"
-   },
-   {
-    "line": 39,
-    "text": "陈知白低下头，看着杯底的残酒。"
-   },
-   {
-    "line": 47,
-    "text": "沈照夜看着他，眼神变了。"
-   }
-  ],
+  "static": [],
   "characters": [
    {
-    "name": "陈知白喝了口酒",
-    "lines": 1,
-    "chars": 21,
-    "first": 19,
-    "last": 19
+    "name": "陈知白",
+    "lines": 16,
+    "chars": 130,
+    "first": 12,
+    "last": 72
    },
    {
-    "name": "陈知白转头看她，眼神认真",
-    "lines": 1,
-    "chars": 8,
-    "first": 25,
-    "last": 25
+    "name": "沈照夜",
+    "lines": 11,
+    "chars": 80,
+    "first": 11,
+    "last": 61
    }
   ],
-  "score": 15.0
+  "score": 13.5
  },
  "issues": [
-  {
-   "level": "error",
-   "cat": "世界观",
-   "line": 31,
-   "msg": "出现时代锁定禁用词「剧本」",
-   "fix": "改成当代器物/服装；或更新 项目设定/世界锁定.json"
-  },
   {
    "level": "warn",
    "cat": "开场",
@@ -154,49 +297,21 @@
    "level": "info",
    "cat": "爽点",
    "line": 0,
-   "msg": "最长 32 行没有爽点，节奏可能塌",
+   "msg": "最长 27 行没有爽点，节奏可能塌",
    "fix": "在空档处加一个信息差或小反转"
   },
   {
    "level": "info",
-   "cat": "节奏",
-   "line": 0,
-   "msg": "估算 46s，明显短于目标 75s",
-   "fix": "补一场信息场或把关键反应拉长"
-  },
-  {
-   "level": "info",
-   "cat": "人物",
-   "line": 0,
-   "msg": "「陈知白喝了口酒」独占 72% 台词，对手戏可能失衡",
-   "fix": "给对手角色一句能立住的反击"
-  },
-  {
-   "level": "info",
-   "cat": "表演",
-   "line": 33,
-   "msg": "静态动作：沈照夜沉默了很久。",
-   "fix": "给人物一个具体动作或空间变化"
-  },
-  {
-   "level": "info",
-   "cat": "表演",
-   "line": 39,
-   "msg": "静态动作：陈知白低下头，看着杯底的残酒。",
-   "fix": "给人物一个具体动作或空间变化"
-  },
-  {
-   "level": "info",
-   "cat": "表演",
-   "line": 47,
-   "msg": "静态动作：沈照夜看着他，眼神变了。",
-   "fix": "给人物一个具体动作或空间变化"
+   "cat": "台词",
+   "line": 35,
+   "msg": "解释性台词（因为）：人物在替观众说明动机",
+   "fix": "删掉解释，改成动作或反问"
   }
  ],
  "counts": {
-  "error": 1,
+  "error": 0,
   "warn": 3,
-  "info": 6
+  "info": 2
  },
- "line_count": 70
+ "line_count": 77
 }

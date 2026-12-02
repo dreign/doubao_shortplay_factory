@@ -1,131 +1,270 @@
 {
  "ep": "EP009",
  "doc": "剧本",
- "title": "前世闪回",
+ "title": "青天",
  "score": 60.5,
  "grade": "C",
  "structure": {
   "scenes": 2,
-  "shots": 0,
-  "est_sec": 93.9,
+  "shots": 16,
+  "est_sec": 67.2,
   "target_sec": 75.0,
-  "dialogue_lines": 4,
-  "dialogue_chars": 59,
-  "action_chars": 656,
+  "dialogue_lines": 28,
+  "dialogue_chars": 296,
+  "action_chars": 0,
   "open_hook": {
-   "strength": "none",
-   "hit": "",
-   "text": "夜里，陈知白梦见自己在贡院。 会元陈知白。 周围的人在恭喜他，笑声像潮水一样涌来。他看见父亲在人群外，冲他笑，脸上的皱纹挤成了一朵花。 （台词）知白，好样的。爹就知道，你能行。"
+   "strength": "strong",
+   "hit": "跪下",
+   "text": "全景：百姓挤在衙门口，踮脚往里看，议论声嗡嗡的。 中景：赵文远被搀出来，阳光刺得他睁不开眼。他扑通跪下，磕头。 大人青天！大人是学生再生父母！ 近景：陈知白弯腰扶他，手指碰到他额上"
   },
   "end_hook": {
    "strength": "none",
    "hit": "",
-   "text": "\"周县令，你告诉本官这些，不怕本官办了你？\" \"大人，下官愿意戴罪立功！下官知道，真正的钦差大人，三日后就到清河县！\" 陈知白的手，僵住了。 （本集钩子）真钦差要来了！假钦差怎么办"
+   "text": "大人，下官愿意戴罪立功！下官知道一件大事！ 近景：陈知白回头。 说。 真正的钦差大人，三日后就到清河县！"
   }
  },
  "timeline": [
   {
-   "kind": "scene",
+   "kind": "shot",
    "scene": "EP009-SC001",
-   "shot": "",
-   "desc": "县衙客房",
-   "sec": 55.9,
+   "shot": "S01",
+   "desc": "全景：百姓挤在衙门口，踮脚往里看，议论声嗡嗡的。",
+   "sec": 2.0,
    "at": 0.0,
-   "clock": 21,
-   "time": "夜",
+   "clock": null,
+   "time": "日",
    "line": 5
   },
   {
-   "kind": "scene",
+   "kind": "shot",
+   "scene": "EP009-SC001",
+   "shot": "S02",
+   "desc": "中景：赵文远被搀出来，阳光刺得他睁不开眼。他扑通跪下，磕头。",
+   "sec": 2.6,
+   "at": 2.0,
+   "clock": null,
+   "time": "日",
+   "line": 7
+  },
+  {
+   "kind": "shot",
+   "scene": "EP009-SC001",
+   "shot": "S03",
+   "desc": "近景：陈知白弯腰扶他，手指碰到他额上的血印。",
+   "sec": 8.0,
+   "at": 4.6,
+   "clock": null,
+   "time": "日",
+   "line": 11
+  },
+  {
+   "kind": "shot",
+   "scene": "EP009-SC001",
+   "shot": "S04",
+   "desc": "特写：赵文远愣住，随即重重磕了三个头。",
+   "sec": 2.0,
+   "at": 12.6,
+   "clock": null,
+   "time": "日",
+   "line": 17
+  },
+  {
+   "kind": "shot",
+   "scene": "EP009-SC001",
+   "shot": "S05",
+   "desc": "中景：陈知白看着他被人扶走，背影单薄。",
+   "sec": 4.6,
+   "at": 14.6,
+   "clock": null,
+   "time": "日",
+   "line": 19
+  },
+  {
+   "kind": "shot",
+   "scene": "EP009-SC001",
+   "shot": "S06",
+   "desc": "全景：人群里有人喊了一嗓子。",
+   "sec": 7.2,
+   "at": 19.2,
+   "clock": null,
+   "time": "日",
+   "line": 25
+  },
+  {
+   "kind": "shot",
+   "scene": "EP009-SC001",
+   "shot": "S07",
+   "desc": "近景：陈知白转身上轿，帘子落下，遮住嘴角那点笑。",
+   "sec": 4.6,
+   "at": 26.4,
+   "clock": null,
+   "time": "日",
+   "line": 31
+  },
+  {
+   "kind": "shot",
    "scene": "EP009-SC002",
-   "shot": "",
-   "desc": "周德海书房",
-   "sec": 38.0,
-   "at": 55.9,
-   "clock": 21,
-   "time": "夜",
-   "line": 65
+   "shot": "S08",
+   "desc": "中景：周德海跪在地上，不是行礼，是请罪。额头贴着地。",
+   "sec": 6.8,
+   "at": 31.0,
+   "clock": null,
+   "time": "日",
+   "line": 38
+  },
+  {
+   "kind": "shot",
+   "scene": "EP009-SC002",
+   "shot": "S09",
+   "desc": "近景：陈知白捏着茶盏的手，停了一下。",
+   "sec": 3.4,
+   "at": 37.8,
+   "clock": null,
+   "time": "日",
+   "line": 44
+  },
+  {
+   "kind": "shot",
+   "scene": "EP009-SC002",
+   "shot": "S10",
+   "desc": "特写：周德海从怀里摸出一块铜牌，双手举过头顶。",
+   "sec": 2.0,
+   "at": 41.2,
+   "clock": null,
+   "time": "日",
+   "line": 49
+  },
+  {
+   "kind": "shot",
+   "scene": "EP009-SC002",
+   "shot": "S11",
+   "desc": "近景：陈知白接过。铜牌冰凉，边角磨得发亮。",
+   "sec": 2.2,
+   "at": 43.2,
+   "clock": null,
+   "time": "日",
+   "line": 51
+  },
+  {
+   "kind": "shot",
+   "scene": "EP009-SC002",
+   "shot": "S12",
+   "desc": "特写：铜牌背面刻着一行小字——「清河县令周德海，协办会试，听候调遣」。",
+   "sec": 2.0,
+   "at": 45.4,
+   "clock": null,
+   "time": "日",
+   "line": 56
+  },
+  {
+   "kind": "shot",
+   "scene": "EP009-SC002",
+   "shot": "S13",
+   "desc": "中景：陈知白把铜牌收进袖里，指尖还在发凉。",
+   "sec": 6.8,
+   "at": 47.4,
+   "clock": null,
+   "time": "日",
+   "line": 58
+  },
+  {
+   "kind": "shot",
+   "scene": "EP009-SC002",
+   "shot": "S14",
+   "desc": "特写：陈知白握紧铜牌，指节泛白。",
+   "sec": 2.8,
+   "at": 54.2,
+   "clock": null,
+   "time": "日",
+   "line": 63
+  },
+  {
+   "kind": "shot",
+   "scene": "EP009-SC002",
+   "shot": "S15",
+   "desc": "中景：他起身，走到窗边，背对周德海。",
+   "sec": 7.0,
+   "at": 57.0,
+   "clock": null,
+   "time": "日",
+   "line": 69
+  },
+  {
+   "kind": "shot",
+   "scene": "EP009-SC002",
+   "shot": "S16",
+   "desc": "近景：陈知白回头。",
+   "sec": 3.2,
+   "at": 64.0,
+   "clock": null,
+   "time": "日",
+   "line": 74
   }
  ],
  "payoff": {
   "beats": [
    {
     "type": "偏爱/护短",
-    "line": 73,
-    "text": "（台词）去年科举舞弊案……是上面的人让办的。下官只是奉命，抓几个替罪羊……",
+    "line": 14,
+    "text": "大人，学生这条命，是您给的。",
+    "weight": 7
+   },
+   {
+    "type": "偏爱/护短",
+    "line": 15,
+    "text": "命是你自己的。本官只是把纸条翻了个面。",
+    "weight": 7
+   },
+   {
+    "type": "偏爱/护短",
+    "line": 42,
+    "text": "去年科举舞弊案……是上面的人让办的。下官只是奉命，抓几个替罪羊……",
+    "weight": 7
+   },
+   {
+    "type": "偏爱/护短",
+    "line": 54,
+    "text": "诬陷我的人，来自兵部。",
     "weight": 7
    },
    {
     "type": "危机/悬念",
-    "line": 89,
-    "text": "（台词）因为……因为那些书生，都是寒门。没背景，没靠山，死了也没人问。",
+    "line": 61,
+    "text": "因为……那些书生，都是寒门。没背景，没靠山，死了也没人问。",
     "weight": 5
    },
    {
     "type": "反转/揭示",
-    "line": 93,
-    "text": "（心声）原来如此。",
+    "line": 65,
+    "text": "原来如此。",
     "weight": 6
    },
    {
     "type": "危机/悬念",
-    "line": 97,
-    "text": "（心声）所以他该死。",
+    "line": 67,
+    "text": "所以我该死。",
     "weight": 5
    },
    {
     "type": "反转/揭示",
-    "line": 101,
-    "text": "\"大人，下官愿意戴罪立功！下官知道，真正的钦差大人，三日后就到清河县！\"",
+    "line": 77,
+    "text": "真正的钦差大人，三日后就到清河县！",
     "weight": 6
    }
   ],
   "types": 3,
-  "density": 18.5,
-  "max_gap_lines": 72,
+  "density": 44.6,
+  "max_gap_lines": 27,
   "first_third": 0,
-  "last_third": 5,
+  "last_third": 6,
   "score": 11.5
  },
  "foreshadow": {
-  "items": [
-   {
-    "motif": "房",
-    "status": "跨集埋点",
-    "count": 18,
-    "first": {
-     "ep": "EP005",
-     "line": 87,
-     "text": "陈知白站起身：\"本官累了。客房在哪？\""
-    },
-    "last": {
-     "ep": "EP014",
-     "line": 31,
-     "text": "（台词）周县令，本官问你，你书房暗格里，那箱银票从何而来？"
-    },
-    "current": [
-     {
-      "ep": "EP009",
-      "line": 5,
-      "text": "## EP009-SC001 内 · 县衙客房 · 夜"
-     },
-     {
-      "ep": "EP009",
-      "line": 53,
-      "text": "（台词）大人，周县令在书房等您。他说……有要事相告。"
-     },
-     {
-      "ep": "EP009",
-      "line": 65,
-      "text": "## EP009-SC002 内 · 周德海书房 · 夜"
-     }
-    ]
-   }
-  ],
+  "items": [],
   "unresolved": [],
   "explicit": [],
-  "cross_pairs": 1,
-  "score": 5.0
+  "cross_pairs": 0,
+  "score": 0
  },
  "world": {
   "locked": true,
@@ -149,52 +288,51 @@
   "issues": []
  },
  "dialogue": {
-  "lines": 4,
-  "avg_chars": 14.8,
-  "max_chars": 29,
+  "lines": 28,
+  "avg_chars": 10.6,
+  "max_chars": 27,
   "long": [],
-  "on_nose": [],
+  "on_nose": [
+   {
+    "line": 61,
+    "text": "因为……那些书生，都是寒门。没背景，没靠山，死了也没人问。",
+    "word": "因为"
+   },
+   {
+    "line": 67,
+    "text": "所以我该死。",
+    "word": "所以"
+   }
+  ],
   "written": [],
   "repeats": [],
-  "static": [
-   {
-    "line": 55,
-    "text": "陈知白看着她。她的眼神平静，但陈知白能感觉到，那平静下面藏着什么。"
-   }
-  ],
+  "static": [],
   "characters": [
    {
-    "name": "周德海磕头",
-    "lines": 1,
-    "chars": 29,
-    "first": 101,
-    "last": 101
+    "name": "陈知白",
+    "lines": 17,
+    "chars": 135,
+    "first": 13,
+    "last": 76
    },
    {
-    "name": "他看向周德海，忽然笑了",
-    "lines": 1,
-    "chars": 17,
-    "first": 99,
-    "last": 99
+    "name": "周德海",
+    "lines": 6,
+    "chars": 101,
+    "first": 40,
+    "last": 77
    },
    {
-    "name": "他拼命喊",
-    "lines": 1,
-    "chars": 8,
-    "first": 21,
-    "last": 21
+    "name": "赵文远",
+    "lines": 2,
+    "chars": 24,
+    "first": 9,
+    "last": 14
    }
   ],
-  "score": 15.0
+  "score": 12.0
  },
  "issues": [
-  {
-   "level": "warn",
-   "cat": "开场",
-   "line": 0,
-   "msg": "开头 4 行没有出现冲突/悬念词，前 3 秒可能抓不住人",
-   "fix": "把协议、钱、婚约、威胁或问题提到第一句"
-  },
   {
    "level": "warn",
    "cat": "结尾",
@@ -206,21 +344,42 @@
    "level": "info",
    "cat": "爽点",
    "line": 0,
-   "msg": "最长 72 行没有爽点，节奏可能塌",
+   "msg": "最长 27 行没有爽点，节奏可能塌",
    "fix": "在空档处加一个信息差或小反转"
   },
   {
    "level": "info",
-   "cat": "表演",
-   "line": 55,
-   "msg": "静态动作：陈知白看着她。她的眼神平静，但陈知白能感觉到，那平静下面藏着什么。",
-   "fix": "给人物一个具体动作或空间变化"
+   "cat": "时间线",
+   "line": 3,
+   "msg": "场次「EP009-SC001」没有可识别的时间标识（上午/午后/夜…）",
+   "fix": "在场景标题末尾补时间标识，例如「· 午后」"
+  },
+  {
+   "level": "info",
+   "cat": "时间线",
+   "line": 36,
+   "msg": "场次「EP009-SC002」没有可识别的时间标识（上午/午后/夜…）",
+   "fix": "在场景标题末尾补时间标识，例如「· 午后」"
+  },
+  {
+   "level": "info",
+   "cat": "台词",
+   "line": 61,
+   "msg": "解释性台词（因为）：人物在替观众说明动机",
+   "fix": "删掉解释，改成动作或反问"
+  },
+  {
+   "level": "info",
+   "cat": "台词",
+   "line": 67,
+   "msg": "解释性台词（所以）：人物在替观众说明动机",
+   "fix": "删掉解释，改成动作或反问"
   }
  ],
  "counts": {
   "error": 0,
-  "warn": 2,
-  "info": 2
+  "warn": 1,
+  "info": 5
  },
- "line_count": 106
+ "line_count": 80
 }

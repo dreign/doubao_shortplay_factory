@@ -1,73 +1,243 @@
 {
  "ep": "EP025",
  "doc": "剧本",
- "title": "最大反派溃败",
- "score": 48.5,
+ "title": "诛心",
+ "score": 43.5,
  "grade": "D",
  "structure": {
   "scenes": 2,
-  "shots": 0,
-  "est_sec": 54.0,
+  "shots": 18,
+  "est_sec": 55.7,
   "target_sec": 75.0,
-  "dialogue_lines": 3,
-  "dialogue_chars": 50,
-  "action_chars": 352,
+  "dialogue_lines": 30,
+  "dialogue_chars": 249,
+  "action_chars": 0,
   "open_hook": {
    "strength": "none",
    "hit": "",
-   "text": "太后在宫里等消息。 等来的，是陈知白。 他一个人走进大殿，穿着太子服，手里拿着完整的玉玺。 （台词）孽种！"
+   "text": "全景：殿门大开。太后坐在上首，凤冠沉重，手指上戴着长长的护甲。 中景：陈知白一个人走进来，太子常服，手里托着那只漆盒。 近景：太后拍案而起。 孽种！"
   },
   "end_hook": {
    "strength": "none",
    "hit": "",
-   "text": "（台词）本宫敢。 陈知白回头看她，眼神冰冷，\"因为本宫是太子。因为本宫手里有玉玺。因为……\" 他笑了笑，\"因为本宫比您更会骗人。\" （本集钩子）太后会甘心吗？"
+   "text": "因为本宫是太子。因为本宫手里有玉。 因为…… 特写：他笑了笑。 本宫比您更会骗人。"
   }
  },
  "timeline": [
   {
-   "kind": "scene",
+   "kind": "shot",
    "scene": "EP025-SC001",
-   "shot": "",
-   "desc": "太后宫殿",
-   "sec": 35.6,
+   "shot": "S01",
+   "desc": "全景：殿门大开。太后坐在上首，凤冠沉重，手指上戴着长长的护甲。",
+   "sec": 2.0,
    "at": 0.0,
    "clock": null,
    "time": "日",
    "line": 5
   },
   {
-   "kind": "scene",
-   "scene": "EP025-SC002",
-   "shot": "",
-   "desc": "大殿",
-   "sec": 18.4,
-   "at": 35.6,
+   "kind": "shot",
+   "scene": "EP025-SC001",
+   "shot": "S02",
+   "desc": "中景：陈知白一个人走进来，太子常服，手里托着那只漆盒。",
+   "sec": 2.0,
+   "at": 2.0,
    "clock": null,
    "time": "日",
-   "line": 53
+   "line": 7
+  },
+  {
+   "kind": "shot",
+   "scene": "EP025-SC001",
+   "shot": "S03",
+   "desc": "近景：太后拍案而起。",
+   "sec": 2.2,
+   "at": 4.0,
+   "clock": null,
+   "time": "日",
+   "line": 9
+  },
+  {
+   "kind": "shot",
+   "scene": "EP025-SC001",
+   "shot": "S04",
+   "desc": "中景：陈知白停下脚步，抬头看她。",
+   "sec": 3.0,
+   "at": 6.2,
+   "clock": null,
+   "time": "日",
+   "line": 14
+  },
+  {
+   "kind": "shot",
+   "scene": "EP025-SC001",
+   "shot": "S05",
+   "desc": "近景：他往前走，一步，一步。",
+   "sec": 1.8,
+   "at": 9.2,
+   "clock": null,
+   "time": "日",
+   "line": 19
+  },
+  {
+   "kind": "shot",
+   "scene": "EP025-SC001",
+   "shot": "S06",
+   "desc": "特写：太后的手，僵在护甲上。",
+   "sec": 2.2,
+   "at": 11.0,
+   "clock": null,
+   "time": "日",
+   "line": 23
+  },
+  {
+   "kind": "shot",
+   "scene": "EP025-SC001",
+   "shot": "S07",
+   "desc": "中景：他的声音忽然冷下来。",
+   "sec": 8.6,
+   "at": 13.2,
+   "clock": null,
+   "time": "日",
+   "line": 28
+  },
+  {
+   "kind": "shot",
+   "scene": "EP025-SC001",
+   "shot": "S08",
+   "desc": "近景：太后后退半步，凤冠上的珠子乱晃。",
+   "sec": 1.5,
+   "at": 21.8,
+   "clock": null,
+   "time": "日",
+   "line": 33
+  },
+  {
+   "kind": "shot",
+   "scene": "EP025-SC001",
+   "shot": "S09",
+   "desc": "中景：陈知白转身，指向殿外。",
+   "sec": 2.2,
+   "at": 23.3,
+   "clock": null,
+   "time": "日",
+   "line": 37
+  },
+  {
+   "kind": "shot",
+   "scene": "EP025-SC001",
+   "shot": "S10",
+   "desc": "全景：殿外，文武百官跪了一地。日头照在他们的脊背上。",
+   "sec": 6.8,
+   "at": 25.5,
+   "clock": null,
+   "time": "日",
+   "line": 42
+  },
+  {
+   "kind": "shot",
+   "scene": "EP025-SC001",
+   "shot": "S11",
+   "desc": "特写：他回头，看着太后。",
+   "sec": 1.5,
+   "at": 32.3,
+   "clock": null,
+   "time": "日",
+   "line": 48
+  },
+  {
+   "kind": "shot",
+   "scene": "EP025-SC001",
+   "shot": "S12",
+   "desc": "近景：太后的脸，一点一点灰下去。",
+   "sec": 4.2,
+   "at": 33.8,
+   "clock": null,
+   "time": "日",
+   "line": 52
+  },
+  {
+   "kind": "shot",
+   "scene": "EP025-SC002",
+   "shot": "S13",
+   "desc": "中景：太后被两名内侍扶着，站在殿中，凤冠歪了。",
+   "sec": 4.2,
+   "at": 38.0,
+   "clock": null,
+   "time": "日",
+   "line": 60
+  },
+  {
+   "kind": "shot",
+   "scene": "EP025-SC002",
+   "shot": "S14",
+   "desc": "近景：陈知白站在阶上，声音很平静。",
+   "sec": 1.5,
+   "at": 42.2,
+   "clock": null,
+   "time": "日",
+   "line": 65
+  },
+  {
+   "kind": "shot",
+   "scene": "EP025-SC002",
+   "shot": "S15",
+   "desc": "特写：太后愣住。",
+   "sec": 1.8,
+   "at": 43.7,
+   "clock": null,
+   "time": "日",
+   "line": 69
+  },
+  {
+   "kind": "shot",
+   "scene": "EP025-SC002",
+   "shot": "S16",
+   "desc": "中景：他转身，面向百官。",
+   "sec": 4.2,
+   "at": 45.5,
+   "clock": null,
+   "time": "日",
+   "line": 74
+  },
+  {
+   "kind": "shot",
+   "scene": "EP025-SC002",
+   "shot": "S17",
+   "desc": "近景：太后挣开内侍，往前扑了一步。",
+   "sec": 4.4,
+   "at": 49.7,
+   "clock": null,
+   "time": "日",
+   "line": 78
+  },
+  {
+   "kind": "shot",
+   "scene": "EP025-SC002",
+   "shot": "S18",
+   "desc": "特写：他笑了笑。",
+   "sec": 1.6,
+   "at": 54.1,
+   "clock": null,
+   "time": "日",
+   "line": 85
   }
  ],
  "payoff": {
   "beats": [
    {
     "type": "危机/悬念",
-    "line": 27,
-    "text": "\"二十年前，您杀了我父皇，追杀我母后，把忠臣一个个处死。您以为，坐上龙椅，就能掩盖这些？\"",
-    "weight": 5
-   },
-   {
-    "type": "危机/悬念",
-    "line": 39,
-    "text": "（台词）他们中间，有当年被您贬黜的老臣，有您杀掉的忠臣的子孙，有您以为早就死绝的……",
+    "line": 46,
+    "text": "有您以为，早就死绝了的……",
     "weight": 5
    }
   ],
   "types": 1,
-  "density": 11.1,
-  "max_gap_lines": 26,
+  "density": 5.4,
+  "max_gap_lines": 45,
   "first_third": 0,
-  "last_third": 2,
-  "score": 4.5
+  "last_third": 1,
+  "score": 2.5
  },
  "foreshadow": {
   "items": [],
@@ -98,38 +268,42 @@
   "issues": []
  },
  "dialogue": {
-  "lines": 3,
-  "avg_chars": 16.7,
-  "max_chars": 36,
+  "lines": 30,
+  "avg_chars": 8.3,
+  "max_chars": 25,
   "long": [],
-  "on_nose": [],
+  "on_nose": [
+   {
+    "line": 82,
+    "text": "因为本宫是太子。因为本宫手里有玉。",
+    "word": "因为"
+   },
+   {
+    "line": 83,
+    "text": "因为……",
+    "word": "因为"
+   }
+  ],
   "written": [],
   "repeats": [],
   "static": [],
   "characters": [
    {
-    "name": "陈知白的声音忽然变冷",
-    "lines": 1,
-    "chars": 36,
-    "first": 27,
-    "last": 27
+    "name": "陈知白",
+    "lines": 19,
+    "chars": 181,
+    "first": 16,
+    "last": 87
    },
    {
-    "name": "他走近她，压低声音",
-    "lines": 1,
-    "chars": 9,
-    "first": 21,
-    "last": 21
-   },
-   {
-    "name": "太后后退",
-    "lines": 1,
-    "chars": 5,
-    "first": 29,
-    "last": 29
+    "name": "太后",
+    "lines": 11,
+    "chars": 68,
+    "first": 11,
+    "last": 80
    }
   ],
-  "score": 15.0
+  "score": 12.0
  },
  "issues": [
   {
@@ -150,35 +324,56 @@
    "level": "info",
    "cat": "爽点",
    "line": 0,
-   "msg": "爽点类型只有 1 种，密度 11.1",
+   "msg": "爽点类型只有 1 种，密度 5.4",
    "fix": "中段补一次打脸/护短/身份揭示"
   },
   {
    "level": "info",
    "cat": "爽点",
    "line": 0,
-   "msg": "最长 26 行没有爽点，节奏可能塌",
+   "msg": "最长 45 行没有爽点，节奏可能塌",
    "fix": "在空档处加一个信息差或小反转"
   },
   {
    "level": "info",
+   "cat": "人物",
+   "line": 0,
+   "msg": "「陈知白」独占 73% 台词，对手戏可能失衡",
+   "fix": "给对手角色一句能立住的反击"
+  },
+  {
+   "level": "info",
    "cat": "时间线",
-   "line": 5,
+   "line": 3,
    "msg": "场次「EP025-SC001」没有可识别的时间标识（上午/午后/夜…）",
    "fix": "在场景标题末尾补时间标识，例如「· 午后」"
   },
   {
    "level": "info",
    "cat": "时间线",
-   "line": 53,
+   "line": 58,
    "msg": "场次「EP025-SC002」没有可识别的时间标识（上午/午后/夜…）",
    "fix": "在场景标题末尾补时间标识，例如「· 午后」"
+  },
+  {
+   "level": "info",
+   "cat": "台词",
+   "line": 82,
+   "msg": "解释性台词（因为）：人物在替观众说明动机",
+   "fix": "删掉解释，改成动作或反问"
+  },
+  {
+   "level": "info",
+   "cat": "台词",
+   "line": 83,
+   "msg": "解释性台词（因为）：人物在替观众说明动机",
+   "fix": "删掉解释，改成动作或反问"
   }
  ],
  "counts": {
   "error": 0,
   "warn": 2,
-  "info": 4
+  "info": 7
  },
- "line_count": 78
+ "line_count": 90
 }

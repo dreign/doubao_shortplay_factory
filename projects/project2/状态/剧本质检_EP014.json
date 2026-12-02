@@ -1,90 +1,265 @@
 {
  "ep": "EP014",
  "doc": "剧本",
- "title": "第一个中型爽点",
- "score": 66.0,
- "grade": "C",
+ "title": "做局",
+ "score": 58.0,
+ "grade": "D",
  "structure": {
-  "scenes": 1,
-  "shots": 0,
-  "est_sec": 59.1,
+  "scenes": 3,
+  "shots": 16,
+  "est_sec": 75.0,
   "target_sec": 75.0,
-  "dialogue_lines": 1,
-  "dialogue_chars": 6,
-  "action_chars": 463,
+  "dialogue_lines": 36,
+  "dialogue_chars": 355,
+  "action_chars": 0,
   "open_hook": {
    "strength": "none",
    "hit": "",
-   "text": "真钦差到的前一天，陈知白\"审\"了周德海。 在县衙大堂，百姓围观。人山人海，水泄不通。 （台词）周德海，你可知罪？ \"大人，下官冤枉……\""
+   "text": "近景：桌上摊着画像、拓片、半块玉。陈知白盯了一夜，眼下发青。 中景：沈照夜推门进来，放下茶盏。 大人一夜没睡？ 我要做一件事。"
   },
   "end_hook": {
-   "strength": "strong",
-   "hit": "明天",
-   "text": "（台词）周德海贪赃枉法，陷害忠良，罪无可恕！但念其愿意戴罪立功，本官暂且收押，待查明真相，再行处置！ （台词）大人英明！ 百姓欢呼。 （本集钩子）真钦差明天就到，陈知白怎么应对？"
+   "strength": "none",
+   "hit": "",
+   "text": "周县令，本官给你一个将功赎罪的机会。 大人请说！ 明日真钦差到。你帮本官做一件事。 近景：他俯身，在周德海耳边低语。周德海的脸，一点一点白透。"
   }
  },
  "timeline": [
   {
-   "kind": "scene",
+   "kind": "shot",
    "scene": "EP014-SC001",
-   "shot": "",
-   "desc": "县衙大堂",
-   "sec": 59.1,
+   "shot": "S01",
+   "desc": "近景：桌上摊着画像、拓片、半块玉。陈知白盯了一夜，眼下发青。",
+   "sec": 2.0,
    "at": 0.0,
    "clock": null,
    "time": "日",
    "line": 5
+  },
+  {
+   "kind": "shot",
+   "scene": "EP014-SC001",
+   "shot": "S02",
+   "desc": "中景：沈照夜推门进来，放下茶盏。",
+   "sec": 5.2,
+   "at": 2.0,
+   "clock": null,
+   "time": "日",
+   "line": 7
+  },
+  {
+   "kind": "shot",
+   "scene": "EP014-SC001",
+   "shot": "S03",
+   "desc": "近景：沈照夜的手，停在茶盏上。",
+   "sec": 5.4,
+   "at": 7.2,
+   "clock": null,
+   "time": "日",
+   "line": 14
+  },
+  {
+   "kind": "shot",
+   "scene": "EP014-SC001",
+   "shot": "S04",
+   "desc": "中景：他把拓片折好，递给她。",
+   "sec": 5.4,
+   "at": 12.6,
+   "clock": null,
+   "time": "日",
+   "line": 20
+  },
+  {
+   "kind": "shot",
+   "scene": "EP014-SC001",
+   "shot": "S05",
+   "desc": "特写：沈照夜接过拓片，指尖停在纸边。",
+   "sec": 3.0,
+   "at": 18.0,
+   "clock": null,
+   "time": "日",
+   "line": 25
+  },
+  {
+   "kind": "shot",
+   "scene": "EP014-SC001",
+   "shot": "S06",
+   "desc": "近景：她看了他很久，忽然笑了。",
+   "sec": 3.8,
+   "at": 21.0,
+   "clock": null,
+   "time": "日",
+   "line": 30
+  },
+  {
+   "kind": "shot",
+   "scene": "EP014-SC002",
+   "shot": "S07",
+   "desc": "中景：沈照夜给周德海斟茶，手腕一低，茶汤注满。",
+   "sec": 5.8,
+   "at": 24.8,
+   "clock": null,
+   "time": "日",
+   "line": 38
+  },
+  {
+   "kind": "shot",
+   "scene": "EP014-SC002",
+   "shot": "S08",
+   "desc": "特写：周德海的手一抖，茶洒在袍子上。",
+   "sec": 3.4,
+   "at": 30.6,
+   "clock": null,
+   "time": "日",
+   "line": 44
+  },
+  {
+   "kind": "shot",
+   "scene": "EP014-SC002",
+   "shot": "S09",
+   "desc": "中景：周德海站起来，来回踱步，靴底在地砖上蹭出响。",
+   "sec": 6.6,
+   "at": 34.0,
+   "clock": null,
+   "time": "日",
+   "line": 49
+  },
+  {
+   "kind": "shot",
+   "scene": "EP014-SC002",
+   "shot": "S10",
+   "desc": "近景：他猛地停住，脸色变了。",
+   "sec": 3.8,
+   "at": 40.6,
+   "clock": null,
+   "time": "日",
+   "line": 54
+  },
+  {
+   "kind": "shot",
+   "scene": "EP014-SC003",
+   "shot": "S11",
+   "desc": "中景：陈知白坐在堂上，翻着一本卷宗，头也不抬。",
+   "sec": 8.6,
+   "at": 44.4,
+   "clock": null,
+   "time": "日",
+   "line": 61
+  },
+  {
+   "kind": "shot",
+   "scene": "EP014-SC003",
+   "shot": "S12",
+   "desc": "特写：周德海的腿，肉眼可见地软了一下。",
+   "sec": 3.2,
+   "at": 53.0,
+   "clock": null,
+   "time": "日",
+   "line": 67
+  },
+  {
+   "kind": "shot",
+   "scene": "EP014-SC003",
+   "shot": "S13",
+   "desc": "近景：周德海扑通跪下，额头磕在地砖上。",
+   "sec": 7.0,
+   "at": 56.2,
+   "clock": null,
+   "time": "日",
+   "line": 73
+  },
+  {
+   "kind": "shot",
+   "scene": "EP014-SC003",
+   "shot": "S14",
+   "desc": "特写：陈知白垂着眼，看不出情绪。",
+   "sec": 3.0,
+   "at": 63.2,
+   "clock": null,
+   "time": "日",
+   "line": 78
+  },
+  {
+   "kind": "shot",
+   "scene": "EP014-SC003",
+   "shot": "S15",
+   "desc": "中景：陈知白合上卷宗，声音放得很缓。",
+   "sec": 6.8,
+   "at": 66.2,
+   "clock": null,
+   "time": "日",
+   "line": 83
+  },
+  {
+   "kind": "shot",
+   "scene": "EP014-SC003",
+   "shot": "S16",
+   "desc": "近景：他俯身，在周德海耳边低语。周德海的脸，一点一点白透。",
+   "sec": 2.0,
+   "at": 73.0,
+   "clock": null,
+   "time": "日",
+   "line": 89
   }
  ],
  "payoff": {
   "beats": [
    {
     "type": "危机/悬念",
-    "line": 19,
-    "text": "（台词）去年科举，你冤枉寒门书生十二人，其中三人死于狱中。这是他们的供词。",
+    "line": 33,
+    "text": "我死过一次。",
     "weight": 5
    },
    {
-    "type": "反转/揭示",
-    "line": 21,
-    "text": "（心声）其实是他昨晚让沈照夜写的。但笔迹模仿得真。",
-    "weight": 6
+    "type": "危机/悬念",
+    "line": 34,
+    "text": "死过一次的人，学得都快。",
+    "weight": 5
    },
    {
-    "type": "反转/揭示",
-    "line": 51,
-    "text": "（台词）大人！下官愿意戴罪立功！下官知道太后的秘密！",
-    "weight": 6
+    "type": "偏爱/护短",
+    "line": 75,
+    "text": "大人明鉴！下官只是奉命行事！",
+    "weight": 7
    }
   ],
   "types": 2,
-  "density": 17.3,
-  "max_gap_lines": 30,
+  "density": 13.6,
+  "max_gap_lines": 41,
   "first_third": 0,
-  "last_third": 1,
+  "last_third": 3,
   "score": 9.0
  },
  "foreshadow": {
   "items": [
    {
     "motif": "房",
-    "status": "本集回收",
-    "count": 18,
+    "status": "跨集埋点",
+    "count": 22,
     "first": {
      "ep": "EP005",
-     "line": 87,
-     "text": "陈知白站起身：\"本官累了。客房在哪？\""
+     "line": 77,
+     "text": "陈知白：本官累了。客房在哪？"
     },
     "last": {
-     "ep": "EP014",
-     "line": 31,
-     "text": "（台词）周县令，本官问你，你书房暗格里，那箱银票从何而来？"
+     "ep": "EP019",
+     "line": 50,
+     "text": "**S11｜中景：陈知白起身，在牢房里踱了两步。**"
     },
     "current": [
      {
       "ep": "EP014",
-      "line": 31,
-      "text": "（台词）周县令，本官问你，你书房暗格里，那箱银票从何而来？"
+      "line": 3,
+      "text": "## EP014-SC001 内 · 县衙客房 · 日"
+     },
+     {
+      "ep": "EP014",
+      "line": 36,
+      "text": "## EP014-SC002 内 · 周德海书房 · 日"
+     },
+     {
+      "ep": "EP014",
+      "line": 40,
+      "text": "沈照夜：大人今日在房里，对着一块玉，看了半宿。"
      }
     ]
    }
@@ -116,9 +291,9 @@
   "issues": []
  },
  "dialogue": {
-  "lines": 1,
-  "avg_chars": 6.0,
-  "max_chars": 6,
+  "lines": 36,
+  "avg_chars": 9.9,
+  "max_chars": 23,
   "long": [],
   "on_nose": [],
   "written": [],
@@ -126,11 +301,25 @@
   "static": [],
   "characters": [
    {
-    "name": "周德海跪在中间，满头大汗",
-    "lines": 1,
-    "chars": 6,
-    "first": 13,
-    "last": 13
+    "name": "陈知白",
+    "lines": 17,
+    "chars": 188,
+    "first": 10,
+    "last": 87
+   },
+   {
+    "name": "周德海",
+    "lines": 11,
+    "chars": 104,
+    "first": 41,
+    "last": 86
+   },
+   {
+    "name": "沈照夜",
+    "lines": 8,
+    "chars": 63,
+    "first": 9,
+    "last": 47
    }
   ],
   "score": 15.0
@@ -144,38 +333,52 @@
    "fix": "把协议、钱、婚约、威胁或问题提到第一句"
   },
   {
+   "level": "warn",
+   "cat": "结尾",
+   "line": 0,
+   "msg": "结尾没有新问题/新信息，缺下一集钩子",
+   "fix": "最后一句改成问句、威胁、身份揭示或新人物进场"
+  },
+  {
    "level": "info",
    "cat": "爽点",
    "line": 0,
-   "msg": "爽点类型只有 2 种，密度 17.3",
+   "msg": "爽点类型只有 2 种，密度 13.6",
    "fix": "中段补一次打脸/护短/身份揭示"
   },
   {
    "level": "info",
    "cat": "爽点",
    "line": 0,
-   "msg": "最长 30 行没有爽点，节奏可能塌",
+   "msg": "最长 41 行没有爽点，节奏可能塌",
    "fix": "在空档处加一个信息差或小反转"
   },
   {
    "level": "info",
-   "cat": "人物",
-   "line": 0,
-   "msg": "「周德海跪在中间，满头大汗」独占 100% 台词，对手戏可能失衡",
-   "fix": "给对手角色一句能立住的反击"
+   "cat": "时间线",
+   "line": 3,
+   "msg": "场次「EP014-SC001」没有可识别的时间标识（上午/午后/夜…）",
+   "fix": "在场景标题末尾补时间标识，例如「· 午后」"
   },
   {
    "level": "info",
    "cat": "时间线",
-   "line": 5,
-   "msg": "场次「EP014-SC001」没有可识别的时间标识（上午/午后/夜…）",
+   "line": 36,
+   "msg": "场次「EP014-SC002」没有可识别的时间标识（上午/午后/夜…）",
+   "fix": "在场景标题末尾补时间标识，例如「· 午后」"
+  },
+  {
+   "level": "info",
+   "cat": "时间线",
+   "line": 59,
+   "msg": "场次「EP014-SC003」没有可识别的时间标识（上午/午后/夜…）",
    "fix": "在场景标题末尾补时间标识，例如「· 午后」"
   }
  ],
  "counts": {
   "error": 0,
-  "warn": 1,
-  "info": 4
+  "warn": 2,
+  "info": 5
  },
- "line_count": 78
+ "line_count": 92
 }

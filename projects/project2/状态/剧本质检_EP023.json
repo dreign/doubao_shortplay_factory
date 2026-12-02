@@ -1,74 +1,262 @@
 {
  "ep": "EP023",
  "doc": "剧本",
- "title": "弥补遗憾",
- "score": 46.5,
+ "title": "祭父",
+ "score": 54.0,
  "grade": "D",
  "structure": {
   "scenes": 2,
-  "shots": 0,
-  "est_sec": 59.3,
+  "shots": 17,
+  "est_sec": 56.8,
   "target_sec": 75.0,
-  "dialogue_lines": 0,
-  "dialogue_chars": 0,
-  "action_chars": 474,
+  "dialogue_lines": 26,
+  "dialogue_chars": 241,
+  "action_chars": 0,
   "open_hook": {
-   "strength": "none",
-   "hit": "",
-   "text": "陈知白去了乱葬岗。 找到了父亲的坟。 没有碑，只有一个小土包，长满了草。在乱葬岗的荒草中，它和其他土包没什么区别。 陈知白跪在坟前，磕了三个头。"
+   "strength": "weak",
+   "hit": "跪下",
+   "text": "全景：荒草齐腰，风一过，草浪一层层翻。坟包一个挨一个，没有碑。 中景：陈知白提着酒，走到一个新一点的土包前，停下。 近景：土包上插着一块木牌，字被雨水泡花了。 中景：他跪下，把酒洒"
   },
   "end_hook": {
    "strength": "none",
    "hit": "",
-   "text": "沈照夜走到他身边，\"因为你就是这样的人。不管有没有这套衣服，你都会走到这里。\" （台词）哪里？ （台词）最高处。 （本集钩子）陈知白会忘记初心吗？"
+   "text": "不管有没有这套衣服，你都会走到这里。 特写：陈知白抬头看她。 哪里？ 最高处。"
   }
  },
  "timeline": [
   {
-   "kind": "scene",
+   "kind": "shot",
    "scene": "EP023-SC001",
-   "shot": "",
-   "desc": "乱葬岗",
-   "sec": 31.9,
+   "shot": "S01",
+   "desc": "全景：荒草齐腰，风一过，草浪一层层翻。坟包一个挨一个，没有碑。",
+   "sec": 2.0,
    "at": 0.0,
    "clock": null,
    "time": "日",
    "line": 5
   },
   {
-   "kind": "scene",
-   "scene": "EP023-SC002",
-   "shot": "",
-   "desc": "乱葬岗土坑",
-   "sec": 27.4,
-   "at": 31.9,
+   "kind": "shot",
+   "scene": "EP023-SC001",
+   "shot": "S02",
+   "desc": "中景：陈知白提着酒，走到一个新一点的土包前，停下。",
+   "sec": 2.0,
+   "at": 2.0,
+   "clock": null,
+   "time": "日",
+   "line": 7
+  },
+  {
+   "kind": "shot",
+   "scene": "EP023-SC001",
+   "shot": "S03",
+   "desc": "近景：土包上插着一块木牌，字被雨水泡花了。",
+   "sec": 2.0,
+   "at": 4.0,
+   "clock": null,
+   "time": "日",
+   "line": 9
+  },
+  {
+   "kind": "shot",
+   "scene": "EP023-SC001",
+   "shot": "S04",
+   "desc": "中景：他跪下，把酒洒在土上。",
+   "sec": 1.5,
+   "at": 6.0,
+   "clock": null,
+   "time": "日",
+   "line": 11
+  },
+  {
+   "kind": "shot",
+   "scene": "EP023-SC001",
+   "shot": "S05",
+   "desc": "特写：风吹过草叶，沙沙响。",
+   "sec": 4.6,
+   "at": 7.5,
+   "clock": null,
+   "time": "日",
+   "line": 15
+  },
+  {
+   "kind": "shot",
+   "scene": "EP023-SC001",
+   "shot": "S06",
+   "desc": "近景：他低下头，声音有点哑。",
+   "sec": 5.0,
+   "at": 12.1,
+   "clock": null,
+   "time": "日",
+   "line": 19
+  },
+  {
+   "kind": "shot",
+   "scene": "EP023-SC001",
+   "shot": "S07",
+   "desc": "中景：他抬起头，看着那块木牌。",
+   "sec": 2.6,
+   "at": 17.1,
+   "clock": null,
+   "time": "日",
+   "line": 24
+  },
+  {
+   "kind": "shot",
+   "scene": "EP023-SC001",
+   "shot": "S08",
+   "desc": "特写：草叶贴着他的膝盖，一动不动。",
+   "sec": 2.4,
+   "at": 19.7,
+   "clock": null,
+   "time": "日",
+   "line": 29
+  },
+  {
+   "kind": "shot",
+   "scene": "EP023-SC001",
+   "shot": "S09",
+   "desc": "近景：他笑了，笑着笑着，眼睛红了。",
+   "sec": 6.2,
+   "at": 22.1,
+   "clock": null,
+   "time": "日",
+   "line": 34
+  },
+  {
+   "kind": "shot",
+   "scene": "EP023-SC001",
+   "shot": "S10",
+   "desc": "中景：他伸出手，一根一根数。",
+   "sec": 3.0,
+   "at": 28.3,
+   "clock": null,
+   "time": "日",
+   "line": 39
+  },
+  {
+   "kind": "shot",
+   "scene": "EP023-SC001",
+   "shot": "S11",
+   "desc": "特写：他的手停在半空，慢慢收回。",
+   "sec": 4.4,
+   "at": 31.3,
    "clock": null,
    "time": "日",
    "line": 45
+  },
+  {
+   "kind": "shot",
+   "scene": "EP023-SC001",
+   "shot": "S12",
+   "desc": "近景：他站起来，拍了拍膝盖上的土。",
+   "sec": 2.4,
+   "at": 35.7,
+   "clock": null,
+   "time": "日",
+   "line": 50
+  },
+  {
+   "kind": "shot",
+   "scene": "EP023-SC002",
+   "shot": "S13",
+   "desc": "中景：他走到那个土坑前。坑还在，长满了枯草。",
+   "sec": 2.0,
+   "at": 38.1,
+   "clock": null,
+   "time": "日",
+   "line": 56
+  },
+  {
+   "kind": "shot",
+   "scene": "EP023-SC002",
+   "shot": "S14",
+   "desc": "近景：他蹲下去，从怀里摸出那套钦差服。金线已经暗了。",
+   "sec": 3.4,
+   "at": 40.1,
+   "clock": null,
+   "time": "日",
+   "line": 58
+  },
+  {
+   "kind": "shot",
+   "scene": "EP023-SC002",
+   "shot": "S15",
+   "desc": "中景：沈照夜站在他身后，没说话。",
+   "sec": 6.8,
+   "at": 43.5,
+   "clock": null,
+   "time": "日",
+   "line": 63
+  },
+  {
+   "kind": "shot",
+   "scene": "EP023-SC002",
+   "shot": "S16",
+   "desc": "近景：她走到他身边，风把两人的衣角吹到一起。",
+   "sec": 5.0,
+   "at": 50.3,
+   "clock": null,
+   "time": "日",
+   "line": 70
+  },
+  {
+   "kind": "shot",
+   "scene": "EP023-SC002",
+   "shot": "S17",
+   "desc": "特写：陈知白抬头看她。",
+   "sec": 1.5,
+   "at": 55.3,
+   "clock": null,
+   "time": "日",
+   "line": 75
   }
  ],
  "payoff": {
   "beats": [
    {
     "type": "危机/悬念",
-    "line": 35,
-    "text": "（台词）周德海死了。李大人被关。太后……太后也快了。",
+    "line": 41,
+    "text": "周德海死了。",
     "weight": 5
    }
   ],
   "types": 1,
-  "density": 5.1,
-  "max_gap_lines": 34,
+  "density": 5.3,
+  "max_gap_lines": 40,
   "first_third": 0,
   "last_third": 1,
   "score": 2.5
  },
  "foreshadow": {
-  "items": [],
+  "items": [
+   {
+    "motif": "车",
+    "status": "跨集埋点",
+    "count": 15,
+    "first": {
+     "ep": "EP023",
+     "line": 80,
+     "text": "> 钩子：远处，一队仪仗缓缓而来。回京的车驾，到了。"
+    },
+    "last": {
+     "ep": "EP030",
+     "line": 67,
+     "text": "**S14｜中景：两人走向马车。**"
+    },
+    "current": [
+     {
+      "ep": "EP023",
+      "line": 80,
+      "text": "> 钩子：远处，一队仪仗缓缓而来。回京的车驾，到了。"
+     }
+    ]
+   }
+  ],
   "unresolved": [],
   "explicit": [],
-  "cross_pairs": 0,
-  "score": 0
+  "cross_pairs": 1,
+  "score": 5.0
  },
  "world": {
   "locked": true,
@@ -92,25 +280,39 @@
   "issues": []
  },
  "dialogue": {
-  "lines": 0,
-  "avg_chars": 0,
-  "max_chars": 0,
+  "lines": 26,
+  "avg_chars": 9.3,
+  "max_chars": 23,
   "long": [],
-  "on_nose": [],
+  "on_nose": [
+   {
+    "line": 72,
+    "text": "因为你就是这样的人。",
+    "word": "因为"
+   }
+  ],
   "written": [],
   "repeats": [],
   "static": [],
-  "characters": [],
-  "score": 15.0
+  "characters": [
+   {
+    "name": "陈知白",
+    "lines": 21,
+    "chars": 198,
+    "first": 13,
+    "last": 77
+   },
+   {
+    "name": "沈照夜",
+    "lines": 5,
+    "chars": 43,
+    "first": 66,
+    "last": 78
+   }
+  ],
+  "score": 13.5
  },
  "issues": [
-  {
-   "level": "warn",
-   "cat": "开场",
-   "line": 0,
-   "msg": "开头 4 行没有出现冲突/悬念词，前 3 秒可能抓不住人",
-   "fix": "把协议、钱、婚约、威胁或问题提到第一句"
-  },
   {
    "level": "warn",
    "cat": "结尾",
@@ -120,37 +322,58 @@
   },
   {
    "level": "info",
+   "cat": "开场",
+   "line": 0,
+   "msg": "钩子词出现在第 84 字，偏后",
+   "fix": "把钩子词压到前 60 字内"
+  },
+  {
+   "level": "info",
    "cat": "爽点",
    "line": 0,
-   "msg": "爽点类型只有 1 种，密度 5.1",
+   "msg": "爽点类型只有 1 种，密度 5.3",
    "fix": "中段补一次打脸/护短/身份揭示"
   },
   {
    "level": "info",
    "cat": "爽点",
    "line": 0,
-   "msg": "最长 34 行没有爽点，节奏可能塌",
+   "msg": "最长 40 行没有爽点，节奏可能塌",
    "fix": "在空档处加一个信息差或小反转"
   },
   {
    "level": "info",
+   "cat": "人物",
+   "line": 0,
+   "msg": "「陈知白」独占 82% 台词，对手戏可能失衡",
+   "fix": "给对手角色一句能立住的反击"
+  },
+  {
+   "level": "info",
    "cat": "时间线",
-   "line": 5,
+   "line": 3,
    "msg": "场次「EP023-SC001」没有可识别的时间标识（上午/午后/夜…）",
    "fix": "在场景标题末尾补时间标识，例如「· 午后」"
   },
   {
    "level": "info",
    "cat": "时间线",
-   "line": 45,
+   "line": 54,
    "msg": "场次「EP023-SC002」没有可识别的时间标识（上午/午后/夜…）",
    "fix": "在场景标题末尾补时间标识，例如「· 午后」"
+  },
+  {
+   "level": "info",
+   "cat": "台词",
+   "line": 72,
+   "msg": "解释性台词（因为）：人物在替观众说明动机",
+   "fix": "删掉解释，改成动作或反问"
   }
  ],
  "counts": {
   "error": 0,
-  "warn": 2,
-  "info": 4
+  "warn": 1,
+  "info": 7
  },
- "line_count": 82
+ "line_count": 81
 }

@@ -1,39 +1,204 @@
 {
  "ep": "EP026",
  "doc": "剧本",
- "title": "情感高潮",
- "score": 50.5,
+ "title": "你值得",
+ "score": 55.5,
  "grade": "D",
  "structure": {
   "scenes": 1,
-  "shots": 0,
-  "est_sec": 47.1,
+  "shots": 16,
+  "est_sec": 49.8,
   "target_sec": 75.0,
-  "dialogue_lines": 2,
-  "dialogue_chars": 13,
-  "action_chars": 356,
+  "dialogue_lines": 30,
+  "dialogue_chars": 228,
+  "action_chars": 0,
   "open_hook": {
    "strength": "none",
    "hit": "",
-   "text": "太后被软禁。 陈知白没有杀她。 （台词）为什么不杀？ 沈照夜问他。"
+   "text": "全景：宫墙很高，墙头挂着一排灯笼。远处是京城的万家灯火。 中景：陈知白站在墙头，风把衣袖吹得鼓起来。 近景：沈照夜走上来，站在他旁边。 为什么不杀？"
   },
   "end_hook": {
    "strength": "none",
    "hit": "",
-   "text": "（心声）原来如此。 （心声）大家都是骗子。 （心声）两个骗子，骗了天下人。 （本集钩子）两个骗子，能走到最后吗？"
+   "text": "原来如此。 大家都是骗子。 全景：两个人在宫墙上笑得直不起腰。远处的灯火，一盏一盏熄下去。 两个骗子，骗了天下人。"
   }
  },
  "timeline": [
   {
-   "kind": "scene",
+   "kind": "shot",
    "scene": "EP026-SC001",
-   "shot": "",
-   "desc": "宫墙",
-   "sec": 47.1,
+   "shot": "S01",
+   "desc": "全景：宫墙很高，墙头挂着一排灯笼。远处是京城的万家灯火。",
+   "sec": 2.0,
    "at": 0.0,
    "clock": 21,
    "time": "夜",
    "line": 5
+  },
+  {
+   "kind": "shot",
+   "scene": "EP026-SC001",
+   "shot": "S02",
+   "desc": "中景：陈知白站在墙头，风把衣袖吹得鼓起来。",
+   "sec": 2.0,
+   "at": 2.0,
+   "clock": 21,
+   "time": "夜",
+   "line": 7
+  },
+  {
+   "kind": "shot",
+   "scene": "EP026-SC001",
+   "shot": "S03",
+   "desc": "近景：沈照夜走上来，站在他旁边。",
+   "sec": 3.0,
+   "at": 4.0,
+   "clock": 21,
+   "time": "夜",
+   "line": 9
+  },
+  {
+   "kind": "shot",
+   "scene": "EP026-SC001",
+   "shot": "S04",
+   "desc": "中景：他看着远处的灯火。",
+   "sec": 4.2,
+   "at": 7.0,
+   "clock": 21,
+   "time": "夜",
+   "line": 14
+  },
+  {
+   "kind": "shot",
+   "scene": "EP026-SC001",
+   "shot": "S05",
+   "desc": "近景：沈照夜没接话。",
+   "sec": 3.2,
+   "at": 11.2,
+   "clock": 21,
+   "time": "夜",
+   "line": 20
+  },
+  {
+   "kind": "shot",
+   "scene": "EP026-SC001",
+   "shot": "S06",
+   "desc": "特写：沈照夜看着他的侧脸。",
+   "sec": 6.4,
+   "at": 14.4,
+   "clock": 21,
+   "time": "夜",
+   "line": 25
+  },
+  {
+   "kind": "shot",
+   "scene": "EP026-SC001",
+   "shot": "S07",
+   "desc": "中景：他转过头，看她。",
+   "sec": 4.8,
+   "at": 20.8,
+   "clock": 21,
+   "time": "夜",
+   "line": 33
+  },
+  {
+   "kind": "shot",
+   "scene": "EP026-SC001",
+   "shot": "S08",
+   "desc": "近景：沈照夜沉默了很久，久到远处的更鼓敲过三下。",
+   "sec": 2.0,
+   "at": 25.6,
+   "clock": 21,
+   "time": "夜",
+   "line": 39
+  },
+  {
+   "kind": "shot",
+   "scene": "EP026-SC001",
+   "shot": "S09",
+   "desc": "特写：她抬眼，看着他。",
+   "sec": 1.5,
+   "at": 27.6,
+   "clock": 21,
+   "time": "夜",
+   "line": 43
+  },
+  {
+   "kind": "shot",
+   "scene": "EP026-SC001",
+   "shot": "S10",
+   "desc": "近景：陈知白愣住。",
+   "sec": 1.5,
+   "at": 29.1,
+   "clock": 21,
+   "time": "夜",
+   "line": 47
+  },
+  {
+   "kind": "shot",
+   "scene": "EP026-SC001",
+   "shot": "S11",
+   "desc": "中景：沈照夜往前走了一步，第一次叫他的名字。",
+   "sec": 4.0,
+   "at": 30.6,
+   "clock": 21,
+   "time": "夜",
+   "line": 52
+  },
+  {
+   "kind": "shot",
+   "scene": "EP026-SC001",
+   "shot": "S12",
+   "desc": "近景：她笑了笑。",
+   "sec": 3.2,
+   "at": 34.6,
+   "clock": 21,
+   "time": "夜",
+   "line": 58
+  },
+  {
+   "kind": "shot",
+   "scene": "EP026-SC001",
+   "shot": "S13",
+   "desc": "特写：陈知白看着她，忽然想起什么。",
+   "sec": 3.4,
+   "at": 37.8,
+   "clock": 21,
+   "time": "夜",
+   "line": 62
+  },
+  {
+   "kind": "shot",
+   "scene": "EP026-SC001",
+   "shot": "S14",
+   "desc": "中景：沈照夜点头，很坦然。",
+   "sec": 4.8,
+   "at": 41.2,
+   "clock": 21,
+   "time": "夜",
+   "line": 67
+  },
+  {
+   "kind": "shot",
+   "scene": "EP026-SC001",
+   "shot": "S15",
+   "desc": "近景：陈知白愣了两秒，然后大笑起来。",
+   "sec": 2.0,
+   "at": 46.0,
+   "clock": 21,
+   "time": "夜",
+   "line": 72
+  },
+  {
+   "kind": "shot",
+   "scene": "EP026-SC001",
+   "shot": "S16",
+   "desc": "全景：两个人在宫墙上笑得直不起腰。远处的灯火，一盏一盏熄下去。",
+   "sec": 1.8,
+   "at": 48.0,
+   "clock": 21,
+   "time": "夜",
+   "line": 77
   }
  ],
  "payoff": {
@@ -41,31 +206,31 @@
    {
     "type": "偏爱/护短",
     "line": 29,
-    "text": "（台词）以前你是个骗子，只想着活命。现在……",
+    "text": "以前你是个骗子，只想着活命。",
     "weight": 7
    },
    {
     "type": "偏爱/护短",
-    "line": 31,
-    "text": "（台词）现在还是想活命。",
+    "line": 30,
+    "text": "现在还是想活命。",
     "weight": 7
    },
    {
     "type": "危机/悬念",
-    "line": 39,
-    "text": "（台词）那个太子，值不值得你娘去死。",
+    "line": 37,
+    "text": "那个太子，值不值得你娘去死。",
     "weight": 5
    },
    {
     "type": "反转/揭示",
-    "line": 71,
-    "text": "（心声）原来如此。",
+    "line": 74,
+    "text": "原来如此。",
     "weight": 6
    }
   ],
   "types": 3,
-  "density": 31.8,
-  "max_gap_lines": 32,
+  "density": 30.1,
+  "max_gap_lines": 37,
   "first_third": 0,
   "last_third": 4,
   "score": 11.5
@@ -99,41 +264,28 @@
   "issues": []
  },
  "dialogue": {
-  "lines": 2,
-  "avg_chars": 6.5,
-  "max_chars": 10,
+  "lines": 30,
+  "avg_chars": 7.6,
+  "max_chars": 16,
   "long": [],
   "on_nose": [],
   "written": [],
   "repeats": [],
-  "static": [
-   {
-    "line": 17,
-    "text": "陈知白站在宫墙上，看着远处的灯火。"
-   },
-   {
-    "line": 41,
-    "text": "沈照夜沉默了很久。"
-   },
-   {
-    "line": 45,
-    "text": "她看着他，\"但我知道，你值得。\""
-   }
-  ],
+  "static": [],
   "characters": [
    {
-    "name": "他转头看她",
-    "lines": 1,
-    "chars": 10,
-    "first": 35,
-    "last": 35
+    "name": "陈知白",
+    "lines": 18,
+    "chars": 129,
+    "first": 12,
+    "last": 79
    },
    {
-    "name": "沈照夜走到他身边",
-    "lines": 1,
-    "chars": 3,
-    "first": 25,
-    "last": 25
+    "name": "沈照夜",
+    "lines": 12,
+    "chars": 99,
+    "first": 11,
+    "last": 70
    }
   ],
   "score": 15.0
@@ -157,49 +309,14 @@
    "level": "info",
    "cat": "爽点",
    "line": 0,
-   "msg": "最长 32 行没有爽点，节奏可能塌",
+   "msg": "最长 37 行没有爽点，节奏可能塌",
    "fix": "在空档处加一个信息差或小反转"
-  },
-  {
-   "level": "info",
-   "cat": "节奏",
-   "line": 0,
-   "msg": "估算 47s，明显短于目标 75s",
-   "fix": "补一场信息场或把关键反应拉长"
-  },
-  {
-   "level": "info",
-   "cat": "人物",
-   "line": 0,
-   "msg": "「他转头看她」独占 77% 台词，对手戏可能失衡",
-   "fix": "给对手角色一句能立住的反击"
-  },
-  {
-   "level": "info",
-   "cat": "表演",
-   "line": 17,
-   "msg": "静态动作：陈知白站在宫墙上，看着远处的灯火。",
-   "fix": "给人物一个具体动作或空间变化"
-  },
-  {
-   "level": "info",
-   "cat": "表演",
-   "line": 41,
-   "msg": "静态动作：沈照夜沉默了很久。",
-   "fix": "给人物一个具体动作或空间变化"
-  },
-  {
-   "level": "info",
-   "cat": "表演",
-   "line": 45,
-   "msg": "静态动作：她看着他，\"但我知道，你值得。\"",
-   "fix": "给人物一个具体动作或空间变化"
   }
  ],
  "counts": {
   "error": 0,
   "warn": 2,
-  "info": 6
+  "info": 1
  },
- "line_count": 78
+ "line_count": 82
 }

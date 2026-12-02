@@ -1,67 +1,248 @@
 {
  "ep": "EP018",
  "doc": "剧本",
- "title": "内心释放",
- "score": 48.0,
+ "title": "剑锋",
+ "score": 53.0,
  "grade": "D",
  "structure": {
   "scenes": 1,
-  "shots": 0,
-  "est_sec": 47.1,
+  "shots": 18,
+  "est_sec": 52.6,
   "target_sec": 75.0,
-  "dialogue_lines": 1,
-  "dialogue_chars": 11,
-  "action_chars": 359,
+  "dialogue_lines": 22,
+  "dialogue_chars": 182,
+  "action_chars": 0,
   "open_hook": {
    "strength": "none",
    "hit": "",
-   "text": "李大人的手在抖。 剑锋抵在陈知白的喉咙上，只要再往前一寸，就能刺穿他的咽喉。 但他不敢。 （心声）他不敢。"
+   "text": "特写：李大人握住剑柄，猛地抽出。剑光在日光下一闪。 全景：衙役后退，百姓惊呼。台阶上下，只有两个人没动。 伪称皇嗣，妖言惑众！本官奉懿旨，就地正法！ 近景：剑尖指向陈知白的咽喉。陈"
   },
   "end_hook": {
    "strength": "none",
    "hit": "",
-   "text": "（台词）李大人，你刚才自己也说了。先皇驾崩二十年了。哪来的太后？ （心声）以子之矛，攻子之盾。 （心声）爽。 （本集钩子）李大人会反扑吗？"
+   "text": "近景：李大人的眼神，开始散。 中景：剑，掉在地上。当啷一声，很脆。 全景：陈知白弯腰，捡起剑，扔给门口的侍卫。 拿下。"
   }
  },
  "timeline": [
   {
-   "kind": "scene",
+   "kind": "shot",
    "scene": "EP018-SC001",
-   "shot": "",
-   "desc": "县衙大堂",
-   "sec": 47.1,
+   "shot": "S01",
+   "desc": "特写：李大人握住剑柄，猛地抽出。剑光在日光下一闪。",
+   "sec": 2.0,
    "at": 0.0,
    "clock": null,
    "time": "日",
    "line": 5
+  },
+  {
+   "kind": "shot",
+   "scene": "EP018-SC001",
+   "shot": "S02",
+   "desc": "全景：衙役后退，百姓惊呼。台阶上下，只有两个人没动。",
+   "sec": 3.4,
+   "at": 2.0,
+   "clock": null,
+   "time": "日",
+   "line": 7
+  },
+  {
+   "kind": "shot",
+   "scene": "EP018-SC001",
+   "shot": "S03",
+   "desc": "近景：剑尖指向陈知白的咽喉。陈知白没有躲。",
+   "sec": 2.0,
+   "at": 5.4,
+   "clock": null,
+   "time": "日",
+   "line": 11
+  },
+  {
+   "kind": "shot",
+   "scene": "EP018-SC001",
+   "shot": "S04",
+   "desc": "特写：他的眼睛，平静得吓人。",
+   "sec": 4.8,
+   "at": 7.4,
+   "clock": null,
+   "time": "日",
+   "line": 13
+  },
+  {
+   "kind": "shot",
+   "scene": "EP018-SC001",
+   "shot": "S05",
+   "desc": "中景：他往前走了半步。剑尖离咽喉只剩三寸。",
+   "sec": 3.2,
+   "at": 12.2,
+   "clock": null,
+   "time": "日",
+   "line": 19
+  },
+  {
+   "kind": "shot",
+   "scene": "EP018-SC001",
+   "shot": "S06",
+   "desc": "近景：李大人的手腕，僵了一下。",
+   "sec": 1.6,
+   "at": 15.4,
+   "clock": null,
+   "time": "日",
+   "line": 24
+  },
+  {
+   "kind": "shot",
+   "scene": "EP018-SC001",
+   "shot": "S07",
+   "desc": "特写：陈知白的嘴唇，慢慢吐出两个字。",
+   "sec": 1.5,
+   "at": 17.0,
+   "clock": null,
+   "time": "日",
+   "line": 28
+  },
+  {
+   "kind": "shot",
+   "scene": "EP018-SC001",
+   "shot": "S08",
+   "desc": "中景：剑尖抖了一下，往前递了半寸，刺破皮肤。",
+   "sec": 2.0,
+   "at": 18.5,
+   "clock": null,
+   "time": "日",
+   "line": 32
+  },
+  {
+   "kind": "shot",
+   "scene": "EP018-SC001",
+   "shot": "S09",
+   "desc": "特写：一滴血珠，从颈侧滚下来，落在玄色衣领上，不见了。",
+   "sec": 2.0,
+   "at": 20.5,
+   "clock": null,
+   "time": "日",
+   "line": 34
+  },
+  {
+   "kind": "shot",
+   "scene": "EP018-SC001",
+   "shot": "S10",
+   "desc": "近景：陈知白没有后退。他又往前走了半步。",
+   "sec": 1.5,
+   "at": 22.5,
+   "clock": null,
+   "time": "日",
+   "line": 36
+  },
+  {
+   "kind": "shot",
+   "scene": "EP018-SC001",
+   "shot": "S11",
+   "desc": "特写：李大人的手，抖得剑身都在颤。",
+   "sec": 5.2,
+   "at": 24.0,
+   "clock": null,
+   "time": "日",
+   "line": 41
+  },
+  {
+   "kind": "shot",
+   "scene": "EP018-SC001",
+   "shot": "S12",
+   "desc": "中景：陈知白盯着他的眼睛，声音很轻。",
+   "sec": 2.6,
+   "at": 29.2,
+   "clock": null,
+   "time": "日",
+   "line": 47
+  },
+  {
+   "kind": "shot",
+   "scene": "EP018-SC001",
+   "shot": "S13",
+   "desc": "近景：李大人的呼吸乱了。",
+   "sec": 7.0,
+   "at": 31.8,
+   "clock": null,
+   "time": "日",
+   "line": 52
+  },
+  {
+   "kind": "shot",
+   "scene": "EP018-SC001",
+   "shot": "S14",
+   "desc": "特写：李大人猛地吼出来。",
+   "sec": 1.5,
+   "at": 38.8,
+   "clock": null,
+   "time": "日",
+   "line": 57
+  },
+  {
+   "kind": "shot",
+   "scene": "EP018-SC001",
+   "shot": "S15",
+   "desc": "中景：陈知白的脖子，又往前送了半寸。剑锋陷进皮肉。",
+   "sec": 6.8,
+   "at": 40.3,
+   "clock": null,
+   "time": "日",
+   "line": 61
+  },
+  {
+   "kind": "shot",
+   "scene": "EP018-SC001",
+   "shot": "S16",
+   "desc": "近景：李大人的眼神，开始散。",
+   "sec": 2.0,
+   "at": 47.1,
+   "clock": null,
+   "time": "日",
+   "line": 67
+  },
+  {
+   "kind": "shot",
+   "scene": "EP018-SC001",
+   "shot": "S17",
+   "desc": "中景：剑，掉在地上。当啷一声，很脆。",
+   "sec": 2.0,
+   "at": 49.1,
+   "clock": null,
+   "time": "日",
+   "line": 69
+  },
+  {
+   "kind": "shot",
+   "scene": "EP018-SC001",
+   "shot": "S18",
+   "desc": "全景：陈知白弯腰，捡起剑，扔给门口的侍卫。",
+   "sec": 1.5,
+   "at": 51.1,
+   "clock": null,
+   "time": "日",
+   "line": 71
   }
  ],
  "payoff": {
   "beats": [
    {
     "type": "反转/揭示",
-    "line": 31,
-    "text": "（台词）你也在怀疑，对不对？你怀疑我就是太子。你怀疑太后骗了你。你怀疑这二十年，你效忠的其实是个篡位者。",
+    "line": 55,
+    "text": "你怀疑这二十年，你效忠的，其实是个篡位的人。",
     "weight": 6
    },
    {
     "type": "打脸/反击",
-    "line": 33,
-    "text": "（台词）闭嘴！",
-    "weight": 8
-   },
-   {
-    "type": "打脸/反击",
-    "line": 37,
-    "text": "陈知白又往前走了一步，剑锋刺破了他的皮肤，一滴血珠滚落。",
+    "line": 59,
+    "text": "闭嘴！",
     "weight": 8
    }
   ],
   "types": 2,
-  "density": 28.0,
-  "max_gap_lines": 30,
+  "density": 16.0,
+  "max_gap_lines": 54,
   "first_third": 0,
-  "last_third": 3,
+  "last_third": 2,
   "score": 9.0
  },
  "foreshadow": {
@@ -90,49 +271,36 @@
    "禁忌边界"
   ],
   "score": 10,
-  "issues": [
-   {
-    "level": "error",
-    "cat": "世界观",
-    "line": 25,
-    "msg": "出现时代锁定禁用词「心理战」",
-    "fix": "改成当代器物/服装；或更新 项目设定/世界锁定.json"
-   }
-  ]
+  "issues": []
  },
  "dialogue": {
-  "lines": 1,
-  "avg_chars": 11.0,
-  "max_chars": 11,
+  "lines": 22,
+  "avg_chars": 8.3,
+  "max_chars": 19,
   "long": [],
   "on_nose": [],
   "written": [],
   "repeats": [],
-  "static": [
-   {
-    "line": 21,
-    "text": "陈知白看着他的眼睛，看到了恐惧。"
-   }
-  ],
+  "static": [],
   "characters": [
    {
-    "name": "李大人还在喊",
-    "lines": 1,
-    "chars": 11,
-    "first": 57,
-    "last": 57
+    "name": "陈知白",
+    "lines": 17,
+    "chars": 137,
+    "first": 15,
+    "last": 73
+   },
+   {
+    "name": "李大人",
+    "lines": 5,
+    "chars": 45,
+    "first": 9,
+    "last": 59
    }
   ],
   "score": 15.0
  },
  "issues": [
-  {
-   "level": "error",
-   "cat": "世界观",
-   "line": 25,
-   "msg": "出现时代锁定禁用词「心理战」",
-   "fix": "改成当代器物/服装；或更新 项目设定/世界锁定.json"
-  },
   {
    "level": "warn",
    "cat": "开场",
@@ -151,49 +319,35 @@
    "level": "info",
    "cat": "爽点",
    "line": 0,
-   "msg": "爽点类型只有 2 种，密度 28.0",
+   "msg": "爽点类型只有 2 种，密度 16.0",
    "fix": "中段补一次打脸/护短/身份揭示"
   },
   {
    "level": "info",
    "cat": "爽点",
    "line": 0,
-   "msg": "最长 30 行没有爽点，节奏可能塌",
+   "msg": "最长 54 行没有爽点，节奏可能塌",
    "fix": "在空档处加一个信息差或小反转"
-  },
-  {
-   "level": "info",
-   "cat": "节奏",
-   "line": 0,
-   "msg": "估算 47s，明显短于目标 75s",
-   "fix": "补一场信息场或把关键反应拉长"
   },
   {
    "level": "info",
    "cat": "人物",
    "line": 0,
-   "msg": "「李大人还在喊」独占 100% 台词，对手戏可能失衡",
+   "msg": "「陈知白」独占 75% 台词，对手戏可能失衡",
    "fix": "给对手角色一句能立住的反击"
   },
   {
    "level": "info",
    "cat": "时间线",
-   "line": 5,
+   "line": 3,
    "msg": "场次「EP018-SC001」没有可识别的时间标识（上午/午后/夜…）",
    "fix": "在场景标题末尾补时间标识，例如「· 午后」"
-  },
-  {
-   "level": "info",
-   "cat": "表演",
-   "line": 21,
-   "msg": "静态动作：陈知白看着他的眼睛，看到了恐惧。",
-   "fix": "给人物一个具体动作或空间变化"
   }
  ],
  "counts": {
-  "error": 1,
+  "error": 0,
   "warn": 2,
-  "info": 6
+  "info": 4
  },
- "line_count": 70
+ "line_count": 76
 }

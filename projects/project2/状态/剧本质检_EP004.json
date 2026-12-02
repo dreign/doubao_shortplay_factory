@@ -1,62 +1,227 @@
 {
  "ep": "EP004",
  "doc": "剧本",
- "title": "县令",
- "score": 44.0,
+ "title": "县令跪得很快",
+ "score": 51.0,
  "grade": "D",
  "structure": {
-  "scenes": 1,
-  "shots": 0,
-  "est_sec": 124.7,
+  "scenes": 2,
+  "shots": 16,
+  "est_sec": 65.5,
   "target_sec": 75.0,
-  "dialogue_lines": 2,
-  "dialogue_chars": 21,
-  "action_chars": 964,
+  "dialogue_lines": 26,
+  "dialogue_chars": 289,
+  "action_chars": 14,
   "open_hook": {
    "strength": "none",
    "hit": "",
-   "text": "清河县衙。后堂里，县令周德海正在数银票。一叠一叠的，崭新的，散发着油墨味。 （台词）一千两，两千两，三千两…… 他的手指在银票上滑过，脸上堆着笑，眼睛眯成了一条缝。 这是他上个月收"
+   "text": "近景：一叠银票拍在桌上，胖手指一张张捻过，唾沫点一下，数一张。 一千两，两千两，三千两…… 特写：银票边角崭新发脆，压着一本翻烂的账册。 清河县不大，可地处要道。商贾来往，油水足。"
   },
   "end_hook": {
    "strength": "none",
    "hit": "",
-   "text": "周德海爬起来，弓着腰，像一条摇尾乞怜的狗。 陈知白迈步向前，黑金蟒袍的袍角在风中猎猎作响。 （心声）演下去。必须演下去。 （本集钩子）县令的\"礼物\"是什么？"
+   "text": "本官让你，想好了再回话。 俯拍：周德海额头抵着青砖，汗洇出一小片湿痕，肩膀一抽一抽。 中景：陈知白直起身，拂了拂袖口。 带路。本官要看看县衙。"
   }
  },
  "timeline": [
   {
-   "kind": "scene",
+   "kind": "shot",
    "scene": "EP004-SC001",
-   "shot": "",
-   "desc": "清河县衙后堂",
-   "sec": 124.7,
+   "shot": "S01",
+   "desc": "近景：一叠银票拍在桌上，胖手指一张张捻过，唾沫点一下，数一张。",
+   "sec": 1.8,
    "at": 0.0,
    "clock": null,
    "time": "日",
    "line": 5
+  },
+  {
+   "kind": "shot",
+   "scene": "EP004-SC001",
+   "shot": "S02",
+   "desc": "特写：银票边角崭新发脆，压着一本翻烂的账册。",
+   "sec": 6.6,
+   "at": 1.8,
+   "clock": null,
+   "time": "日",
+   "line": 9
+  },
+  {
+   "kind": "shot",
+   "scene": "EP004-SC001",
+   "shot": "S03",
+   "desc": "中景：师爷撞开门，帽子都跑歪了，脸白得像纸。",
+   "sec": 7.5,
+   "at": 8.4,
+   "clock": null,
+   "time": "日",
+   "line": 14
+  },
+  {
+   "kind": "shot",
+   "scene": "EP004-SC001",
+   "shot": "S04",
+   "desc": "近景：周德海的腿软了，扶住桌沿，肥肉抖了两抖。",
+   "sec": 5.6,
+   "at": 15.9,
+   "clock": null,
+   "time": "日",
+   "line": 25
+  },
+  {
+   "kind": "shot",
+   "scene": "EP004-SC001",
+   "shot": "S05",
+   "desc": "特写：他低头看自己发抖的手。桌上、地上一片银票。",
+   "sec": 5.8,
+   "at": 21.5,
+   "clock": null,
+   "time": "日",
+   "line": 30
+  },
+  {
+   "kind": "shot",
+   "scene": "EP004-SC001",
+   "shot": "S06",
+   "desc": "中景：他手忙脚乱套上七品青袍，袍身绷得紧紧的，腰带系了两次才系上。",
+   "sec": 4.2,
+   "at": 27.3,
+   "clock": null,
+   "time": "日",
+   "line": 36
+  },
+  {
+   "kind": "shot",
+   "scene": "EP004-SC002",
+   "shot": "S07",
+   "desc": "全景：衙役两列排开，水火棍杵在地上。台阶前，一个背影背手而立。",
+   "sec": 2.0,
+   "at": 31.5,
+   "clock": null,
+   "time": "日",
+   "line": 43
+  },
+  {
+   "kind": "shot",
+   "scene": "EP004-SC002",
+   "shot": "S08",
+   "desc": "近景：玄袍金线，腰背挺直，像一杆插在阶前的枪。",
+   "sec": 2.0,
+   "at": 33.5,
+   "clock": null,
+   "time": "日",
+   "line": 45
+  },
+  {
+   "kind": "shot",
+   "scene": "EP004-SC002",
+   "shot": "S09",
+   "desc": "中景：周德海小跑出来，被门槛绊了一下，扑通跪倒，额头触地。",
+   "sec": 4.0,
+   "at": 35.5,
+   "clock": null,
+   "time": "日",
+   "line": 47
+  },
+  {
+   "kind": "shot",
+   "scene": "EP004-SC002",
+   "shot": "S10",
+   "desc": "近景：陈知白没转身。他在看墙上的青苔，斑驳一片。",
+   "sec": 6.8,
+   "at": 39.5,
+   "clock": null,
+   "time": "日",
+   "line": 53
+  },
+  {
+   "kind": "shot",
+   "scene": "EP004-SC002",
+   "shot": "S11",
+   "desc": "特写：陈知白的眼睛里，映着那一片青苔。",
+   "sec": 4.0,
+   "at": 46.3,
+   "clock": null,
+   "time": "日",
+   "line": 58
+  },
+  {
+   "kind": "shot",
+   "scene": "EP004-SC002",
+   "shot": "S12",
+   "desc": "近景：他缓缓转身，居高临下。",
+   "sec": 4.2,
+   "at": 50.3,
+   "clock": null,
+   "time": "日",
+   "line": 63
+  },
+  {
+   "kind": "shot",
+   "scene": "EP004-SC002",
+   "shot": "S13",
+   "desc": "特写：周德海的后背猛地僵住，汗从额角淌进领口。",
+   "sec": 5.2,
+   "at": 54.5,
+   "clock": null,
+   "time": "日",
+   "line": 69
+  },
+  {
+   "kind": "shot",
+   "scene": "EP004-SC002",
+   "shot": "S14",
+   "desc": "近景：陈知白俯下身，声音压得很低。",
+   "sec": 2.0,
+   "at": 59.7,
+   "clock": null,
+   "time": "日",
+   "line": 76
+  },
+  {
+   "kind": "shot",
+   "scene": "EP004-SC002",
+   "shot": "S15",
+   "desc": "俯拍：周德海额头抵着青砖，汗洇出一小片湿痕，肩膀一抽一抽。",
+   "sec": 2.0,
+   "at": 61.7,
+   "clock": null,
+   "time": "日",
+   "line": 80
+  },
+  {
+   "kind": "shot",
+   "scene": "EP004-SC002",
+   "shot": "S16",
+   "desc": "中景：陈知白直起身，拂了拂袖口。",
+   "sec": 1.8,
+   "at": 63.7,
+   "clock": null,
+   "time": "日",
+   "line": 82
   }
  ],
  "payoff": {
   "beats": [
    {
     "type": "危机/悬念",
-    "line": 37,
-    "text": "他想起自己贪墨的那些银子，想起自己冤枉的那些书生，想起自己送给京城大人的那些\"孝敬\"。每一件，都是死罪。",
+    "line": 32,
+    "text": "贪墨的银子，冤枉的书生，送出去的孝敬。哪一件，都是死罪。",
     "weight": 5
    },
    {
     "type": "打脸/反击",
-    "line": 57,
-    "text": "（心声）权力。这就是权力。一件衣服，就能让一个人跪下。",
+    "line": 60,
+    "text": "一件衣服，就能让人跪下。",
     "weight": 8
    }
   ],
   "types": 2,
-  "density": 6.3,
-  "max_gap_lines": 36,
+  "density": 11.9,
+  "max_gap_lines": 31,
   "first_third": 0,
   "last_third": 2,
-  "score": 5.0
+  "score": 7.0
  },
  "foreshadow": {
   "items": [],
@@ -87,41 +252,35 @@
   "issues": []
  },
  "dialogue": {
-  "lines": 2,
-  "avg_chars": 10.5,
-  "max_chars": 15,
+  "lines": 26,
+  "avg_chars": 11.1,
+  "max_chars": 23,
   "long": [],
   "on_nose": [],
   "written": [],
   "repeats": [],
-  "static": [
-   {
-    "line": 43,
-    "text": "县衙门口，一个年轻人背着手站着。黑色的蟒袍，金线刺绣，在太阳下闪闪发亮。那背影挺拔如松，透着一股说不出的威严。"
-   },
-   {
-    "line": 61,
-    "text": "陈知白开口，声音比自己想象的稳。他缓缓转身，居高临下地看着那颗油亮的脑袋。"
-   },
-   {
-    "line": 83,
-    "text": "陈知白看着跪在地上的县令，心中涌起一种奇异的感觉。"
-   }
-  ],
+  "static": [],
   "characters": [
    {
-    "name": "周德海扑通一声跪下，额头触地",
-    "lines": 1,
-    "chars": 15,
-    "first": 45,
-    "last": 45
+    "name": "周德海",
+    "lines": 14,
+    "chars": 155,
+    "first": 7,
+    "last": 73
    },
    {
-    "name": "周德海手一抖，银票撒了一地",
-    "lines": 1,
-    "chars": 6,
-    "first": 19,
-    "last": 19
+    "name": "陈知白",
+    "lines": 9,
+    "chars": 98,
+    "first": 55,
+    "last": 84
+   },
+   {
+    "name": "师爷",
+    "lines": 3,
+    "chars": 36,
+    "first": 16,
+    "last": 38
    }
   ],
   "score": 15.0
@@ -142,59 +301,38 @@
    "fix": "最后一句改成问句、威胁、身份揭示或新人物进场"
   },
   {
-   "level": "warn",
-   "cat": "节奏",
-   "line": 0,
-   "msg": "估算 125s，超过目标 75s 的 1.45 倍",
-   "fix": "合并重复场次或删解释"
-  },
-  {
    "level": "info",
    "cat": "爽点",
    "line": 0,
-   "msg": "爽点类型只有 2 种，密度 6.3",
+   "msg": "爽点类型只有 2 种，密度 11.9",
    "fix": "中段补一次打脸/护短/身份揭示"
   },
   {
    "level": "info",
    "cat": "爽点",
    "line": 0,
-   "msg": "最长 36 行没有爽点，节奏可能塌",
+   "msg": "最长 31 行没有爽点，节奏可能塌",
    "fix": "在空档处加一个信息差或小反转"
   },
   {
    "level": "info",
    "cat": "时间线",
-   "line": 5,
+   "line": 3,
    "msg": "场次「EP004-SC001」没有可识别的时间标识（上午/午后/夜…）",
    "fix": "在场景标题末尾补时间标识，例如「· 午后」"
   },
   {
    "level": "info",
-   "cat": "表演",
-   "line": 43,
-   "msg": "静态动作：县衙门口，一个年轻人背着手站着。黑色的蟒袍，金线刺绣，在太阳下闪闪发亮。那背影挺",
-   "fix": "给人物一个具体动作或空间变化"
-  },
-  {
-   "level": "info",
-   "cat": "表演",
-   "line": 61,
-   "msg": "静态动作：陈知白开口，声音比自己想象的稳。他缓缓转身，居高临下地看着那颗油亮的脑袋。",
-   "fix": "给人物一个具体动作或空间变化"
-  },
-  {
-   "level": "info",
-   "cat": "表演",
-   "line": 83,
-   "msg": "静态动作：陈知白看着跪在地上的县令，心中涌起一种奇异的感觉。",
-   "fix": "给人物一个具体动作或空间变化"
+   "cat": "时间线",
+   "line": 41,
+   "msg": "场次「EP004-SC002」没有可识别的时间标识（上午/午后/夜…）",
+   "fix": "在场景标题末尾补时间标识，例如「· 午后」"
   }
  ],
  "counts": {
   "error": 0,
-  "warn": 3,
-  "info": 6
+  "warn": 2,
+  "info": 4
  },
- "line_count": 100
+ "line_count": 87
 }
