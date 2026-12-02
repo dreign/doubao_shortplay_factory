@@ -1,0 +1,374 @@
+{
+ "ep": "E05",
+ "doc": "剧本",
+ "title": "美人刀",
+ "score": 54.0,
+ "grade": "D",
+ "structure": {
+  "scenes": 1,
+  "shots": 18,
+  "est_sec": 144.0,
+  "target_sec": 150.0,
+  "dialogue_lines": 53,
+  "dialogue_chars": 430,
+  "action_chars": 33,
+  "open_hook": {
+   "strength": "none",
+   "hit": "",
+   "text": "全景：红木圆桌，燕窝鱼翅熊掌，一坛花雕。烛火把影子拉得老长。周德海坐在下首，酒杯端得比眼睛还高。 大人，这是下官的一点心意。都是本地土产，不值钱，不值钱。 近景：陈知白扫了一眼桌面"
+  },
+  "end_hook": {
+   "strength": "none",
+   "hit": "",
+   "text": "中景：沈照夜抬眼，与他对视。灯影在两人之间晃了一下。 试探。 这是试探。 大人请。"
+  }
+ },
+ "timeline": [
+  {
+   "kind": "shot",
+   "scene": "EP005-SC001",
+   "shot": "S01",
+   "desc": "全景：红木圆桌，燕窝鱼翅熊掌，一坛花雕。烛火把影子拉得老长。周德海坐在下首，酒杯端得比眼睛还高。",
+   "sec": 8.0,
+   "at": 0.0,
+   "clock": 21,
+   "time": "夜",
+   "line": 5
+  },
+  {
+   "kind": "shot",
+   "scene": "EP005-SC001",
+   "shot": "S02",
+   "desc": "近景：陈知白扫了一眼桌面，筷子没动。",
+   "sec": 8.0,
+   "at": 8.0,
+   "clock": 21,
+   "time": "夜",
+   "line": 9
+  },
+  {
+   "kind": "shot",
+   "scene": "EP005-SC001",
+   "shot": "S03",
+   "desc": "特写：周德海端着酒杯的手，抖了一下。",
+   "sec": 8.0,
+   "at": 16.0,
+   "clock": 21,
+   "time": "夜",
+   "line": 16
+  },
+  {
+   "kind": "shot",
+   "scene": "EP005-SC001",
+   "shot": "S04",
+   "desc": "中景：周德海放下杯子，拍了拍手，脸上的笑重新堆起来。",
+   "sec": 8.0,
+   "at": 24.0,
+   "clock": 21,
+   "time": "夜",
+   "line": 24
+  },
+  {
+   "kind": "shot",
+   "scene": "EP005-SC001",
+   "shot": "S05",
+   "desc": "中景：两个女子进来。红衣的走在前头，眉眼低垂，腰肢软得像柳条。",
+   "sec": 8.0,
+   "at": 32.0,
+   "clock": 21,
+   "time": "夜",
+   "line": 29
+  },
+  {
+   "kind": "shot",
+   "scene": "EP005-SC001",
+   "shot": "S06",
+   "desc": "近景：沈照夜福身。抬头，目光与陈知白撞上。",
+   "sec": 8.0,
+   "at": 40.0,
+   "clock": 21,
+   "time": "夜",
+   "line": 34
+  },
+  {
+   "kind": "shot",
+   "scene": "EP005-SC001",
+   "shot": "S07",
+   "desc": "特写：她的眼睛。平静无波，却像在打量一件货物——或者说，在打量一件工具。",
+   "sec": 8.0,
+   "at": 48.0,
+   "clock": 21,
+   "time": "夜",
+   "line": 39
+  },
+  {
+   "kind": "shot",
+   "scene": "EP005-SC001",
+   "shot": "S08",
+   "desc": "近景：她走近，袖口一抹沉水香的香气飘过来。陈知白的鼻翼，动了一下。",
+   "sec": 8.0,
+   "at": 56.0,
+   "clock": 21,
+   "time": "夜",
+   "line": 44
+  },
+  {
+   "kind": "shot",
+   "scene": "EP005-SC001",
+   "shot": "S09",
+   "desc": "特写：陈知白端起酒杯，闻了闻，放下。",
+   "sec": 8.0,
+   "at": 64.0,
+   "clock": 21,
+   "time": "夜",
+   "line": 50
+  },
+  {
+   "kind": "shot",
+   "scene": "EP005-SC001",
+   "shot": "S10",
+   "desc": "中景：陈知白转向沈照夜，手指在桌面轻叩。",
+   "sec": 8.0,
+   "at": 72.0,
+   "clock": 21,
+   "time": "夜",
+   "line": 58
+  },
+  {
+   "kind": "shot",
+   "scene": "EP005-SC001",
+   "shot": "S11",
+   "desc": "近景：沈照夜启唇，烛光在她睫毛上跳。",
+   "sec": 8.0,
+   "at": 80.0,
+   "clock": 21,
+   "time": "夜",
+   "line": 65
+  },
+  {
+   "kind": "shot",
+   "scene": "EP005-SC001",
+   "shot": "S12",
+   "desc": "特写：陈知白的手指忽然停住。",
+   "sec": 8.0,
+   "at": 88.0,
+   "clock": 21,
+   "time": "夜",
+   "line": 70
+  },
+  {
+   "kind": "shot",
+   "scene": "EP005-SC001",
+   "shot": "S13",
+   "desc": "近景：他低下头，假装饮酒，喉结动了一下。",
+   "sec": 8.0,
+   "at": 96.0,
+   "clock": 21,
+   "time": "夜",
+   "line": 76
+  },
+  {
+   "kind": "shot",
+   "scene": "EP005-SC001",
+   "shot": "S14",
+   "desc": "特写：沈照夜的指尖，断了半拍。",
+   "sec": 8.0,
+   "at": 104.0,
+   "clock": 21,
+   "time": "夜",
+   "line": 83
+  },
+  {
+   "kind": "shot",
+   "scene": "EP005-SC001",
+   "shot": "S15",
+   "desc": "近景：他抬眼，目光像刀。",
+   "sec": 8.0,
+   "at": 112.0,
+   "clock": 21,
+   "time": "夜",
+   "line": 92
+  },
+  {
+   "kind": "shot",
+   "scene": "EP005-SC001",
+   "shot": "S16",
+   "desc": "中景：沈照夜垂下眼，长睫遮住情绪。周德海在一旁擦汗，手帕都湿透了。",
+   "sec": 8.0,
+   "at": 120.0,
+   "clock": 21,
+   "time": "夜",
+   "line": 97
+  },
+  {
+   "kind": "shot",
+   "scene": "EP005-SC001",
+   "shot": "S17",
+   "desc": "近景：陈知白起身。",
+   "sec": 8.0,
+   "at": 128.0,
+   "clock": 21,
+   "time": "夜",
+   "line": 104
+  },
+  {
+   "kind": "shot",
+   "scene": "EP005-SC001",
+   "shot": "S18",
+   "desc": "中景：沈照夜抬眼，与他对视。灯影在两人之间晃了一下。",
+   "sec": 8.0,
+   "at": 136.0,
+   "clock": 21,
+   "time": "夜",
+   "line": 111
+  }
+ ],
+ "payoff": {
+  "beats": [
+   {
+    "type": "危机/悬念",
+    "line": 26,
+    "text": "大人，菜是死的，人是活的。",
+    "weight": 5
+   },
+   {
+    "type": "反转/揭示",
+    "line": 67,
+    "text": "原来姹紫嫣红开遍，似这般都付与断井颓垣……",
+    "weight": 6
+   }
+  ],
+  "types": 2,
+  "density": 4.6,
+  "max_gap_lines": 41,
+  "first_third": 0,
+  "last_third": 1,
+  "score": 5.0
+ },
+ "foreshadow": {
+  "items": [
+   {
+    "motif": "房",
+    "status": "跨集埋点",
+    "count": 21,
+    "first": {
+     "ep": "E05",
+     "line": 106,
+     "text": "陈知白：本官累了。客房在哪？"
+    },
+    "last": {
+     "ep": "E22",
+     "line": 120,
+     "text": "> 钩子：他转身往牢房走，只说了一句——“带路。”"
+    },
+    "current": [
+     {
+      "ep": "E05",
+      "line": 106,
+      "text": "陈知白：本官累了。客房在哪？"
+     },
+     {
+      "ep": "E05",
+      "line": 107,
+      "text": "周德海（抢前一步）：在东厢房！下官这就带大人去！"
+     }
+    ]
+   }
+  ],
+  "unresolved": [],
+  "explicit": [],
+  "cross_pairs": 1,
+  "score": 5.0
+ },
+ "world": {
+  "locked": true,
+  "era": "架空王朝「大晟」中后期，典章制度参照明中后期（约嘉靖—万历），纯汉制，不含清代元素",
+  "tone": "低饱和青灰冷调、烛火暖橙主光、浅景深、电影级写实、轻颗粒胶片质感",
+  "facts": {
+   "覆盖": [
+    "时代基准",
+    "地理空间",
+    "契约/金钱规则",
+    "禁忌边界"
+   ]
+  },
+  "coverage": [
+   "时代基准",
+   "地理空间",
+   "契约/金钱规则",
+   "禁忌边界"
+  ],
+  "score": 10,
+  "issues": []
+ },
+ "dialogue": {
+  "lines": 53,
+  "avg_chars": 8.1,
+  "max_chars": 29,
+  "long": [],
+  "on_nose": [],
+  "written": [],
+  "repeats": [],
+  "static": [],
+  "characters": [
+   {
+    "name": "陈知白",
+    "lines": 33,
+    "chars": 231,
+    "first": 11,
+    "last": 113
+   },
+   {
+    "name": "周德海",
+    "lines": 13,
+    "chars": 141,
+    "first": 7,
+    "last": 107
+   },
+   {
+    "name": "沈照夜",
+    "lines": 7,
+    "chars": 58,
+    "first": 61,
+    "last": 116
+   }
+  ],
+  "score": 15.0
+ },
+ "issues": [
+  {
+   "level": "warn",
+   "cat": "开场",
+   "line": 0,
+   "msg": "开头 4 行没有出现冲突/悬念词，前 3 秒可能抓不住人",
+   "fix": "把协议、钱、婚约、威胁或问题提到第一句"
+  },
+  {
+   "level": "warn",
+   "cat": "结尾",
+   "line": 0,
+   "msg": "结尾没有新问题/新信息，缺下一集钩子",
+   "fix": "最后一句改成问句、威胁、身份揭示或新人物进场"
+  },
+  {
+   "level": "info",
+   "cat": "爽点",
+   "line": 0,
+   "msg": "爽点类型只有 2 种，密度 4.6",
+   "fix": "中段补一次打脸/护短/身份揭示"
+  },
+  {
+   "level": "info",
+   "cat": "爽点",
+   "line": 0,
+   "msg": "最长 41 行没有爽点，节奏可能塌",
+   "fix": "在空档处加一个信息差或小反转"
+  }
+ ],
+ "counts": {
+  "error": 0,
+  "warn": 2,
+  "info": 2
+ },
+ "line_count": 119
+}

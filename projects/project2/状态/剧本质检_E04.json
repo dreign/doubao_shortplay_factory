@@ -1,0 +1,360 @@
+{
+ "ep": "E04",
+ "doc": "剧本",
+ "title": "县令跪得很快",
+ "score": 49.0,
+ "grade": "D",
+ "structure": {
+  "scenes": 2,
+  "shots": 18,
+  "est_sec": 144.0,
+  "target_sec": 150.0,
+  "dialogue_lines": 45,
+  "dialogue_chars": 416,
+  "action_chars": 18,
+  "open_hook": {
+   "strength": "none",
+   "hit": "",
+   "text": "近景：一叠银票拍在桌上。胖手指一张张捻过，蘸一下唾沫，数一张，嘴里念念有词。 一千两，两千两，三千两…… 这个月，比上个月多了八百两。 清河县不大，可地处要道。商贾来往，油水足。"
+  },
+  "end_hook": {
+   "strength": "none",
+   "hit": "",
+   "text": "近景：周德海跟在后面，忽然抢上一步，挤出一个笑。 大人一路辛苦，下官备了些薄礼。 都是本地的土产，不成敬意。 （陈知白没停步，也没回头。）"
+  }
+ },
+ "timeline": [
+  {
+   "kind": "shot",
+   "scene": "EP004-SC001",
+   "shot": "S01",
+   "desc": "近景：一叠银票拍在桌上。胖手指一张张捻过，蘸一下唾沫，数一张，嘴里念念有词。",
+   "sec": 8.0,
+   "at": 0.0,
+   "clock": null,
+   "time": "日",
+   "line": 5
+  },
+  {
+   "kind": "shot",
+   "scene": "EP004-SC001",
+   "shot": "S02",
+   "desc": "特写：银票边角崭新发脆，压着一本翻烂的账册。账册上密密麻麻，红笔圈着人名。",
+   "sec": 8.0,
+   "at": 8.0,
+   "clock": null,
+   "time": "日",
+   "line": 11
+  },
+  {
+   "kind": "shot",
+   "scene": "EP004-SC001",
+   "shot": "S03",
+   "desc": "中景：门被撞开。师爷帽子跑歪了，脸白得像纸，一只鞋都跑掉了。",
+   "sec": 8.0,
+   "at": 16.0,
+   "clock": null,
+   "time": "日",
+   "line": 17
+  },
+  {
+   "kind": "shot",
+   "scene": "EP004-SC001",
+   "shot": "S04",
+   "desc": "近景：周德海跳起来，撞翻椅子，一把抓着师爷的领子。",
+   "sec": 8.0,
+   "at": 24.0,
+   "clock": null,
+   "time": "日",
+   "line": 22
+  },
+  {
+   "kind": "shot",
+   "scene": "EP004-SC001",
+   "shot": "S05",
+   "desc": "特写：周德海的脸，脸色一点点退下去。",
+   "sec": 8.0,
+   "at": 32.0,
+   "clock": null,
+   "time": "日",
+   "line": 28
+  },
+  {
+   "kind": "shot",
+   "scene": "EP004-SC001",
+   "shot": "S06",
+   "desc": "中景：他手忙脚乱套上七品青袍，袍身绷得紧紧的，腰带系了两次才系上，肚子还露着一截。",
+   "sec": 8.0,
+   "at": 40.0,
+   "clock": null,
+   "time": "日",
+   "line": 34
+  },
+  {
+   "kind": "shot",
+   "scene": "EP004-SC002",
+   "shot": "S07",
+   "desc": "全景：衙役两列排开，水火棍杵在地上。台阶前一个背影背手而立，玄袍金线，像一杆插在阶前的枪。",
+   "sec": 8.0,
+   "at": 48.0,
+   "clock": null,
+   "time": "日",
+   "line": 42
+  },
+  {
+   "kind": "shot",
+   "scene": "EP004-SC002",
+   "shot": "S08",
+   "desc": "中景：周德海小跑出来，被门槛绊了一下，扑通跪倒，额头触地。",
+   "sec": 8.0,
+   "at": 56.0,
+   "clock": null,
+   "time": "日",
+   "line": 44
+  },
+  {
+   "kind": "shot",
+   "scene": "EP004-SC002",
+   "shot": "S09",
+   "desc": "近景：陈知白没转身。他在看墙上的青苔，斑驳一片。",
+   "sec": 8.0,
+   "at": 64.0,
+   "clock": null,
+   "time": "日",
+   "line": 50
+  },
+  {
+   "kind": "shot",
+   "scene": "EP004-SC002",
+   "shot": "S10",
+   "desc": "近景：他缓缓转身，居高临下。周德海的头，埋得更低。",
+   "sec": 8.0,
+   "at": 72.0,
+   "clock": null,
+   "time": "日",
+   "line": 55
+  },
+  {
+   "kind": "shot",
+   "scene": "EP004-SC002",
+   "shot": "S11",
+   "desc": "特写：周德海的后背猛地僵住，汗从额角淌进领口。",
+   "sec": 8.0,
+   "at": 80.0,
+   "clock": null,
+   "time": "日",
+   "line": 61
+  },
+  {
+   "kind": "shot",
+   "scene": "EP004-SC002",
+   "shot": "S12",
+   "desc": "近景：陈知白俯下身，声音压得很低。",
+   "sec": 8.0,
+   "at": 88.0,
+   "clock": null,
+   "time": "日",
+   "line": 68
+  },
+  {
+   "kind": "shot",
+   "scene": "EP004-SC002",
+   "shot": "S13",
+   "desc": "俯拍：周德海额头抵着青砖，汗洇出一小片湿痕，肩膀一抽一抽。",
+   "sec": 8.0,
+   "at": 96.0,
+   "clock": null,
+   "time": "日",
+   "line": 74
+  },
+  {
+   "kind": "shot",
+   "scene": "EP004-SC002",
+   "shot": "S14",
+   "desc": "中景：陈知白直起身，拂了拂袖口。",
+   "sec": 8.0,
+   "at": 104.0,
+   "clock": null,
+   "time": "日",
+   "line": 79
+  },
+  {
+   "kind": "shot",
+   "scene": "EP004-SC002",
+   "shot": "S15",
+   "desc": "近景：周德海爬起来，腿还在抖，脸上堆着笑，比哭还难看。",
+   "sec": 8.0,
+   "at": 112.0,
+   "clock": null,
+   "time": "日",
+   "line": 84
+  },
+  {
+   "kind": "shot",
+   "scene": "EP004-SC002",
+   "shot": "S16",
+   "desc": "特写：周德海的脸，白透了。",
+   "sec": 8.0,
+   "at": 120.0,
+   "clock": null,
+   "time": "日",
+   "line": 90
+  },
+  {
+   "kind": "shot",
+   "scene": "EP004-SC002",
+   "shot": "S17",
+   "desc": "中景：陈知白抬脚往门里走，走了两步，停下。",
+   "sec": 8.0,
+   "at": 128.0,
+   "clock": null,
+   "time": "日",
+   "line": 96
+  },
+  {
+   "kind": "shot",
+   "scene": "EP004-SC002",
+   "shot": "S18",
+   "desc": "近景：周德海跟在后面，忽然抢上一步，挤出一个笑。",
+   "sec": 8.0,
+   "at": 136.0,
+   "clock": null,
+   "time": "日",
+   "line": 102
+  }
+ ],
+ "payoff": {
+  "beats": [
+   {
+    "type": "危机/悬念",
+    "line": 48,
+    "text": "大人一路辛苦！下官迎接来迟，死罪！死罪！",
+    "weight": 5
+   },
+   {
+    "type": "偏爱/护短",
+    "line": 72,
+    "text": "本官的耐心，比你的命短。",
+    "weight": 7
+   }
+  ],
+  "types": 2,
+  "density": 5.0,
+  "max_gap_lines": 47,
+  "first_third": 0,
+  "last_third": 2,
+  "score": 5.0
+ },
+ "foreshadow": {
+  "items": [],
+  "unresolved": [],
+  "explicit": [],
+  "cross_pairs": 0,
+  "score": 0
+ },
+ "world": {
+  "locked": true,
+  "era": "架空王朝「大晟」中后期，典章制度参照明中后期（约嘉靖—万历），纯汉制，不含清代元素",
+  "tone": "低饱和青灰冷调、烛火暖橙主光、浅景深、电影级写实、轻颗粒胶片质感",
+  "facts": {
+   "覆盖": [
+    "时代基准",
+    "地理空间",
+    "契约/金钱规则",
+    "禁忌边界"
+   ]
+  },
+  "coverage": [
+   "时代基准",
+   "地理空间",
+   "契约/金钱规则",
+   "禁忌边界"
+  ],
+  "score": 10,
+  "issues": []
+ },
+ "dialogue": {
+  "lines": 45,
+  "avg_chars": 9.2,
+  "max_chars": 23,
+  "long": [],
+  "on_nose": [],
+  "written": [],
+  "repeats": [],
+  "static": [],
+  "characters": [
+   {
+    "name": "周德海",
+    "lines": 25,
+    "chars": 246,
+    "first": 7,
+    "last": 105
+   },
+   {
+    "name": "陈知白",
+    "lines": 17,
+    "chars": 134,
+    "first": 52,
+    "last": 100
+   },
+   {
+    "name": "师爷",
+    "lines": 3,
+    "chars": 36,
+    "first": 19,
+    "last": 37
+   }
+  ],
+  "score": 15.0
+ },
+ "issues": [
+  {
+   "level": "warn",
+   "cat": "开场",
+   "line": 0,
+   "msg": "开头 4 行没有出现冲突/悬念词，前 3 秒可能抓不住人",
+   "fix": "把协议、钱、婚约、威胁或问题提到第一句"
+  },
+  {
+   "level": "warn",
+   "cat": "结尾",
+   "line": 0,
+   "msg": "结尾没有新问题/新信息，缺下一集钩子",
+   "fix": "最后一句改成问句、威胁、身份揭示或新人物进场"
+  },
+  {
+   "level": "info",
+   "cat": "爽点",
+   "line": 0,
+   "msg": "爽点类型只有 2 种，密度 5.0",
+   "fix": "中段补一次打脸/护短/身份揭示"
+  },
+  {
+   "level": "info",
+   "cat": "爽点",
+   "line": 0,
+   "msg": "最长 47 行没有爽点，节奏可能塌",
+   "fix": "在空档处加一个信息差或小反转"
+  },
+  {
+   "level": "info",
+   "cat": "时间线",
+   "line": 3,
+   "msg": "场次「EP004-SC001」没有可识别的时间标识（上午/午后/夜…）",
+   "fix": "在场景标题末尾补时间标识，例如「· 午后」"
+  },
+  {
+   "level": "info",
+   "cat": "时间线",
+   "line": 40,
+   "msg": "场次「EP004-SC002」没有可识别的时间标识（上午/午后/夜…）",
+   "fix": "在场景标题末尾补时间标识，例如「· 午后」"
+  }
+ ],
+ "counts": {
+  "error": 0,
+  "warn": 2,
+  "info": 4
+ },
+ "line_count": 109
+}

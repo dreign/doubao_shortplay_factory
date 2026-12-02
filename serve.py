@@ -1042,18 +1042,22 @@ class H(BaseHTTPRequestHandler):
         if u.path == "/api/scripts":
             d = os.path.join(pdir(p), "剧本")
             eps = []
+            gvs = os.path.join(pdir(p), "项目设定", "视觉设定.md")
             if os.path.isdir(d):
                 for f in sorted(os.listdir(d)):
                     ed = os.path.join(d, f)
                     if os.path.isdir(ed) and f.upper().startswith("EP"):
                         docs = [x[:-3] for x in sorted(os.listdir(ed)) if x.lower().endswith(".md")]
+                        if os.path.exists(gvs) and "视觉设定" not in docs:
+                            docs.append("视觉设定")
                         try:
                             label = "E%02d" % int(f[2:])
                         except Exception:
                             label = f
                         eps.append({"ep": label, "dir": f, "docs": docs})
             return self.send_json({"eps": eps,
-                                   "collection": os.path.exists(os.path.join(d, "剧本合集.md"))})
+                                   "collection": os.path.exists(os.path.join(d, "剧本合集.md")),
+                                   "visual_setting": os.path.exists(gvs)})
         if u.path == "/api/script_work":
             ep = q.get("ep", ["E01"])[0]
             docs = SE.list_docs(p, ep)
@@ -1086,9 +1090,13 @@ class H(BaseHTTPRequestHandler):
                 ed = os.path.join(pdir(p), "剧本", "剧本合集.md").rsplit(os.sep, 1)[0]
             if doc == "合集":
                 fp = os.path.join(pdir(p), "剧本", "剧本合集.md")
+            elif doc == "视觉设定":
+                fp = os.path.join(pdir(p), "项目设定", "视觉设定.md")
             else:
                 fp = os.path.join(ed, doc + ".md")
             if not os.path.exists(fp):
+                if doc == "视觉设定":
+                    return self.send_json({"error": "项目设定/视觉设定.md 不存在"}, 404)
                 fp = os.path.join(pdir(p), "剧本", "剧本合集.md")
             if not os.path.exists(fp):
                 return self.send_json({"error": "没有剧本"}, 404)

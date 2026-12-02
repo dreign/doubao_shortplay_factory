@@ -1,0 +1,366 @@
+{
+ "ep": "E06",
+ "doc": "剧本",
+ "title": "夜访",
+ "score": 71.5,
+ "grade": "C",
+ "structure": {
+  "scenes": 1,
+  "shots": 18,
+  "est_sec": 144.0,
+  "target_sec": 150.0,
+  "dialogue_lines": 49,
+  "dialogue_chars": 400,
+  "action_chars": 17,
+  "open_hook": {
+   "strength": "strong",
+   "hit": "死",
+   "text": "近景：陈知白坐在床沿，就着烛光看那半块玉。龙纹缺了半边，断口泛白。 另外半枚在哪？ 那个穿蟒袍的人，为什么会死在乱葬岗？ 他是被谁杀的？杀他的人，知道我穿着他的衣服吗？"
+  },
+  "end_hook": {
+   "strength": "strong",
+   "hit": "明天",
+   "text": "那杯茶，我该喝的。 十二个人。十二张纸条。 如果我能翻一个案，这身衣服就不只是借来的。 明天，去大牢。"
+  }
+ },
+ "timeline": [
+  {
+   "kind": "shot",
+   "scene": "EP006-SC001",
+   "shot": "S01",
+   "desc": "近景：陈知白坐在床沿，就着烛光看那半块玉。龙纹缺了半边，断口泛白。",
+   "sec": 8.0,
+   "at": 0.0,
+   "clock": 21,
+   "time": "夜",
+   "line": 5
+  },
+  {
+   "kind": "shot",
+   "scene": "EP006-SC001",
+   "shot": "S02",
+   "desc": "特写：窗外，一道人影晃过，很快没了。",
+   "sec": 8.0,
+   "at": 8.0,
+   "clock": 21,
+   "time": "夜",
+   "line": 11
+  },
+  {
+   "kind": "shot",
+   "scene": "EP006-SC001",
+   "shot": "S03",
+   "desc": "中景：门被推开一条缝，月光在地上画出一道银线。",
+   "sec": 8.0,
+   "at": 16.0,
+   "clock": 21,
+   "time": "夜",
+   "line": 15
+  },
+  {
+   "kind": "shot",
+   "scene": "EP006-SC001",
+   "shot": "S04",
+   "desc": "近景：门缝里，一只手端着茶盏，停在半空，热气一点点散掉。",
+   "sec": 8.0,
+   "at": 24.0,
+   "clock": 21,
+   "time": "夜",
+   "line": 21
+  },
+  {
+   "kind": "shot",
+   "scene": "EP006-SC001",
+   "shot": "S05",
+   "desc": "特写：门外，她的手指在盏沿上轻轻一叩。",
+   "sec": 8.0,
+   "at": 32.0,
+   "clock": 21,
+   "time": "夜",
+   "line": 25
+  },
+  {
+   "kind": "shot",
+   "scene": "EP006-SC001",
+   "shot": "S06",
+   "desc": "近景：门外沉默了很久。久到烛泪都凝了。",
+   "sec": 8.0,
+   "at": 40.0,
+   "clock": 21,
+   "time": "夜",
+   "line": 31
+  },
+  {
+   "kind": "shot",
+   "scene": "EP006-SC001",
+   "shot": "S07",
+   "desc": "特写：门外，一声很轻的笑。",
+   "sec": 8.0,
+   "at": 48.0,
+   "clock": 21,
+   "time": "夜",
+   "line": 38
+  },
+  {
+   "kind": "shot",
+   "scene": "EP006-SC001",
+   "shot": "S08",
+   "desc": "中景：陈知白把匕首往枕下推了推，坐直了。",
+   "sec": 8.0,
+   "at": 56.0,
+   "clock": 21,
+   "time": "夜",
+   "line": 43
+  },
+  {
+   "kind": "shot",
+   "scene": "EP006-SC001",
+   "shot": "S09",
+   "desc": "近景：门外沉默了一息，声音忽然低下去。",
+   "sec": 8.0,
+   "at": 64.0,
+   "clock": 21,
+   "time": "夜",
+   "line": 49
+  },
+  {
+   "kind": "shot",
+   "scene": "EP006-SC001",
+   "shot": "S10",
+   "desc": "特写：黑暗里，陈知白的眼睛动了一下。",
+   "sec": 8.0,
+   "at": 72.0,
+   "clock": 21,
+   "time": "夜",
+   "line": 54
+  },
+  {
+   "kind": "shot",
+   "scene": "EP006-SC001",
+   "shot": "S11",
+   "desc": "中景：陈知白从床上坐起，手指攥住被角。",
+   "sec": 8.0,
+   "at": 80.0,
+   "clock": 21,
+   "time": "夜",
+   "line": 62
+  },
+  {
+   "kind": "shot",
+   "scene": "EP006-SC001",
+   "shot": "S12",
+   "desc": "近景：门外的影子晃了晃。",
+   "sec": 8.0,
+   "at": 88.0,
+   "clock": 21,
+   "time": "夜",
+   "line": 70
+  },
+  {
+   "kind": "shot",
+   "scene": "EP006-SC001",
+   "shot": "S13",
+   "desc": "特写：陈知白的手，慢慢攥紧。",
+   "sec": 8.0,
+   "at": 96.0,
+   "clock": 21,
+   "time": "夜",
+   "line": 78
+  },
+  {
+   "kind": "shot",
+   "scene": "EP006-SC001",
+   "shot": "S14",
+   "desc": "近景：门外安静了一下。",
+   "sec": 8.0,
+   "at": 104.0,
+   "clock": 21,
+   "time": "夜",
+   "line": 83
+  },
+  {
+   "kind": "shot",
+   "scene": "EP006-SC001",
+   "shot": "S15",
+   "desc": "特写：陈知白的呼吸，停了一拍。",
+   "sec": 8.0,
+   "at": 112.0,
+   "clock": 21,
+   "time": "夜",
+   "line": 89
+  },
+  {
+   "kind": "shot",
+   "scene": "EP006-SC001",
+   "shot": "S16",
+   "desc": "中景：脚步声远去。陈知白站在门后，没有开门。",
+   "sec": 8.0,
+   "at": 120.0,
+   "clock": 21,
+   "time": "夜",
+   "line": 94
+  },
+  {
+   "kind": "shot",
+   "scene": "EP006-SC001",
+   "shot": "S17",
+   "desc": "近景：他重新点灯，发现自己的手在抖。",
+   "sec": 8.0,
+   "at": 128.0,
+   "clock": 21,
+   "time": "夜",
+   "line": 96
+  },
+  {
+   "kind": "shot",
+   "scene": "EP006-SC001",
+   "shot": "S18",
+   "desc": "全景：他走到窗边。月亮挂在树梢，庭院里一片白，廊下已经没有影子了。",
+   "sec": 8.0,
+   "at": 136.0,
+   "clock": 21,
+   "time": "夜",
+   "line": 106
+  }
+ ],
+ "payoff": {
+  "beats": [
+   {
+    "type": "危机/悬念",
+    "line": 8,
+    "text": "那个穿蟒袍的人，为什么会死在乱葬岗？",
+    "weight": 5
+   },
+   {
+    "type": "危机/悬念",
+    "line": 73,
+    "text": "上个月，牢里死了两个。",
+    "weight": 5
+   },
+   {
+    "type": "危机/悬念",
+    "line": 74,
+    "text": "怎么死的？",
+    "weight": 5
+   },
+   {
+    "type": "危机/悬念",
+    "line": 75,
+    "text": "说是病死的。",
+    "weight": 5
+   },
+   {
+    "type": "危机/悬念",
+    "line": 76,
+    "text": "可牢头说，那两个人死的时候，嘴里塞着纸。",
+    "weight": 5
+   }
+  ],
+  "types": 1,
+  "density": 10.4,
+  "max_gap_lines": 65,
+  "first_third": 1,
+  "last_third": 4,
+  "score": 6.5
+ },
+ "foreshadow": {
+  "items": [
+   {
+    "motif": "房",
+    "status": "跨集埋点",
+    "count": 21,
+    "first": {
+     "ep": "E05",
+     "line": 106,
+     "text": "陈知白：本官累了。客房在哪？"
+    },
+    "last": {
+     "ep": "E22",
+     "line": 120,
+     "text": "> 钩子：他转身往牢房走，只说了一句——“带路。”"
+    },
+    "current": [
+     {
+      "ep": "E06",
+      "line": 3,
+      "text": "## EP006-SC001 内 · 县衙东厢客房 · 夜"
+     }
+    ]
+   }
+  ],
+  "unresolved": [],
+  "explicit": [],
+  "cross_pairs": 1,
+  "score": 5.0
+ },
+ "world": {
+  "locked": true,
+  "era": "架空王朝「大晟」中后期，典章制度参照明中后期（约嘉靖—万历），纯汉制，不含清代元素",
+  "tone": "低饱和青灰冷调、烛火暖橙主光、浅景深、电影级写实、轻颗粒胶片质感",
+  "facts": {
+   "覆盖": [
+    "时代基准",
+    "地理空间",
+    "契约/金钱规则",
+    "禁忌边界"
+   ]
+  },
+  "coverage": [
+   "时代基准",
+   "地理空间",
+   "契约/金钱规则",
+   "禁忌边界"
+  ],
+  "score": 10,
+  "issues": []
+ },
+ "dialogue": {
+  "lines": 49,
+  "avg_chars": 8.2,
+  "max_chars": 20,
+  "long": [],
+  "on_nose": [],
+  "written": [],
+  "repeats": [],
+  "static": [],
+  "characters": [
+   {
+    "name": "陈知白",
+    "lines": 30,
+    "chars": 234,
+    "first": 7,
+    "last": 113
+   },
+   {
+    "name": "沈照夜",
+    "lines": 19,
+    "chars": 166,
+    "first": 17,
+    "last": 92
+   }
+  ],
+  "score": 15.0
+ },
+ "issues": [
+  {
+   "level": "info",
+   "cat": "爽点",
+   "line": 0,
+   "msg": "爽点类型只有 1 种，密度 10.4",
+   "fix": "中段补一次打脸/护短/身份揭示"
+  },
+  {
+   "level": "info",
+   "cat": "爽点",
+   "line": 0,
+   "msg": "最长 65 行没有爽点，节奏可能塌",
+   "fix": "在空档处加一个信息差或小反转"
+  }
+ ],
+ "counts": {
+  "error": 0,
+  "warn": 0,
+  "info": 2
+ },
+ "line_count": 116
+}
