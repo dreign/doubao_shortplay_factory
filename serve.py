@@ -351,6 +351,20 @@ def asset_file(p, kind, nm):
     return os.path.join(pdir(p), "资产", kind, nm + ".png")
 
 
+def prompt_payload(p, kind, nm):
+    """详情页要的三件：自动拼装版、手工改写版、实际会用哪一版。"""
+    import asset_gen as AG
+    auto = ""
+    try:
+        auto = AG.build_prompt(p, kind, nm, use_override=False)
+    except Exception as e:
+        auto = "（自动拼装失败：%s）" % e
+    ov = AG.prompt_get(p, kind, nm)
+    use = ov or auto
+    return {"ok": True, "kind": kind, "name": nm, "auto": auto, "override": ov,
+            "prompt": use, "edited": bool(ov), "chars": len(use)}
+
+
 def norm_ep(ep):
     """EP001 -> E01；其它原样返回（剧本目录仍按 EP001，只在镜头/产出侧用）"""
     m = re.match(r"^EP0*(\d+)$", str(ep or ""), re.I)
@@ -1244,6 +1258,12 @@ class H(BaseHTTPRequestHandler):
             ep = q.get("ep", ["E01"])[0]
             preset = q.get("preset", [""])[0] or pacing_cfg().get("默认", "快")
             return self.send_json(pacing_stats(p, ep, preset))
+        if u.path == "/api/prompt":
+            kind = q.get("kind", [""])[0]
+            name = q.get("name", [""])[0]
+            nm = os.path.splitext(os.path.basename(name))[0]
+            return self.send_json(prompt_payload(p, kind, nm))
+
         if u.path == "/api/asset":
             kind = q.get("kind", [""])[0]
             name = q.get("name", [""])[0]
@@ -1558,11 +1578,23 @@ class H(BaseHTTPRequestHandler):
                 job = new_job(p, "assets_all", "ASSETS", shot, bool(body.get("force")))
                 save_jobs()
             return self.send_json({"ok": True, "job": job_public(job), "total": len(items)})
+        if u.path == "/api/prompt":
+            import asset_gen as AG
+            p, kind, name = body.get("p"), body.get("kind"), body.get("name")
+            if not (p and kind and name):
+                return self.send_json({"error": "缺少 p / kind / name"}, 400)
+            nm = os.path.splitext(os.path.basename(str(name)))[0]
+            text = body.get("text")
+            AG.prompt_set(p, kind, nm, "" if text is None else str(text))
+            return self.send_json(prompt_payload(p, kind, nm))
         if u.path == "/api/asset_gen":
             p, kind, name = body.get("p"), body.get("kind"), body.get("name")
             if not (p and kind and name):
                 return self.send_json({"error": "缺少 p / kind / name"}, 400)
             nm = os.path.splitext(os.path.basename(str(name)))[0]
+            if "text" in body:
+                import asset_gen as AG
+                AG.prompt_set(p, kind, nm, "" if body.get("text") is None else str(body.get("text")))
             with JLOCK:
                 dup = [j for j in JOBS if j["p"] == p and j["op"] == "asset_gen"
                        and j["shot"] == kind + "|" + nm and j["state"] in ("queued", "running")]

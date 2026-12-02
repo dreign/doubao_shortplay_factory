@@ -250,6 +250,15 @@
   .adet img{width:100%;border-radius:10px;border:1px solid var(--line);display:block}
   .kv{font-size:12px;color:var(--dim);line-height:2}
   .refs{font-size:12px;color:var(--text);line-height:1.9}
+  .sec{margin-bottom:16px}
+  .sec .hd2{font-size:12px;color:var(--dim);letter-spacing:1px;margin:0 0 8px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+  .sec .hd2 b{color:var(--text);font-weight:600}
+  .sec textarea{width:100%;box-sizing:border-box;background:#fff;color:#222;border:1px solid #d5d5d5;border-radius:6px;
+    padding:8px 9px;font:13px/1.7 ui-monospace,Consolas,monospace;resize:vertical}
+  .sec textarea.pin{min-height:210px}
+  .sec .bar2{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:8px}
+  .sec .flag{font-size:11px;color:var(--dim)}
+  .adet{display:grid;grid-template-columns:300px 1fr;gap:16px}
 
   .edit{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
   .edit .pv img{width:100%;max-height:430px;object-fit:contain;object-position:50% 30%;border-radius:10px;border:1px solid var(--line);background:#0a0d11;display:block}
@@ -2528,46 +2537,124 @@ async function probeAssets(){
 }
 
 function openAssetDetail(kind,name){
-  openModal('资产 · '+name,'<div class="muted">载入…</div>');
-  j('/api/asset?p='+encodeURIComponent(P)+'&kind='+encodeURIComponent(kind)+'&name='+encodeURIComponent(name)).then(a=>{
-    const refs=a.refs||[], hist=a.history||[];
-    const html='<div class="adet"><div>'+(a.url?'<img src="'+a.url+'" alt="">':
-      '<div style="height:180px;display:flex;align-items:center;justify-content:center;color:#666;font-size:12px;background:#161616;border:1px dashed #333;border-radius:6px">未出定妆图</div>')+
-      '<div class="kv" style="margin-top:10px">版本 '+esc(a.version||'—')+'<br>sha1 '+esc(a.sha1||'—')+'<br>被用 '+refs.length+' 镜</div></div>'+
-      '<div><div class="kv">版本历史</div><div class="refs">'+
-      (hist.length?hist.map(h=>esc(h.v)+' · '+esc(h.at||'')+' · '+esc(h.sha1||'')).join('<br>'):'无')+
-      '</div><div class="kv" style="margin-top:14px">引用镜头</div><div class="refs">'+
-      (refs.length?refs.map(x=>esc(x.ep+' '+String(x.shot||''))+(x.refs==='frame'?'（画面描述命中）':'')).join('<br>'):'还没有镜头用到它')+
-      '</div><div class="kv" style="margin-top:14px">造型 / 生效剧集</div><div id="lookList" class="refs">载入…</div></div></div>'+
-      '<div style="margin-top:14px"><button class="btn" id="assetBack">← 返回资产库</button></div>';
-    document.getElementById('mBody').innerHTML=html;
-    const bb=document.getElementById('assetBack'); if(bb) bb.onclick=()=>openAssetsPage();
-    j('/api/looks?p='+encodeURIComponent(P)+'&kind='+encodeURIComponent(kind)+'&name='+encodeURIComponent(name)).then(L=>{
+  mBox().classList.add('lib-wide');
+  openModal(kind+' · '+name,'<div id="adWrap"><div class="muted">载入…</div></div>');
+  const qs='&kind='+encodeURIComponent(kind)+'&name='+encodeURIComponent(name);
+  Promise.all([
+    j('/api/asset?p='+encodeURIComponent(P)+qs).catch(()=>null),
+    j('/api/prompt?p='+encodeURIComponent(P)+qs).catch(()=>null)
+  ]).then(([a,pr])=>{
+    const wrap=document.getElementById('adWrap'); if(!wrap) return;
+    a=a||{}; const refs=a.refs||[], hist=a.history||[];
+    wrap.innerHTML='';
+
+    /* ① 造型 / 生效剧集 —— 最上面：先定这一套穿在哪几集 */
+    const s1=el('div','sec');
+    const h1=el('div','hd2');
+    h1.appendChild(el('b','','造型 / 生效剧集'));
+    h1.appendChild(el('span','flag','「生效」= 这一套从哪集到哪集被引用；区间支持 * / E05 / E03-E06'));
+    s1.appendChild(h1);
+    const lb=el('div','refs','载入…'); lb.id='lookList'; s1.appendChild(lb);
+    wrap.appendChild(s1);
+
+    /* ② 出图提示词 —— 可编辑：有改写稿就直接用它出图，保存即生效 */
+    const s2=el('div','sec');
+    const h2=el('div','hd2');
+    h2.appendChild(el('b','','出图提示词'));
+    const fl=el('span','flag','载入…'); fl.id='prFlag'; h2.appendChild(fl);
+    s2.appendChild(h2);
+    const ta=document.createElement('textarea');
+    ta.className='pin'; ta.spellcheck=false; ta.id='prBox'; ta.placeholder='载入…';
+    s2.appendChild(ta);
+    const bar=el('div','bar2');
+    const bSave=el('button','btn','保存提示词');
+    const bAuto=el('button','btn','恢复自动拼装');
+    const bGen=el('button','btn','保存并重出这张');
+    bar.append(bSave,bAuto,bGen);
+    bar.appendChild(el('span','flag','640 字以内更稳；改完保存，重出与批量出图都用这一稿'));
+    s2.appendChild(bar);
+    wrap.appendChild(s2);
+
+    let PR=pr;
+    const paint=(r)=>{
+      if(!r) return; PR=r;
+      fl.textContent=(r.edited?'人工改写 · ':'自动拼装 · ')+(r.chars||0)+' 字';
+      fl.style.color=r.edited?'#e0a55a':'';
+    };
+    if(pr){ ta.value=pr.prompt||''; }
+    else { ta.placeholder='提示词读取失败'; }
+    paint(pr);
+    const save=()=>sayJSON('/api/prompt',{p:P,kind:kind,name:name,text:ta.value}).then(r=>{
+      if(!r||!r.ok){ alert((r&&r.error)||'保存失败'); return null; }
+      paint(r); return r;
+    }).catch(()=>{ alert('保存失败'); return null; });
+    bSave.onclick=async()=>{ bSave.disabled=true; const r=await save(); bSave.disabled=false;
+      if(r) toast('提示词已保存'); };
+    bAuto.onclick=async()=>{
+      bAuto.disabled=true;
+      let r=null;
+      try{ r=await sayJSON('/api/prompt',{p:P,kind:kind,name:name,text:''}); }catch(e){}
+      bAuto.disabled=false;
+      if(!r||!r.ok){ alert((r&&r.error)||'恢复失败'); return; }
+      ta.value=r.auto||''; paint(r); toast('已恢复自动拼装（按视觉设定生成）');
+    };
+    bGen.onclick=async()=>{
+      bGen.disabled=true; bGen.textContent='提交中';
+      const r=await save();
+      if(!r){ bGen.disabled=false; bGen.textContent='保存并重出这张'; return; }
+      const d=await sayJSON('/api/asset_gen',{p:P,kind:kind,name:name}).catch(()=>null);
+      bGen.disabled=false; bGen.textContent='保存并重出这张';
+      if(d&&d.ok){ toast(d.dup?'已有同张在排队':'已排进作业队列，出完自动刷新'); watchAssets(); }
+      else alert((d&&d.error)||'提交失败');
+    };
+
+    /* ③ 图 + 版本 + 引用 */
+    const s3=el('div','sec');
+    const s4=el('div','adet');
+    const colA=el('div','');
+    if(a.url){ const im=document.createElement('img'); im.src=a.url; im.alt=a.name||name; colA.appendChild(im); }
+    else colA.appendChild(el('div','muted','未出定妆图'));
+    colA.appendChild(el('div','kv','版本 '+esc(a.version||'—')+' · sha1 '+esc(a.sha1||'—')+' · 被用 '+refs.length+' 镜'));
+    const colB=el('div','');
+    colB.appendChild(el('div','kv','版本历史'));
+    const histBox=el('div','refs',hist.length?hist.map(h=>esc(h.v)+' · '+esc(h.at||'')+' · '+esc(h.sha1||'')).join('\n'):'无');
+    histBox.style.cssText='white-space:pre-wrap;max-height:120px;overflow:auto;border:1px solid #242424;border-radius:6px;padding:6px 8px';
+    colB.appendChild(histBox);
+    colB.appendChild(el('div','kv','引用镜头（共 '+refs.length+' 镜，多时可滚动）'));
+    const refBox=el('div','refs',refs.length?refs.map(x=>esc(x.ep+' '+String(x.shot||''))+(x.refs==='frame'?'（画面描述命中）':'')).join('　'):'还没有镜头用到它');
+    refBox.style.cssText='white-space:pre-wrap;max-height:170px;overflow:auto;border:1px solid #242424;border-radius:6px;padding:6px 8px';
+    colB.appendChild(refBox);
+    s4.append(colA,colB); s3.appendChild(s4); wrap.appendChild(s3);
+
+    const back=el('button','btn','← 返回资产库'); back.onclick=()=>openAssetsPage(); wrap.appendChild(back);
+
+    j('/api/looks?p='+encodeURIComponent(P)+qs).then(L=>{
       const box=document.getElementById('lookList'); if(!box) return;
       box.innerHTML=''; const looks=L.looks||[];
       if(!looks.length){ box.appendChild(el('div','muted','这条资产还没有造型条目（可先跑 assets_extract.py）')); return; }
       looks.forEach(lk=>{
-        const row=el('div',''); row.style.cssText='display:flex;gap:6px;align-items:center;margin:4px 0';
-        const nm=el('span','',(lk.id||lk.name)+(lk.exists?'':' ⚠缺图')); nm.style.cssText='width:110px;flex:none';
+        const row=el('div','');
+        row.style.cssText='display:flex;gap:8px;align-items:flex-start;margin:6px 0';
+        const nm=el('span','',(lk.id||lk.name)+(lk.exists?'':' ⚠缺图')); nm.style.cssText='width:110px;flex:none;padding-top:6px';
         const eps=document.createElement('input'); eps.value=(lk.eps||[]).join(','); eps.placeholder='如 E05 或 E03-E06 或 *';
-        eps.style.cssText='width:120px;flex:none;background:#fff;border:1px solid #d5d5d5;border-radius:6px;padding:4px 6px';
-        const ds=document.createElement('input'); ds.value=lk.desc||''; ds.placeholder='这一套的服装/陈设描述';
-        ds.style.cssText='flex:1;min-width:180px;background:#fff;border:1px solid #d5d5d5;border-radius:6px;padding:4px 6px';
-        const b=document.createElement('button'); b.className='btn'; b.textContent='存';
+        eps.style.cssText='width:110px;flex:none;background:#fff;color:#222;border:1px solid #d5d5d5;border-radius:6px;padding:5px 6px';
+        const ds=document.createElement('textarea'); ds.value=lk.desc||''; ds.placeholder='这一套的服装/陈设描述';
+        ds.rows=2; ds.spellcheck=false;
+        ds.style.cssText='flex:1;min-width:200px;background:#fff;color:#222;border:1px solid #d5d5d5;border-radius:6px;'+
+          'padding:6px 7px;font:13px/1.6 inherit;resize:vertical;min-height:44px';
+        const b=document.createElement('button'); b.className='btn'; b.textContent='存'; b.style.cssText='flex:none;padding:4px 10px';
         b.onclick=async()=>{
           try{
-            const r=await fetch('/api/asset_look',{method:'POST',headers:{'Content-Type':'application/json'},
-              body:JSON.stringify({p:P,kind:kind,name:name,look:lk.id,eps:eps.value,desc:ds.value})});
-            const rj=await r.json();
+            const rj=await sayJSON('/api/asset_look',{p:P,kind:kind,name:name,look:lk.id,eps:eps.value,desc:ds.value});
             if(rj&&rj.ok){ b.textContent='已存'; setTimeout(()=>b.textContent='存',1200); }
-            else alert(rj.error||'保存失败');
+            else alert((rj&&rj.error)||'保存失败');
           }catch(e){ alert('保存失败'); }
         };
         row.append(nm,eps,ds,b); box.appendChild(row);
       });
-      box.appendChild(el('div','muted','区间支持 * / E05 / E03-E06；同集多个造型时以镜头里 looks 的指定优先。'));
+      box.appendChild(el('div','muted','同集多个造型时以镜头里 looks 的指定优先。'));
     }).catch(()=>{});
-  }).catch(e=>{ document.getElementById('mBody').textContent='读取失败'; });
+  });
 }
 
 /* ---------- 右栏：可拖宽 / 可收起 / 本集剧本 ---------- */

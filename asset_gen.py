@@ -118,6 +118,48 @@ def look_desc(body):
 
 
 # ---------- 提示词 ----------
+PROMPT_FILE = "提示词.json"
+
+
+def prompt_path(p):
+    return pfile(p, "资产", PROMPT_FILE)
+
+
+def _pkey(kind, name):
+    return "%s|%s" % (kind, name)
+
+
+def prompt_all(p):
+    """资产提示词的手工改写稿：{"人物|陈知白": "整段提示词", ...}。有值就直接顶掉自动拼装。"""
+    try:
+        d = json.load(open(prompt_path(p), encoding="utf-8"))
+        return d if isinstance(d, dict) else {}
+    except Exception:
+        return {}
+
+
+def prompt_get(p, kind, name):
+    v = prompt_all(p).get(_pkey(kind, name))
+    return v if isinstance(v, str) else ""
+
+
+def prompt_set(p, kind, name, text):
+    """空文本＝删掉改写稿，回到自动拼装。"""
+    fp = prompt_path(p)
+    d = prompt_all(p)
+    key = _pkey(kind, name)
+    t = (text or "").strip()
+    if t:
+        d[key] = t
+    else:
+        d.pop(key, None)
+    os.makedirs(os.path.dirname(fp), exist_ok=True)
+    tmp = fp + ".tmp"
+    json.dump(d, open(tmp, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    os.replace(tmp, fp)
+    return t
+
+
 def first_look(p, who):
     """该角色生效集最早的那套造型名（人物定型图要穿基准装，不能光着给模型自己编）。"""
     vs = vs_body(p)
@@ -138,7 +180,12 @@ def _sec(txt, key):
     return m.group(1).strip() if m else ""
 
 
-def build_prompt(p, kind, name, body=None):
+def build_prompt(p, kind, name, body=None, use_override=True):
+    """use_override=False 时返回「按视觉设定自动拼」的那版，用来给详情页做「恢复自动」。"""
+    if body is None and use_override:
+        ov = prompt_get(p, kind, name)
+        if ov:
+            return ov
     vs = vs_body(p) if body is None else None
     if kind in ("人物", "造型"):
         tpl = TPL_PERSON
@@ -259,7 +306,9 @@ def face_ref(p, who):
     src = target(p, "人物", who)[0]
     if not os.path.exists(src):
         return ""
-    dst = os.path.join(os.path.dirname(src), "_face4_%s.png" % who)
+    d = os.path.join(pfile(p, "资产"), "_面部参考")
+    os.makedirs(d, exist_ok=True)
+    dst = os.path.join(d, "%s.png" % who)
     try:
         if os.path.exists(dst) and os.path.getmtime(dst) >= os.path.getmtime(src):
             return dst
