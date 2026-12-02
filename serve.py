@@ -437,7 +437,12 @@ def episode_ids(p):
     d = os.path.join(pdir(p), "镜头")
     if not os.path.isdir(d):
         return []
-    return sorted(m.group(1) for f in os.listdir(d) if (m := re.fullmatch(r"shots_(E\d\d)\.json", f)))
+    ids = set()
+    for f in os.listdir(d):
+        m = re.fullmatch(r"(?:shots|首帧表)_(E\d\d)\.json", f)
+        if m:
+            ids.add(m.group(1))
+    return sorted(ids)
 
 
 def file_state(p, ep):
