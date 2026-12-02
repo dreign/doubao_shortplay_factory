@@ -3,6 +3,7 @@ _*.out
 _*.err
 _*.log
 _*.txt
+_ui_check.js
 *.out
 *.err
 serve.log

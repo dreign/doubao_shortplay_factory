@@ -14,8 +14,8 @@
   html,body{height:100%}
   body{margin:0;background:var(--bg);color:var(--text);font:13.5px/1.6 -apple-system,"Segoe UI","Microsoft YaHei",sans-serif;overflow:hidden}
   button{font-family:inherit}
-  .shell{display:grid;grid-template-columns:236px 1fr 6px var(--railw,300px);height:100vh}
-  .shell.railoff{grid-template-columns:236px 1fr 0 0}
+  .shell{display:grid;grid-template-columns:236px minmax(0,1fr) 6px var(--railw,300px);height:100vh}
+  .shell.railoff{grid-template-columns:236px minmax(0,1fr) 0 0}
 
   /* ---------- 左侧导航 ---------- */
   #nav{background:var(--nav);border-right:1px solid var(--line);display:flex;flex-direction:column;min-height:0}
@@ -45,7 +45,7 @@
   .nav-foot{padding:10px 12px 14px;border-top:1px solid var(--line);display:flex;gap:8px}
 
   /* ---------- 主区 ---------- */
-  main{display:flex;flex-direction:column;min-height:0;overflow:auto}
+  main{display:flex;flex-direction:column;min-height:0;min-width:0;overflow:auto}
   .head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;padding:18px 24px 0}  .head h1{margin:0;font-size:19px;letter-spacing:.3px}
   .pmeta{color:var(--mute);font-size:12px;margin-top:4px;display:flex;gap:12px;flex-wrap:wrap}
   .head>div:first-child{min-width:0;flex:1 1 auto}
@@ -82,7 +82,7 @@
   .filters{display:flex;gap:6px}
   .chip{font-size:11px;padding:3px 10px;border-radius:999px;border:1px solid var(--line);color:var(--dim);cursor:pointer;background:transparent}
   .chip.on{color:var(--teal);border-color:rgba(58,208,178,.45);background:rgba(58,208,178,.08)}
-  .board-acts{display:flex;gap:6px;margin-left:auto;align-items:center}
+  .board-acts{display:flex;gap:6px;margin-left:auto;align-items:center;flex-wrap:wrap;justify-content:flex-end}
   /* 窄窗口：右栏改成贴边抽屉，不再挤压镜头板 */
   @media (max-width:1100px){
     .shell{grid-template-columns:200px 1fr}
@@ -504,7 +504,12 @@ async function loadProjects(){
   P = want && ps.some(x=>x.id===want) ? want : (ps[0] && ps[0].id);
   ps.forEach(p=>{
     const row = el('div','prow'+(p.id===P?' sel':''));
-    row.onclick = () => { P = p.id; history.replaceState(null,'','?p='+encodeURIComponent(P)); EP=null; loadProjects(); loadAll(); };
+    row.onclick = () => {
+      if(p.id === P) return;
+      clearBoard('切换中…');                 // 先清上一个项目的镜头，避免残留
+      P = p.id; history.replaceState(null,'','?p='+encodeURIComponent(P));
+      loadProjects(); loadAll();
+    };
     row.appendChild(el('div','pt', p.title || p.id));
     const s = el('div','ps');
     s.appendChild(el('span','', p.alias || p.id));
@@ -603,8 +608,13 @@ async function saveLock(){
 
 async function loadAll(){
   if(!P) return;
-  try{ OV = await j('/api/overview?p='+encodeURIComponent(P)); }catch(e){ return; }
+  const myP = P;                                   // 本次请求属于哪个项目
+  let ov;
+  try{ ov = await j('/api/overview?p='+encodeURIComponent(P)); }catch(e){ return; }
+  if(myP !== P) return;                            // 期间已切走，丢弃这次结果
+  OV = ov;
   try{ JOB = await j('/api/jobs?p='+encodeURIComponent(P)); }catch(e){ JOB = null; }
+  if(myP !== P) return;
   const pr = OV.project || {};
   document.getElementById('pTitle').textContent = pr.title || P;
   const meta = document.getElementById('pMeta'); meta.innerHTML='';
@@ -615,6 +625,7 @@ async function loadAll(){
   if(EP) await loadEp(EP); else {
     const first = (OV.episodes||[])[0];
     if(first) await loadEp(first.ep);
+    else clearBoard('这个项目还没有分镜表：镜头/首帧表_E01.json 的 shots 是空的。先导入分镜表，这里才会有镜头。');
   }
   hashOpen();
 }
@@ -954,9 +965,29 @@ function renderEpList(){
 }
 
 /* ---------- 镜头板 ---------- */
+let EPSEQ = 0;                       // 每次装载镜头递增，用于丢弃过期响应
+function clearBoard(msg){            // 把镜头板恢复成“没有集”的空态
+  EPSEQ++; EP = null; DATA = null; film_url = null;
+  const box = document.getElementById('shots'); if(box) box.innerHTML = '';
+  const bt  = document.getElementById('bTitle'); if(bt) bt.textContent = '镜头';
+  const bsb = document.getElementById('bSub');   if(bsb) bsb.textContent = '';
+  const bacts = document.getElementById('boardActs'); if(bacts) bacts.innerHTML = '';
+  const pc  = document.getElementById('paceTag'); if(pc) pc.textContent = '节奏 …';
+  const elList = document.getElementById('epList'); if(elList) elList.innerHTML = '';
+  const ec  = document.getElementById('epcount'); if(ec) ec.textContent = '— 集';
+  if(msg && box) box.appendChild(el('div','muted',msg));
+}
+
 async function loadEp(ep){
+  const seq = ++EPSEQ, myP = P;
   EP = ep;
-  const d = await j(`/api/ep?p=${encodeURIComponent(P)}&ep=${ep}`);
+  let d;
+  try{ d = await j(`/api/ep?p=${encodeURIComponent(P)}&ep=${ep}`); }
+  catch(e){
+    if(seq === EPSEQ) clearBoard('EP'+ep.slice(1)+' 读不到镜头数据：'+(e&&e.message? e.message : '接口报错'));
+    return;
+  }
+  if(seq !== EPSEQ || myP !== P) return;      // 已切集或已切项目，丢弃这次结果
   DATA = d; film_url = d.film || null;
   document.getElementById('bTitle').textContent = 'EP'+ep.slice(1)+' · 镜头';
   document.getElementById('bSub').textContent = '';
