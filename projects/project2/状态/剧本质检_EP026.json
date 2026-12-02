@@ -2,25 +2,25 @@
  "ep": "EP026",
  "doc": "剧本",
  "title": "你值得",
- "score": 50.5,
+ "score": 56.0,
  "grade": "D",
  "structure": {
   "scenes": 1,
-  "shots": 16,
-  "est_sec": 49.8,
+  "shots": 18,
+  "est_sec": 72.2,
   "target_sec": 120.0,
-  "dialogue_lines": 30,
-  "dialogue_chars": 228,
+  "dialogue_lines": 43,
+  "dialogue_chars": 340,
   "action_chars": 0,
   "open_hook": {
    "strength": "none",
    "hit": "",
-   "text": "全景：宫墙很高，墙头挂着一排灯笼。远处是京城的万家灯火。 中景：陈知白站在墙头，风把衣袖吹得鼓起来。 近景：沈照夜走上来，站在他旁边。 为什么不杀？"
+   "text": "全景：宫墙很高，墙头挂着一排灯笼。远处是京城的万家灯火，一盏一盏，像撒了一地的碎金。 中景：陈知白站在墙头，风把衣袖吹得鼓起来。 近景：沈照夜走上来，站在他旁边，手里拎着一壶酒。 "
   },
   "end_hook": {
-   "strength": "none",
-   "hit": "",
-   "text": "原来如此。 大家都是骗子。 全景：两个人在宫墙上笑得直不起腰。远处的灯火，一盏一盏熄下去。 两个骗子，骗了天下人。"
+   "strength": "strong",
+   "hit": "明天",
+   "text": "有你考中那天，她给你缝衣裳。 近景：陈知白低头，很久没有说话。 明天，我就登基了。 可我连她一声“知白”，都还没听到。"
   }
  },
  "timeline": [
@@ -28,7 +28,7 @@
    "kind": "shot",
    "scene": "EP026-SC001",
    "shot": "S01",
-   "desc": "全景：宫墙很高，墙头挂着一排灯笼。远处是京城的万家灯火。",
+   "desc": "全景：宫墙很高，墙头挂着一排灯笼。远处是京城的万家灯火，一盏一盏，像撒了一地的碎金。",
    "sec": 2.0,
    "at": 0.0,
    "clock": 21,
@@ -50,7 +50,7 @@
    "kind": "shot",
    "scene": "EP026-SC001",
    "shot": "S03",
-   "desc": "近景：沈照夜走上来，站在他旁边。",
+   "desc": "近景：沈照夜走上来，站在他旁边，手里拎着一壶酒。",
    "sec": 3.0,
    "at": 4.0,
    "clock": 21,
@@ -72,8 +72,8 @@
    "kind": "shot",
    "scene": "EP026-SC001",
    "shot": "S05",
-   "desc": "近景：沈照夜没接话。",
-   "sec": 3.2,
+   "desc": "近景：沈照夜没接话，把酒递过去。",
+   "sec": 7.4,
    "at": 11.2,
    "clock": 21,
    "time": "夜",
@@ -85,10 +85,10 @@
    "shot": "S06",
    "desc": "特写：沈照夜看着他的侧脸。",
    "sec": 6.4,
-   "at": 14.4,
+   "at": 18.6,
    "clock": 21,
    "time": "夜",
-   "line": 25
+   "line": 26
   },
   {
    "kind": "shot",
@@ -96,10 +96,10 @@
    "shot": "S07",
    "desc": "中景：他转过头，看她。",
    "sec": 4.8,
-   "at": 20.8,
+   "at": 25.0,
    "clock": 21,
    "time": "夜",
-   "line": 33
+   "line": 34
   },
   {
    "kind": "shot",
@@ -107,10 +107,10 @@
    "shot": "S08",
    "desc": "近景：沈照夜沉默了很久，久到远处的更鼓敲过三下。",
    "sec": 2.0,
-   "at": 25.6,
+   "at": 29.8,
    "clock": 21,
    "time": "夜",
-   "line": 39
+   "line": 40
   },
   {
    "kind": "shot",
@@ -118,10 +118,10 @@
    "shot": "S09",
    "desc": "特写：她抬眼，看着他。",
    "sec": 1.5,
-   "at": 27.6,
+   "at": 31.8,
    "clock": 21,
    "time": "夜",
-   "line": 43
+   "line": 44
   },
   {
    "kind": "shot",
@@ -129,10 +129,10 @@
    "shot": "S10",
    "desc": "近景：陈知白愣住。",
    "sec": 1.5,
-   "at": 29.1,
+   "at": 33.3,
    "clock": 21,
    "time": "夜",
-   "line": 47
+   "line": 48
   },
   {
    "kind": "shot",
@@ -140,10 +140,10 @@
    "shot": "S11",
    "desc": "中景：沈照夜往前走了一步，第一次叫他的名字。",
    "sec": 4.0,
-   "at": 30.6,
+   "at": 34.8,
    "clock": 21,
    "time": "夜",
-   "line": 52
+   "line": 53
   },
   {
    "kind": "shot",
@@ -151,89 +151,105 @@
    "shot": "S12",
    "desc": "近景：她笑了笑。",
    "sec": 3.2,
-   "at": 34.6,
+   "at": 38.8,
    "clock": 21,
    "time": "夜",
-   "line": 58
+   "line": 59
   },
   {
    "kind": "shot",
    "scene": "EP026-SC001",
    "shot": "S13",
-   "desc": "特写：陈知白看着她，忽然想起什么。",
-   "sec": 3.4,
-   "at": 37.8,
+   "desc": "特写：陈知白看着她，忽然笑不出来了。",
+   "sec": 1.8,
+   "at": 42.0,
    "clock": 21,
    "time": "夜",
-   "line": 62
+   "line": 64
   },
   {
    "kind": "shot",
    "scene": "EP026-SC001",
    "shot": "S14",
-   "desc": "中景：沈照夜点头，很坦然。",
-   "sec": 4.8,
-   "at": 41.2,
+   "desc": "中景：沈照夜的笑，慢慢收了。",
+   "sec": 4.2,
+   "at": 43.8,
    "clock": 21,
    "time": "夜",
-   "line": 67
+   "line": 69
   },
   {
    "kind": "shot",
    "scene": "EP026-SC001",
    "shot": "S15",
-   "desc": "近景：陈知白愣了半晌，然后大笑起来。",
-   "sec": 2.0,
-   "at": 46.0,
+   "desc": "近景：他的手，扶着墙垛，指节泛白。",
+   "sec": 7.4,
+   "at": 48.0,
    "clock": 21,
    "time": "夜",
-   "line": 72
+   "line": 74
   },
   {
    "kind": "shot",
    "scene": "EP026-SC001",
    "shot": "S16",
-   "desc": "全景：两个人在宫墙上笑得直不起腰。远处的灯火，一盏一盏熄下去。",
-   "sec": 1.8,
-   "at": 48.0,
+   "desc": "特写：沈照夜的眼眶，红了。",
+   "sec": 3.4,
+   "at": 55.4,
    "clock": 21,
    "time": "夜",
-   "line": 77
+   "line": 80
+  },
+  {
+   "kind": "shot",
+   "scene": "EP026-SC001",
+   "shot": "S17",
+   "desc": "中景：风把灯笼吹得摇起来，光影在他脸上晃。",
+   "sec": 9.4,
+   "at": 58.8,
+   "clock": 21,
+   "time": "夜",
+   "line": 86
+  },
+  {
+   "kind": "shot",
+   "scene": "EP026-SC001",
+   "shot": "S18",
+   "desc": "近景：陈知白低头，很久没有说话。",
+   "sec": 4.0,
+   "at": 68.2,
+   "clock": 21,
+   "time": "夜",
+   "line": 95
   }
  ],
  "payoff": {
   "beats": [
    {
     "type": "偏爱/护短",
-    "line": 29,
+    "line": 30,
     "text": "以前你是个骗子，只想着活命。",
     "weight": 7
    },
    {
     "type": "偏爱/护短",
-    "line": 30,
+    "line": 31,
     "text": "现在还是想活命。",
     "weight": 7
    },
    {
     "type": "危机/悬念",
-    "line": 37,
+    "line": 38,
     "text": "那个太子，值不值得你娘去死。",
     "weight": 5
-   },
-   {
-    "type": "反转/揭示",
-    "line": 74,
-    "text": "原来如此。",
-    "weight": 6
    }
   ],
-  "types": 3,
-  "density": 30.1,
-  "max_gap_lines": 37,
+  "types": 2,
+  "density": 15.8,
+  "max_gap_lines": 29,
   "first_third": 0,
-  "last_third": 4,
-  "score": 11.5
+  "last_third": 3,
+  "score": 9.0
  },
  "foreshadow": {
   "items": [],
@@ -264,9 +280,9 @@
   "issues": []
  },
  "dialogue": {
-  "lines": 30,
-  "avg_chars": 7.6,
-  "max_chars": 16,
+  "lines": 43,
+  "avg_chars": 7.9,
+  "max_chars": 21,
   "long": [],
   "on_nose": [],
   "written": [],
@@ -275,17 +291,17 @@
   "characters": [
    {
     "name": "陈知白",
-    "lines": 18,
-    "chars": 129,
+    "lines": 26,
+    "chars": 226,
     "first": 12,
-    "last": 79
+    "last": 98
    },
    {
     "name": "沈照夜",
-    "lines": 12,
-    "chars": 99,
+    "lines": 17,
+    "chars": 114,
     "first": 11,
-    "last": 70
+    "last": 93
    }
   ],
   "score": 15.0
@@ -299,31 +315,31 @@
    "fix": "把协议、钱、婚约、威胁或问题提到第一句"
   },
   {
-   "level": "warn",
-   "cat": "结尾",
+   "level": "info",
+   "cat": "爽点",
    "line": 0,
-   "msg": "结尾没有新问题/新信息，缺下一集钩子",
-   "fix": "最后一句改成问句、威胁、身份揭示或新人物进场"
+   "msg": "爽点类型只有 2 种，密度 15.8",
+   "fix": "中段补一次打脸/护短/身份揭示"
   },
   {
    "level": "info",
    "cat": "爽点",
    "line": 0,
-   "msg": "最长 37 行没有爽点，节奏可能塌",
+   "msg": "最长 29 行没有爽点，节奏可能塌",
    "fix": "在空档处加一个信息差或小反转"
   },
   {
    "level": "info",
    "cat": "节奏",
    "line": 0,
-   "msg": "估算 50s，明显短于目标 120s",
+   "msg": "估算 72s，明显短于目标 120s",
    "fix": "补一场信息场或把关键反应拉长"
   }
  ],
  "counts": {
   "error": 0,
-  "warn": 2,
-  "info": 2
+  "warn": 1,
+  "info": 3
  },
- "line_count": 82
+ "line_count": 101
 }

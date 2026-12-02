@@ -2,25 +2,25 @@
  "ep": "EP008",
  "doc": "剧本",
  "title": "一眼破证",
- "score": 44.0,
+ "score": 51.5,
  "grade": "D",
  "structure": {
   "scenes": 1,
-  "shots": 17,
-  "est_sec": 56.9,
+  "shots": 18,
+  "est_sec": 78.8,
   "target_sec": 120.0,
-  "dialogue_lines": 24,
-  "dialogue_chars": 242,
+  "dialogue_lines": 40,
+  "dialogue_chars": 344,
   "action_chars": 0,
   "open_hook": {
    "strength": "none",
    "hit": "",
-   "text": "全景：杂物堆到房梁，尘土在光柱里飞。墙角一只木箱，落了厚厚一层灰。 中景：周德海翻箱倒柜，呛得直咳，抱出一个木盒。 大人，这就是赵文远的\"小抄\"，人赃并获…… 特写：盒盖打开，里面"
+   "text": "全景：杂物堆到房梁，尘土在光柱里飞。墙角一只木箱，落了厚厚一层灰。 中景：周德海翻箱倒柜，呛得直咳，抱出一个木盒，袖子在盒盖上擦了两下。 大人，这就是赵文远的“小抄”，人赃并获，白"
   },
   "end_hook": {
    "strength": "none",
    "hit": "",
-   "text": "特写：陈知白俯身，只有两个人能听见。 周县令，你是想让本官把\"规矩\"两个字，写进奏折，送到京城去？ 近景：周德海腿一软，扶住箱子。 放人！快放人！"
+   "text": "放人。 大人！这不合规矩！案子要报刑部…… 周县令。 你是想让本官把“规矩”两个字，写进奏折，送到京城去？"
   }
  },
  "timeline": [
@@ -39,8 +39,8 @@
    "kind": "shot",
    "scene": "EP008-SC001",
    "shot": "S02",
-   "desc": "中景：周德海翻箱倒柜，呛得直咳，抱出一个木盒。",
-   "sec": 3.0,
+   "desc": "中景：周德海翻箱倒柜，呛得直咳，抱出一个木盒，袖子在盒盖上擦了两下。",
+   "sec": 6.0,
    "at": 2.0,
    "clock": null,
    "time": "日",
@@ -50,12 +50,12 @@
    "kind": "shot",
    "scene": "EP008-SC001",
    "shot": "S03",
-   "desc": "特写：盒盖打开，里面躺着一张皱巴巴的纸条。",
+   "desc": "特写：盒盖打开，里面躺着一张皱巴巴的纸条，四四方方，折痕很深。",
    "sec": 2.0,
-   "at": 5.0,
+   "at": 8.0,
    "clock": null,
    "time": "日",
-   "line": 11
+   "line": 14
   },
   {
    "kind": "shot",
@@ -63,73 +63,62 @@
    "shot": "S04",
    "desc": "近景：陈知白捏起纸条，对着窗光。",
    "sec": 2.0,
-   "at": 7.0,
+   "at": 10.0,
    "clock": null,
    "time": "日",
-   "line": 13
+   "line": 16
   },
   {
    "kind": "shot",
    "scene": "EP008-SC001",
    "shot": "S05",
-   "desc": "特写：字迹歪扭，墨色发乌。",
+   "desc": "特写：字迹歪扭，墨色发乌，有几处墨洇开了。",
    "sec": 2.2,
-   "at": 9.0,
+   "at": 12.0,
    "clock": null,
    "time": "日",
-   "line": 15
+   "line": 18
   },
   {
    "kind": "shot",
    "scene": "EP008-SC001",
    "shot": "S06",
-   "desc": "近景：他把纸条翻过来，对着光看起笔。",
-   "sec": 2.4,
-   "at": 11.2,
+   "desc": "近景：他把纸条翻过来，对着光看起笔的顿点。",
+   "sec": 4.2,
+   "at": 14.2,
    "clock": null,
    "time": "日",
-   "line": 20
+   "line": 23
   },
   {
    "kind": "shot",
    "scene": "EP008-SC001",
    "shot": "S07",
-   "desc": "中景：他抬起头。",
+   "desc": "中景：他抬起头，把纸条举在半空。",
    "sec": 2.8,
-   "at": 13.6,
+   "at": 18.4,
    "clock": null,
    "time": "日",
-   "line": 25
+   "line": 29
   },
   {
    "kind": "shot",
    "scene": "EP008-SC001",
    "shot": "S08",
    "desc": "特写：周德海的喉结上下滚了一下。",
-   "sec": 4.2,
-   "at": 16.4,
+   "sec": 4.8,
+   "at": 21.2,
    "clock": null,
    "time": "日",
-   "line": 31
+   "line": 35
   },
   {
    "kind": "shot",
    "scene": "EP008-SC001",
    "shot": "S09",
    "desc": "近景：陈知白把纸条拍在他胸口，一字一顿。",
-   "sec": 6.4,
-   "at": 20.6,
-   "clock": null,
-   "time": "日",
-   "line": 36
-  },
-  {
-   "kind": "shot",
-   "scene": "EP008-SC001",
-   "shot": "S10",
-   "desc": "特写：周德海的脸，由红转绿，再由绿转白。",
-   "sec": 6.4,
-   "at": 27.0,
+   "sec": 6.2,
+   "at": 26.0,
    "clock": null,
    "time": "日",
    "line": 41
@@ -137,43 +126,32 @@
   {
    "kind": "shot",
    "scene": "EP008-SC001",
+   "shot": "S10",
+   "desc": "特写：周德海的脸，由红转绿，再由绿转白。",
+   "sec": 6.2,
+   "at": 32.2,
+   "clock": null,
+   "time": "日",
+   "line": 47
+  },
+  {
+   "kind": "shot",
+   "scene": "EP008-SC001",
    "shot": "S11",
    "desc": "中景：陈知白逼近一步，声音压得极低。",
    "sec": 2.8,
-   "at": 33.4,
+   "at": 38.4,
    "clock": null,
    "time": "日",
-   "line": 46
+   "line": 53
   },
   {
    "kind": "shot",
    "scene": "EP008-SC001",
    "shot": "S12",
    "desc": "特写：周德海的汗，顺着下巴滴到鞋面上。",
-   "sec": 5.2,
-   "at": 36.2,
-   "clock": null,
-   "time": "日",
-   "line": 50
-  },
-  {
-   "kind": "shot",
-   "scene": "EP008-SC001",
-   "shot": "S13",
-   "desc": "中景：木箱里，还有十一张一模一样的纸条，整整齐齐码着。",
-   "sec": 2.0,
-   "at": 41.4,
-   "clock": null,
-   "time": "日",
-   "line": 56
-  },
-  {
-   "kind": "shot",
-   "scene": "EP008-SC001",
-   "shot": "S14",
-   "desc": "特写：陈知白的手指，一张张捻过去。同一笔迹，同一种折法。",
-   "sec": 4.2,
-   "at": 43.4,
+   "sec": 5.6,
+   "at": 41.2,
    "clock": null,
    "time": "日",
    "line": 58
@@ -181,21 +159,32 @@
   {
    "kind": "shot",
    "scene": "EP008-SC001",
-   "shot": "S15",
-   "desc": "近景：他转身，看周德海。",
-   "sec": 3.0,
-   "at": 47.6,
+   "shot": "S13",
+   "desc": "中景：陈知白抬手，指向墙角那只木箱。周德海的脸，彻底白了。",
+   "sec": 2.0,
+   "at": 46.8,
    "clock": null,
    "time": "日",
-   "line": 63
+   "line": 64
   },
   {
    "kind": "shot",
    "scene": "EP008-SC001",
-   "shot": "S16",
-   "desc": "特写：陈知白俯身，只有两个人能听见。",
-   "sec": 4.8,
-   "at": 50.6,
+   "shot": "S14",
+   "desc": "特写：木箱里，还有十一张一模一样的纸条，整整齐齐码着，折法都一样。",
+   "sec": 2.0,
+   "at": 48.8,
+   "clock": null,
+   "time": "日",
+   "line": 66
+  },
+  {
+   "kind": "shot",
+   "scene": "EP008-SC001",
+   "shot": "S15",
+   "desc": "近景：陈知白的手指，一张张捻过去。",
+   "sec": 6.0,
+   "at": 50.8,
    "clock": null,
    "time": "日",
    "line": 68
@@ -203,39 +192,68 @@
   {
    "kind": "shot",
    "scene": "EP008-SC001",
-   "shot": "S17",
-   "desc": "近景：周德海腿一软，扶住箱子。",
-   "sec": 1.5,
-   "at": 55.4,
+   "shot": "S16",
+   "desc": "近景：他转身，看周德海。",
+   "sec": 7.6,
+   "at": 56.8,
    "clock": null,
    "time": "日",
-   "line": 72
+   "line": 74
+  },
+  {
+   "kind": "shot",
+   "scene": "EP008-SC001",
+   "shot": "S17",
+   "desc": "中景：周德海扑通跪下。",
+   "sec": 6.6,
+   "at": 64.4,
+   "clock": null,
+   "time": "日",
+   "line": 81
+  },
+  {
+   "kind": "shot",
+   "scene": "EP008-SC001",
+   "shot": "S18",
+   "desc": "近景：陈知白俯身，声音只有两个人能听见。",
+   "sec": 7.8,
+   "at": 71.0,
+   "clock": null,
+   "time": "日",
+   "line": 87
   }
  ],
  "payoff": {
-  "beats": [],
-  "types": 0,
-  "density": 0.0,
-  "max_gap_lines": 24,
+  "beats": [
+   {
+    "type": "偏爱/护短",
+    "line": 83,
+    "text": "大人！下官也是奉命！下官上有老下有小……",
+    "weight": 7
+   }
+  ],
+  "types": 1,
+  "density": 5.3,
+  "max_gap_lines": 82,
   "first_third": 0,
-  "last_third": 0,
-  "score": 0.0
+  "last_third": 1,
+  "score": 2.5
  },
  "foreshadow": {
   "items": [
    {
     "motif": "房",
     "status": "跨集埋点",
-    "count": 22,
+    "count": 21,
     "first": {
      "ep": "EP005",
-     "line": 77,
+     "line": 106,
      "text": "陈知白：本官累了。客房在哪？"
     },
     "last": {
-     "ep": "EP019",
-     "line": 50,
-     "text": "**S11｜中景：陈知白起身，在牢房里踱了两步。**"
+     "ep": "EP022",
+     "line": 100,
+     "text": "> 钩子：他转身往牢房走，只说了一句——“带路。”"
     },
     "current": [
      {
@@ -278,9 +296,9 @@
   "issues": []
  },
  "dialogue": {
-  "lines": 24,
-  "avg_chars": 10.1,
-  "max_chars": 24,
+  "lines": 40,
+  "avg_chars": 8.6,
+  "max_chars": 21,
   "long": [],
   "on_nose": [],
   "written": [],
@@ -289,17 +307,17 @@
   "characters": [
    {
     "name": "陈知白",
-    "lines": 16,
-    "chars": 150,
-    "first": 17,
-    "last": 70
+    "lines": 29,
+    "chars": 225,
+    "first": 10,
+    "last": 92
    },
    {
     "name": "周德海",
-    "lines": 8,
-    "chars": 92,
+    "lines": 11,
+    "chars": 119,
     "first": 9,
-    "last": 74
+    "last": 90
    }
   ],
   "score": 15.0
@@ -320,25 +338,18 @@
    "fix": "最后一句改成问句、威胁、身份揭示或新人物进场"
   },
   {
-   "level": "warn",
+   "level": "info",
    "cat": "爽点",
    "line": 0,
-   "msg": "没有识别到明确的爽点/反转/身份/金钱兑现",
-   "fix": "至少加一个可见的得失或身份落差"
+   "msg": "爽点类型只有 1 种，密度 5.3",
+   "fix": "中段补一次打脸/护短/身份揭示"
   },
   {
    "level": "info",
    "cat": "爽点",
    "line": 0,
-   "msg": "最长 24 行没有爽点，节奏可能塌",
+   "msg": "最长 82 行没有爽点，节奏可能塌",
    "fix": "在空档处加一个信息差或小反转"
-  },
-  {
-   "level": "info",
-   "cat": "节奏",
-   "line": 0,
-   "msg": "估算 57s，明显短于目标 120s",
-   "fix": "补一场信息场或把关键反应拉长"
   },
   {
    "level": "info",
@@ -350,8 +361,8 @@
  ],
  "counts": {
   "error": 0,
-  "warn": 3,
+  "warn": 2,
   "info": 3
  },
- "line_count": 77
+ "line_count": 95
 }

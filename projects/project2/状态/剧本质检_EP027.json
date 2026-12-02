@@ -2,25 +2,25 @@
  "ep": "EP027",
  "doc": "剧本",
  "title": "坦白",
- "score": 39.0,
+ "score": 47.0,
  "grade": "D",
  "structure": {
-  "scenes": 2,
-  "shots": 16,
-  "est_sec": 58.8,
+  "scenes": 1,
+  "shots": 20,
+  "est_sec": 78.6,
   "target_sec": 120.0,
-  "dialogue_lines": 24,
-  "dialogue_chars": 224,
+  "dialogue_lines": 40,
+  "dialogue_chars": 330,
   "action_chars": 0,
   "open_hook": {
    "strength": "none",
    "hit": "",
-   "text": "全景：贡院的红墙还是那道红墙。墙下的红榜已经旧了，边角卷起。 中景：陈知白一个人走来，穿着素色常服，身后没有仪仗。 近景：他站在榜前，抬头。第一行，他的名字被一道黑墨划穿。 特写："
+   "text": "全景：贡院的红墙还是那道红墙。墙下的红榜已经旧了，边角卷起，被风掀起又落下。 中景：陈知白一个人走来，穿着素色常服，身后没有仪仗。 近景：他站在榜前，抬头。第一行，他的名字还被那道"
   },
   "end_hook": {
    "strength": "none",
    "hit": "",
-   "text": "特写：灯笼的火苗，映在他眼睛里。 而今晚，我想做一个普通人。 一个记得自己从哪里开始的普通人。 全景：他转身离开。红榜在他身后，被风掀起一角。"
+   "text": "我替你看？ 近景：陈知白转过身，背对着她。 不用。 我娘缝衣服的时候，从不看我的背。"
   }
  },
  "timeline": [
@@ -28,7 +28,7 @@
    "kind": "shot",
    "scene": "EP027-SC001",
    "shot": "S01",
-   "desc": "全景：贡院的红墙还是那道红墙。墙下的红榜已经旧了，边角卷起。",
+   "desc": "全景：贡院的红墙还是那道红墙。墙下的红榜已经旧了，边角卷起，被风掀起又落下。",
    "sec": 2.0,
    "at": 0.0,
    "clock": null,
@@ -50,7 +50,7 @@
    "kind": "shot",
    "scene": "EP027-SC001",
    "shot": "S03",
-   "desc": "近景：他站在榜前，抬头。第一行，他的名字被一道黑墨划穿。",
+   "desc": "近景：他站在榜前，抬头。第一行，他的名字还被那道黑墨划穿着。",
    "sec": 2.0,
    "at": 4.0,
    "clock": null,
@@ -61,8 +61,8 @@
    "kind": "shot",
    "scene": "EP027-SC001",
    "shot": "S04",
-   "desc": "特写：他伸出手，指尖轻轻摸过那道墨痕。",
-   "sec": 6.4,
+   "desc": "特写：他伸出手，指尖轻轻摸过那道墨痕，摸得很慢。",
+   "sec": 11.6,
    "at": 6.0,
    "clock": null,
    "time": "日",
@@ -72,34 +72,34 @@
    "kind": "shot",
    "scene": "EP027-SC001",
    "shot": "S05",
-   "desc": "中景：身后有脚步声。",
+   "desc": "中景：身后有脚步声，很轻。",
    "sec": 2.0,
-   "at": 12.4,
+   "at": 17.6,
    "clock": null,
    "time": "日",
-   "line": 16
+   "line": 20
   },
   {
    "kind": "shot",
    "scene": "EP027-SC001",
    "shot": "S06",
-   "desc": "近景：沈照夜抱着一套衣服走来，衣料是玄色的。",
+   "desc": "近景：沈照夜抱着一套衣服走来，衣料是玄色的，叠得整整齐齐。",
    "sec": 3.2,
-   "at": 14.4,
+   "at": 19.6,
    "clock": null,
    "time": "日",
-   "line": 18
+   "line": 22
   },
   {
    "kind": "shot",
    "scene": "EP027-SC001",
    "shot": "S07",
-   "desc": "特写：衣服抖开——玄色缎面，金线蟒纹。那套钦差服。",
+   "desc": "特写：衣服抖开——玄色缎面，金线蟒纹。那套钦差服，肘部的裂口被人补过，针脚很细。",
    "sec": 2.0,
-   "at": 17.6,
+   "at": 22.8,
    "clock": null,
    "time": "日",
-   "line": 23
+   "line": 27
   },
   {
    "kind": "shot",
@@ -107,10 +107,10 @@
    "shot": "S08",
    "desc": "近景：陈知白伸手接过，抱在怀里，很轻。",
    "sec": 1.8,
-   "at": 19.6,
+   "at": 24.8,
    "clock": null,
    "time": "日",
-   "line": 25
+   "line": 29
   },
   {
    "kind": "shot",
@@ -118,97 +118,160 @@
    "shot": "S09",
    "desc": "中景：她看着榜上那道墨痕。",
    "sec": 4.2,
-   "at": 21.4,
+   "at": 26.6,
    "clock": null,
    "time": "日",
-   "line": 31
+   "line": 35
   },
   {
    "kind": "shot",
    "scene": "EP027-SC001",
    "shot": "S10",
    "desc": "近景：她转头看他。",
-   "sec": 2.8,
-   "at": 25.6,
-   "clock": null,
-   "time": "日",
-   "line": 37
-  },
-  {
-   "kind": "shot",
-   "scene": "EP027-SC001",
-   "shot": "S11",
-   "desc": "特写：陈知白笑了，低头看着怀里的衣服。",
-   "sec": 11.0,
-   "at": 28.4,
+   "sec": 3.0,
+   "at": 30.8,
    "clock": null,
    "time": "日",
    "line": 41
   },
   {
    "kind": "shot",
-   "scene": "EP027-SC002",
+   "scene": "EP027-SC001",
+   "shot": "S11",
+   "desc": "特写：陈知白笑了，低头看着怀里的衣服。",
+   "sec": 4.8,
+   "at": 33.8,
+   "clock": null,
+   "time": "日",
+   "line": 45
+  },
+  {
+   "kind": "shot",
+   "scene": "EP027-SC001",
    "shot": "S12",
-   "desc": "全景：夜里的贡院，只有一盏灯笼。红榜在风里轻轻晃。",
-   "sec": 2.0,
-   "at": 39.4,
-   "clock": 21,
-   "time": "夜",
-   "line": 52
+   "desc": "近景：陈知白的手，停了一下。",
+   "sec": 6.2,
+   "at": 38.6,
+   "clock": null,
+   "time": "日",
+   "line": 51
   },
   {
    "kind": "shot",
-   "scene": "EP027-SC002",
+   "scene": "EP027-SC001",
    "shot": "S13",
-   "desc": "中景：陈知白站在榜前，手里还抱着那套衣服。",
+   "desc": "中景：陈知白沉默了一会儿，从怀里摸出一份折子。",
    "sec": 5.2,
-   "at": 41.4,
-   "clock": 21,
-   "time": "夜",
-   "line": 54
+   "at": 44.8,
+   "clock": null,
+   "time": "日",
+   "line": 58
   },
   {
    "kind": "shot",
-   "scene": "EP027-SC002",
+   "scene": "EP027-SC001",
    "shot": "S14",
-   "desc": "近景：他低下头，把衣服抱得更紧。",
-   "sec": 5.0,
-   "at": 46.6,
-   "clock": 21,
-   "time": "夜",
-   "line": 60
+   "desc": "近景：沈照夜看着那份折子。",
+   "sec": 1.5,
+   "at": 50.0,
+   "clock": null,
+   "time": "日",
+   "line": 64
   },
   {
    "kind": "shot",
-   "scene": "EP027-SC002",
+   "scene": "EP027-SC001",
    "shot": "S15",
-   "desc": "特写：灯笼的火苗，映在他眼睛里。",
-   "sec": 5.2,
-   "at": 51.6,
-   "clock": 21,
-   "time": "夜",
-   "line": 65
+   "desc": "特写：他把折子举到眼前，又放下。",
+   "sec": 8.8,
+   "at": 51.5,
+   "clock": null,
+   "time": "日",
+   "line": 69
   },
   {
    "kind": "shot",
-   "scene": "EP027-SC002",
+   "scene": "EP027-SC001",
    "shot": "S16",
-   "desc": "全景：他转身离开。红榜在他身后，被风掀起一角。",
+   "desc": "中景：沈照夜没有劝他。",
+   "sec": 4.2,
+   "at": 60.3,
+   "clock": null,
+   "time": "日",
+   "line": 75
+  },
+  {
+   "kind": "shot",
+   "scene": "EP027-SC001",
+   "shot": "S17",
+   "desc": "近景：他把折子塞回怀里，塞得很深。",
+   "sec": 7.4,
+   "at": 64.5,
+   "clock": null,
+   "time": "日",
+   "line": 80
+  },
+  {
+   "kind": "shot",
+   "scene": "EP027-SC001",
+   "shot": "S18",
+   "desc": "特写：陈知白的呼吸，停了一拍。他没有动。",
    "sec": 2.0,
-   "at": 56.8,
-   "clock": 21,
-   "time": "夜",
-   "line": 70
+   "at": 71.9,
+   "clock": null,
+   "time": "日",
+   "line": 88
+  },
+  {
+   "kind": "shot",
+   "scene": "EP027-SC001",
+   "shot": "S19",
+   "desc": "中景：沈照夜看着他的背影，声音很轻。",
+   "sec": 1.5,
+   "at": 73.9,
+   "clock": null,
+   "time": "日",
+   "line": 90
+  },
+  {
+   "kind": "shot",
+   "scene": "EP027-SC001",
+   "shot": "S20",
+   "desc": "近景：陈知白转过身，背对着她。",
+   "sec": 3.2,
+   "at": 75.4,
+   "clock": null,
+   "time": "日",
+   "line": 95
   }
  ],
  "payoff": {
-  "beats": [],
-  "types": 0,
-  "density": 0.0,
-  "max_gap_lines": 24,
+  "beats": [
+   {
+    "type": "危机/悬念",
+    "line": 17,
+    "text": "从死囚到皇帝，只用了一个月。",
+    "weight": 5
+   },
+   {
+    "type": "危机/悬念",
+    "line": 43,
+    "text": "从那个敢穿死人衣服的穷秀才开始。",
+    "weight": 5
+   },
+   {
+    "type": "危机/悬念",
+    "line": 83,
+    "text": "你娘临死前，有没有说过，太子长什么样？",
+    "weight": 5
+   }
+  ],
+  "types": 1,
+  "density": 11.5,
+  "max_gap_lines": 40,
   "first_third": 0,
-  "last_third": 0,
-  "score": 0.0
+  "last_third": 2,
+  "score": 4.5
  },
  "foreshadow": {
   "items": [],
@@ -239,31 +302,37 @@
   "issues": []
  },
  "dialogue": {
-  "lines": 24,
-  "avg_chars": 9.3,
-  "max_chars": 21,
+  "lines": 40,
+  "avg_chars": 8.2,
+  "max_chars": 18,
   "long": [],
-  "on_nose": [],
+  "on_nose": [
+   {
+    "line": 73,
+    "text": "所以我是谁，不重要。",
+    "word": "所以"
+   }
+  ],
   "written": [],
   "repeats": [],
   "static": [],
   "characters": [
    {
     "name": "陈知白",
-    "lines": 15,
-    "chars": 140,
+    "lines": 24,
+    "chars": 215,
     "first": 13,
-    "last": 68
+    "last": 98
    },
    {
     "name": "沈照夜",
-    "lines": 9,
-    "chars": 84,
-    "first": 21,
-    "last": 48
+    "lines": 16,
+    "chars": 115,
+    "first": 25,
+    "last": 93
    }
   ],
-  "score": 15.0
+  "score": 13.5
  },
  "issues": [
   {
@@ -281,25 +350,18 @@
    "fix": "最后一句改成问句、威胁、身份揭示或新人物进场"
   },
   {
-   "level": "warn",
+   "level": "info",
    "cat": "爽点",
    "line": 0,
-   "msg": "没有识别到明确的爽点/反转/身份/金钱兑现",
-   "fix": "至少加一个可见的得失或身份落差"
+   "msg": "爽点类型只有 1 种，密度 11.5",
+   "fix": "中段补一次打脸/护短/身份揭示"
   },
   {
    "level": "info",
    "cat": "爽点",
    "line": 0,
-   "msg": "最长 24 行没有爽点，节奏可能塌",
+   "msg": "最长 40 行没有爽点，节奏可能塌",
    "fix": "在空档处加一个信息差或小反转"
-  },
-  {
-   "level": "info",
-   "cat": "节奏",
-   "line": 0,
-   "msg": "估算 59s，明显短于目标 120s",
-   "fix": "补一场信息场或把关键反应拉长"
   },
   {
    "level": "info",
@@ -307,12 +369,19 @@
    "line": 3,
    "msg": "场次「EP027-SC001」没有可识别的时间标识（上午/午后/夜…）",
    "fix": "在场景标题末尾补时间标识，例如「· 午后」"
+  },
+  {
+   "level": "info",
+   "cat": "台词",
+   "line": 73,
+   "msg": "解释性台词（所以）：人物在替观众说明动机",
+   "fix": "删掉解释，改成动作或反问"
   }
  ],
  "counts": {
   "error": 0,
-  "warn": 3,
-  "info": 3
+  "warn": 2,
+  "info": 4
  },
- "line_count": 73
+ "line_count": 101
 }

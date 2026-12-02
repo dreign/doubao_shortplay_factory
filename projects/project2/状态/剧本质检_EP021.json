@@ -2,25 +2,25 @@
  "ep": "EP021",
  "doc": "剧本",
  "title": "摄政王入城",
- "score": 41.5,
+ "score": 45.5,
  "grade": "D",
  "structure": {
   "scenes": 2,
-  "shots": 17,
-  "est_sec": 53.7,
+  "shots": 18,
+  "est_sec": 70.8,
   "target_sec": 120.0,
-  "dialogue_lines": 31,
-  "dialogue_chars": 227,
-  "action_chars": 0,
+  "dialogue_lines": 43,
+  "dialogue_chars": 305,
+  "action_chars": 12,
   "open_hook": {
-   "strength": "none",
-   "hit": "",
-   "text": "全景：尘土遮天。黑压压的军队停在城外，旌旗一层压一层。 中景：城门大开。摄政王一身紫绯蟒袍，骑马缓入，身后是甲胄如林。 近景：百姓跪了满街，头也不敢抬。有孩子被吓哭，被母亲捂住嘴。"
+   "strength": "weak",
+   "hit": "死",
+   "text": "全景：尘土遮天。黑压压的军队停在城外，旌旗一层压一层，望不到边。 中景：城门大开。摄政王一身紫绯蟒袍，骑马缓入，身后是甲胄如林。 近景：百姓跪了满街，头也不敢抬。有孩子被吓哭，被母"
   },
   "end_hook": {
    "strength": "none",
    "hit": "",
-   "text": "王叔，玉是真的，就够了。 谁拿着玉，谁就是太子。 特写：摄政王的手，停在玉上。 您需要一个太子，还是一个真相？"
+   "text": "您扶本宫上位，图什么？ 图一个从龙之功。 说得真白。 殿下要听白的，臣就说白的。"
   }
  },
  "timeline": [
@@ -28,7 +28,7 @@
    "kind": "shot",
    "scene": "EP021-SC001",
    "shot": "S01",
-   "desc": "全景：尘土遮天。黑压压的军队停在城外，旌旗一层压一层。",
+   "desc": "全景：尘土遮天。黑压压的军队停在城外，旌旗一层压一层，望不到边。",
    "sec": 2.0,
    "at": 0.0,
    "clock": null,
@@ -50,7 +50,7 @@
    "kind": "shot",
    "scene": "EP021-SC001",
    "shot": "S03",
-   "desc": "近景：百姓跪了满街，头也不敢抬。有孩子被吓哭，被母亲捂住嘴。",
+   "desc": "近景：百姓跪了满街，头也不敢抬。有孩子被吓哭，被母亲死死捂住嘴。",
    "sec": 2.0,
    "at": 4.0,
    "clock": null,
@@ -95,7 +95,7 @@
    "scene": "EP021-SC001",
    "shot": "S07",
    "desc": "中景：陈知白快步下阶，双手扶起他，声音哽咽。",
-   "sec": 2.4,
+   "sec": 3.4,
    "at": 13.5,
    "clock": null,
    "time": "日",
@@ -106,22 +106,22 @@
    "scene": "EP021-SC001",
    "shot": "S08",
    "desc": "近景：摄政王抬眼，目光在他脸上停了一瞬。",
-   "sec": 4.4,
-   "at": 15.9,
+   "sec": 4.2,
+   "at": 16.9,
    "clock": null,
    "time": "日",
-   "line": 28
+   "line": 29
   },
   {
    "kind": "shot",
    "scene": "EP021-SC001",
    "shot": "S09",
    "desc": "全景：阶下百姓，有人开始抹眼泪。",
-   "sec": 6.4,
-   "at": 20.3,
+   "sec": 7.4,
+   "at": 21.1,
    "clock": null,
    "time": "日",
-   "line": 36
+   "line": 37
   },
   {
    "kind": "shot",
@@ -129,21 +129,21 @@
    "shot": "S10",
    "desc": "近景：陈知白听着那些哭声，眼神很静。",
    "sec": 4.8,
-   "at": 26.7,
+   "at": 28.5,
    "clock": null,
    "time": "日",
-   "line": 42
+   "line": 43
   },
   {
    "kind": "shot",
    "scene": "EP021-SC002",
    "shot": "S11",
-   "desc": "中景：堂上只点两盏灯。摄政王与陈知白对坐，中间一张案。",
-   "sec": 4.8,
-   "at": 31.5,
+   "desc": "中景：堂上只点两盏灯。摄政王与陈知白对坐，中间一张案，案上两盏茶都没动。",
+   "sec": 8.4,
+   "at": 33.3,
    "clock": 21,
    "time": "夜",
-   "line": 51
+   "line": 52
   },
   {
    "kind": "shot",
@@ -151,10 +151,10 @@
    "shot": "S12",
    "desc": "近景：摄政王端起茶，没喝，眼睛盯着他。",
    "sec": 3.4,
-   "at": 36.3,
+   "at": 41.7,
    "clock": 21,
    "time": "夜",
-   "line": 56
+   "line": 60
   },
   {
    "kind": "shot",
@@ -162,10 +162,10 @@
    "shot": "S13",
    "desc": "特写：陈知白的心，漏跳了一拍。",
    "sec": 1.8,
-   "at": 39.7,
+   "at": 45.1,
    "clock": 21,
    "time": "夜",
-   "line": 62
+   "line": 66
   },
   {
    "kind": "shot",
@@ -173,18 +173,7 @@
    "shot": "S14",
    "desc": "近景：他笑了笑，从怀里摸出那半块玉，放在案上。",
    "sec": 2.6,
-   "at": 41.5,
-   "clock": 21,
-   "time": "夜",
-   "line": 67
-  },
-  {
-   "kind": "shot",
-   "scene": "EP021-SC002",
-   "shot": "S15",
-   "desc": "中景：摄政王拿起来，对着灯看。断口、龙纹、刻字，一样样看过去。",
-   "sec": 3.4,
-   "at": 44.1,
+   "at": 46.9,
    "clock": 21,
    "time": "夜",
    "line": 71
@@ -192,13 +181,24 @@
   {
    "kind": "shot",
    "scene": "EP021-SC002",
+   "shot": "S15",
+   "desc": "中景：摄政王拿起来，对着灯看。断口、龙纹、刻字，一样样看过去。",
+   "sec": 3.4,
+   "at": 49.5,
+   "clock": 21,
+   "time": "夜",
+   "line": 75
+  },
+  {
+   "kind": "shot",
+   "scene": "EP021-SC002",
    "shot": "S16",
    "desc": "近景：陈知白打断他，声音很轻。",
    "sec": 3.6,
-   "at": 47.5,
+   "at": 52.9,
    "clock": 21,
    "time": "夜",
-   "line": 78
+   "line": 83
   },
   {
    "kind": "shot",
@@ -206,24 +206,35 @@
    "shot": "S17",
    "desc": "特写：摄政王的手，停在玉上。",
    "sec": 2.6,
-   "at": 51.1,
+   "at": 56.5,
    "clock": 21,
    "time": "夜",
-   "line": 83
+   "line": 88
+  },
+  {
+   "kind": "shot",
+   "scene": "EP021-SC002",
+   "shot": "S18",
+   "desc": "中景：堂里静了很久。摄政王把玉推回案心，忽然问了一句。",
+   "sec": 11.7,
+   "at": 59.1,
+   "clock": 21,
+   "time": "夜",
+   "line": 92
   }
  ],
  "payoff": {
   "beats": [
    {
     "type": "反转/揭示",
-    "line": 65,
+    "line": 69,
     "text": "真正的考验来了。",
     "weight": 6
    }
   ],
   "types": 1,
-  "density": 6.7,
-  "max_gap_lines": 64,
+  "density": 5.1,
+  "max_gap_lines": 68,
   "first_third": 0,
   "last_third": 1,
   "score": 2.5
@@ -257,47 +268,45 @@
   "issues": []
  },
  "dialogue": {
-  "lines": 31,
-  "avg_chars": 7.3,
-  "max_chars": 20,
+  "lines": 43,
+  "avg_chars": 7.1,
+  "max_chars": 19,
   "long": [],
   "on_nose": [],
   "written": [],
   "repeats": [],
-  "static": [],
+  "static": [
+   {
+    "line": 97,
+    "text": "（陈知白看着他，没有立刻回答。）"
+   }
+  ],
   "characters": [
    {
     "name": "陈知白",
-    "lines": 18,
-    "chars": 119,
+    "lines": 21,
+    "chars": 139,
     "first": 19,
-    "last": 85
+    "last": 102
    },
    {
     "name": "摄政王",
-    "lines": 10,
-    "chars": 76,
+    "lines": 19,
+    "chars": 129,
     "first": 15,
-    "last": 76
+    "last": 103
    },
    {
     "name": "百姓乙",
     "lines": 1,
     "chars": 19,
-    "first": 39,
-    "last": 39
+    "first": 40,
+    "last": 40
    }
   ],
   "score": 15.0
  },
  "issues": [
-  {
-   "level": "warn",
-   "cat": "开场",
-   "line": 0,
-   "msg": "开头 4 行没有出现冲突/悬念词，前 3 秒可能抓不住人",
-   "fix": "把协议、钱、婚约、威胁或问题提到第一句"
-  },
   {
    "level": "warn",
    "cat": "结尾",
@@ -307,23 +316,30 @@
   },
   {
    "level": "info",
+   "cat": "开场",
+   "line": 0,
+   "msg": "钩子词出现在第 91 字，偏后",
+   "fix": "把钩子词压到前 60 字内"
+  },
+  {
+   "level": "info",
    "cat": "爽点",
    "line": 0,
-   "msg": "爽点类型只有 1 种，密度 6.7",
+   "msg": "爽点类型只有 1 种，密度 5.1",
    "fix": "中段补一次打脸/护短/身份揭示"
   },
   {
    "level": "info",
    "cat": "爽点",
    "line": 0,
-   "msg": "最长 64 行没有爽点，节奏可能塌",
+   "msg": "最长 68 行没有爽点，节奏可能塌",
    "fix": "在空档处加一个信息差或小反转"
   },
   {
    "level": "info",
    "cat": "节奏",
    "line": 0,
-   "msg": "估算 54s，明显短于目标 120s",
+   "msg": "估算 71s，明显短于目标 120s",
    "fix": "补一场信息场或把关键反应拉长"
   },
   {
@@ -332,12 +348,19 @@
    "line": 3,
    "msg": "场次「EP021-SC001」没有可识别的时间标识（上午/午后/夜…）",
    "fix": "在场景标题末尾补时间标识，例如「· 午后」"
+  },
+  {
+   "level": "info",
+   "cat": "表演",
+   "line": 97,
+   "msg": "静态动作：（陈知白看着他，没有立刻回答。）",
+   "fix": "给人物一个具体动作或空间变化"
   }
  ],
  "counts": {
   "error": 0,
-  "warn": 2,
-  "info": 4
+  "warn": 1,
+  "info": 6
  },
- "line_count": 88
+ "line_count": 106
 }

@@ -2,25 +2,25 @@
  "ep": "EP029",
  "doc": "剧本",
  "title": "新的开始",
- "score": 38.0,
+ "score": 48.5,
  "grade": "D",
  "structure": {
   "scenes": 2,
-  "shots": 16,
-  "est_sec": 52.8,
+  "shots": 19,
+  "est_sec": 76.0,
   "target_sec": 120.0,
-  "dialogue_lines": 28,
-  "dialogue_chars": 194,
+  "dialogue_lines": 46,
+  "dialogue_chars": 340,
   "action_chars": 0,
   "open_hook": {
-   "strength": "none",
-   "hit": "",
-   "text": "全景：茶馆里坐满了人，长条凳，粗瓷碗。台上说书人一拍醒木。 话说那陈知白，本是穷秀才，被诬陷舞弊，走投无路—— 中景：台下，一个青衫书生听得入神，茶都凉了。 近景：旁边的人凑过来。"
+   "strength": "weak",
+   "hit": "死",
+   "text": "全景：茶馆里坐满了人，长条凳，粗瓷碗。台上说书人一拍醒木。 话说那陈知白，本是穷秀才，被诬陷舞弊，走投无路—— 中景：台下一片叫好声，有人把铜钱扔上台。 他捡了件死人衣裳，假扮钦差"
   },
   "end_hook": {
    "strength": "none",
    "hit": "",
-   "text": "陈知白。 这次，是真的太子来了。 特写：陈知白的眼睛，慢慢睁大。 中景：马车继续往前。车帘外，是一片刚抽芽的麦田。"
+   "text": "你…… 三个月了。 你怎么不早说？ 想看你什么时候能发现。"
   }
  },
  "timeline": [
@@ -39,8 +39,8 @@
    "kind": "shot",
    "scene": "EP029-SC001",
    "shot": "S02",
-   "desc": "中景：台下，一个青衫书生听得入神，茶都凉了。",
-   "sec": 2.0,
+   "desc": "中景：台下一片叫好声，有人把铜钱扔上台。",
+   "sec": 6.0,
    "at": 4.0,
    "clock": null,
    "time": "日",
@@ -50,31 +50,31 @@
    "kind": "shot",
    "scene": "EP029-SC001",
    "shot": "S03",
-   "desc": "近景：旁边的人凑过来。",
-   "sec": 7.8,
-   "at": 6.0,
+   "desc": "近景：台下角落，一个青衫书生听得入神，茶都凉了，筷子停在半空。",
+   "sec": 2.0,
+   "at": 10.0,
    "clock": null,
    "time": "日",
-   "line": 11
+   "line": 14
   },
   {
    "kind": "shot",
    "scene": "EP029-SC001",
    "shot": "S04",
-   "desc": "中景：邻座追问。",
-   "sec": 2.2,
-   "at": 13.8,
+   "desc": "中景：旁边的人凑过来，压低声音。",
+   "sec": 7.8,
+   "at": 12.0,
    "clock": null,
    "time": "日",
-   "line": 17
+   "line": 16
   },
   {
    "kind": "shot",
    "scene": "EP029-SC001",
    "shot": "S05",
-   "desc": "近景：书生放下茶钱，起身走出去。",
-   "sec": 2.0,
-   "at": 16.0,
+   "desc": "近景：邻座追问。",
+   "sec": 2.2,
+   "at": 19.8,
    "clock": null,
    "time": "日",
    "line": 22
@@ -83,108 +83,108 @@
    "kind": "shot",
    "scene": "EP029-SC001",
    "shot": "S06",
-   "desc": "全景：街角，一辆不起眼的马车等着。车帘掀开一角。",
-   "sec": 2.0,
-   "at": 18.0,
+   "desc": "中景：台上，说书人一拍醒木，越说越起劲。",
+   "sec": 6.6,
+   "at": 22.0,
    "clock": null,
    "time": "日",
-   "line": 24
+   "line": 27
   },
   {
    "kind": "shot",
    "scene": "EP029-SC001",
    "shot": "S07",
-   "desc": "中景：书生走到车前，帘子掀开——沈照夜坐在里面。",
-   "sec": 3.4,
-   "at": 20.0,
-   "clock": null,
-   "time": "日",
-   "line": 26
-  },
-  {
-   "kind": "shot",
-   "scene": "EP029-SC001",
-   "shot": "S08",
-   "desc": "近景：陈知白爬上马车，在她身边坐下。",
-   "sec": 5.6,
-   "at": 23.4,
+   "desc": "特写：台下的书生，眉头皱起来。",
+   "sec": 2.0,
+   "at": 28.6,
    "clock": null,
    "time": "日",
    "line": 32
   },
   {
    "kind": "shot",
-   "scene": "EP029-SC002",
-   "shot": "S09",
-   "desc": "中景：马车驶出城门，车轮碾过青石板。",
-   "sec": 3.4,
-   "at": 29.0,
+   "scene": "EP029-SC001",
+   "shot": "S08",
+   "desc": "近景：他放下茶碗，开口，声音不大，却让前排几个人回过头。",
+   "sec": 1.8,
+   "at": 30.6,
    "clock": null,
    "time": "日",
-   "line": 41
+   "line": 34
   },
   {
    "kind": "shot",
-   "scene": "EP029-SC002",
-   "shot": "S10",
-   "desc": "近景：陈知白想了想。",
-   "sec": 3.2,
+   "scene": "EP029-SC001",
+   "shot": "S09",
+   "desc": "中景：满堂的人，都朝他看过来。",
+   "sec": 4.4,
    "at": 32.4,
    "clock": null,
    "time": "日",
-   "line": 49
+   "line": 39
   },
   {
    "kind": "shot",
-   "scene": "EP029-SC002",
+   "scene": "EP029-SC001",
+   "shot": "S10",
+   "desc": "近景：说书人愣了半天，随即笑了。",
+   "sec": 6.2,
+   "at": 36.8,
+   "clock": null,
+   "time": "日",
+   "line": 46
+  },
+  {
+   "kind": "shot",
+   "scene": "EP029-SC001",
    "shot": "S11",
-   "desc": "中景：沈照夜笑出声。",
+   "desc": "中景：他放下茶钱，起身，往外走。",
    "sec": 2.0,
-   "at": 35.6,
+   "at": 43.0,
+   "clock": null,
+   "time": "日",
+   "line": 53
+  },
+  {
+   "kind": "shot",
+   "scene": "EP029-SC001",
+   "shot": "S12",
+   "desc": "全景：街角，一辆不起眼的马车等着。车帘掀开一角。",
+   "sec": 2.0,
+   "at": 45.0,
    "clock": null,
    "time": "日",
    "line": 55
   },
   {
    "kind": "shot",
-   "scene": "EP029-SC002",
-   "shot": "S12",
-   "desc": "近景：陈知白看着她，眼神很软。",
-   "sec": 6.8,
-   "at": 37.6,
+   "scene": "EP029-SC001",
+   "shot": "S13",
+   "desc": "中景：书生走到车前，帘子掀开——沈照夜坐在里面，手里拿着一把团扇。",
+   "sec": 3.4,
+   "at": 47.0,
    "clock": null,
    "time": "日",
    "line": 57
   },
   {
    "kind": "shot",
-   "scene": "EP029-SC002",
-   "shot": "S13",
-   "desc": "特写：沈照夜忽然伸手，把他的手拉过来，按在自己小腹上。",
-   "sec": 2.0,
-   "at": 44.4,
-   "clock": null,
-   "time": "日",
-   "line": 65
-  },
-  {
-   "kind": "shot",
-   "scene": "EP029-SC002",
+   "scene": "EP029-SC001",
    "shot": "S14",
-   "desc": "近景：陈知白愣住。",
-   "sec": 2.4,
-   "at": 46.4,
+   "desc": "近景：陈知白爬上马车，在她身边坐下。",
+   "sec": 5.6,
+   "at": 50.4,
    "clock": null,
    "time": "日",
-   "line": 67
+   "line": 63
   },
   {
    "kind": "shot",
    "scene": "EP029-SC002",
    "shot": "S15",
-   "desc": "特写：陈知白的眼睛，慢慢睁大。",
-   "sec": 2.0,
-   "at": 48.8,
+   "desc": "中景：马车驶出城门，车轮碾过青石板，咯噔一下。",
+   "sec": 3.4,
+   "at": 56.0,
    "clock": null,
    "time": "日",
    "line": 72
@@ -193,54 +193,106 @@
    "kind": "shot",
    "scene": "EP029-SC002",
    "shot": "S16",
-   "desc": "中景：马车继续往前。车帘外，是一片刚抽芽的麦田。",
-   "sec": 2.0,
-   "at": 50.8,
+   "desc": "近景：陈知白想了想，认真地想。",
+   "sec": 3.2,
+   "at": 59.4,
    "clock": null,
    "time": "日",
-   "line": 74
+   "line": 80
+  },
+  {
+   "kind": "shot",
+   "scene": "EP029-SC002",
+   "shot": "S17",
+   "desc": "中景：沈照夜笑出声，笑得肩膀都在抖。",
+   "sec": 6.8,
+   "at": 62.6,
+   "clock": null,
+   "time": "日",
+   "line": 86
+  },
+  {
+   "kind": "shot",
+   "scene": "EP029-SC002",
+   "shot": "S18",
+   "desc": "特写：沈照夜忽然伸手，把他的手拉过来，按在自己小腹上。",
+   "sec": 2.4,
+   "at": 69.4,
+   "clock": null,
+   "time": "日",
+   "line": 94
+  },
+  {
+   "kind": "shot",
+   "scene": "EP029-SC002",
+   "shot": "S19",
+   "desc": "近景：陈知白愣住，眼睛慢慢睁大。",
+   "sec": 4.2,
+   "at": 71.8,
+   "clock": null,
+   "time": "日",
+   "line": 99
   }
  ],
  "payoff": {
-  "beats": [],
-  "types": 0,
-  "density": 0.0,
-  "max_gap_lines": 28,
-  "first_third": 0,
-  "last_third": 0,
-  "score": 0.0
+  "beats": [
+   {
+    "type": "危机/悬念",
+    "line": 11,
+    "text": "他捡了件死人衣裳，假扮钦差，一路唬到清河县！",
+    "weight": 5
+   },
+   {
+    "type": "危机/悬念",
+    "line": 29,
+    "text": "说到最后，那太子一怒，举起玉玺，把太后砸死在金銮殿上！",
+    "weight": 5
+   },
+   {
+    "type": "危机/悬念",
+    "line": 41,
+    "text": "太后没死。",
+    "weight": 5
+   }
+  ],
+  "types": 1,
+  "density": 11.8,
+  "max_gap_lines": 18,
+  "first_third": 1,
+  "last_third": 1,
+  "score": 6.5
  },
  "foreshadow": {
   "items": [
    {
     "motif": "车",
     "status": "跨集埋点",
-    "count": 15,
+    "count": 12,
     "first": {
-     "ep": "EP023",
-     "line": 80,
-     "text": "> 钩子：远处，一队仪仗缓缓而来。回京的车驾，到了。"
+     "ep": "EP024",
+     "line": 3,
+     "text": "## EP024-SC001 内 · 回京马车 · 日"
     },
     "last": {
      "ep": "EP030",
-     "line": 67,
-     "text": "**S14｜中景：两人走向马车。**"
+     "line": 7,
+     "text": "**S02｜中景：马车停在坡下。陈知白下车，手里托着半块玉，走得不急。**"
     },
     "current": [
      {
       "ep": "EP029",
-      "line": 24,
-      "text": "**S06｜全景：街角，一辆不起眼的马车等着。车帘掀开一角。**"
+      "line": 55,
+      "text": "**S12｜全景：街角，一辆不起眼的马车等着。车帘掀开一角。**"
      },
      {
       "ep": "EP029",
-      "line": 26,
-      "text": "**S07｜中景：书生走到车前，帘子掀开——沈照夜坐在里面。**"
+      "line": 57,
+      "text": "**S13｜中景：书生走到车前，帘子掀开——沈照夜坐在里面，手里拿着一把团扇。**"
      },
      {
       "ep": "EP029",
-      "line": 32,
-      "text": "**S08｜近景：陈知白爬上马车，在她身边坐下。**"
+      "line": 63,
+      "text": "**S14｜近景：陈知白爬上马车，在她身边坐下。**"
      }
     ]
    }
@@ -272,28 +324,28 @@
   "issues": []
  },
  "dialogue": {
-  "lines": 28,
-  "avg_chars": 6.9,
+  "lines": 46,
+  "avg_chars": 7.4,
   "max_chars": 25,
   "long": [],
   "on_nose": [
    {
-    "line": 20,
+    "line": 25,
     "text": "因为假得好听。",
     "word": "因为"
    },
    {
-    "line": 61,
+    "line": 90,
     "text": "因为可以和你一起微服私访。",
     "word": "因为"
    },
    {
-    "line": 62,
+    "line": 91,
     "text": "就因为这个？",
     "word": "因为"
    },
    {
-    "line": 63,
+    "line": 92,
     "text": "就因为这个。",
     "word": "因为"
    }
@@ -303,37 +355,30 @@
   "static": [],
   "characters": [
    {
-    "name": "陈知白",
-    "lines": 10,
-    "chars": 65,
-    "first": 29,
-    "last": 63
+    "name": "说书人",
+    "lines": 8,
+    "chars": 110,
+    "first": 7,
+    "last": 49
    },
    {
     "name": "沈照夜",
-    "lines": 12,
-    "chars": 59,
-    "first": 28,
-    "last": 70
+    "lines": 14,
+    "chars": 73,
+    "first": 59,
+    "last": 104
    },
    {
-    "name": "书生",
-    "lines": 3,
-    "chars": 33,
-    "first": 14,
-    "last": 20
+    "name": "陈知白",
+    "lines": 12,
+    "chars": 72,
+    "first": 60,
+    "last": 103
    }
   ],
   "score": 9.0
  },
  "issues": [
-  {
-   "level": "warn",
-   "cat": "开场",
-   "line": 0,
-   "msg": "开头 4 行没有出现冲突/悬念词，前 3 秒可能抓不住人",
-   "fix": "把协议、钱、婚约、威胁或问题提到第一句"
-  },
   {
    "level": "warn",
    "cat": "结尾",
@@ -342,24 +387,24 @@
    "fix": "最后一句改成问句、威胁、身份揭示或新人物进场"
   },
   {
-   "level": "warn",
-   "cat": "爽点",
+   "level": "info",
+   "cat": "开场",
    "line": 0,
-   "msg": "没有识别到明确的爽点/反转/身份/金钱兑现",
-   "fix": "至少加一个可见的得失或身份落差"
+   "msg": "钩子词出现在第 81 字，偏后",
+   "fix": "把钩子词压到前 60 字内"
   },
   {
    "level": "info",
    "cat": "爽点",
    "line": 0,
-   "msg": "最长 28 行没有爽点，节奏可能塌",
-   "fix": "在空档处加一个信息差或小反转"
+   "msg": "爽点类型只有 1 种，密度 11.8",
+   "fix": "中段补一次打脸/护短/身份揭示"
   },
   {
    "level": "info",
    "cat": "节奏",
    "line": 0,
-   "msg": "估算 53s，明显短于目标 120s",
+   "msg": "估算 76s，明显短于目标 120s",
    "fix": "补一场信息场或把关键反应拉长"
   },
   {
@@ -372,43 +417,43 @@
   {
    "level": "info",
    "cat": "台词",
-   "line": 20,
+   "line": 25,
    "msg": "解释性台词（因为）：人物在替观众说明动机",
    "fix": "删掉解释，改成动作或反问"
   },
   {
    "level": "info",
    "cat": "时间线",
-   "line": 39,
+   "line": 70,
    "msg": "场次「EP029-SC002」没有可识别的时间标识（上午/午后/夜…）",
    "fix": "在场景标题末尾补时间标识，例如「· 午后」"
   },
   {
    "level": "info",
    "cat": "台词",
-   "line": 61,
+   "line": 90,
    "msg": "解释性台词（因为）：人物在替观众说明动机",
    "fix": "删掉解释，改成动作或反问"
   },
   {
    "level": "info",
    "cat": "台词",
-   "line": 62,
+   "line": 91,
    "msg": "解释性台词（因为）：人物在替观众说明动机",
    "fix": "删掉解释，改成动作或反问"
   },
   {
    "level": "info",
    "cat": "台词",
-   "line": 63,
+   "line": 92,
    "msg": "解释性台词（因为）：人物在替观众说明动机",
    "fix": "删掉解释，改成动作或反问"
   }
  ],
  "counts": {
   "error": 0,
-  "warn": 3,
-  "info": 8
+  "warn": 1,
+  "info": 9
  },
- "line_count": 77
+ "line_count": 107
 }

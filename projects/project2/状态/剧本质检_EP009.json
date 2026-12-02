@@ -2,25 +2,25 @@
  "ep": "EP009",
  "doc": "剧本",
  "title": "青天",
- "score": 55.5,
+ "score": 52.5,
  "grade": "D",
  "structure": {
   "scenes": 2,
-  "shots": 16,
-  "est_sec": 67.2,
+  "shots": 18,
+  "est_sec": 97.4,
   "target_sec": 120.0,
-  "dialogue_lines": 28,
-  "dialogue_chars": 296,
+  "dialogue_lines": 51,
+  "dialogue_chars": 487,
   "action_chars": 0,
   "open_hook": {
-   "strength": "strong",
-   "hit": "跪下",
-   "text": "全景：百姓挤在衙门口，踮脚往里看，议论声嗡嗡的。 中景：赵文远被搀出来，阳光刺得他睁不开眼。他扑通跪下，磕头。 大人青天！大人是学生再生父母！ 近景：陈知白弯腰扶他，手指碰到他额上"
+   "strength": "none",
+   "hit": "",
+   "text": "全景：百姓挤在衙门口，踮脚往里看，议论声嗡嗡的。 真放人了？ 放了！一口气放了十个！ 我听说，是个年轻的钦差，一眼就看出那纸条是假的。"
   },
   "end_hook": {
    "strength": "none",
    "hit": "",
-   "text": "大人，下官愿意戴罪立功！下官知道一件大事！ 近景：陈知白回头。 说。 真正的钦差大人，三日后就到清河县！"
+   "text": "中景：他膝行两步，声音压到极低。 真正的钦差大人，三日后就到清河县。 他不是来找人的。 他是来收尸的。"
   }
  },
  "timeline": [
@@ -29,7 +29,7 @@
    "scene": "EP009-SC001",
    "shot": "S01",
    "desc": "全景：百姓挤在衙门口，踮脚往里看，议论声嗡嗡的。",
-   "sec": 2.0,
+   "sec": 6.8,
    "at": 0.0,
    "clock": null,
    "time": "日",
@@ -39,20 +39,9 @@
    "kind": "shot",
    "scene": "EP009-SC001",
    "shot": "S02",
-   "desc": "中景：赵文远被搀出来，阳光刺得他睁不开眼。他扑通跪下，磕头。",
-   "sec": 2.6,
-   "at": 2.0,
-   "clock": null,
-   "time": "日",
-   "line": 7
-  },
-  {
-   "kind": "shot",
-   "scene": "EP009-SC001",
-   "shot": "S03",
-   "desc": "近景：陈知白弯腰扶他，手指碰到他额上的伤。",
-   "sec": 8.0,
-   "at": 4.6,
+   "desc": "中景：赵文远被搀出来，阳光刺得他睁不开眼。他扑通跪下，磕头，磕得很响。",
+   "sec": 5.4,
+   "at": 6.8,
    "clock": null,
    "time": "日",
    "line": 11
@@ -60,24 +49,35 @@
   {
    "kind": "shot",
    "scene": "EP009-SC001",
-   "shot": "S04",
-   "desc": "特写：赵文远愣住，随即重重磕了三个头。",
-   "sec": 2.0,
-   "at": 12.6,
+   "shot": "S03",
+   "desc": "近景：陈知白弯腰扶他，手指碰到他额上的伤。",
+   "sec": 2.4,
+   "at": 12.2,
    "clock": null,
    "time": "日",
-   "line": 17
+   "line": 16
+  },
+  {
+   "kind": "shot",
+   "scene": "EP009-SC001",
+   "shot": "S04",
+   "desc": "特写：赵文远抬头，满脸是泪。",
+   "sec": 6.0,
+   "at": 14.6,
+   "clock": null,
+   "time": "日",
+   "line": 21
   },
   {
    "kind": "shot",
    "scene": "EP009-SC001",
    "shot": "S05",
-   "desc": "中景：陈知白看着他被人扶走，背影单薄。",
-   "sec": 4.6,
-   "at": 14.6,
+   "desc": "近景：赵文远愣住，随即重重磕了三个头，额头磕出红印。",
+   "sec": 4.4,
+   "at": 20.6,
    "clock": null,
    "time": "日",
-   "line": 19
+   "line": 27
   },
   {
    "kind": "shot",
@@ -85,21 +85,21 @@
    "shot": "S06",
    "desc": "全景：人群里有人喊了一嗓子。",
    "sec": 7.2,
-   "at": 19.2,
+   "at": 25.0,
    "clock": null,
    "time": "日",
-   "line": 25
+   "line": 33
   },
   {
    "kind": "shot",
    "scene": "EP009-SC001",
    "shot": "S07",
    "desc": "近景：陈知白转身上轿，帘子落下，遮住嘴角那点笑。",
-   "sec": 4.6,
-   "at": 26.4,
+   "sec": 6.4,
+   "at": 32.2,
    "clock": null,
    "time": "日",
-   "line": 31
+   "line": 39
   },
   {
    "kind": "shot",
@@ -107,65 +107,65 @@
    "shot": "S08",
    "desc": "中景：周德海跪在地上，不是行礼，是请罪。额头贴着地。",
    "sec": 6.8,
-   "at": 31.0,
+   "at": 38.6,
    "clock": null,
    "time": "日",
-   "line": 38
+   "line": 47
   },
   {
    "kind": "shot",
    "scene": "EP009-SC002",
    "shot": "S09",
    "desc": "近景：陈知白捏着茶盏的手，停了一下。",
-   "sec": 3.4,
-   "at": 37.8,
+   "sec": 9.2,
+   "at": 45.4,
    "clock": null,
    "time": "日",
-   "line": 44
+   "line": 53
   },
   {
    "kind": "shot",
    "scene": "EP009-SC002",
    "shot": "S10",
    "desc": "特写：周德海从怀里摸出一块铜牌，双手举过头顶。",
-   "sec": 2.0,
-   "at": 41.2,
+   "sec": 2.8,
+   "at": 54.6,
    "clock": null,
    "time": "日",
-   "line": 49
+   "line": 60
   },
   {
    "kind": "shot",
    "scene": "EP009-SC002",
    "shot": "S11",
    "desc": "近景：陈知白接过。铜牌冰凉，边角磨得发亮。",
-   "sec": 2.2,
-   "at": 43.2,
+   "sec": 4.4,
+   "at": 57.4,
    "clock": null,
    "time": "日",
-   "line": 51
+   "line": 64
   },
   {
    "kind": "shot",
    "scene": "EP009-SC002",
    "shot": "S12",
-   "desc": "特写：铜牌背面刻着一行小字——「清河县令周德海，协办会试，听候调遣」。",
-   "sec": 2.0,
-   "at": 45.4,
+   "desc": "特写：铜牌背面刻着一行小字——“清河县令周德海，协办会试，听候调遣”。",
+   "sec": 4.8,
+   "at": 61.8,
    "clock": null,
    "time": "日",
-   "line": 56
+   "line": 70
   },
   {
    "kind": "shot",
    "scene": "EP009-SC002",
    "shot": "S13",
-   "desc": "中景：陈知白把铜牌收进袖里，指尖还在发凉。",
-   "sec": 6.8,
-   "at": 47.4,
+   "desc": "中景：周德海伏得更低，声音发抖。",
+   "sec": 5.2,
+   "at": 66.6,
    "clock": null,
    "time": "日",
-   "line": 58
+   "line": 76
   },
   {
    "kind": "shot",
@@ -173,32 +173,54 @@
    "shot": "S14",
    "desc": "特写：陈知白握紧铜牌，指节泛白。",
    "sec": 2.8,
-   "at": 54.2,
+   "at": 71.8,
    "clock": null,
    "time": "日",
-   "line": 63
+   "line": 82
   },
   {
    "kind": "shot",
    "scene": "EP009-SC002",
    "shot": "S15",
-   "desc": "中景：他起身，走到窗边，背对周德海。",
-   "sec": 7.0,
-   "at": 57.0,
+   "desc": "近景：陈知白的手，在半空停住。屋里静得能听见茶汤晃动。",
+   "sec": 3.0,
+   "at": 74.6,
    "clock": null,
    "time": "日",
-   "line": 69
+   "line": 87
   },
   {
    "kind": "shot",
    "scene": "EP009-SC002",
    "shot": "S16",
-   "desc": "近景：陈知白回头。",
-   "sec": 3.2,
-   "at": 64.0,
+   "desc": "中景：他起身，走到窗边，背对周德海。",
+   "sec": 8.8,
+   "at": 77.6,
    "clock": null,
    "time": "日",
-   "line": 74
+   "line": 93
+  },
+  {
+   "kind": "shot",
+   "scene": "EP009-SC002",
+   "shot": "S17",
+   "desc": "近景：陈知白回头。",
+   "sec": 5.4,
+   "at": 86.4,
+   "clock": null,
+   "time": "日",
+   "line": 99
+  },
+  {
+   "kind": "shot",
+   "scene": "EP009-SC002",
+   "shot": "S18",
+   "desc": "中景：他膝行两步，声音压到极低。",
+   "sec": 5.6,
+   "at": 91.8,
+   "clock": null,
+   "time": "日",
+   "line": 106
   }
  ],
  "payoff": {
@@ -206,58 +228,70 @@
    {
     "type": "偏爱/护短",
     "line": 14,
-    "text": "大人，学生这条命，是您给的。",
+    "text": "学生这条命，是您从牢里捞出来的！",
     "weight": 7
    },
    {
     "type": "偏爱/护短",
-    "line": 15,
-    "text": "命是你自己的。本官只是把纸条翻了个面。",
+    "line": 23,
+    "text": "大人，学生这条命，往后就是您的。",
     "weight": 7
    },
    {
     "type": "偏爱/护短",
-    "line": 42,
+    "line": 24,
+    "text": "命是你自己的。",
+    "weight": 7
+   },
+   {
+    "type": "偏爱/护短",
+    "line": 30,
+    "text": "一张纸，能要人的命。",
+    "weight": 7
+   },
+   {
+    "type": "偏爱/护短",
+    "line": 31,
+    "text": "一张纸，也能救人的命。",
+    "weight": 7
+   },
+   {
+    "type": "偏爱/护短",
+    "line": 51,
     "text": "去年科举舞弊案……是上面的人让办的。下官只是奉命，抓几个替罪羊……",
     "weight": 7
    },
    {
     "type": "偏爱/护短",
-    "line": 54,
+    "line": 68,
     "text": "诬陷我的人，来自兵部。",
     "weight": 7
    },
    {
     "type": "危机/悬念",
-    "line": 61,
+    "line": 91,
+    "text": "所以我该死。",
+    "weight": 5
+   },
+   {
+    "type": "危机/悬念",
+    "line": 96,
     "text": "因为……那些书生，都是寒门。没背景，没靠山，死了也没人问。",
     "weight": 5
    },
    {
     "type": "反转/揭示",
-    "line": 65,
-    "text": "原来如此。",
-    "weight": 6
-   },
-   {
-    "type": "危机/悬念",
-    "line": 67,
-    "text": "所以我该死。",
-    "weight": 5
-   },
-   {
-    "type": "反转/揭示",
-    "line": 77,
-    "text": "真正的钦差大人，三日后就到清河县！",
+    "line": 108,
+    "text": "真正的钦差大人，三日后就到清河县。",
     "weight": 6
    }
   ],
   "types": 3,
-  "density": 44.6,
-  "max_gap_lines": 27,
-  "first_third": 0,
-  "last_third": 6,
-  "score": 11.5
+  "density": 40.0,
+  "max_gap_lines": 23,
+  "first_third": 1,
+  "last_third": 5,
+  "score": 13.5
  },
  "foreshadow": {
   "items": [],
@@ -288,51 +322,65 @@
   "issues": []
  },
  "dialogue": {
-  "lines": 28,
-  "avg_chars": 10.6,
+  "lines": 51,
+  "avg_chars": 9.5,
   "max_chars": 27,
   "long": [],
   "on_nose": [
    {
-    "line": 61,
-    "text": "因为……那些书生，都是寒门。没背景，没靠山，死了也没人问。",
-    "word": "因为"
-   },
-   {
-    "line": 67,
+    "line": 91,
     "text": "所以我该死。",
     "word": "所以"
+   },
+   {
+    "line": 96,
+    "text": "因为……那些书生，都是寒门。没背景，没靠山，死了也没人问。",
+    "word": "因为"
    }
   ],
   "written": [],
-  "repeats": [],
+  "repeats": [
+   {
+    "line": 31,
+    "prev": 30,
+    "ratio": 0.82,
+    "text": "一张纸，也能救人的命。"
+   }
+  ],
   "static": [],
   "characters": [
    {
-    "name": "陈知白",
-    "lines": 17,
-    "chars": 135,
-    "first": 13,
-    "last": 76
+    "name": "周德海",
+    "lines": 15,
+    "chars": 186,
+    "first": 49,
+    "last": 110
    },
    {
-    "name": "周德海",
-    "lines": 6,
-    "chars": 101,
-    "first": 40,
-    "last": 77
+    "name": "陈知白",
+    "lines": 24,
+    "chars": 169,
+    "first": 18,
+    "last": 102
    },
    {
     "name": "赵文远",
-    "lines": 2,
-    "chars": 24,
-    "first": 9,
-    "last": 14
+    "lines": 6,
+    "chars": 62,
+    "first": 13,
+    "last": 31
    }
   ],
-  "score": 12.0
+  "score": 10.0
  },
  "issues": [
+  {
+   "level": "warn",
+   "cat": "开场",
+   "line": 0,
+   "msg": "开头 4 行没有出现冲突/悬念词，前 3 秒可能抓不住人",
+   "fix": "把协议、钱、婚约、威胁或问题提到第一句"
+  },
   {
    "level": "warn",
    "cat": "结尾",
@@ -341,18 +389,11 @@
    "fix": "最后一句改成问句、威胁、身份揭示或新人物进场"
   },
   {
-   "level": "info",
-   "cat": "爽点",
-   "line": 0,
-   "msg": "最长 27 行没有爽点，节奏可能塌",
-   "fix": "在空档处加一个信息差或小反转"
-  },
-  {
-   "level": "info",
-   "cat": "节奏",
-   "line": 0,
-   "msg": "估算 67s，明显短于目标 120s",
-   "fix": "补一场信息场或把关键反应拉长"
+   "level": "warn",
+   "cat": "台词",
+   "line": 31,
+   "msg": "与上一句（第 30 行）重复度 82%",
+   "fix": "删一句或改成推进信息"
   },
   {
    "level": "info",
@@ -364,29 +405,29 @@
   {
    "level": "info",
    "cat": "时间线",
-   "line": 36,
+   "line": 45,
    "msg": "场次「EP009-SC002」没有可识别的时间标识（上午/午后/夜…）",
    "fix": "在场景标题末尾补时间标识，例如「· 午后」"
   },
   {
    "level": "info",
    "cat": "台词",
-   "line": 61,
-   "msg": "解释性台词（因为）：人物在替观众说明动机",
+   "line": 91,
+   "msg": "解释性台词（所以）：人物在替观众说明动机",
    "fix": "删掉解释，改成动作或反问"
   },
   {
    "level": "info",
    "cat": "台词",
-   "line": 67,
-   "msg": "解释性台词（所以）：人物在替观众说明动机",
+   "line": 96,
+   "msg": "解释性台词（因为）：人物在替观众说明动机",
    "fix": "删掉解释，改成动作或反问"
   }
  ],
  "counts": {
   "error": 0,
-  "warn": 1,
-  "info": 6
+  "warn": 3,
+  "info": 4
  },
- "line_count": 80
+ "line_count": 113
 }

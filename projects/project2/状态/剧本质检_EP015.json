@@ -2,25 +2,25 @@
  "ep": "EP015",
  "doc": "剧本",
  "title": "审周德海",
- "score": 63.5,
+ "score": 68.5,
  "grade": "C",
  "structure": {
   "scenes": 1,
-  "shots": 16,
-  "est_sec": 66.6,
+  "shots": 18,
+  "est_sec": 85.4,
   "target_sec": 120.0,
-  "dialogue_lines": 29,
-  "dialogue_chars": 314,
-  "action_chars": 0,
+  "dialogue_lines": 42,
+  "dialogue_chars": 399,
+  "action_chars": 9,
   "open_hook": {
    "strength": "none",
    "hit": "",
-   "text": "全景：堂鼓三响。百姓挤满堂下，水火棍两列排开，「肃静」牌立在案前。 中景：周德海跪在堂中，官帽歪了，青袍上全是褶。 周德海，你可知罪？ 大人，下官冤枉……"
+   "text": "全景：堂鼓三响。百姓挤满堂下，水火棍两列排开，“肃静”牌立在案前。 中景：周德海跪在堂中，官帽歪了，青袍上全是褶，膝盖下的薄垫被人踢到一边。 周德海，你可知罪？ 大人，下官冤枉……"
   },
   "end_hook": {
    "strength": "strong",
    "hit": "明天",
-   "text": "暂押大牢，待查明真相，再行处置。 特写：夜深。堂上只剩他一人，半块玉放在案上，烛光里断口泛白。 明天。 要么是太子，要么是死囚。"
+   "text": "（话没说完，被拖了出去。） 全景：夜深。堂上只剩他一人，半块玉放在案上，烛光里断口泛白。 明天。 要么是太子，要么是死囚。"
   }
  },
  "timeline": [
@@ -28,7 +28,7 @@
    "kind": "shot",
    "scene": "EP015-SC001",
    "shot": "S01",
-   "desc": "全景：堂鼓三响。百姓挤满堂下，水火棍两列排开，「肃静」牌立在案前。",
+   "desc": "全景：堂鼓三响。百姓挤满堂下，水火棍两列排开，“肃静”牌立在案前。",
    "sec": 2.0,
    "at": 0.0,
    "clock": null,
@@ -39,7 +39,7 @@
    "kind": "shot",
    "scene": "EP015-SC001",
    "shot": "S02",
-   "desc": "中景：周德海跪在堂中，官帽歪了，青袍上全是褶。",
+   "desc": "中景：周德海跪在堂中，官帽歪了，青袍上全是褶，膝盖下的薄垫被人踢到一边。",
    "sec": 2.6,
    "at": 2.0,
    "clock": null,
@@ -50,8 +50,8 @@
    "kind": "shot",
    "scene": "EP015-SC001",
    "shot": "S03",
-   "desc": "近景：陈知白手一扬，一叠纸摔在他面前。",
-   "sec": 4.4,
+   "desc": "近景：陈知白手一扬，一叠纸摔在他面前，纸页散开，铺了一地。",
+   "sec": 6.2,
    "at": 4.6,
    "clock": null,
    "time": "日",
@@ -61,97 +61,86 @@
    "kind": "shot",
    "scene": "EP015-SC001",
    "shot": "S04",
-   "desc": "特写：纸页散开，密密写着供词、名字、日期。",
-   "sec": 2.8,
-   "at": 9.0,
+   "desc": "特写：纸页上密密写着供词、名字、日期。周德海的手指，抖得纸页哗哗响。",
+   "sec": 2.6,
+   "at": 10.8,
    "clock": null,
    "time": "日",
-   "line": 16
+   "line": 18
   },
   {
    "kind": "shot",
    "scene": "EP015-SC001",
    "shot": "S05",
-   "desc": "中景：周德海捡起一张，手抖得纸页哗哗响。",
-   "sec": 2.6,
-   "at": 11.8,
+   "desc": "近景：陈知白起身，缓步走下堂阶。",
+   "sec": 4.4,
+   "at": 13.4,
    "clock": null,
    "time": "日",
-   "line": 21
+   "line": 23
   },
   {
    "kind": "shot",
    "scene": "EP015-SC001",
    "shot": "S06",
-   "desc": "近景：陈知白起身，缓步走下堂阶。",
-   "sec": 2.8,
-   "at": 14.4,
+   "desc": "特写：周德海的脸，彻底白了。",
+   "sec": 3.2,
+   "at": 17.8,
    "clock": null,
    "time": "日",
-   "line": 26
+   "line": 28
   },
   {
    "kind": "shot",
    "scene": "EP015-SC001",
    "shot": "S07",
-   "desc": "特写：周德海的脸，彻底白了。",
-   "sec": 3.2,
-   "at": 17.2,
+   "desc": "中景：陈知白停在他面前，影子罩住他。",
+   "sec": 6.8,
+   "at": 21.0,
    "clock": null,
    "time": "日",
-   "line": 30
+   "line": 33
   },
   {
    "kind": "shot",
    "scene": "EP015-SC001",
    "shot": "S08",
-   "desc": "中景：陈知白停在他面前，影子罩住他。",
-   "sec": 6.8,
-   "at": 20.4,
+   "desc": "特写：陈知白俯身，声音低得只有两人能听见。",
+   "sec": 1.5,
+   "at": 27.8,
    "clock": null,
    "time": "日",
-   "line": 34
+   "line": 38
   },
   {
    "kind": "shot",
    "scene": "EP015-SC001",
    "shot": "S09",
-   "desc": "特写：陈知白俯身，声音低得只有两人能听见。",
-   "sec": 1.5,
-   "at": 27.2,
+   "desc": "近景：周德海整个人瘫下去，像一袋卸了口的米。",
+   "sec": 7.8,
+   "at": 29.3,
    "clock": null,
    "time": "日",
-   "line": 39
+   "line": 42
   },
   {
    "kind": "shot",
    "scene": "EP015-SC001",
    "shot": "S10",
-   "desc": "近景：周德海整个人瘫下去，像一袋卸了口的米。",
-   "sec": 7.8,
-   "at": 28.7,
+   "desc": "中景：陈知白直起身，转面向堂下百姓。",
+   "sec": 1.8,
+   "at": 37.1,
    "clock": null,
    "time": "日",
-   "line": 43
+   "line": 49
   },
   {
    "kind": "shot",
    "scene": "EP015-SC001",
    "shot": "S11",
-   "desc": "中景：陈知白直起身，转面向堂下百姓。",
-   "sec": 1.5,
-   "at": 36.5,
-   "clock": null,
-   "time": "日",
-   "line": 50
-  },
-  {
-   "kind": "shot",
-   "scene": "EP015-SC001",
-   "shot": "S12",
    "desc": "近景：周德海抬起头，眼神发直。",
    "sec": 8.2,
-   "at": 38.0,
+   "at": 38.9,
    "clock": null,
    "time": "日",
    "line": 54
@@ -159,80 +148,125 @@
   {
    "kind": "shot",
    "scene": "EP015-SC001",
-   "shot": "S13",
+   "shot": "S12",
    "desc": "特写：陈知白袖中的手，攥成了拳。",
-   "sec": 7.6,
-   "at": 46.2,
+   "sec": 7.0,
+   "at": 47.1,
    "clock": null,
    "time": "日",
-   "line": 59
+   "line": 61
+  },
+  {
+   "kind": "shot",
+   "scene": "EP015-SC001",
+   "shot": "S13",
+   "desc": "全景：堂下炸了锅。百姓往前挤，被衙役用棍子拦住。",
+   "sec": 8.4,
+   "at": 54.1,
+   "clock": null,
+   "time": "日",
+   "line": 70
   },
   {
    "kind": "shot",
    "scene": "EP015-SC001",
    "shot": "S14",
-   "desc": "全景：堂下炸了锅。百姓往前挤，被衙役用棍子拦住。",
-   "sec": 4.8,
-   "at": 53.8,
+   "desc": "近景：陈知白抬起手，堂下渐渐静下来。",
+   "sec": 5.0,
+   "at": 62.5,
    "clock": null,
    "time": "日",
-   "line": 67
+   "line": 77
   },
   {
    "kind": "shot",
    "scene": "EP015-SC001",
    "shot": "S15",
-   "desc": "中景：陈知白抬手，堂下渐渐静下来。",
-   "sec": 5.6,
-   "at": 58.6,
+   "desc": "特写：堂下死一般的静。有人悄悄往后退了一步。",
+   "sec": 2.0,
+   "at": 67.5,
    "clock": null,
    "time": "日",
-   "line": 73
+   "line": 83
   },
   {
    "kind": "shot",
    "scene": "EP015-SC001",
    "shot": "S16",
-   "desc": "特写：夜深。堂上只剩他一人，半块玉放在案上，烛光里断口泛白。",
-   "sec": 2.4,
-   "at": 64.2,
+   "desc": "中景：陈知白转身，回到案后。",
+   "sec": 6.2,
+   "at": 69.5,
    "clock": null,
    "time": "日",
-   "line": 78
+   "line": 85
+  },
+  {
+   "kind": "shot",
+   "scene": "EP015-SC001",
+   "shot": "S17",
+   "desc": "近景：周德海被两个衙役拖起来，忽然回头，声音撕裂。",
+   "sec": 7.3,
+   "at": 75.7,
+   "clock": null,
+   "time": "日",
+   "line": 91
+  },
+  {
+   "kind": "shot",
+   "scene": "EP015-SC001",
+   "shot": "S18",
+   "desc": "全景：夜深。堂上只剩他一人，半块玉放在案上，烛光里断口泛白。",
+   "sec": 2.4,
+   "at": 83.0,
+   "clock": null,
+   "time": "日",
+   "line": 97
   }
  ],
  "payoff": {
   "beats": [
    {
     "type": "危机/悬念",
-    "line": 14,
-    "text": "去年科举，你冤枉寒门书生十二人。其中三人，死于狱中。",
+    "line": 15,
+    "text": "其中三人，死于狱中。",
+    "weight": 5
+   },
+   {
+    "type": "危机/悬念",
+    "line": 16,
+    "text": "死的时候，嘴里塞着纸。",
     "weight": 5
    },
    {
     "type": "反转/揭示",
-    "line": 48,
+    "line": 47,
     "text": "大人！下官愿意戴罪立功！下官知道太后的秘密！",
     "weight": 6
    },
    {
     "type": "偏爱/护短",
-    "line": 62,
+    "line": 64,
     "text": "一张纸条，一条人命。",
     "weight": 7
    },
    {
     "type": "危机/悬念",
-    "line": 81,
+    "line": 68,
+    "text": "关到死，或者，弄死。",
+    "weight": 5
+   },
+   {
+    "type": "危机/悬念",
+    "line": 100,
     "text": "要么是太子，要么是死囚。",
     "weight": 5
    }
   ],
   "types": 3,
-  "density": 20.7,
-  "max_gap_lines": 34,
+  "density": 23.2,
+  "max_gap_lines": 32,
   "first_third": 0,
-  "last_third": 3,
+  "last_third": 4,
   "score": 11.5
  },
  "foreshadow": {
@@ -240,22 +274,22 @@
    {
     "motif": "房",
     "status": "跨集埋点",
-    "count": 22,
+    "count": 21,
     "first": {
      "ep": "EP005",
-     "line": 77,
+     "line": 106,
      "text": "陈知白：本官累了。客房在哪？"
     },
     "last": {
-     "ep": "EP019",
-     "line": 50,
-     "text": "**S11｜中景：陈知白起身，在牢房里踱了两步。**"
+     "ep": "EP022",
+     "line": 100,
+     "text": "> 钩子：他转身往牢房走，只说了一句——“带路。”"
     },
     "current": [
      {
       "ep": "EP015",
-      "line": 28,
-      "text": "陈知白：你书房暗格里，那箱银票，从何而来？"
+      "line": 25,
+      "text": "陈知白：你书房西墙，第三块砖是空的。"
      }
     ]
    }
@@ -287,9 +321,9 @@
   "issues": []
  },
  "dialogue": {
-  "lines": 29,
-  "avg_chars": 10.8,
-  "max_chars": 25,
+  "lines": 42,
+  "avg_chars": 9.5,
+  "max_chars": 22,
   "long": [],
   "on_nose": [],
   "written": [],
@@ -297,25 +331,25 @@
   "static": [],
   "characters": [
    {
-    "name": "陈知白",
+    "name": "周德海",
     "lines": 17,
-    "chars": 155,
-    "first": 9,
-    "last": 81
+    "chars": 184,
+    "first": 10,
+    "last": 94
    },
    {
-    "name": "周德海",
-    "lines": 9,
-    "chars": 135,
-    "first": 10,
-    "last": 65
+    "name": "陈知白",
+    "lines": 21,
+    "chars": 173,
+    "first": 9,
+    "last": 100
    },
    {
     "name": "百姓丙",
     "lines": 1,
-    "chars": 10,
-    "first": 71,
-    "last": 71
+    "chars": 15,
+    "first": 74,
+    "last": 74
    }
   ],
   "score": 15.0
@@ -332,15 +366,8 @@
    "level": "info",
    "cat": "爽点",
    "line": 0,
-   "msg": "最长 34 行没有爽点，节奏可能塌",
+   "msg": "最长 32 行没有爽点，节奏可能塌",
    "fix": "在空档处加一个信息差或小反转"
-  },
-  {
-   "level": "info",
-   "cat": "节奏",
-   "line": 0,
-   "msg": "估算 67s，明显短于目标 120s",
-   "fix": "补一场信息场或把关键反应拉长"
   },
   {
    "level": "info",
@@ -353,7 +380,7 @@
  "counts": {
   "error": 0,
   "warn": 1,
-  "info": 3
+  "info": 2
  },
- "line_count": 84
+ "line_count": 103
 }

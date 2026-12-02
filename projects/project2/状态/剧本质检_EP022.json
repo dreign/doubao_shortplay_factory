@@ -2,25 +2,25 @@
  "ep": "EP022",
  "doc": "剧本",
  "title": "周德海的结局",
- "score": 45.0,
+ "score": 58.0,
  "grade": "D",
  "structure": {
-  "scenes": 2,
-  "shots": 17,
-  "est_sec": 61.5,
+  "scenes": 1,
+  "shots": 20,
+  "est_sec": 85.8,
   "target_sec": 120.0,
-  "dialogue_lines": 27,
-  "dialogue_chars": 245,
+  "dialogue_lines": 42,
+  "dialogue_chars": 353,
   "action_chars": 0,
   "open_hook": {
    "strength": "none",
    "hit": "",
-   "text": "全景：城外人喊马嘶。太后的兵马撞上摄政王的军阵，尘土卷到半空。 中景：一队溃兵往城里跑，丢盔弃甲。 近景：县衙后门，一个胖身影挤出来，怀里抱着包袱，官帽都扔了。 中景：周德海刚跑出"
+   "text": "全景：城外人喊马嘶。太后的兵马撞上摄政王的军阵，尘土卷到半空。 中景：一队溃兵往城里跑，丢盔弃甲，有人把刀扔了，跑得比谁都快。 近景：县衙后门，一个胖身影挤出来，怀里抱着包袱，官帽"
   },
   "end_hook": {
    "strength": "none",
    "hit": "",
-   "text": "你不会。 为什么？ 因为你是骗子，不是恶人。 骗子骗人，是为了活。恶人害人，是为了爽。"
+   "text": "中景：沈照夜的剑，从他背后穿了过去。周德海低头，看见胸口的剑尖。 我……我只是…… 你只是，数银子。 全景：周德海倒下，眼睛还睁着。青砖墙上，溅开一朵红花。陈知白站在原地，没有动。"
   }
  },
  "timeline": [
@@ -39,7 +39,7 @@
    "kind": "shot",
    "scene": "EP022-SC001",
    "shot": "S02",
-   "desc": "中景：一队溃兵往城里跑，丢盔弃甲。",
+   "desc": "中景：一队溃兵往城里跑，丢盔弃甲，有人把刀扔了，跑得比谁都快。",
    "sec": 2.0,
    "at": 2.0,
    "clock": null,
@@ -50,7 +50,7 @@
    "kind": "shot",
    "scene": "EP022-SC001",
    "shot": "S03",
-   "desc": "近景：县衙后门，一个胖身影挤出来，怀里抱着包袱，官帽都扔了。",
+   "desc": "近景：县衙后门，一个胖身影挤出来，怀里抱着包袱，官帽都扔了，头上只剩一顶软巾。",
    "sec": 2.0,
    "at": 4.0,
    "clock": null,
@@ -61,7 +61,7 @@
    "kind": "shot",
    "scene": "EP022-SC001",
    "shot": "S04",
-   "desc": "中景：周德海刚跑出巷口，一把剑横在面前。",
+   "desc": "中景：周德海刚跑出巷口，一把剑横在面前，剑身上还沾着灰。",
    "sec": 2.0,
    "at": 6.0,
    "clock": null,
@@ -84,7 +84,7 @@
    "scene": "EP022-SC001",
    "shot": "S06",
    "desc": "近景：周德海后退一步，包袱掉在地上，银票散了一地。",
-   "sec": 8.8,
+   "sec": 4.8,
    "at": 9.5,
    "clock": null,
    "time": "日",
@@ -95,8 +95,8 @@
    "scene": "EP022-SC001",
    "shot": "S07",
    "desc": "中景：她往前走一步，剑尖抬起。",
-   "sec": 6.0,
-   "at": 18.3,
+   "sec": 11.2,
+   "at": 14.3,
    "clock": null,
    "time": "日",
    "line": 23
@@ -106,11 +106,11 @@
    "scene": "EP022-SC001",
    "shot": "S08",
    "desc": "特写：周德海的脸，抖得不成样子。",
-   "sec": 6.6,
-   "at": 24.3,
+   "sec": 6.4,
+   "at": 25.5,
    "clock": null,
    "time": "日",
-   "line": 28
+   "line": 33
   },
   {
    "kind": "shot",
@@ -118,18 +118,7 @@
    "shot": "S09",
    "desc": "近景：剑尖抵住他的喉咙。",
    "sec": 2.8,
-   "at": 30.9,
-   "clock": null,
-   "time": "日",
-   "line": 34
-  },
-  {
-   "kind": "shot",
-   "scene": "EP022-SC001",
-   "shot": "S10",
-   "desc": "特写：周德海张嘴，还想说什么。",
-   "sec": 4.6,
-   "at": 33.7,
+   "at": 31.9,
    "clock": null,
    "time": "日",
    "line": 40
@@ -137,115 +126,212 @@
   {
    "kind": "shot",
    "scene": "EP022-SC001",
-   "shot": "S11",
-   "desc": "中景：剑光一闪。青砖墙上，溅开一朵红花。",
-   "sec": 2.0,
-   "at": 38.3,
+   "shot": "S10",
+   "desc": "特写：周德海张嘴，还想说什么。",
+   "sec": 4.6,
+   "at": 34.7,
    "clock": null,
    "time": "日",
-   "line": 45
+   "line": 46
   },
   {
    "kind": "shot",
    "scene": "EP022-SC001",
-   "shot": "S12",
-   "desc": "近景：周德海倒下，眼睛还睁着。",
-   "sec": 2.0,
-   "at": 40.3,
-   "clock": null,
-   "time": "日",
-   "line": 47
-  },
-  {
-   "kind": "shot",
-   "scene": "EP022-SC002",
-   "shot": "S13",
-   "desc": "中景：陈知白站在门口，看着院里。沈照夜正在擦剑。",
-   "sec": 1.6,
-   "at": 42.3,
+   "shot": "S11",
+   "desc": "中景：剑尖往前一送，停在他喉结上方，没有刺下去。",
+   "sec": 6.8,
+   "at": 39.3,
    "clock": null,
    "time": "日",
    "line": 51
   },
   {
    "kind": "shot",
-   "scene": "EP022-SC002",
+   "scene": "EP022-SC001",
+   "shot": "S12",
+   "desc": "特写：周德海的眼泪鼻涕一起下来。",
+   "sec": 7.0,
+   "at": 46.1,
+   "clock": null,
+   "time": "日",
+   "line": 58
+  },
+  {
+   "kind": "shot",
+   "scene": "EP022-SC001",
+   "shot": "S13",
+   "desc": "近景：沈照夜的剑，停住了。",
+   "sec": 1.5,
+   "at": 53.1,
+   "clock": null,
+   "time": "日",
+   "line": 64
+  },
+  {
+   "kind": "shot",
+   "scene": "EP022-SC001",
    "shot": "S14",
-   "desc": "近景：她抬起头，剑上的红擦在布上，一道一道。",
-   "sec": 5.6,
-   "at": 43.9,
+   "desc": "中景：周德海像抓住了最后一根稻草，语速极快。",
+   "sec": 6.8,
+   "at": 54.6,
    "clock": null,
    "time": "日",
-   "line": 57
+   "line": 68
   },
   {
    "kind": "shot",
-   "scene": "EP022-SC002",
+   "scene": "EP022-SC001",
    "shot": "S15",
-   "desc": "特写：她把剑收回鞘里，看向他。",
+   "desc": "特写：巷口，一个人影站住了。",
    "sec": 2.0,
-   "at": 49.5,
+   "at": 61.4,
    "clock": null,
    "time": "日",
-   "line": 62
+   "line": 74
   },
   {
    "kind": "shot",
-   "scene": "EP022-SC002",
+   "scene": "EP022-SC001",
    "shot": "S16",
-   "desc": "中景：陈知白沉默很久。",
-   "sec": 3.6,
-   "at": 51.5,
+   "desc": "近景：陈知白站在巷口，一身太子常服，脸上什么表情都没有。",
+   "sec": 2.0,
+   "at": 63.4,
    "clock": null,
    "time": "日",
-   "line": 66
+   "line": 76
   },
   {
    "kind": "shot",
-   "scene": "EP022-SC002",
+   "scene": "EP022-SC001",
    "shot": "S17",
-   "desc": "近景：沈照夜笑了，笑得很淡。",
-   "sec": 6.4,
-   "at": 55.1,
+   "desc": "中景：陈知白走过来，一步一步，走得很慢。",
+   "sec": 14.4,
+   "at": 65.4,
    "clock": null,
    "time": "日",
-   "line": 72
+   "line": 81
+  },
+  {
+   "kind": "shot",
+   "scene": "EP022-SC001",
+   "shot": "S18",
+   "desc": "特写：周德海的嘴张着，说不出话。",
+   "sec": 2.0,
+   "at": 79.8,
+   "clock": null,
+   "time": "日",
+   "line": 91
+  },
+  {
+   "kind": "shot",
+   "scene": "EP022-SC001",
+   "shot": "S19",
+   "desc": "中景：沈照夜的剑，从他背后穿了过去。周德海低头，看见胸口的剑尖。",
+   "sec": 2.0,
+   "at": 81.8,
+   "clock": null,
+   "time": "日",
+   "line": 93
+  },
+  {
+   "kind": "shot",
+   "scene": "EP022-SC001",
+   "shot": "S20",
+   "desc": "全景：周德海倒下，眼睛还睁着。青砖墙上，溅开一朵红花。陈知白站在原地，没有动。",
+   "sec": 2.0,
+   "at": 83.8,
+   "clock": null,
+   "time": "日",
+   "line": 98
   }
  ],
  "payoff": {
   "beats": [
    {
     "type": "危机/悬念",
-    "line": 25,
-    "text": "我娘为了保护太子，死了。",
-    "weight": 5
-   },
-   {
-    "type": "危机/悬念",
-    "line": 38,
+    "line": 44,
     "text": "你，该死。",
     "weight": 5
    },
    {
     "type": "偏爱/护短",
-    "line": 43,
+    "line": 49,
     "text": "你给的是活路，收的是人命。",
     "weight": 7
+   },
+   {
+    "type": "危机/悬念",
+    "line": 53,
+    "text": "周德海，我娘死的时候，你在哪？",
+    "weight": 5
+   },
+   {
+    "type": "危机/悬念",
+    "line": 56,
+    "text": "她死在乱葬岗上，你在数银子。",
+    "weight": 5
+   },
+   {
+    "type": "危机/悬念",
+    "line": 62,
+    "text": "陈知白的娘，没死！",
+    "weight": 5
+   },
+   {
+    "type": "危机/悬念",
+    "line": 70,
+    "text": "他娘没死！就在牢里！",
+    "weight": 5
+   },
+   {
+    "type": "危机/悬念",
+    "line": 84,
+    "text": "十、十年前……你爹死之前……",
+    "weight": 5
+   },
+   {
+    "type": "危机/悬念",
+    "line": 85,
+    "text": "我爹的死，跟你有关？",
+    "weight": 5
    }
   ],
   "types": 2,
-  "density": 16.6,
-  "max_gap_lines": 24,
+  "density": 29.4,
+  "max_gap_lines": 43,
   "first_third": 0,
-  "last_third": 3,
+  "last_third": 8,
   "score": 9.0
  },
  "foreshadow": {
-  "items": [],
+  "items": [
+   {
+    "motif": "房",
+    "status": "本集回收",
+    "count": 21,
+    "first": {
+     "ep": "EP005",
+     "line": 106,
+     "text": "陈知白：本官累了。客房在哪？"
+    },
+    "last": {
+     "ep": "EP022",
+     "line": 100,
+     "text": "> 钩子：他转身往牢房走，只说了一句——“带路。”"
+    },
+    "current": [
+     {
+      "ep": "EP022",
+      "line": 100,
+      "text": "> 钩子：他转身往牢房走，只说了一句——“带路。”"
+     }
+    ]
+   }
+  ],
   "unresolved": [],
   "explicit": [],
-  "cross_pairs": 0,
-  "score": 0
+  "cross_pairs": 1,
+  "score": 5.0
  },
  "world": {
   "locked": true,
@@ -269,49 +355,38 @@
   "issues": []
  },
  "dialogue": {
-  "lines": 27,
-  "avg_chars": 9.1,
-  "max_chars": 20,
+  "lines": 42,
+  "avg_chars": 8.4,
+  "max_chars": 18,
   "long": [],
-  "on_nose": [
-   {
-    "line": 59,
-    "text": "因为你需要一个人背锅。",
-    "word": "因为"
-   },
-   {
-    "line": 76,
-    "text": "因为你是骗子，不是恶人。",
-    "word": "因为"
-   }
-  ],
+  "on_nose": [],
   "written": [],
   "repeats": [],
   "static": [],
   "characters": [
    {
-    "name": "沈照夜",
+    "name": "周德海",
     "lines": 19,
-    "chars": 177,
-    "first": 15,
-    "last": 77
+    "chars": 184,
+    "first": 19,
+    "last": 95
    },
    {
-    "name": "周德海",
-    "lines": 3,
-    "chars": 43,
-    "first": 19,
-    "last": 42
+    "name": "沈照夜",
+    "lines": 19,
+    "chars": 141,
+    "first": 15,
+    "last": 96
    },
    {
     "name": "陈知白",
-    "lines": 5,
-    "chars": 25,
-    "first": 53,
-    "last": 75
+    "lines": 4,
+    "chars": 28,
+    "first": 78,
+    "last": 88
    }
   ],
-  "score": 12.0
+  "score": 15.0
  },
  "issues": [
   {
@@ -332,29 +407,15 @@
    "level": "info",
    "cat": "爽点",
    "line": 0,
-   "msg": "爽点类型只有 2 种，密度 16.6",
+   "msg": "爽点类型只有 2 种，密度 29.4",
    "fix": "中段补一次打脸/护短/身份揭示"
   },
   {
    "level": "info",
    "cat": "爽点",
    "line": 0,
-   "msg": "最长 24 行没有爽点，节奏可能塌",
+   "msg": "最长 43 行没有爽点，节奏可能塌",
    "fix": "在空档处加一个信息差或小反转"
-  },
-  {
-   "level": "info",
-   "cat": "节奏",
-   "line": 0,
-   "msg": "估算 62s，明显短于目标 120s",
-   "fix": "补一场信息场或把关键反应拉长"
-  },
-  {
-   "level": "info",
-   "cat": "人物",
-   "line": 0,
-   "msg": "「沈照夜」独占 72% 台词，对手戏可能失衡",
-   "fix": "给对手角色一句能立住的反击"
   },
   {
    "level": "info",
@@ -362,33 +423,12 @@
    "line": 3,
    "msg": "场次「EP022-SC001」没有可识别的时间标识（上午/午后/夜…）",
    "fix": "在场景标题末尾补时间标识，例如「· 午后」"
-  },
-  {
-   "level": "info",
-   "cat": "时间线",
-   "line": 49,
-   "msg": "场次「EP022-SC002」没有可识别的时间标识（上午/午后/夜…）",
-   "fix": "在场景标题末尾补时间标识，例如「· 午后」"
-  },
-  {
-   "level": "info",
-   "cat": "台词",
-   "line": 59,
-   "msg": "解释性台词（因为）：人物在替观众说明动机",
-   "fix": "删掉解释，改成动作或反问"
-  },
-  {
-   "level": "info",
-   "cat": "台词",
-   "line": 76,
-   "msg": "解释性台词（因为）：人物在替观众说明动机",
-   "fix": "删掉解释，改成动作或反问"
   }
  ],
  "counts": {
   "error": 0,
   "warn": 2,
-  "info": 8
+  "info": 3
  },
- "line_count": 80
+ "line_count": 101
 }

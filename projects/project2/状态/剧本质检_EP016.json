@@ -2,25 +2,25 @@
  "ep": "EP016",
  "doc": "剧本",
  "title": "真钦差登场",
- "score": 48.0,
+ "score": 52.5,
  "grade": "D",
  "structure": {
   "scenes": 1,
   "shots": 18,
-  "est_sec": 51.9,
+  "est_sec": 72.9,
   "target_sec": 120.0,
-  "dialogue_lines": 23,
-  "dialogue_chars": 206,
+  "dialogue_lines": 37,
+  "dialogue_chars": 321,
   "action_chars": 0,
   "open_hook": {
    "strength": "none",
    "hit": "",
-   "text": "全景：八抬大轿停在阶下。仪仗鲜明，旗帜上是兵部的标记，铜锣开道。 中景：随行的差官上前一步，高声唱名。 兵部差遣、钦命查案李大人到——闲杂人等，跪迎！ 近景：街两边的百姓跪了一地。"
+   "text": "全景：八抬大轿停在阶下。仪仗鲜明，旗帜上是兵部的标记，铜锣开道，甲士两侧列开。 中景：随行的差官上前一步，高声唱名，嗓门把檐上的灰都震下来。 兵部差遣、钦命查案李大人到—— 闲杂人"
   },
   "end_hook": {
    "strength": "none",
    "hit": "",
-   "text": "本官替你说。找到人，杀了，玉带回去。 对不对？ 近景：他举起自己那半块，往前一步。 那就先看看，这两块合不合得上。"
+   "text": "太后赏你什么？一个侯？还是又一个十七年？ 近景：他举起自己那半块，往前一步。 对不对？ 那就先看看，这两块合不合得上。"
   }
  },
  "timeline": [
@@ -28,7 +28,7 @@
    "kind": "shot",
    "scene": "EP016-SC001",
    "shot": "S01",
-   "desc": "全景：八抬大轿停在阶下。仪仗鲜明，旗帜上是兵部的标记，铜锣开道。",
+   "desc": "全景：八抬大轿停在阶下。仪仗鲜明，旗帜上是兵部的标记，铜锣开道，甲士两侧列开。",
    "sec": 2.0,
    "at": 0.0,
    "clock": null,
@@ -39,7 +39,7 @@
    "kind": "shot",
    "scene": "EP016-SC001",
    "shot": "S02",
-   "desc": "中景：随行的差官上前一步，高声唱名。",
+   "desc": "中景：随行的差官上前一步，高声唱名，嗓门把檐上的灰都震下来。",
    "sec": 3.6,
    "at": 2.0,
    "clock": null,
@@ -51,22 +51,22 @@
    "scene": "EP016-SC001",
    "shot": "S03",
    "desc": "近景：街两边的百姓跪了一地。只有阶上那个人，站着。",
-   "sec": 2.0,
+   "sec": 4.8,
    "at": 5.6,
    "clock": null,
    "time": "日",
-   "line": 11
+   "line": 12
   },
   {
    "kind": "shot",
    "scene": "EP016-SC001",
    "shot": "S04",
-   "desc": "中景：轿帘掀开，一只皂靴踏下。李大人一身四品绯袍，缓步上阶。",
+   "desc": "中景：轿帘掀开，一只皂靴踏下。李大人一身四品绯袍，缓步上阶，走得很稳。",
    "sec": 2.0,
-   "at": 7.6,
+   "at": 10.4,
    "clock": null,
    "time": "日",
-   "line": 13
+   "line": 18
   },
   {
    "kind": "shot",
@@ -74,10 +74,10 @@
    "shot": "S05",
    "desc": "特写：两人隔着九级台阶对视。风把两人的袍角都吹起来。",
    "sec": 1.5,
-   "at": 9.6,
+   "at": 12.4,
    "clock": null,
    "time": "日",
-   "line": 15
+   "line": 20
   },
   {
    "kind": "shot",
@@ -85,29 +85,18 @@
    "shot": "S06",
    "desc": "中景：陈知白没有下行礼，也没有让路。",
    "sec": 2.2,
-   "at": 11.1,
+   "at": 13.9,
    "clock": null,
    "time": "日",
-   "line": 19
+   "line": 24
   },
   {
    "kind": "shot",
    "scene": "EP016-SC001",
    "shot": "S07",
-   "desc": "近景：李大人笑了，笑得很有教养。",
-   "sec": 4.2,
-   "at": 13.3,
-   "clock": null,
-   "time": "日",
-   "line": 23
-  },
-  {
-   "kind": "shot",
-   "scene": "EP016-SC001",
-   "shot": "S08",
-   "desc": "特写：陈知白的手，缓缓探进袖中。",
-   "sec": 5.0,
-   "at": 17.5,
+   "desc": "近景：李大人笑了，笑得很有教养，像在笑一个不懂事的孩子。",
+   "sec": 8.0,
+   "at": 16.1,
    "clock": null,
    "time": "日",
    "line": 28
@@ -115,35 +104,46 @@
   {
    "kind": "shot",
    "scene": "EP016-SC001",
+   "shot": "S08",
+   "desc": "特写：陈知白的手，缓缓探进袖中。",
+   "sec": 5.0,
+   "at": 24.1,
+   "clock": null,
+   "time": "日",
+   "line": 36
+  },
+  {
+   "kind": "shot",
+   "scene": "EP016-SC001",
    "shot": "S09",
    "desc": "特写：掌心摊开，半块白玉，断口朝天。",
    "sec": 2.0,
-   "at": 22.5,
+   "at": 29.1,
    "clock": null,
    "time": "日",
-   "line": 33
+   "line": 41
   },
   {
    "kind": "shot",
    "scene": "EP016-SC001",
    "shot": "S10",
-   "desc": "近景：李大人的脚步，停了。",
-   "sec": 2.4,
-   "at": 24.5,
+   "desc": "近景：李大人的脚步，停了。停了足足三息。",
+   "sec": 4.4,
+   "at": 31.1,
    "clock": null,
    "time": "日",
-   "line": 35
+   "line": 43
   },
   {
    "kind": "shot",
    "scene": "EP016-SC001",
    "shot": "S11",
    "desc": "中景：他很快镇定下来，拢了拢袖子。",
-   "sec": 3.2,
-   "at": 26.9,
+   "sec": 5.8,
+   "at": 35.5,
    "clock": null,
    "time": "日",
-   "line": 40
+   "line": 49
   },
   {
    "kind": "shot",
@@ -151,40 +151,18 @@
    "shot": "S12",
    "desc": "特写：他也从袖中摸出半块玉，举在胸前。同样的白玉，同样的断口。",
    "sec": 2.0,
-   "at": 30.1,
+   "at": 41.3,
    "clock": null,
    "time": "日",
-   "line": 45
+   "line": 55
   },
   {
    "kind": "shot",
    "scene": "EP016-SC001",
    "shot": "S13",
    "desc": "近景：陈知白的瞳孔，缩了一下。",
-   "sec": 2.4,
-   "at": 32.1,
-   "clock": null,
-   "time": "日",
-   "line": 47
-  },
-  {
-   "kind": "shot",
-   "scene": "EP016-SC001",
-   "shot": "S14",
-   "desc": "中景：李大人往前一步，声音压低。",
-   "sec": 5.8,
-   "at": 34.5,
-   "clock": null,
-   "time": "日",
-   "line": 52
-  },
-  {
-   "kind": "shot",
-   "scene": "EP016-SC001",
-   "shot": "S15",
-   "desc": "近景：陈知白没答。他盯着对方手里那半块，忽然笑了。",
-   "sec": 3.2,
-   "at": 40.3,
+   "sec": 7.6,
+   "at": 43.3,
    "clock": null,
    "time": "日",
    "line": 57
@@ -192,35 +170,57 @@
   {
    "kind": "shot",
    "scene": "EP016-SC001",
+   "shot": "S14",
+   "desc": "中景：李大人往前一步，声音压低。",
+   "sec": 5.8,
+   "at": 50.9,
+   "clock": null,
+   "time": "日",
+   "line": 65
+  },
+  {
+   "kind": "shot",
+   "scene": "EP016-SC001",
+   "shot": "S15",
+   "desc": "近景：陈知白没答。他盯着对方手里那半块，忽然笑了。",
+   "sec": 3.2,
+   "at": 56.7,
+   "clock": null,
+   "time": "日",
+   "line": 70
+  },
+  {
+   "kind": "shot",
+   "scene": "EP016-SC001",
    "shot": "S16",
    "desc": "特写：李大人的眼皮，跳了一下。",
    "sec": 2.4,
-   "at": 43.5,
+   "at": 59.9,
    "clock": null,
    "time": "日",
-   "line": 63
+   "line": 76
   },
   {
    "kind": "shot",
    "scene": "EP016-SC001",
    "shot": "S17",
-   "desc": "中景：李大人不说话。",
-   "sec": 3.4,
-   "at": 45.9,
+   "desc": "中景：李大人不说话。他的手，慢慢移到腰侧。",
+   "sec": 7.4,
+   "at": 62.3,
    "clock": null,
    "time": "日",
-   "line": 68
+   "line": 81
   },
   {
    "kind": "shot",
    "scene": "EP016-SC001",
    "shot": "S18",
    "desc": "近景：他举起自己那半块，往前一步。",
-   "sec": 2.6,
-   "at": 49.3,
+   "sec": 3.2,
+   "at": 69.7,
    "clock": null,
    "time": "日",
-   "line": 73
+   "line": 88
   }
  ],
  "payoff": {
@@ -228,22 +228,28 @@
    {
     "type": "偏爱/护短",
     "line": 9,
-    "text": "兵部差遣、钦命查案李大人到——闲杂人等，跪迎！",
+    "text": "兵部差遣、钦命查案李大人到——",
     "weight": 7
    },
    {
+    "type": "打脸/反击",
+    "line": 34,
+    "text": "一个白身，凭什么巡查天下？",
+    "weight": 8
+   },
+   {
     "type": "危机/悬念",
-    "line": 30,
+    "line": 38,
     "text": "他一句话，就把我的路堵死了。",
     "weight": 5
    }
   ],
-  "types": 2,
-  "density": 13.9,
-  "max_gap_lines": 21,
-  "first_third": 0,
-  "last_third": 1,
-  "score": 9.0
+  "types": 3,
+  "density": 16.5,
+  "max_gap_lines": 25,
+  "first_third": 1,
+  "last_third": 2,
+  "score": 13.5
  },
  "foreshadow": {
   "items": [],
@@ -274,9 +280,9 @@
   "issues": []
  },
  "dialogue": {
-  "lines": 23,
-  "avg_chars": 9.0,
-  "max_chars": 19,
+  "lines": 37,
+  "avg_chars": 8.7,
+  "max_chars": 18,
   "long": [],
   "on_nose": [],
   "written": [],
@@ -285,24 +291,24 @@
   "characters": [
    {
     "name": "陈知白",
-    "lines": 11,
-    "chars": 100,
-    "first": 21,
-    "last": 75
+    "lines": 17,
+    "chars": 162,
+    "first": 26,
+    "last": 91
    },
    {
     "name": "李大人",
-    "lines": 11,
-    "chars": 88,
-    "first": 17,
-    "last": 65
+    "lines": 15,
+    "chars": 117,
+    "first": 22,
+    "last": 78
    },
    {
     "name": "差官",
-    "lines": 1,
+    "lines": 2,
     "chars": 18,
     "first": 9,
-    "last": 9
+    "last": 10
    }
   ],
   "score": 15.0
@@ -326,21 +332,14 @@
    "level": "info",
    "cat": "爽点",
    "line": 0,
-   "msg": "爽点类型只有 2 种，密度 13.9",
-   "fix": "中段补一次打脸/护短/身份揭示"
-  },
-  {
-   "level": "info",
-   "cat": "爽点",
-   "line": 0,
-   "msg": "最长 21 行没有爽点，节奏可能塌",
+   "msg": "最长 25 行没有爽点，节奏可能塌",
    "fix": "在空档处加一个信息差或小反转"
   },
   {
    "level": "info",
    "cat": "节奏",
    "line": 0,
-   "msg": "估算 52s，明显短于目标 120s",
+   "msg": "估算 73s，明显短于目标 120s",
    "fix": "补一场信息场或把关键反应拉长"
   },
   {
@@ -354,7 +353,7 @@
  "counts": {
   "error": 0,
   "warn": 2,
-  "info": 4
+  "info": 3
  },
- "line_count": 78
+ "line_count": 94
 }

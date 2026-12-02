@@ -2,20 +2,20 @@
  "ep": "EP005",
  "doc": "剧本",
  "title": "美人刀",
- "score": 46.5,
+ "score": 54.0,
  "grade": "D",
  "structure": {
   "scenes": 1,
-  "shots": 16,
-  "est_sec": 56.4,
+  "shots": 18,
+  "est_sec": 90.2,
   "target_sec": 120.0,
-  "dialogue_lines": 28,
-  "dialogue_chars": 244,
-  "action_chars": 38,
+  "dialogue_lines": 53,
+  "dialogue_chars": 430,
+  "action_chars": 33,
   "open_hook": {
    "strength": "none",
    "hit": "",
-   "text": "全景：红木圆桌，燕窝鱼翅熊掌，一坛花雕。烛火把影子拉得老长。 近景：周德海坐在下首，酒杯端得比眼睛还高，笑成一朵菊花。 大人一路辛苦，下官备了些薄礼，不成敬意。 （他拍了拍手。）"
+   "text": "全景：红木圆桌，燕窝鱼翅熊掌，一坛花雕。烛火把影子拉得老长。周德海坐在下首，酒杯端得比眼睛还高。 大人，这是下官的一点心意。都是本地土产，不值钱，不值钱。 近景：陈知白扫了一眼桌面"
   },
   "end_hook": {
    "strength": "none",
@@ -28,8 +28,8 @@
    "kind": "shot",
    "scene": "EP005-SC001",
    "shot": "S01",
-   "desc": "全景：红木圆桌，燕窝鱼翅熊掌，一坛花雕。烛火把影子拉得老长。",
-   "sec": 2.0,
+   "desc": "全景：红木圆桌，燕窝鱼翅熊掌，一坛花雕。烛火把影子拉得老长。周德海坐在下首，酒杯端得比眼睛还高。",
+   "sec": 4.6,
    "at": 0.0,
    "clock": 21,
    "time": "夜",
@@ -39,86 +39,75 @@
    "kind": "shot",
    "scene": "EP005-SC001",
    "shot": "S02",
-   "desc": "近景：周德海坐在下首，酒杯端得比眼睛还高，笑成一朵菊花。",
-   "sec": 4.0,
-   "at": 2.0,
+   "desc": "近景：陈知白扫了一眼桌面，筷子没动。",
+   "sec": 5.2,
+   "at": 4.6,
    "clock": 21,
    "time": "夜",
-   "line": 7
+   "line": 9
   },
   {
    "kind": "shot",
    "scene": "EP005-SC001",
    "shot": "S03",
-   "desc": "中景：两个女子进来。红衣的走在前头，眉眼低垂，腰肢软得像柳条。",
-   "sec": 3.6,
-   "at": 6.0,
+   "desc": "特写：周德海端着酒杯的手，抖了一下。",
+   "sec": 7.6,
+   "at": 9.8,
    "clock": 21,
    "time": "夜",
-   "line": 13
+   "line": 16
   },
   {
    "kind": "shot",
    "scene": "EP005-SC001",
    "shot": "S04",
-   "desc": "近景：沈照夜福身。抬头，目光与陈知白撞上。",
-   "sec": 2.8,
-   "at": 9.6,
+   "desc": "中景：周德海放下杯子，拍了拍手，脸上的笑重新堆起来。",
+   "sec": 6.6,
+   "at": 17.4,
    "clock": 21,
    "time": "夜",
-   "line": 17
+   "line": 24
   },
   {
    "kind": "shot",
    "scene": "EP005-SC001",
    "shot": "S05",
-   "desc": "特写：她的眼睛。平静无波，却像在打量一件货物。",
-   "sec": 1.5,
-   "at": 12.4,
+   "desc": "中景：两个女子进来。红衣的走在前头，眉眼低垂，腰肢软得像柳条。",
+   "sec": 3.6,
+   "at": 24.0,
    "clock": 21,
    "time": "夜",
-   "line": 22
+   "line": 29
   },
   {
    "kind": "shot",
    "scene": "EP005-SC001",
    "shot": "S06",
-   "desc": "近景：她走近，袖口一抹沉水香的香气飘过来。",
-   "sec": 2.2,
-   "at": 13.9,
+   "desc": "近景：沈照夜福身。抬头，目光与陈知白撞上。",
+   "sec": 2.8,
+   "at": 27.6,
    "clock": 21,
    "time": "夜",
-   "line": 26
+   "line": 34
   },
   {
    "kind": "shot",
    "scene": "EP005-SC001",
    "shot": "S07",
-   "desc": "特写：陈知白端起酒杯，闻了闻，放下。",
-   "sec": 5.5,
-   "at": 16.1,
+   "desc": "特写：她的眼睛。平静无波，却像在打量一件货物——或者说，在打量一件工具。",
+   "sec": 4.4,
+   "at": 30.4,
    "clock": 21,
    "time": "夜",
-   "line": 30
+   "line": 39
   },
   {
    "kind": "shot",
    "scene": "EP005-SC001",
    "shot": "S08",
-   "desc": "中景：陈知白转向沈照夜，手指在桌面轻叩。",
-   "sec": 2.8,
-   "at": 21.6,
-   "clock": 21,
-   "time": "夜",
-   "line": 38
-  },
-  {
-   "kind": "shot",
-   "scene": "EP005-SC001",
-   "shot": "S09",
-   "desc": "近景：沈照夜启唇，烛光在她睫毛上跳。",
-   "sec": 3.6,
-   "at": 24.4,
+   "desc": "近景：她走近，袖口一抹沉水香的香气飘过来。陈知白的鼻翼，动了一下。",
+   "sec": 4.0,
+   "at": 34.8,
    "clock": 21,
    "time": "夜",
    "line": 44
@@ -126,123 +115,162 @@
   {
    "kind": "shot",
    "scene": "EP005-SC001",
-   "shot": "S10",
-   "desc": "特写：陈知白的手指忽然停住。",
-   "sec": 8.2,
-   "at": 28.0,
+   "shot": "S09",
+   "desc": "特写：陈知白端起酒杯，闻了闻，放下。",
+   "sec": 5.5,
+   "at": 38.8,
    "clock": 21,
    "time": "夜",
-   "line": 48
+   "line": 50
+  },
+  {
+   "kind": "shot",
+   "scene": "EP005-SC001",
+   "shot": "S10",
+   "desc": "中景：陈知白转向沈照夜，手指在桌面轻叩。",
+   "sec": 4.0,
+   "at": 44.3,
+   "clock": 21,
+   "time": "夜",
+   "line": 58
   },
   {
    "kind": "shot",
    "scene": "EP005-SC001",
    "shot": "S11",
-   "desc": "近景：他低下头，假装饮酒，喉结动了一下。",
-   "sec": 3.7,
-   "at": 36.2,
+   "desc": "近景：沈照夜启唇，烛光在她睫毛上跳。",
+   "sec": 6.4,
+   "at": 48.3,
    "clock": 21,
    "time": "夜",
-   "line": 53
+   "line": 65
   },
   {
    "kind": "shot",
    "scene": "EP005-SC001",
    "shot": "S12",
-   "desc": "特写：沈照夜的指尖，断了半拍。",
-   "sec": 4.4,
-   "at": 39.9,
+   "desc": "特写：陈知白的手指忽然停住。",
+   "sec": 8.2,
+   "at": 54.7,
    "clock": 21,
    "time": "夜",
-   "line": 60
+   "line": 70
   },
   {
    "kind": "shot",
    "scene": "EP005-SC001",
    "shot": "S13",
-   "desc": "近景：他抬眼，目光像刀。",
-   "sec": 3.0,
-   "at": 44.3,
+   "desc": "近景：他低下头，假装饮酒，喉结动了一下。",
+   "sec": 3.5,
+   "at": 62.9,
    "clock": 21,
    "time": "夜",
-   "line": 67
+   "line": 76
   },
   {
    "kind": "shot",
    "scene": "EP005-SC001",
    "shot": "S14",
-   "desc": "中景：沈照夜垂下眼，长睫遮住情绪。周德海在一旁擦汗，手帕都湿透了。",
-   "sec": 1.5,
-   "at": 47.3,
+   "desc": "特写：沈照夜的指尖，断了半拍。",
+   "sec": 6.2,
+   "at": 66.4,
    "clock": 21,
    "time": "夜",
-   "line": 71
+   "line": 83
   },
   {
    "kind": "shot",
    "scene": "EP005-SC001",
    "shot": "S15",
-   "desc": "近景：陈知白起身。",
-   "sec": 5.8,
-   "at": 48.8,
+   "desc": "近景：他抬眼，目光像刀。",
+   "sec": 4.8,
+   "at": 72.6,
    "clock": 21,
    "time": "夜",
-   "line": 75
+   "line": 92
   },
   {
    "kind": "shot",
    "scene": "EP005-SC001",
    "shot": "S16",
-   "desc": "中景：沈照夜抬眼，与他对视。灯影在两人之间晃了一下。",
-   "sec": 1.8,
-   "at": 54.6,
+   "desc": "中景：沈照夜垂下眼，长睫遮住情绪。周德海在一旁擦汗，手帕都湿透了。",
+   "sec": 5.4,
+   "at": 77.4,
    "clock": 21,
    "time": "夜",
-   "line": 81
+   "line": 97
+  },
+  {
+   "kind": "shot",
+   "scene": "EP005-SC001",
+   "shot": "S17",
+   "desc": "近景：陈知白起身。",
+   "sec": 5.6,
+   "at": 82.8,
+   "clock": 21,
+   "time": "夜",
+   "line": 104
+  },
+  {
+   "kind": "shot",
+   "scene": "EP005-SC001",
+   "shot": "S18",
+   "desc": "中景：沈照夜抬眼，与他对视。灯影在两人之间晃了一下。",
+   "sec": 1.8,
+   "at": 88.4,
+   "clock": 21,
+   "time": "夜",
+   "line": 111
   }
  ],
  "payoff": {
   "beats": [
    {
+    "type": "危机/悬念",
+    "line": 26,
+    "text": "大人，菜是死的，人是活的。",
+    "weight": 5
+   },
+   {
     "type": "反转/揭示",
-    "line": 46,
+    "line": 67,
     "text": "原来姹紫嫣红开遍，似这般都付与断井颓垣……",
     "weight": 6
    }
   ],
-  "types": 1,
-  "density": 6.4,
-  "max_gap_lines": 45,
+  "types": 2,
+  "density": 7.3,
+  "max_gap_lines": 41,
   "first_third": 0,
   "last_third": 1,
-  "score": 2.5
+  "score": 5.0
  },
  "foreshadow": {
   "items": [
    {
     "motif": "房",
     "status": "跨集埋点",
-    "count": 22,
+    "count": 21,
     "first": {
      "ep": "EP005",
-     "line": 77,
+     "line": 106,
      "text": "陈知白：本官累了。客房在哪？"
     },
     "last": {
-     "ep": "EP019",
-     "line": 50,
-     "text": "**S11｜中景：陈知白起身，在牢房里踱了两步。**"
+     "ep": "EP022",
+     "line": 100,
+     "text": "> 钩子：他转身往牢房走，只说了一句——“带路。”"
     },
     "current": [
      {
       "ep": "EP005",
-      "line": 77,
+      "line": 106,
       "text": "陈知白：本官累了。客房在哪？"
      },
      {
       "ep": "EP005",
-      "line": 78,
-      "text": "周德海（抢前一步）：在、在东厢房，下官这就带大人去！"
+      "line": 107,
+      "text": "周德海（抢前一步）：在东厢房！下官这就带大人去！"
      }
     ]
    }
@@ -274,8 +302,8 @@
   "issues": []
  },
  "dialogue": {
-  "lines": 28,
-  "avg_chars": 8.7,
+  "lines": 53,
+  "avg_chars": 8.1,
   "max_chars": 29,
   "long": [],
   "on_nose": [],
@@ -285,24 +313,24 @@
   "characters": [
    {
     "name": "陈知白",
-    "lines": 17,
-    "chars": 138,
-    "first": 19,
-    "last": 83
+    "lines": 33,
+    "chars": 231,
+    "first": 11,
+    "last": 113
    },
    {
     "name": "周德海",
-    "lines": 5,
-    "chars": 58,
-    "first": 9,
-    "last": 78
+    "lines": 13,
+    "chars": 141,
+    "first": 7,
+    "last": 107
    },
    {
     "name": "沈照夜",
-    "lines": 6,
-    "chars": 48,
-    "first": 41,
-    "last": 86
+    "lines": 7,
+    "chars": 58,
+    "first": 61,
+    "last": 116
    }
   ],
   "score": 15.0
@@ -326,28 +354,21 @@
    "level": "info",
    "cat": "爽点",
    "line": 0,
-   "msg": "爽点类型只有 1 种，密度 6.4",
+   "msg": "爽点类型只有 2 种，密度 7.3",
    "fix": "中段补一次打脸/护短/身份揭示"
   },
   {
    "level": "info",
    "cat": "爽点",
    "line": 0,
-   "msg": "最长 45 行没有爽点，节奏可能塌",
+   "msg": "最长 41 行没有爽点，节奏可能塌",
    "fix": "在空档处加一个信息差或小反转"
-  },
-  {
-   "level": "info",
-   "cat": "节奏",
-   "line": 0,
-   "msg": "估算 56s，明显短于目标 120s",
-   "fix": "补一场信息场或把关键反应拉长"
   }
  ],
  "counts": {
   "error": 0,
   "warn": 2,
-  "info": 3
+  "info": 2
  },
- "line_count": 89
+ "line_count": 119
 }

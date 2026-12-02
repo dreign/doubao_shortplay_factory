@@ -2,16 +2,16 @@
  "ep": "EP017",
  "doc": "剧本",
  "title": "以假乱真",
- "score": 34.5,
+ "score": 42.0,
  "grade": "D",
  "structure": {
   "scenes": 1,
-  "shots": 18,
-  "est_sec": 65.4,
+  "shots": 20,
+  "est_sec": 86.5,
   "target_sec": 120.0,
-  "dialogue_lines": 25,
-  "dialogue_chars": 257,
-  "action_chars": 0,
+  "dialogue_lines": 36,
+  "dialogue_chars": 358,
+  "action_chars": 7,
   "open_hook": {
    "strength": "none",
    "hit": "",
@@ -20,7 +20,7 @@
   "end_hook": {
    "strength": "none",
    "hit": "",
-   "text": "中景：两人对峙。风停了，连旗子都不动。 本官奉的是太后懿旨。 太后，能保你一辈子吗？ 近景：李大人的手，从剑柄上松开了半寸。"
+   "text": "近景：两人对峙。风停了，连旗子都不动。李大人忽然问了一句。 二十年前那个夜里…… 孩子，到底去哪了？ （陈知白没有回答。）"
   }
  },
  "timeline": [
@@ -62,7 +62,7 @@
    "scene": "EP017-SC001",
    "shot": "S04",
    "desc": "近景：李大人凑近，脸色一点一点变了。",
-   "sec": 4.2,
+   "sec": 10.4,
    "at": 6.0,
    "clock": null,
    "time": "日",
@@ -74,10 +74,10 @@
    "shot": "S05",
    "desc": "中景：陈知白把玉翻过来，举到日光下。",
    "sec": 2.0,
-   "at": 10.2,
+   "at": 16.4,
    "clock": null,
    "time": "日",
-   "line": 17
+   "line": 20
   },
   {
    "kind": "shot",
@@ -85,10 +85,10 @@
    "shot": "S06",
    "desc": "特写：背面凹刻，裂纹同样续上——太子之宝。九叠篆，盘曲如锁。",
    "sec": 2.0,
-   "at": 12.2,
+   "at": 18.4,
    "clock": null,
    "time": "日",
-   "line": 19
+   "line": 22
   },
   {
    "kind": "shot",
@@ -96,51 +96,51 @@
    "shot": "S07",
    "desc": "近景：李大人的手，抖了一下。",
    "sec": 2.4,
-   "at": 14.2,
+   "at": 20.4,
    "clock": null,
    "time": "日",
-   "line": 21
+   "line": 24
   },
   {
    "kind": "shot",
    "scene": "EP017-SC001",
    "shot": "S08",
    "desc": "特写：李大人的喉结上下滚动。",
-   "sec": 4.8,
-   "at": 16.6,
+   "sec": 7.4,
+   "at": 22.8,
    "clock": null,
    "time": "日",
-   "line": 26
+   "line": 29
   },
   {
    "kind": "shot",
    "scene": "EP017-SC001",
    "shot": "S09",
-   "desc": "中景：他把合拢的玉举在两人之间看了一眼，忽然松手——太后那半落回李大人掌心。",
-   "sec": 11.0,
-   "at": 21.4,
+   "desc": "中景：陈知白把合拢的玉举在两人之间，看了一眼。",
+   "sec": 1.8,
+   "at": 30.2,
    "clock": null,
    "time": "日",
-   "line": 31
+   "line": 35
   },
   {
    "kind": "shot",
    "scene": "EP017-SC001",
    "shot": "S10",
-   "desc": "近景：他往前一步，李大人退一步。",
-   "sec": 6.6,
-   "at": 32.4,
+   "desc": "特写：他忽然松手——太后那半落回李大人掌心。",
+   "sec": 2.0,
+   "at": 32.0,
    "clock": null,
    "time": "日",
-   "line": 38
+   "line": 41
   },
   {
    "kind": "shot",
    "scene": "EP017-SC001",
    "shot": "S11",
-   "desc": "中景：李大人稳住脚，勉强开口。",
+   "desc": "近景：李大人慌忙接住，像接住一块烧红的炭。",
    "sec": 3.8,
-   "at": 39.0,
+   "at": 34.0,
    "clock": null,
    "time": "日",
    "line": 43
@@ -149,9 +149,9 @@
    "kind": "shot",
    "scene": "EP017-SC001",
    "shot": "S12",
-   "desc": "近景：李大人盯着他的脸，眼神开始游移。",
-   "sec": 3.2,
-   "at": 42.8,
+   "desc": "中景：陈知白往前一步，声音不高，却压得整条街都静了。",
+   "sec": 7.0,
+   "at": 37.8,
    "clock": null,
    "time": "日",
    "line": 48
@@ -160,9 +160,9 @@
    "kind": "shot",
    "scene": "EP017-SC001",
    "shot": "S13",
-   "desc": "中景：陈知白往前又走了一步，声音压得更低。",
-   "sec": 6.2,
-   "at": 46.0,
+   "desc": "特写：李大人的手，把玉攥得死紧。",
+   "sec": 13.4,
+   "at": 44.8,
    "clock": null,
    "time": "日",
    "line": 53
@@ -171,42 +171,31 @@
    "kind": "shot",
    "scene": "EP017-SC001",
    "shot": "S14",
-   "desc": "特写：李大人的嘴唇动了动，没出声。",
-   "sec": 3.4,
-   "at": 52.2,
+   "desc": "近景：李大人稳住脚，勉强开口。",
+   "sec": 3.8,
+   "at": 58.2,
    "clock": null,
    "time": "日",
-   "line": 59
+   "line": 60
   },
   {
    "kind": "shot",
    "scene": "EP017-SC001",
    "shot": "S15",
-   "desc": "近景：他抬手，指向县衙大门。",
-   "sec": 2.2,
-   "at": 55.6,
+   "desc": "中景：李大人盯着他的脸，眼神开始游移。",
+   "sec": 3.2,
+   "at": 62.0,
    "clock": null,
    "time": "日",
-   "line": 64
+   "line": 65
   },
   {
    "kind": "shot",
    "scene": "EP017-SC001",
    "shot": "S16",
-   "desc": "特写：李大人的手，按在剑柄上，指节泛白。",
-   "sec": 2.0,
-   "at": 57.8,
-   "clock": null,
-   "time": "日",
-   "line": 68
-  },
-  {
-   "kind": "shot",
-   "scene": "EP017-SC001",
-   "shot": "S17",
-   "desc": "中景：两人对峙。风停了，连旗子都不动。",
-   "sec": 3.6,
-   "at": 59.8,
+   "desc": "近景：陈知白往前又走了一步，声音压得更低。",
+   "sec": 6.2,
+   "at": 65.2,
    "clock": null,
    "time": "日",
    "line": 70
@@ -214,23 +203,63 @@
   {
    "kind": "shot",
    "scene": "EP017-SC001",
-   "shot": "S18",
-   "desc": "近景：李大人的手，从剑柄上松开了半寸。",
-   "sec": 2.0,
-   "at": 63.4,
+   "shot": "S17",
+   "desc": "特写：李大人的嘴唇动了动，没出声。",
+   "sec": 3.4,
+   "at": 71.4,
    "clock": null,
    "time": "日",
-   "line": 75
+   "line": 76
+  },
+  {
+   "kind": "shot",
+   "scene": "EP017-SC001",
+   "shot": "S18",
+   "desc": "中景：陈知白抬手，指向县衙大门。",
+   "sec": 5.8,
+   "at": 74.8,
+   "clock": null,
+   "time": "日",
+   "line": 81
+  },
+  {
+   "kind": "shot",
+   "scene": "EP017-SC001",
+   "shot": "S19",
+   "desc": "特写：李大人的手，按在剑柄上，指节泛白。",
+   "sec": 2.0,
+   "at": 80.6,
+   "clock": null,
+   "time": "日",
+   "line": 87
+  },
+  {
+   "kind": "shot",
+   "scene": "EP017-SC001",
+   "shot": "S20",
+   "desc": "近景：两人对峙。风停了，连旗子都不动。李大人忽然问了一句。",
+   "sec": 3.9,
+   "at": 82.6,
+   "clock": null,
+   "time": "日",
+   "line": 89
   }
  ],
  "payoff": {
-  "beats": [],
-  "types": 0,
-  "density": 0.0,
-  "max_gap_lines": 25,
+  "beats": [
+   {
+    "type": "亲密/吃醋",
+    "line": 92,
+    "text": "孩子，到底去哪了？",
+    "weight": 5
+   }
+  ],
+  "types": 1,
+  "density": 3.5,
+  "max_gap_lines": 91,
   "first_third": 0,
-  "last_third": 0,
-  "score": 0.0
+  "last_third": 1,
+  "score": 2.5
  },
  "foreshadow": {
   "items": [],
@@ -261,23 +290,23 @@
   "issues": []
  },
  "dialogue": {
-  "lines": 25,
-  "avg_chars": 10.3,
+  "lines": 36,
+  "avg_chars": 9.9,
   "max_chars": 21,
   "long": [],
   "on_nose": [
    {
-    "line": 40,
+    "line": 55,
     "text": "所以太后能垂帘，却始终坐不上那把椅子。",
     "word": "所以"
    },
    {
-    "line": 41,
+    "line": 56,
     "text": "因为她手里，从来就不是完整的传国玺。",
     "word": "因为"
    },
    {
-    "line": 62,
+    "line": 79,
     "text": "因为她自己也知道，她是假的。",
     "word": "因为"
    }
@@ -288,17 +317,17 @@
   "characters": [
    {
     "name": "陈知白",
-    "lines": 15,
-    "chars": 175,
+    "lines": 21,
+    "chars": 235,
     "first": 14,
-    "last": 73
+    "last": 85
    },
    {
     "name": "李大人",
-    "lines": 10,
-    "chars": 82,
+    "lines": 15,
+    "chars": 123,
     "first": 13,
-    "last": 72
+    "last": 92
    }
   ],
   "score": 10.5
@@ -319,25 +348,18 @@
    "fix": "最后一句改成问句、威胁、身份揭示或新人物进场"
   },
   {
-   "level": "warn",
+   "level": "info",
    "cat": "爽点",
    "line": 0,
-   "msg": "没有识别到明确的爽点/反转/身份/金钱兑现",
-   "fix": "至少加一个可见的得失或身份落差"
+   "msg": "爽点类型只有 1 种，密度 3.5",
+   "fix": "中段补一次打脸/护短/身份揭示"
   },
   {
    "level": "info",
    "cat": "爽点",
    "line": 0,
-   "msg": "最长 25 行没有爽点，节奏可能塌",
+   "msg": "最长 91 行没有爽点，节奏可能塌",
    "fix": "在空档处加一个信息差或小反转"
-  },
-  {
-   "level": "info",
-   "cat": "节奏",
-   "line": 0,
-   "msg": "估算 65s，明显短于目标 120s",
-   "fix": "补一场信息场或把关键反应拉长"
   },
   {
    "level": "info",
@@ -349,29 +371,29 @@
   {
    "level": "info",
    "cat": "台词",
-   "line": 40,
+   "line": 55,
    "msg": "解释性台词（所以）：人物在替观众说明动机",
    "fix": "删掉解释，改成动作或反问"
   },
   {
    "level": "info",
    "cat": "台词",
-   "line": 41,
+   "line": 56,
    "msg": "解释性台词（因为）：人物在替观众说明动机",
    "fix": "删掉解释，改成动作或反问"
   },
   {
    "level": "info",
    "cat": "台词",
-   "line": 62,
+   "line": 79,
    "msg": "解释性台词（因为）：人物在替观众说明动机",
    "fix": "删掉解释，改成动作或反问"
   }
  ],
  "counts": {
   "error": 0,
-  "warn": 3,
+  "warn": 2,
   "info": 6
  },
- "line_count": 78
+ "line_count": 96
 }
