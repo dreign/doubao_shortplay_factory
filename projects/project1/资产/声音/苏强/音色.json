@@ -1,0 +1,11 @@
+{
+ "id": "S8",
+ "instruction_cn": "二十出头的中国男性，声音偏亮偏冲，带火气；语速快、急躁，尾音上扬，日常口语。",
+ "audition": "姐，你疯了？这种人也敢惹？",
+ "seed": 1208,
+ "accent": "普通话，年轻人口语",
+ "candidates": 2,
+ "picked": 1,
+ "reference": "参考.wav",
+ "reference_text": "姐，你疯了？这种人也敢惹？"
+}

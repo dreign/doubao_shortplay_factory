@@ -1,0 +1,194 @@
+{
+ "episode": "E07",
+ "source": "auto_from_shots",
+ "at": "2026-12-01 17:11:24",
+ "shots": [
+  {
+   "name": "E07_S01",
+   "refs": [
+    "苏念念",
+    "厨房"
+   ],
+   "len": 120,
+   "frame": "中景——她系着围裙，鱼在蒸箱里，计时器只剩四十秒",
+   "motion": "镜头沿轴线缓慢环绕，幅度约画幅百分之五。",
+   "line": "苏念念：王姨，顾总喜欢吃什么？",
+   "motion_en": "The camera arcs slowly around the axis through about eight degrees. The camera arcs slowly around the axis through about eight degrees.",
+   "refs_src": "speaker+scene",
+   "loc": "内 · 顾宅厨房 · 傍晚",
+   "sec": "SC001",
+   "scene": "厨房",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E07_S02",
+   "refs": [
+    "王姨",
+    "厨房"
+   ],
+   "len": 120,
+   "frame": "近景——王姨把盘子递过去",
+   "motion": "镜头极缓推近，幅度约画幅百分之五。",
+   "line": "王姨：清淡的",
+   "motion_en": "The camera pushes in very slowly with minimal amplitude. The camera pushes in very slowly with minimal amplitude.",
+   "refs_src": "text",
+   "loc": "内 · 顾宅厨房 · 傍晚",
+   "sec": "SC001",
+   "scene": "厨房",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E07_S03",
+   "refs": [
+    "王姨",
+    "厨房"
+   ],
+   "len": 120,
+   "frame": "特写——计时器响，她拉开蒸箱，鱼眼已经凸出来",
+   "motion": "镜头轻微手持漂移，幅度约画幅百分之五。",
+   "line": "",
+   "motion_en": "Handheld micro-drift, almost imperceptible. Handheld micro-drift, almost imperceptible.",
+   "refs_src": "script+scene",
+   "loc": "内 · 顾宅厨房 · 傍晚",
+   "sec": "SC001",
+   "scene": "厨房",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E07_S04",
+   "refs": [
+    "顾北辰",
+    "餐厅"
+   ],
+   "len": 120,
+   "frame": "全景——他坐下，看着桌上四道菜，抬眼",
+   "motion": "镜头缓慢升起，幅度约画幅百分之五。",
+   "line": "顾北辰：你做的？ 苏念念：第一次",
+   "motion_en": "The camera pedestals up slowly with small amplitude. The camera pedestals up slowly with small amplitude.",
+   "refs_src": "speaker+scene",
+   "loc": "内 · 顾宅餐厅 · 夜",
+   "sec": "SC002",
+   "scene": "餐厅",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E07_S05",
+   "refs": [
+    "顾北辰",
+    "餐厅"
+   ],
+   "len": 120,
+   "frame": "近景——他夹了一筷子鱼，嚼了两下",
+   "motion": "镜头极缓推近，幅度约画幅百分之五。",
+   "line": "顾北辰：咸了",
+   "motion_en": "The camera pushes in very slowly with minimal amplitude. The camera pushes in very slowly with minimal amplitude.",
+   "refs_src": "speaker+scene",
+   "loc": "内 · 顾宅餐厅 · 夜",
+   "sec": "SC002",
+   "scene": "餐厅",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E07_S06",
+   "refs": [
+    "苏念念",
+    "餐厅"
+   ],
+   "len": 120,
+   "frame": "特写——她伸手要端盘子，他手腕一转，把盘子挪到自己面前",
+   "motion": "镜头缓慢上摇，幅度约画幅百分之五。",
+   "line": "苏念念：你不是说咸",
+   "motion_en": "The camera tilts up slowly with minimal amplitude. The camera tilts up slowly with minimal amplitude.",
+   "refs_src": "speaker+scene",
+   "loc": "内 · 顾宅餐厅 · 夜",
+   "sec": "SC002",
+   "scene": "餐厅",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E07_S07",
+   "refs": [
+    "顾北辰",
+    "餐厅"
+   ],
+   "len": 120,
+   "frame": "近景——他继续吃，没有停",
+   "motion": "镜头缓慢横移半掌，幅度约画幅百分之五。",
+   "line": "顾北辰：咸也得吃完",
+   "motion_en": "The camera trucks sideways slowly by half a palm. The camera trucks sideways slowly by half a palm.",
+   "refs_src": "speaker",
+   "loc": "内 · 顾宅餐厅 · 夜",
+   "sec": "SC002",
+   "scene": "餐厅",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E07_S08",
+   "refs": [
+    "苏念念",
+    "餐厅"
+   ],
+   "len": 120,
+   "frame": "近景——她坐回去，捏着筷子笑了一下，笑到一半低下头",
+   "motion": "镜头轻微环绕，幅度约画幅百分之五。",
+   "line": "苏念念：我小时候想当画家。顾北辰：后来呢",
+   "motion_en": "The camera arcs slowly through about five degrees. The camera arcs slowly through about five degrees.",
+   "refs_src": "speaker+scene",
+   "loc": "内 · 顾宅餐厅 · 夜",
+   "sec": "SC002",
+   "scene": "餐厅",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E07_S09",
+   "refs": [
+    "苏念念",
+    "餐厅"
+   ],
+   "len": 120,
+   "frame": "近景——她盯着碗沿",
+   "motion": "镜头缓慢横移半掌，幅度约画幅百分之五。",
+   "line": "苏念念：后来我妈说，画画能当饭吃吗。顾北辰：现在能了",
+   "motion_en": "The camera trucks sideways slowly by half a palm. The camera trucks sideways slowly by half a palm.",
+   "refs_src": "speaker",
+   "loc": "内 · 顾宅餐厅 · 夜",
+   "sec": "SC002",
+   "scene": "餐厅",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E07_S10",
+   "refs": [
+    "顾北辰",
+    "餐厅"
+   ],
+   "len": 120,
+   "frame": "中景——他把最后一块鱼腹夹进她碗里",
+   "motion": "镜头沿轴线缓慢环绕，幅度约画幅百分之五。",
+   "line": "顾北辰：明天我休息。苏念念：羊驼",
+   "motion_en": "The camera arcs slowly around the axis through about eight degrees. The camera arcs slowly around the axis through about eight degrees.",
+   "refs_src": "speaker+scene",
+   "loc": "内 · 顾宅餐厅 · 夜",
+   "sec": "SC003",
+   "scene": "餐厅",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E07_S11",
+   "refs": [
+    "苏念念",
+    "餐厅"
+   ],
+   "len": 120,
+   "frame": "近景——他看着她，嘴角慢慢抬起来；她手里的筷子掉在桌上",
+   "motion": "镜头极缓推近，幅度约画幅百分之五。",
+   "line": "苏念念：我超级喜欢羊驼",
+   "motion_en": "The camera pushes in very slowly with minimal amplitude. The camera pushes in very slowly with minimal amplitude.",
+   "refs_src": "speaker+scene",
+   "loc": "内 · 顾宅餐厅 · 夜",
+   "sec": "SC003",
+   "scene": "餐厅",
+   "plan": "P01/F01"
+  }
+ ]
+}

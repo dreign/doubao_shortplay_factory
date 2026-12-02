@@ -1,0 +1,245 @@
+{
+ "episode": "E10",
+ "source": "auto_from_shots",
+ "at": "2026-12-01 17:11:24",
+ "shots": [
+  {
+   "name": "E10_S01",
+   "refs": [
+    "顾夫人",
+    "玄关"
+   ],
+   "len": 120,
+   "frame": "中景——两人进门时还牵着手，客厅灯亮着，顾夫人坐在沙发上，端着一杯没动过的茶",
+   "motion": "镜头沿轴线缓慢环绕，幅度约画幅百分之五。",
+   "line": "顾夫人：回来了",
+   "motion_en": "The camera arcs slowly around the axis through about eight degrees. The camera arcs slowly around the axis through about eight degrees.",
+   "refs_src": "text",
+   "loc": "内 · 顾宅玄关 · 夜",
+   "sec": "SC001",
+   "scene": "玄关",
+   "plan": "P02/F02"
+  },
+  {
+   "name": "E10_S02",
+   "refs": [
+    "苏念念",
+    "玄关"
+   ],
+   "len": 120,
+   "frame": "近景——苏念念松开手，退了半步",
+   "motion": "镜头极缓推近，幅度约画幅百分之五。",
+   "line": "",
+   "motion_en": "The camera pushes in very slowly with minimal amplitude. The camera pushes in very slowly with minimal amplitude.",
+   "refs_src": "text",
+   "loc": "内 · 顾宅玄关 · 夜",
+   "sec": "SC001",
+   "scene": "玄关",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E10_S03",
+   "refs": [
+    "顾北辰",
+    "顾夫人",
+    "玄关"
+   ],
+   "len": 120,
+   "frame": "近景——顾夫人看向顾北辰",
+   "motion": "镜头缓慢横移半掌，幅度约画幅百分之五。",
+   "line": "顾夫人：我等你半小时了",
+   "motion_en": "The camera trucks sideways slowly by half a palm. The camera trucks sideways slowly by half a palm.",
+   "refs_src": "text",
+   "loc": "内 · 顾宅玄关 · 夜",
+   "sec": "SC001",
+   "scene": "玄关",
+   "plan": "P02/F02"
+  },
+  {
+   "name": "E10_S04",
+   "refs": [
+    "顾夫人",
+    "玄关"
+   ],
+   "len": 120,
+   "frame": "中景——顾夫人站起来，把一份文件放在鞋柜上",
+   "motion": "镜头沿轴线缓慢环绕，幅度约画幅百分之五。",
+   "line": "顾夫人：不用上楼",
+   "motion_en": "The camera arcs slowly around the axis through about eight degrees. The camera arcs slowly around the axis through about eight degrees.",
+   "refs_src": "text",
+   "loc": "内 · 顾宅玄关 · 夜",
+   "sec": "SC001",
+   "scene": "玄关",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E10_S05",
+   "refs": [
+    "玄关"
+   ],
+   "len": 120,
+   "frame": "特写——文件封面印着「婚姻协议 · 副本」",
+   "motion": "镜头轻微手持漂移，幅度约画幅百分之五。",
+   "line": "顾夫人：第七条，期满自动解除。苏念念：我知道",
+   "motion_en": "Handheld micro-drift, almost imperceptible. Handheld micro-drift, almost imperceptible.",
+   "refs_src": "+scene",
+   "loc": "内 · 顾宅玄关 · 夜",
+   "sec": "SC001",
+   "scene": "玄关",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E10_S06",
+   "refs": [
+    "顾夫人",
+    "玄关"
+   ],
+   "len": 120,
+   "frame": "近景——顾夫人转过头看她，眼神不软",
+   "motion": "镜头轻微环绕，幅度约画幅百分之五。",
+   "line": "顾夫人：别把这五年当成一辈子",
+   "motion_en": "The camera arcs slowly through about five degrees. The camera arcs slowly through about five degrees.",
+   "refs_src": "text",
+   "loc": "内 · 顾宅玄关 · 夜",
+   "sec": "SC001",
+   "scene": "玄关",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E10_S07",
+   "refs": [
+    "顾夫人",
+    "玄关"
+   ],
+   "len": 120,
+   "frame": "近景——顾夫人不理他，拿起手包",
+   "motion": "镜头缓慢横移半掌，幅度约画幅百分之五。",
+   "line": "顾夫人：寿宴的东西我让人送来了",
+   "motion_en": "The camera trucks sideways slowly by half a palm. The camera trucks sideways slowly by half a palm.",
+   "refs_src": "text",
+   "loc": "内 · 顾宅玄关 · 夜",
+   "sec": "SC001",
+   "scene": "玄关",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E10_S08",
+   "refs": [
+    "顾北辰",
+    "花园"
+   ],
+   "len": 120,
+   "frame": "全景——院子，他追到车边，一只手按在车门上",
+   "motion": "镜头缓慢后拉，幅度约画幅百分之五。",
+   "line": "",
+   "motion_en": "The camera pulls back slowly, revealing the space. The camera pulls back slowly, revealing the space.",
+   "refs_src": "script",
+   "loc": "外 · 顾宅院子 · 夜",
+   "sec": "SC002",
+   "scene": "花园",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E10_S09",
+   "refs": [
+    "顾夫人",
+    "花园"
+   ],
+   "len": 120,
+   "frame": "近景——顾夫人没有回头",
+   "motion": "镜头轻微环绕，幅度约画幅百分之五。",
+   "line": "顾夫人：所以我比谁都清楚，这种话能把人压成什么样",
+   "motion_en": "The camera arcs slowly through about five degrees. The camera arcs slowly through about five degrees.",
+   "refs_src": "text",
+   "loc": "外 · 顾宅院子 · 夜",
+   "sec": "SC002",
+   "scene": "花园",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E10_S10",
+   "refs": [
+    "顾北辰",
+    "花园"
+   ],
+   "len": 120,
+   "frame": "近景——他的手从车门上滑下来",
+   "motion": "镜头极缓推近，幅度约画幅百分之五。",
+   "line": "顾北辰：那你为什么还要对她讲。顾夫人：因为我不讲，董事会会讲",
+   "motion_en": "The camera pushes in very slowly with minimal amplitude. The camera pushes in very slowly with minimal amplitude.",
+   "refs_src": "speaker",
+   "loc": "外 · 顾宅院子 · 夜",
+   "sec": "SC002",
+   "scene": "花园",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E10_S11",
+   "refs": [
+    "花园",
+    "白玫瑰"
+   ],
+   "len": 120,
+   "frame": "全景——车灯亮起来，照亮院子里那片白玫瑰，又一盏一盏暗下去",
+   "motion": "镜头缓慢后拉，幅度约画幅百分之五。",
+   "line": "",
+   "motion_en": "The camera pulls back slowly, revealing the space. The camera pulls back slowly, revealing the space.",
+   "loc": "外 · 顾宅院子 · 夜",
+   "sec": "SC002",
+   "refs_src": "manual_patch",
+   "scene": "花园",
+   "plan": "P04/F04"
+  },
+  {
+   "name": "E10_S12",
+   "refs": [
+    "苏念念",
+    "主卧"
+   ],
+   "len": 120,
+   "frame": "近景——主卧，她把协议摊在床上，翻到最后一页",
+   "motion": "镜头轻微环绕，幅度约画幅百分之五。",
+   "line": "",
+   "motion_en": "The camera arcs slowly through about five degrees. The camera arcs slowly through about five degrees.",
+   "refs_src": "script",
+   "loc": "内 · 主卧 · 深夜",
+   "sec": "SC003",
+   "scene": "主卧",
+   "plan": "P04/F04"
+  },
+  {
+   "name": "E10_S13",
+   "refs": [
+    "顾北辰",
+    "主卧"
+   ],
+   "len": 120,
+   "frame": "特写——三行手写下面是他的签名，签名旁多了一行墨迹更新的字",
+   "motion": "镜头极缓推近，幅度约画幅百分之五。",
+   "line": "",
+   "motion_en": "The camera pushes in very slowly with minimal amplitude. The camera pushes in very slowly with minimal amplitude.",
+   "refs_src": "script+scene",
+   "loc": "内 · 主卧 · 深夜",
+   "sec": "SC003",
+   "scene": "主卧",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E10_S14",
+   "refs": [
+    "顾北辰",
+    "主卧"
+   ],
+   "len": 120,
+   "frame": "特写——她用指腹在那行字上按了一下；隔壁书房的门开了，脚步声停在走廊",
+   "motion": "镜头缓慢上摇，幅度约画幅百分之五。",
+   "line": "",
+   "motion_en": "The camera tilts up slowly with minimal amplitude. The camera tilts up slowly with minimal amplitude.",
+   "refs_src": "script",
+   "loc": "内 · 主卧 · 深夜",
+   "sec": "SC003",
+   "scene": "主卧",
+   "plan": "P01/F01"
+  }
+ ]
+}

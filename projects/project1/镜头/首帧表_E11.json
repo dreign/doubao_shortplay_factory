@@ -1,0 +1,277 @@
+{
+ "episode": "E11",
+ "source": "auto_from_shots",
+ "at": "2026-12-01 17:11:24",
+ "shots": [
+  {
+   "name": "E11_S01",
+   "refs": [
+    "主卧"
+   ],
+   "len": 120,
+   "frame": "特写——手机屏幕上推送一条一条往下掉",
+   "motion": "镜头极缓推近，幅度约画幅百分之五。",
+   "line": "",
+   "motion_en": "The camera pushes in very slowly with minimal amplitude. The camera pushes in very slowly with minimal amplitude.",
+   "refs_src": "+scene",
+   "loc": "内 · 主卧 · 上午",
+   "sec": "SC001",
+   "scene": "主卧",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E11_S02",
+   "refs": [
+    "小美",
+    "主卧"
+   ],
+   "len": 120,
+   "frame": "近景——她划开第一条，标题黑体占满屏",
+   "motion": "镜头轻微环绕，幅度约画幅百分之五。",
+   "line": "",
+   "motion_en": "The camera arcs slowly through about five degrees. The camera arcs slowly through about five degrees.",
+   "refs_src": "first+scene",
+   "loc": "内 · 主卧 · 上午",
+   "sec": "SC001",
+   "scene": "主卧",
+   "plan": "P04/F04"
+  },
+  {
+   "name": "E11_S03",
+   "refs": [
+    "苏念念",
+    "主卧"
+   ],
+   "len": 120,
+   "frame": "特写——评论一条比一条脏，她往下划，又划回来",
+   "motion": "镜头缓慢上摇，幅度约画幅百分之五。",
+   "line": "",
+   "motion_en": "The camera tilts up slowly with minimal amplitude. The camera tilts up slowly with minimal amplitude.",
+   "refs_src": "script+scene",
+   "loc": "内 · 主卧 · 上午",
+   "sec": "SC001",
+   "scene": "主卧",
+   "plan": "P04/F04"
+  },
+  {
+   "name": "E11_S04",
+   "refs": [
+    "苏念念",
+    "主卧"
+   ],
+   "len": 120,
+   "frame": "近景——她退出页面，又点回去",
+   "motion": "镜头缓慢横移半掌，幅度约画幅百分之五。",
+   "line": "",
+   "motion_en": "The camera trucks sideways slowly by half a palm. The camera trucks sideways slowly by half a palm.",
+   "refs_src": "script+scene",
+   "loc": "内 · 主卧 · 上午",
+   "sec": "SC001",
+   "scene": "主卧",
+   "plan": "P04/F04"
+  },
+  {
+   "name": "E11_S05",
+   "refs": [
+    "主卧"
+   ],
+   "len": 120,
+   "frame": "近景——电话进来，屏幕「妈」",
+   "motion": "镜头极缓推近，幅度约画幅百分之五。",
+   "line": "苏母：念念！网上说你被包养！你弟弟女朋友刚打电话来问，你让我这张脸往哪搁！",
+   "motion_en": "The camera pushes in very slowly with minimal amplitude. The camera pushes in very slowly with minimal amplitude.",
+   "refs_src": "+scene",
+   "loc": "内 · 主卧 · 上午",
+   "sec": "SC001",
+   "scene": "主卧",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E11_S06",
+   "refs": [
+    "苏念念",
+    "主卧"
+   ],
+   "len": 120,
+   "frame": "近景——她声音很平，眼睛没有焦点",
+   "motion": "镜头轻微环绕，幅度约画幅百分之五。",
+   "line": "苏念念：妈，那些是假的。苏母：假的你去告啊",
+   "motion_en": "The camera arcs slowly through about five degrees. The camera arcs slowly through about five degrees.",
+   "refs_src": "speaker",
+   "loc": "内 · 主卧 · 上午",
+   "sec": "SC001",
+   "scene": "主卧",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E11_S07",
+   "refs": [
+    "小美",
+    "主卧"
+   ],
+   "len": 120,
+   "frame": "特写——电话断了，手机又响，这次是小美",
+   "motion": "镜头极缓推近，幅度约画幅百分之五。",
+   "line": "小美：念念你别看那些，都是吃饱了撑的",
+   "motion_en": "The camera pushes in very slowly with minimal amplitude. The camera pushes in very slowly with minimal amplitude.",
+   "refs_src": "text",
+   "loc": "内 · 主卧 · 上午",
+   "sec": "SC001",
+   "scene": "主卧",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E11_S08",
+   "refs": [
+    "苏念念",
+    "主卧"
+   ],
+   "len": 120,
+   "frame": "近景——她换了个坐姿，把腿盘起来",
+   "motion": "镜头轻微环绕，幅度约画幅百分之五。",
+   "line": "苏念念：美美，我没事。小美：你有事",
+   "motion_en": "The camera arcs slowly through about five degrees. The camera arcs slowly through about five degrees.",
+   "refs_src": "speaker",
+   "loc": "内 · 主卧 · 上午",
+   "sec": "SC001",
+   "scene": "主卧",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E11_S09",
+   "refs": [
+    "顾夫人",
+    "主卧"
+   ],
+   "len": 120,
+   "frame": "中景——手机再响，来电显示「顾夫人」，她盯着看了三秒才接",
+   "motion": "镜头缓慢后拉，幅度约画幅百分之五。",
+   "line": "顾夫人：新闻我让人撤了三次，撤一次冒十条",
+   "motion_en": "The camera pulls back slowly with small amplitude. The camera pulls back slowly with small amplitude.",
+   "refs_src": "text",
+   "loc": "内 · 主卧 · 上午",
+   "sec": "SC002",
+   "scene": "主卧",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E11_S10",
+   "refs": [
+    "苏念念",
+    "主卧"
+   ],
+   "len": 120,
+   "frame": "近景——她站起来",
+   "motion": "镜头缓慢横移半掌，幅度约画幅百分之五。",
+   "line": "苏念念：对不起。顾夫人：对不起不是说给顾家听的",
+   "motion_en": "The camera trucks sideways slowly by half a palm. The camera trucks sideways slowly by half a palm.",
+   "refs_src": "speaker+scene",
+   "loc": "内 · 主卧 · 上午",
+   "sec": "SC002",
+   "scene": "主卧",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E11_S11",
+   "refs": [
+    "顾夫人",
+    "主卧"
+   ],
+   "len": 120,
+   "frame": "近景——她握着手机，指节发白",
+   "motion": "镜头极缓推近，幅度约画幅百分之五。",
+   "line": "顾夫人：你现在下楼，把王姨手上的账本背一遍",
+   "motion_en": "The camera pushes in very slowly with minimal amplitude. The camera pushes in very slowly with minimal amplitude.",
+   "refs_src": "speaker+scene",
+   "loc": "内 · 主卧 · 上午",
+   "sec": "SC002",
+   "scene": "主卧",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E11_S12",
+   "refs": [
+    "顾夫人",
+    "主卧"
+   ],
+   "len": 120,
+   "frame": "特写——改过的照片：她的脸被换到一具礼服的躯干上",
+   "motion": "镜头缓慢上摇，幅度约画幅百分之五。",
+   "line": "",
+   "motion_en": "The camera tilts up slowly with minimal amplitude. The camera tilts up slowly with minimal amplitude.",
+   "refs_src": "script+scene",
+   "loc": "内 · 主卧 · 上午",
+   "sec": "SC002",
+   "scene": "主卧",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E11_S13",
+   "refs": [
+    "顾夫人",
+    "主卧"
+   ],
+   "len": 120,
+   "frame": "近景——她把手机扣在桌上，扣得太用力，屏幕亮了一下才灭",
+   "motion": "镜头缓慢横移半掌，幅度约画幅百分之五。",
+   "line": "",
+   "motion_en": "The camera trucks sideways slowly by half a palm. The camera trucks sideways slowly by half a palm.",
+   "refs_src": "script+scene",
+   "loc": "内 · 主卧 · 上午",
+   "sec": "SC002",
+   "scene": "主卧",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E11_S14",
+   "refs": [
+    "顾北辰",
+    "主卧"
+   ],
+   "len": 120,
+   "frame": "近景——她给顾北辰打电话，响到第四声才通",
+   "motion": "镜头轻微环绕，幅度约画幅百分之五。",
+   "line": "苏念念：你看到新闻了吗。顾北辰：看到了",
+   "motion_en": "The camera arcs slowly through about five degrees. The camera arcs slowly through about five degrees.",
+   "refs_src": "text",
+   "loc": "内 · 主卧 · 中午",
+   "sec": "SC003",
+   "scene": "主卧",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E11_S15",
+   "refs": [
+    "苏念念",
+    "主卧"
+   ],
+   "len": 120,
+   "frame": "近景——她坐到床沿",
+   "motion": "镜头缓慢横移半掌，幅度约画幅百分之五。",
+   "line": "苏念念：那怎么办。顾北辰：我来处理",
+   "motion_en": "The camera trucks sideways slowly by half a palm. The camera trucks sideways slowly by half a palm.",
+   "refs_src": "speaker",
+   "loc": "内 · 主卧 · 中午",
+   "sec": "SC003",
+   "scene": "主卧",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E11_S16",
+   "refs": [
+    "王姨",
+    "主卧"
+   ],
+   "len": 120,
+   "frame": "特写——评论区新评论附着她公司楼下的照片；楼下门铃一直响",
+   "motion": "镜头极缓推近，幅度约画幅百分之五。",
+   "line": "王姨：夫人，门口来了记者！",
+   "motion_en": "The camera pushes in very slowly with minimal amplitude. The camera pushes in very slowly with minimal amplitude.",
+   "refs_src": "speaker",
+   "loc": "内 · 主卧 · 中午",
+   "sec": "SC003",
+   "scene": "主卧",
+   "plan": "P01/F01"
+  }
+ ]
+}

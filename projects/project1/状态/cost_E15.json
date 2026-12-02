@@ -1,0 +1,127 @@
+{
+ "ep": "E15",
+ "shots": {
+  "preview:E15_S01": {
+   "shot": "E15_S01",
+   "tier": "preview",
+   "min": 1.16,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-02 06:18:47"
+  },
+  "preview:E15_S02": {
+   "shot": "E15_S02",
+   "tier": "preview",
+   "min": 0.96,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-02 06:19:45"
+  },
+  "preview:E15_S03": {
+   "shot": "E15_S03",
+   "tier": "preview",
+   "min": 1.16,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-02 06:20:54"
+  },
+  "preview:E15_S04": {
+   "shot": "E15_S04",
+   "tier": "preview",
+   "min": 0.96,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-02 06:21:53"
+  },
+  "preview:E15_S05": {
+   "shot": "E15_S05",
+   "tier": "preview",
+   "min": 1.28,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-02 06:23:10"
+  },
+  "preview:E15_S06": {
+   "shot": "E15_S06",
+   "tier": "preview",
+   "min": 1.01,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-02 06:24:11"
+  },
+  "preview:E15_S07": {
+   "shot": "E15_S07",
+   "tier": "preview",
+   "min": 1.34,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-02 06:25:32"
+  },
+  "preview:E15_S08": {
+   "shot": "E15_S08",
+   "tier": "preview",
+   "min": 1.06,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-02 06:26:35"
+  },
+  "preview:E15_S09": {
+   "shot": "E15_S09",
+   "tier": "preview",
+   "min": 1.41,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-02 06:28:00"
+  },
+  "preview:E15_S10": {
+   "shot": "E15_S10",
+   "tier": "preview",
+   "min": 1.41,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-02 06:29:25"
+  },
+  "preview:E15_S11": {
+   "shot": "E15_S11",
+   "tier": "preview",
+   "min": 1.25,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-02 06:30:40"
+  },
+  "preview:E15_S12": {
+   "shot": "E15_S12",
+   "tier": "preview",
+   "min": 1.07,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-02 06:31:44"
+  },
+  "preview:E15_S13": {
+   "shot": "E15_S13",
+   "tier": "preview",
+   "min": 1.26,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-02 06:33:02"
+  },
+  "preview:E15_S14": {
+   "shot": "E15_S14",
+   "tier": "preview",
+   "min": 1.05,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-02 06:34:05"
+  },
+  "preview:E15_S15": {
+   "shot": "E15_S15",
+   "tier": "preview",
+   "min": 0.83,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-02 07:05:59"
+  }
+ },
+ "total_min": 17.21,
+ "total_attempts": 15
+}

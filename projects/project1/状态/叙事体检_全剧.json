@@ -1,0 +1,462 @@
+[
+ {
+  "ep": "E01",
+  "shots": 14,
+  "seconds": 79.4,
+  "mean": 5.7,
+  "min": 5.2,
+  "max": 8.0,
+  "static": 0,
+  "same_size_run": 2,
+  "dup_len": 5,
+  "lines": 9,
+  "avg_chars": 13,
+  "over": [],
+  "end_hook": false,
+  "score": 88,
+  "issues": [
+   "结尾镜无台词/心声：收在氛围上，没有留钩子"
+  ]
+ },
+ {
+  "ep": "E02",
+  "shots": 14,
+  "seconds": 97.8,
+  "mean": 7.0,
+  "min": 5.2,
+  "max": 8.0,
+  "static": 0,
+  "same_size_run": 2,
+  "dup_len": 7,
+  "lines": 10,
+  "avg_chars": 11,
+  "over": [],
+  "end_hook": false,
+  "score": 76,
+  "issues": [
+   "相邻同长 7 处：剪辑节奏像节拍器",
+   "结尾镜无台词/心声：收在氛围上，没有留钩子"
+  ]
+ },
+ {
+  "ep": "E03",
+  "shots": 17,
+  "seconds": 114.0,
+  "mean": 6.7,
+  "min": 5.2,
+  "max": 8.0,
+  "static": 0,
+  "same_size_run": 3,
+  "dup_len": 0,
+  "lines": 13,
+  "avg_chars": 12,
+  "over": [
+   {
+    "shot": "E03_S12",
+    "need": 9.05,
+    "got": 8.0,
+    "chars": 38
+   }
+  ],
+  "end_hook": false,
+  "score": 64,
+  "issues": [
+   "同景别连用 3 镜：没有插入/反打调节呼吸",
+   "台词超镜长 1 处，最紧 E03_S12：需 9.1s / 只有 8.0s",
+   "结尾镜无台词/心声：收在氛围上，没有留钩子"
+  ]
+ },
+ {
+  "ep": "E04",
+  "shots": 14,
+  "seconds": 70.0,
+  "mean": 5.0,
+  "min": 5.0,
+  "max": 5.0,
+  "static": 0,
+  "same_size_run": 3,
+  "dup_len": 13,
+  "lines": 12,
+  "avg_chars": 14,
+  "over": [
+   {
+    "shot": "E04_S07",
+    "need": 5.48,
+    "got": 5.0,
+    "chars": 23
+   },
+   {
+    "shot": "E04_S11",
+    "need": 5.95,
+    "got": 5.0,
+    "chars": 25
+   }
+  ],
+  "end_hook": false,
+  "score": 52,
+  "issues": [
+   "相邻同长 13 处：剪辑节奏像节拍器",
+   "同景别连用 3 镜：没有插入/反打调节呼吸",
+   "台词超镜长 2 处，最紧 E04_S11：需 6.0s / 只有 5.0s",
+   "结尾镜无台词/心声：收在氛围上，没有留钩子"
+  ]
+ },
+ {
+  "ep": "E05",
+  "shots": 15,
+  "seconds": 75.0,
+  "mean": 5.0,
+  "min": 5.0,
+  "max": 5.0,
+  "static": 0,
+  "same_size_run": 1,
+  "dup_len": 14,
+  "lines": 9,
+  "avg_chars": 10,
+  "over": [],
+  "end_hook": false,
+  "score": 76,
+  "issues": [
+   "相邻同长 14 处：剪辑节奏像节拍器",
+   "结尾镜无台词/心声：收在氛围上，没有留钩子"
+  ]
+ },
+ {
+  "ep": "E06",
+  "shots": 14,
+  "seconds": 70.0,
+  "mean": 5.0,
+  "min": 5.0,
+  "max": 5.0,
+  "static": 0,
+  "same_size_run": 3,
+  "dup_len": 13,
+  "lines": 8,
+  "avg_chars": 6,
+  "over": [],
+  "end_hook": false,
+  "score": 64,
+  "issues": [
+   "相邻同长 13 处：剪辑节奏像节拍器",
+   "同景别连用 3 镜：没有插入/反打调节呼吸",
+   "结尾镜无台词/心声：收在氛围上，没有留钩子"
+  ]
+ },
+ {
+  "ep": "E07",
+  "shots": 11,
+  "seconds": 55.0,
+  "mean": 5.0,
+  "min": 5.0,
+  "max": 5.0,
+  "static": 0,
+  "same_size_run": 3,
+  "dup_len": 10,
+  "lines": 10,
+  "avg_chars": 8,
+  "over": [],
+  "end_hook": true,
+  "score": 76,
+  "issues": [
+   "相邻同长 10 处：剪辑节奏像节拍器",
+   "同景别连用 3 镜：没有插入/反打调节呼吸"
+  ]
+ },
+ {
+  "ep": "E08",
+  "shots": 12,
+  "seconds": 60.0,
+  "mean": 5.0,
+  "min": 5.0,
+  "max": 5.0,
+  "static": 0,
+  "same_size_run": 2,
+  "dup_len": 11,
+  "lines": 10,
+  "avg_chars": 8,
+  "over": [
+   {
+    "shot": "E08_S02",
+    "need": 5.24,
+    "got": 5.0,
+    "chars": 22
+   }
+  ],
+  "end_hook": true,
+  "score": 76,
+  "issues": [
+   "相邻同长 11 处：剪辑节奏像节拍器",
+   "台词超镜长 1 处，最紧 E08_S02：需 5.2s / 只有 5.0s"
+  ]
+ },
+ {
+  "ep": "E09",
+  "shots": 15,
+  "seconds": 75.0,
+  "mean": 5.0,
+  "min": 5.0,
+  "max": 5.0,
+  "static": 0,
+  "same_size_run": 3,
+  "dup_len": 14,
+  "lines": 13,
+  "avg_chars": 11,
+  "over": [],
+  "end_hook": true,
+  "score": 76,
+  "issues": [
+   "相邻同长 14 处：剪辑节奏像节拍器",
+   "同景别连用 3 镜：没有插入/反打调节呼吸"
+  ]
+ },
+ {
+  "ep": "E10",
+  "shots": 14,
+  "seconds": 70.0,
+  "mean": 5.0,
+  "min": 5.0,
+  "max": 5.0,
+  "static": 0,
+  "same_size_run": 2,
+  "dup_len": 13,
+  "lines": 8,
+  "avg_chars": 11,
+  "over": [
+   {
+    "shot": "E10_S10",
+    "need": 5.48,
+    "got": 5.0,
+    "chars": 23
+   }
+  ],
+  "end_hook": false,
+  "score": 64,
+  "issues": [
+   "相邻同长 13 处：剪辑节奏像节拍器",
+   "台词超镜长 1 处，最紧 E10_S10：需 5.5s / 只有 5.0s",
+   "结尾镜无台词/心声：收在氛围上，没有留钩子"
+  ]
+ },
+ {
+  "ep": "E11",
+  "shots": 16,
+  "seconds": 80.0,
+  "mean": 5.0,
+  "min": 5.0,
+  "max": 5.0,
+  "static": 0,
+  "same_size_run": 3,
+  "dup_len": 15,
+  "lines": 10,
+  "avg_chars": 14,
+  "over": [
+   {
+    "shot": "E11_S05",
+    "need": 7.14,
+    "got": 5.0,
+    "chars": 30
+   }
+  ],
+  "end_hook": true,
+  "score": 64,
+  "issues": [
+   "相邻同长 15 处：剪辑节奏像节拍器",
+   "同景别连用 3 镜：没有插入/反打调节呼吸",
+   "台词超镜长 1 处，最紧 E11_S05：需 7.1s / 只有 5.0s"
+  ]
+ },
+ {
+  "ep": "E12",
+  "shots": 16,
+  "seconds": 80.0,
+  "mean": 5.0,
+  "min": 5.0,
+  "max": 5.0,
+  "static": 0,
+  "same_size_run": 4,
+  "dup_len": 15,
+  "lines": 11,
+  "avg_chars": 10,
+  "over": [
+   {
+    "shot": "E12_S04",
+    "need": 5.71,
+    "got": 5.0,
+    "chars": 24
+   }
+  ],
+  "end_hook": true,
+  "score": 64,
+  "issues": [
+   "相邻同长 15 处：剪辑节奏像节拍器",
+   "同景别连用 4 镜：没有插入/反打调节呼吸",
+   "台词超镜长 1 处，最紧 E12_S04：需 5.7s / 只有 5.0s"
+  ]
+ },
+ {
+  "ep": "E13",
+  "shots": 13,
+  "seconds": 65.0,
+  "mean": 5.0,
+  "min": 5.0,
+  "max": 5.0,
+  "static": 0,
+  "same_size_run": 3,
+  "dup_len": 12,
+  "lines": 8,
+  "avg_chars": 10,
+  "over": [
+   {
+    "shot": "E13_S06",
+    "need": 5.95,
+    "got": 5.0,
+    "chars": 25
+   }
+  ],
+  "end_hook": false,
+  "score": 52,
+  "issues": [
+   "相邻同长 12 处：剪辑节奏像节拍器",
+   "同景别连用 3 镜：没有插入/反打调节呼吸",
+   "台词超镜长 1 处，最紧 E13_S06：需 6.0s / 只有 5.0s",
+   "结尾镜无台词/心声：收在氛围上，没有留钩子"
+  ]
+ },
+ {
+  "ep": "E14",
+  "shots": 14,
+  "seconds": 70.0,
+  "mean": 5.0,
+  "min": 5.0,
+  "max": 5.0,
+  "static": 0,
+  "same_size_run": 3,
+  "dup_len": 13,
+  "lines": 10,
+  "avg_chars": 10,
+  "over": [
+   {
+    "shot": "E14_S13",
+    "need": 5.48,
+    "got": 5.0,
+    "chars": 23
+   }
+  ],
+  "end_hook": true,
+  "score": 64,
+  "issues": [
+   "相邻同长 13 处：剪辑节奏像节拍器",
+   "同景别连用 3 镜：没有插入/反打调节呼吸",
+   "台词超镜长 1 处，最紧 E14_S13：需 5.5s / 只有 5.0s"
+  ]
+ },
+ {
+  "ep": "E15",
+  "shots": 15,
+  "seconds": 75.0,
+  "mean": 5.0,
+  "min": 5.0,
+  "max": 5.0,
+  "static": 0,
+  "same_size_run": 5,
+  "dup_len": 14,
+  "lines": 9,
+  "avg_chars": 11,
+  "over": [],
+  "end_hook": true,
+  "score": 76,
+  "issues": [
+   "相邻同长 14 处：剪辑节奏像节拍器",
+   "同景别连用 5 镜：没有插入/反打调节呼吸"
+  ]
+ },
+ {
+  "ep": "E16",
+  "shots": 12,
+  "seconds": 60.0,
+  "mean": 5.0,
+  "min": 5.0,
+  "max": 5.0,
+  "static": 0,
+  "same_size_run": 2,
+  "dup_len": 11,
+  "lines": 9,
+  "avg_chars": 10,
+  "over": [],
+  "end_hook": false,
+  "score": 76,
+  "issues": [
+   "相邻同长 11 处：剪辑节奏像节拍器",
+   "结尾镜无台词/心声：收在氛围上，没有留钩子"
+  ]
+ },
+ {
+  "ep": "E17",
+  "shots": 15,
+  "seconds": 75.0,
+  "mean": 5.0,
+  "min": 5.0,
+  "max": 5.0,
+  "static": 0,
+  "same_size_run": 4,
+  "dup_len": 14,
+  "lines": 12,
+  "avg_chars": 11,
+  "over": [
+   {
+    "shot": "E17_S09",
+    "need": 5.48,
+    "got": 5.0,
+    "chars": 23
+   },
+   {
+    "shot": "E17_S10",
+    "need": 5.24,
+    "got": 5.0,
+    "chars": 22
+   }
+  ],
+  "end_hook": true,
+  "score": 64,
+  "issues": [
+   "相邻同长 14 处：剪辑节奏像节拍器",
+   "同景别连用 4 镜：没有插入/反打调节呼吸",
+   "台词超镜长 2 处，最紧 E17_S09：需 5.5s / 只有 5.0s"
+  ]
+ },
+ {
+  "ep": "E18",
+  "shots": 15,
+  "seconds": 75.0,
+  "mean": 5.0,
+  "min": 5.0,
+  "max": 5.0,
+  "static": 0,
+  "same_size_run": 4,
+  "dup_len": 14,
+  "lines": 8,
+  "avg_chars": 14,
+  "over": [
+   {
+    "shot": "E18_S07",
+    "need": 6.19,
+    "got": 5.0,
+    "chars": 26
+   },
+   {
+    "shot": "E18_S11",
+    "need": 5.48,
+    "got": 5.0,
+    "chars": 23
+   }
+  ],
+  "end_hook": false,
+  "score": 52,
+  "issues": [
+   "相邻同长 14 处：剪辑节奏像节拍器",
+   "同景别连用 4 镜：没有插入/反打调节呼吸",
+   "台词超镜长 2 处，最紧 E18_S07：需 6.2s / 只有 5.0s",
+   "结尾镜无台词/心声：收在氛围上，没有留钩子"
+  ]
+ }
+]

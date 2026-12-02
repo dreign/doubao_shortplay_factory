@@ -1,0 +1,22 @@
+{
+ "stage": "done",
+ "total": 12,
+ "frames_ok": 12,
+ "eps": [
+  "E01:12"
+ ],
+ "updated": "2026-12-02 10:33:53",
+ "cur": "E01",
+ "ep_pos": "1/1",
+ "last_ep": "E01",
+ "frame": "E01_S12 12/12",
+ "mode": "preview",
+ "done_eps": [
+  "E01",
+  "E02",
+  "E03"
+ ],
+ "fail_eps": [],
+ "plan": [],
+ "model": "preview"
+}

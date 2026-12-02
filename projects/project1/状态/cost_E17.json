@@ -1,0 +1,135 @@
+{
+ "ep": "E17",
+ "shots": {
+  "preview:E17_S01": {
+   "shot": "E17_S01",
+   "tier": "preview",
+   "min": 1.88,
+   "attempts": 3,
+   "failed": 0,
+   "at": "2026-12-02 07:55:04"
+  },
+  "preview:E17_S02": {
+   "shot": "E17_S02",
+   "tier": "preview",
+   "min": 0.51,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-02 07:23:12"
+  },
+  "preview:E17_S03": {
+   "shot": "E17_S03",
+   "tier": "preview",
+   "min": 0.5,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-02 07:23:42"
+  },
+  "preview:E17_S04": {
+   "shot": "E17_S04",
+   "tier": "preview",
+   "min": 1.21,
+   "attempts": 2,
+   "failed": 0,
+   "at": "2026-12-02 15:09:27"
+  },
+  "preview:E17_S05": {
+   "shot": "E17_S05",
+   "tier": "preview",
+   "min": 0.51,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-02 07:24:43"
+  },
+  "preview:E17_S06": {
+   "shot": "E17_S06",
+   "tier": "preview",
+   "min": 0.51,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-02 07:25:13"
+  },
+  "preview:E17_S07": {
+   "shot": "E17_S07",
+   "tier": "preview",
+   "min": 0.5,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-02 07:25:44"
+  },
+  "preview:E17_S08": {
+   "shot": "E17_S08",
+   "tier": "preview",
+   "min": 0.51,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-02 07:26:14"
+  },
+  "preview:E17_S09": {
+   "shot": "E17_S09",
+   "tier": "preview",
+   "min": 0.5,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-02 07:26:44"
+  },
+  "preview:E17_S10": {
+   "shot": "E17_S10",
+   "tier": "preview",
+   "min": 0.51,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-02 07:27:15"
+  },
+  "preview:E17_S11": {
+   "shot": "E17_S11",
+   "tier": "preview",
+   "min": 0.51,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-02 07:27:45"
+  },
+  "preview:E17_S12": {
+   "shot": "E17_S12",
+   "tier": "preview",
+   "min": 0.51,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-02 07:28:16"
+  },
+  "preview:E17_S13": {
+   "shot": "E17_S13",
+   "tier": "preview",
+   "min": 0.5,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-02 07:28:46"
+  },
+  "preview:E17_S14": {
+   "shot": "E17_S14",
+   "tier": "preview",
+   "min": 0.51,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-02 07:29:17"
+  },
+  "preview:E17_S15": {
+   "shot": "E17_S15",
+   "tier": "preview",
+   "min": 0.51,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-02 07:29:47"
+  },
+  "final:E17_S04": {
+   "shot": "E17_S04",
+   "tier": "final",
+   "min": 1.66,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-02 08:00:45"
+  }
+ },
+ "total_min": 11.34,
+ "total_attempts": 19
+}

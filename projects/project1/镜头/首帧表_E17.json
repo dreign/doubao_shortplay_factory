@@ -1,0 +1,265 @@
+{
+ "episode": "E17",
+ "source": "auto_from_shots",
+ "at": "2026-12-01 17:11:24",
+ "shots": [
+  {
+   "name": "E17_S01",
+   "refs": [
+    "顾老爷子",
+    "宴会厅"
+   ],
+   "len": 120,
+   "frame": "全景——红木长桌上摆了寿桃，顾老爷子坐在主位，手里转着一枚旧玉扳指",
+   "motion": "镜头缓慢升起，幅度约画幅百分之五。",
+   "line": "",
+   "motion_en": "The camera pedestals up slowly with small amplitude. The camera pedestals up slowly with small amplitude.",
+   "refs_src": "text",
+   "loc": "内 · 顾家老宅宴会厅 · 中午",
+   "sec": "SC001",
+   "scene": "宴会厅",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E17_S02",
+   "refs": [
+    "顾夫人",
+    "宴会厅"
+   ],
+   "len": 120,
+   "frame": "近景——顾夫人站在老爷子身边，看见她进门先开口",
+   "motion": "镜头极缓推近，幅度约画幅百分之五。",
+   "line": "顾夫人：爸，这是念念，北辰的妻子",
+   "motion_en": "The camera pushes in very slowly with minimal amplitude. The camera pushes in very slowly with minimal amplitude.",
+   "refs_src": "text",
+   "loc": "内 · 顾家老宅宴会厅 · 中午",
+   "sec": "SC001",
+   "scene": "宴会厅",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E17_S03",
+   "refs": [
+    "苏念念",
+    "宴会厅"
+   ],
+   "len": 120,
+   "frame": "特写——满桌人的目光一起转过来，她的手指在裙缝上蜷了一下",
+   "motion": "镜头轻微手持漂移，幅度约画幅百分之五。",
+   "line": "",
+   "motion_en": "Handheld micro-drift, almost imperceptible. Handheld micro-drift, almost imperceptible.",
+   "refs_src": "script+scene",
+   "loc": "内 · 顾家老宅宴会厅 · 中午",
+   "sec": "SC001",
+   "scene": "宴会厅",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E17_S04",
+   "refs": [
+    "宴会厅"
+   ],
+   "len": 120,
+   "frame": "近景——老爷子把扳指放下",
+   "motion": "镜头缓慢横移半掌，幅度约画幅百分之五。",
+   "line": "顾老爷子：过来，让我看看",
+   "motion_en": "The camera trucks sideways slowly by half a palm. The camera trucks sideways slowly by half a palm.",
+   "refs_src": "+scene",
+   "loc": "内 · 顾家老宅宴会厅 · 中午",
+   "sec": "SC001",
+   "scene": "宴会厅",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E17_S05",
+   "refs": [
+    "顾老爷子",
+    "宴会厅"
+   ],
+   "len": 120,
+   "frame": "近景——她走过去，老爷子看了她很久，抬手在她手背上拍了两下",
+   "motion": "镜头极缓推近，幅度约画幅百分之五。",
+   "line": "顾老爷子：眼睛干净",
+   "motion_en": "The camera pushes in very slowly with minimal amplitude. The camera pushes in very slowly with minimal amplitude.",
+   "refs_src": "speaker+scene",
+   "loc": "内 · 顾家老宅宴会厅 · 中午",
+   "sec": "SC001",
+   "scene": "宴会厅",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E17_S06",
+   "refs": [
+    "苏强",
+    "苏母",
+    "宴会厅"
+   ],
+   "len": 120,
+   "frame": "中景——门口一阵喧哗，苏母拽着苏强挤进来，苏强手里提着个空礼盒",
+   "motion": "镜头缓慢后拉，幅度约画幅百分之五。",
+   "line": "苏母：念念！妈来给你长脸了！",
+   "motion_en": "The camera pulls back slowly with small amplitude. The camera pulls back slowly with small amplitude.",
+   "refs_src": "text",
+   "loc": "内 · 顾家老宅宴会厅 · 中午",
+   "sec": "SC002",
+   "scene": "宴会厅",
+   "plan": "P02/F02"
+  },
+  {
+   "name": "E17_S07",
+   "refs": [
+    "苏念念",
+    "苏强",
+    "宴会厅"
+   ],
+   "len": 120,
+   "frame": "近景——她起身，挡在两人前面",
+   "motion": "镜头缓慢横移半掌，幅度约画幅百分之五。",
+   "line": "苏念念：妈，这是顾家的寿宴",
+   "motion_en": "The camera trucks sideways slowly by half a palm. The camera trucks sideways slowly by half a palm.",
+   "refs_src": "two+scene",
+   "loc": "内 · 顾家老宅宴会厅 · 中午",
+   "sec": "SC002",
+   "scene": "宴会厅",
+   "plan": "P02/F02"
+  },
+  {
+   "name": "E17_S08",
+   "refs": [
+    "苏母",
+    "宴会厅"
+   ],
+   "len": 120,
+   "frame": "近景——苏母压低声音，脸上还笑着",
+   "motion": "镜头轻微环绕，幅度约画幅百分之五。",
+   "line": "苏母：正好，人多",
+   "motion_en": "The camera arcs slowly through about five degrees. The camera arcs slowly through about five degrees.",
+   "refs_src": "text",
+   "loc": "内 · 顾家老宅宴会厅 · 中午",
+   "sec": "SC002",
+   "scene": "宴会厅",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E17_S09",
+   "refs": [
+    "苏强",
+    "宴会厅"
+   ],
+   "len": 120,
+   "frame": "近景——苏强把礼盒往她手里塞",
+   "motion": "镜头缓慢横移半掌，幅度约画幅百分之五。",
+   "line": "苏强：姐，你就一句话的事。苏念念：妈，我嫁人不是给苏家开银行",
+   "motion_en": "The camera trucks sideways slowly by half a palm. The camera trucks sideways slowly by half a palm.",
+   "refs_src": "text",
+   "loc": "内 · 顾家老宅宴会厅 · 中午",
+   "sec": "SC002",
+   "scene": "宴会厅",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E17_S10",
+   "refs": [
+    "苏母",
+    "宴会厅"
+   ],
+   "len": 120,
+   "frame": "近景——苏母的脸垮下来",
+   "motion": "镜头轻微环绕，幅度约画幅百分之五。",
+   "line": "苏母：你说什么？ 苏念念：从今天起，我弟弟的房子，我一分不出",
+   "motion_en": "The camera arcs slowly through about five degrees. The camera arcs slowly through about five degrees.",
+   "refs_src": "text",
+   "loc": "内 · 顾家老宅宴会厅 · 中午",
+   "sec": "SC002",
+   "scene": "宴会厅",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E17_S11",
+   "refs": [
+    "苏母",
+    "顾北辰",
+    "宴会厅"
+   ],
+   "len": 120,
+   "frame": "中景——顾北辰走过来站到她身侧，把一张卡放进苏母手里",
+   "motion": "镜头缓慢横移，幅度约画幅百分之五。",
+   "line": "顾北辰：这是老太太的寿礼，收下就坐",
+   "motion_en": "The camera trucks sideways slowly with small amplitude. The camera trucks sideways slowly with small amplitude.",
+   "refs_src": "text",
+   "loc": "内 · 顾家老宅宴会厅 · 中午",
+   "sec": "SC002",
+   "scene": "宴会厅",
+   "plan": "P02/F02"
+  },
+  {
+   "name": "E17_S12",
+   "refs": [
+    "苏强",
+    "苏母",
+    "宴会厅"
+   ],
+   "len": 120,
+   "frame": "近景——苏母捏着卡看了看四周，笑着坐下；苏强被拽着坐下",
+   "motion": "镜头轻微环绕，幅度约画幅百分之五。",
+   "line": "",
+   "motion_en": "The camera arcs slowly through about five degrees. The camera arcs slowly through about five degrees.",
+   "refs_src": "text",
+   "loc": "内 · 顾家老宅宴会厅 · 中午",
+   "sec": "SC002",
+   "scene": "宴会厅",
+   "plan": "P02/F02"
+  },
+  {
+   "name": "E17_S13",
+   "refs": [
+    "顾夫人",
+    "玄关"
+   ],
+   "len": 120,
+   "frame": "中景——回廊尽头，顾夫人站在那儿等她",
+   "motion": "镜头沿轴线缓慢环绕，幅度约画幅百分之五。",
+   "line": "顾夫人：刚才那一下，像顾家的少奶奶了",
+   "motion_en": "The camera arcs slowly around the axis through about eight degrees. The camera arcs slowly around the axis through about eight degrees.",
+   "refs_src": "text",
+   "loc": "内 · 顾家老宅回廊 · 午后",
+   "sec": "SC003",
+   "scene": "玄关",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E17_S14",
+   "refs": [
+    "顾夫人",
+    "玄关"
+   ],
+   "len": 120,
+   "frame": "近景——顾夫人看着院子里的树",
+   "motion": "镜头极缓推近，幅度约画幅百分之五。",
+   "line": "顾夫人：三十年前，我也以为一张婚书能留住一个人",
+   "motion_en": "The camera pushes in very slowly with minimal amplitude. The camera pushes in very slowly with minimal amplitude.",
+   "refs_src": "text",
+   "loc": "内 · 顾家老宅回廊 · 午后",
+   "sec": "SC003",
+   "scene": "玄关",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E17_S15",
+   "refs": [
+    "顾夫人",
+    "玄关"
+   ],
+   "len": 120,
+   "frame": "近景——顾夫人转回头",
+   "motion": "镜头缓慢横移半掌，幅度约画幅百分之五。",
+   "line": "顾夫人：别学我。苏念念：我记住了",
+   "motion_en": "The camera trucks sideways slowly by half a palm. The camera trucks sideways slowly by half a palm.",
+   "refs_src": "text",
+   "loc": "内 · 顾家老宅回廊 · 午后",
+   "sec": "SC003",
+   "scene": "玄关",
+   "plan": "P01/F01"
+  }
+ ]
+}

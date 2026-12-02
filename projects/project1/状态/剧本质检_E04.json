@@ -1,0 +1,429 @@
+{
+ "ep": "E04",
+ "doc": "剧本",
+ "title": "三个问题",
+ "score": 89.0,
+ "grade": "A",
+ "structure": {
+  "scenes": 3,
+  "shots": 16,
+  "est_sec": 79.0,
+  "target_sec": 75.0,
+  "dialogue_lines": 28,
+  "dialogue_chars": 211,
+  "action_chars": 269,
+  "open_hook": {
+   "strength": "strong",
+   "hit": "协议",
+   "text": "特写 婚姻协议（副本）。 纸角压着一枚没拆的火漆。 中景"
+  },
+  "end_hook": {
+   "strength": "strong",
+   "hit": "五年",
+   "text": "特写 一行条款被黑笔划掉，划得很重，纸都破了。 五年。 谁划的。"
+  }
+ },
+ "timeline": [
+  {
+   "kind": "shot",
+   "scene": "EP004-SC001",
+   "shot": "S01",
+   "desc": "特写",
+   "sec": 5.0,
+   "at": 0.0,
+   "clock": 9,
+   "time": "上午",
+   "line": 7
+  },
+  {
+   "kind": "shot",
+   "scene": "EP004-SC001",
+   "shot": "S02",
+   "desc": "中景",
+   "sec": 5.0,
+   "at": 5.0,
+   "clock": 9,
+   "time": "上午",
+   "line": 11
+  },
+  {
+   "kind": "shot",
+   "scene": "EP004-SC001",
+   "shot": "S03",
+   "desc": "近景",
+   "sec": 5.0,
+   "at": 10.0,
+   "clock": 9,
+   "time": "上午",
+   "line": 15
+  },
+  {
+   "kind": "shot",
+   "scene": "EP004-SC001",
+   "shot": "S04",
+   "desc": "特写",
+   "sec": 5.0,
+   "at": 15.0,
+   "clock": 9,
+   "time": "上午",
+   "line": 19
+  },
+  {
+   "kind": "shot",
+   "scene": "EP004-SC001",
+   "shot": "S05",
+   "desc": "近景",
+   "sec": 5.0,
+   "at": 20.0,
+   "clock": 9,
+   "time": "上午",
+   "line": 25
+  },
+  {
+   "kind": "shot",
+   "scene": "EP004-SC001",
+   "shot": "S06",
+   "desc": "特写",
+   "sec": 5.0,
+   "at": 25.0,
+   "clock": 9,
+   "time": "上午",
+   "line": 31
+  },
+  {
+   "kind": "shot",
+   "scene": "EP004-SC002",
+   "shot": "S07",
+   "desc": "中景",
+   "sec": 5.0,
+   "at": 30.0,
+   "clock": 9,
+   "time": "上午",
+   "line": 38
+  },
+  {
+   "kind": "shot",
+   "scene": "EP004-SC002",
+   "shot": "S08",
+   "desc": "近景",
+   "sec": 5.0,
+   "at": 35.0,
+   "clock": 9,
+   "time": "上午",
+   "line": 43
+  },
+  {
+   "kind": "shot",
+   "scene": "EP004-SC002",
+   "shot": "S09",
+   "desc": "特写",
+   "sec": 5.0,
+   "at": 40.0,
+   "clock": 9,
+   "time": "上午",
+   "line": 48
+  },
+  {
+   "kind": "shot",
+   "scene": "EP004-SC002",
+   "shot": "S10",
+   "desc": "中景",
+   "sec": 5.0,
+   "at": 45.0,
+   "clock": 9,
+   "time": "上午",
+   "line": 53
+  },
+  {
+   "kind": "shot",
+   "scene": "EP004-SC002",
+   "shot": "S11",
+   "desc": "近景",
+   "sec": 5.0,
+   "at": 50.0,
+   "clock": 9,
+   "time": "上午",
+   "line": 58
+  },
+  {
+   "kind": "shot",
+   "scene": "EP004-SC002",
+   "shot": "S12",
+   "desc": "特写",
+   "sec": 5.0,
+   "at": 55.0,
+   "clock": 9,
+   "time": "上午",
+   "line": 63
+  },
+  {
+   "kind": "shot",
+   "scene": "EP004-SC003",
+   "shot": "S13",
+   "desc": "中景",
+   "sec": 5.0,
+   "at": 60.0,
+   "clock": 9,
+   "time": "上午",
+   "line": 70
+  },
+  {
+   "kind": "shot",
+   "scene": "EP004-SC003",
+   "shot": "S14",
+   "desc": "近景",
+   "sec": 5.0,
+   "at": 65.0,
+   "clock": 9,
+   "time": "上午",
+   "line": 74
+  },
+  {
+   "kind": "shot",
+   "scene": "EP004-SC003",
+   "shot": "S15",
+   "desc": "特写",
+   "sec": 3.6,
+   "at": 70.0,
+   "clock": 9,
+   "time": "上午",
+   "line": 79
+  },
+  {
+   "kind": "shot",
+   "scene": "EP004-SC003",
+   "shot": "S16",
+   "desc": "特写",
+   "sec": 5.4,
+   "at": 73.6,
+   "clock": 9,
+   "time": "上午",
+   "line": 83
+  }
+ ],
+ "payoff": {
+  "beats": [
+   {
+    "type": "契约/婚姻",
+    "line": 8,
+    "text": "婚姻协议（副本）。",
+    "weight": 6
+   },
+   {
+    "type": "身份/地位",
+    "line": 34,
+    "text": "她连顾氏的门往哪开都不知道。",
+    "weight": 8
+   },
+   {
+    "type": "打脸/反击",
+    "line": 41,
+    "text": "凭什么还要签这一份。",
+    "weight": 8
+   },
+   {
+    "type": "身份/地位",
+    "line": 46,
+    "text": "凭顾氏的股东名单上，没有你的名字。",
+    "weight": 8
+   },
+   {
+    "type": "偏爱/护短",
+    "line": 56,
+    "text": "她是我的人。首饰我来备。",
+    "weight": 7
+   },
+   {
+    "type": "契约/婚姻",
+    "line": 80,
+    "text": "她低头，桌上那份协议还摊着，翻到了第二页。",
+    "weight": 6
+   },
+   {
+    "type": "契约/婚姻",
+    "line": 86,
+    "text": "五年。",
+    "weight": 6
+   }
+  ],
+  "types": 4,
+  "density": 37.2,
+  "max_gap_lines": 26,
+  "first_third": 1,
+  "last_third": 6,
+  "score": 16.0
+ },
+ "foreshadow": {
+  "items": [
+   {
+    "motif": "协议",
+    "status": "跨集埋点",
+    "count": 31,
+    "first": {
+     "ep": "E01",
+     "line": 9,
+     "text": "一只男人的手把对折的协议推过木桌，杯里的水晃了一下。画面里看不到脸。"
+    },
+    "last": {
+     "ep": "E17",
+     "line": 92,
+     "text": "顾夫人：协议还剩三年十个月。"
+    },
+    "current": [
+     {
+      "ep": "E04",
+      "line": 3,
+      "text": "> 目标：把「婆婆三问」从慢火改成当面摔协议；结尾让「五年」两个字先于任何人开口。"
+     },
+     {
+      "ep": "E04",
+      "line": 8,
+      "text": "一叠纸推到桌面，抬头一行黑体字：婚姻协议（副本）。"
+     },
+     {
+      "ep": "E04",
+      "line": 80,
+      "text": "她低头，桌上那份协议还摊着，翻到了第二页。"
+     }
+    ]
+   },
+   {
+    "motif": "寿宴",
+    "status": "跨集埋点",
+    "count": 6,
+    "first": {
+     "ep": "E04",
+     "line": 60,
+     "text": "顾夫人：收着。寿宴上戴。"
+    },
+    "last": {
+     "ep": "E17",
+     "line": 9,
+     "text": "[画面文字] 顾老爷子 · 八十寿宴"
+    },
+    "current": [
+     {
+      "ep": "E04",
+      "line": 60,
+      "text": "顾夫人：收着。寿宴上戴。"
+     }
+    ]
+   },
+   {
+    "motif": "婚姻协议",
+    "status": "跨集埋点",
+    "count": 3,
+    "first": {
+     "ep": "E04",
+     "line": 8,
+     "text": "一叠纸推到桌面，抬头一行黑体字：婚姻协议（副本）。"
+    },
+    "last": {
+     "ep": "E10",
+     "line": 19,
+     "text": "[画面文字] 文件封面：《婚姻协议》· 副本"
+    },
+    "current": [
+     {
+      "ep": "E04",
+      "line": 8,
+      "text": "一叠纸推到桌面，抬头一行黑体字：婚姻协议（副本）。"
+     }
+    ]
+   }
+  ],
+  "unresolved": [],
+  "explicit": [],
+  "cross_pairs": 3,
+  "score": 9.0
+ },
+ "world": {
+  "locked": true,
+  "era": "当代（2020 年代）中国一线城市",
+  "tone": "低饱和冷调、室内暖白光、浅景深、电影级写实",
+  "facts": {
+   "年限": [
+    "五年"
+   ],
+   "公司": [
+    "顾家",
+    "顾氏"
+   ],
+   "覆盖": [
+    "时代基准",
+    "地理空间",
+    "权力结构",
+    "契约/金钱规则",
+    "社交规则",
+    "禁忌边界"
+   ]
+  },
+  "coverage": [
+   "时代基准",
+   "地理空间",
+   "权力结构",
+   "契约/金钱规则",
+   "社交规则",
+   "禁忌边界"
+  ],
+  "score": 14,
+  "issues": [
+   {
+    "level": "warn",
+    "cat": "世界观",
+    "line": 0,
+    "msg": "全剧出现多个契约年限：三年、五年",
+    "fix": "统一协议年限；如果确有多份协议，给每份加限定词"
+   }
+  ]
+ },
+ "dialogue": {
+  "lines": 28,
+  "avg_chars": 7.5,
+  "max_chars": 15,
+  "long": [],
+  "on_nose": [],
+  "written": [],
+  "repeats": [],
+  "static": [],
+  "characters": [
+   {
+    "name": "顾夫人",
+    "lines": 15,
+    "chars": 126,
+    "first": 13,
+    "last": 66
+   },
+   {
+    "name": "苏念念",
+    "lines": 10,
+    "chars": 56,
+    "first": 17,
+    "last": 87
+   },
+   {
+    "name": "顾北辰",
+    "lines": 2,
+    "chars": 23,
+    "first": 56,
+    "last": 72
+   }
+  ],
+  "score": 15.0
+ },
+ "issues": [
+  {
+   "level": "warn",
+   "cat": "世界观",
+   "line": 0,
+   "msg": "全剧出现多个契约年限：三年、五年",
+   "fix": "统一协议年限；如果确有多份协议，给每份加限定词"
+  }
+ ],
+ "counts": {
+  "error": 0,
+  "warn": 1,
+  "info": 0
+ },
+ "line_count": 88
+}

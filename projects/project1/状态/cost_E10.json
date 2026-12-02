@@ -1,0 +1,119 @@
+{
+ "ep": "E10",
+ "shots": {
+  "preview:E10_S01": {
+   "shot": "E10_S01",
+   "tier": "preview",
+   "min": 1.16,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-02 04:57:50"
+  },
+  "preview:E10_S02": {
+   "shot": "E10_S02",
+   "tier": "preview",
+   "min": 0.96,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-02 04:58:47"
+  },
+  "preview:E10_S03": {
+   "shot": "E10_S03",
+   "tier": "preview",
+   "min": 1.16,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-02 04:59:57"
+  },
+  "preview:E10_S04": {
+   "shot": "E10_S04",
+   "tier": "preview",
+   "min": 0.96,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-02 05:00:54"
+  },
+  "preview:E10_S05": {
+   "shot": "E10_S05",
+   "tier": "preview",
+   "min": 1.16,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-02 05:02:04"
+  },
+  "preview:E10_S06": {
+   "shot": "E10_S06",
+   "tier": "preview",
+   "min": 0.96,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-02 05:03:01"
+  },
+  "preview:E10_S07": {
+   "shot": "E10_S07",
+   "tier": "preview",
+   "min": 1.17,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-02 05:04:11"
+  },
+  "preview:E10_S08": {
+   "shot": "E10_S08",
+   "tier": "preview",
+   "min": 0.96,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-02 05:05:08"
+  },
+  "preview:E10_S09": {
+   "shot": "E10_S09",
+   "tier": "preview",
+   "min": 1.21,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-02 05:06:21"
+  },
+  "preview:E10_S10": {
+   "shot": "E10_S10",
+   "tier": "preview",
+   "min": 1.11,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-02 05:07:29"
+  },
+  "preview:E10_S11": {
+   "shot": "E10_S11",
+   "tier": "preview",
+   "min": 0.95,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-02 05:08:26"
+  },
+  "preview:E10_S12": {
+   "shot": "E10_S12",
+   "tier": "preview",
+   "min": 1.27,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-02 05:09:42"
+  },
+  "preview:E10_S13": {
+   "shot": "E10_S13",
+   "tier": "preview",
+   "min": 0.96,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-02 05:10:40"
+  },
+  "preview:E10_S14": {
+   "shot": "E10_S14",
+   "tier": "preview",
+   "min": 1.16,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-02 05:11:49"
+  }
+ },
+ "total_min": 15.15,
+ "total_attempts": 14
+}

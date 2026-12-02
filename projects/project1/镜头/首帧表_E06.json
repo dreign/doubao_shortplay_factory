@@ -1,0 +1,244 @@
+{
+ "episode": "E06",
+ "source": "auto_from_shots",
+ "at": "2026-12-01 17:11:24",
+ "shots": [
+  {
+   "name": "E06_S01",
+   "refs": [
+    "苏念念",
+    "商场"
+   ],
+   "len": 120,
+   "frame": "中景——她把旧外套团进纸袋，换上一条素色长裙",
+   "motion": "镜头沿轴线缓慢环绕，幅度约画幅百分之五。",
+   "line": "",
+   "motion_en": "The camera arcs slowly around the axis through about eight degrees. The camera arcs slowly around the axis through about eight degrees.",
+   "refs_src": "script+scene",
+   "loc": "内 · 商场镜前 · 午后",
+   "sec": "SC001",
+   "scene": "商场",
+   "plan": "P04/F04"
+  },
+  {
+   "name": "E06_S02",
+   "refs": [
+    "苏念念",
+    "商场"
+   ],
+   "len": 120,
+   "frame": "特写——镜子里，理发师刚剪短她的发尾，她抬了抬下巴，又放下",
+   "motion": "镜头轻微手持漂移，幅度约画幅百分之五。",
+   "line": "",
+   "motion_en": "Handheld micro-drift, almost imperceptible. Handheld micro-drift, almost imperceptible.",
+   "refs_src": "script+scene",
+   "loc": "内 · 商场镜前 · 午后",
+   "sec": "SC001",
+   "scene": "商场",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E06_S03",
+   "refs": [
+    "苏念念",
+    "商场"
+   ],
+   "len": 120,
+   "frame": "近景——收银台，她把黑卡放在台面上",
+   "motion": "镜头轻微环绕，幅度约画幅百分之五。",
+   "line": "苏念念：不用",
+   "motion_en": "The camera arcs slowly through about five degrees. The camera arcs slowly through about five degrees.",
+   "refs_src": "speaker+scene",
+   "loc": "内 · 商场镜前 · 午后",
+   "sec": "SC001",
+   "scene": "商场",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E06_S04",
+   "refs": [
+    "商场"
+   ],
+   "len": 120,
+   "frame": "特写——刷卡机「嘀」一声，签购单吐出来，店员双手递回卡",
+   "motion": "镜头极缓推近，幅度约画幅百分之五。",
+   "line": "",
+   "motion_en": "The camera pushes in very slowly with minimal amplitude. The camera pushes in very slowly with minimal amplitude.",
+   "refs_src": "+scene",
+   "loc": "内 · 商场镜前 · 午后",
+   "sec": "SC001",
+   "scene": "商场",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E06_S05",
+   "refs": [
+    "苏念念",
+    "商场"
+   ],
+   "len": 120,
+   "frame": "近景——她拿着纸袋走出去，玻璃门上映出她自己",
+   "motion": "镜头缓慢横移半掌，幅度约画幅百分之五。",
+   "line": "",
+   "motion_en": "The camera trucks sideways slowly by half a palm. The camera trucks sideways slowly by half a palm.",
+   "refs_src": "script+scene",
+   "loc": "内 · 商场镜前 · 午后",
+   "sec": "SC001",
+   "scene": "商场",
+   "plan": "P04/F04"
+  },
+  {
+   "name": "E06_S06",
+   "refs": [
+    "顾北辰",
+    "客厅"
+   ],
+   "len": 120,
+   "frame": "中景——客厅的灯已经开了，他抬头，目光在她身上停了两秒",
+   "motion": "镜头缓慢后拉，幅度约画幅百分之五。",
+   "line": "顾北辰：你今天不一样。苏念念：换了件衣服",
+   "motion_en": "The camera pulls back slowly with small amplitude. The camera pulls back slowly with small amplitude.",
+   "refs_src": "speaker",
+   "loc": "内 · 顾宅客厅 · 夜",
+   "sec": "SC002",
+   "scene": "客厅",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E06_S07",
+   "refs": [
+    "顾北辰",
+    "客厅"
+   ],
+   "len": 120,
+   "frame": "近景——他放下手里的文件",
+   "motion": "镜头缓慢横移半掌，幅度约画幅百分之五。",
+   "line": "顾北辰：不只是衣服",
+   "motion_en": "The camera trucks sideways slowly by half a palm. The camera trucks sideways slowly by half a palm.",
+   "refs_src": "speaker",
+   "loc": "内 · 顾宅客厅 · 夜",
+   "sec": "SC002",
+   "scene": "客厅",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E06_S08",
+   "refs": [
+    "苏念念",
+    "客厅"
+   ],
+   "len": 120,
+   "frame": "中景——他拿起茶几上的速写本翻开，纸上是他坐在餐桌前的侧影",
+   "motion": "镜头缓慢横移，幅度约画幅百分之五。",
+   "line": "苏念念：画得不好",
+   "motion_en": "The camera trucks sideways slowly with small amplitude. The camera trucks sideways slowly with small amplitude.",
+   "refs_src": "speaker+scene",
+   "loc": "内 · 顾宅客厅 · 夜",
+   "sec": "SC002",
+   "scene": "客厅",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E06_S09",
+   "refs": [
+    "顾北辰",
+    "客厅"
+   ],
+   "len": 120,
+   "frame": "近景——他先合上放回原处，指腹在封面上按了一下",
+   "motion": "镜头轻微环绕，幅度约画幅百分之五。",
+   "line": "顾北辰：你画的",
+   "motion_en": "The camera arcs slowly through about five degrees. The camera arcs slowly through about five degrees.",
+   "refs_src": "speaker+scene",
+   "loc": "内 · 顾宅客厅 · 夜",
+   "sec": "SC002",
+   "scene": "客厅",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E06_S10",
+   "refs": [
+    "苏念念",
+    "客厅"
+   ],
+   "len": 120,
+   "frame": "近景——她站在沙发另一端，没有坐下",
+   "motion": "镜头极缓推近，幅度约画幅百分之五。",
+   "line": "苏念念：小时候",
+   "motion_en": "The camera pushes in very slowly with minimal amplitude. The camera pushes in very slowly with minimal amplitude.",
+   "refs_src": "speaker",
+   "loc": "内 · 顾宅客厅 · 夜",
+   "sec": "SC002",
+   "scene": "客厅",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E06_S11",
+   "refs": [
+    "顾北辰",
+    "客厅"
+   ],
+   "len": 120,
+   "frame": "近景——他把速写本推回茶几中间",
+   "motion": "镜头缓慢横移半掌，幅度约画幅百分之五。",
+   "line": "顾北辰：现在可以捡起来了",
+   "motion_en": "The camera trucks sideways slowly by half a palm. The camera trucks sideways slowly by half a palm.",
+   "refs_src": "speaker",
+   "loc": "内 · 顾宅客厅 · 夜",
+   "sec": "SC002",
+   "scene": "客厅",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E06_S12",
+   "refs": [
+    "顾北辰",
+    "客厅"
+   ],
+   "len": 120,
+   "frame": "中景——他站起来，外套搭在臂弯，走两步又停下",
+   "motion": "镜头缓慢后拉，幅度约画幅百分之五。",
+   "line": "顾北辰：明晚我没应酬。顾北辰：一起吃顿饭",
+   "motion_en": "The camera pulls back slowly with small amplitude. The camera pulls back slowly with small amplitude.",
+   "refs_src": "speaker+scene",
+   "loc": "内 · 顾宅客厅 · 夜",
+   "sec": "SC003",
+   "scene": "客厅",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E06_S13",
+   "refs": [
+    "苏念念",
+    "客厅"
+   ],
+   "len": 120,
+   "frame": "特写——茶盘上那杯茶他一口没喝，端端正正摆在自己位置上",
+   "motion": "镜头极缓推近，幅度约画幅百分之五。",
+   "line": "",
+   "motion_en": "The camera pushes in very slowly with minimal amplitude. The camera pushes in very slowly with minimal amplitude.",
+   "refs_src": "script+scene",
+   "loc": "内 · 顾宅客厅 · 夜",
+   "sec": "SC003",
+   "scene": "客厅",
+   "plan": "P04/F04"
+  },
+  {
+   "name": "E06_S14",
+   "refs": [
+    "苏念念",
+    "客厅"
+   ],
+   "len": 120,
+   "frame": "特写——主卧，速写本摊在膝上，她在空白页写下五个字，合上压在枕头下",
+   "motion": "镜头缓慢上摇，幅度约画幅百分之五。",
+   "line": "",
+   "motion_en": "The camera tilts up slowly with minimal amplitude. The camera tilts up slowly with minimal amplitude.",
+   "refs_src": "script",
+   "loc": "内 · 顾宅客厅 · 夜",
+   "sec": "SC003",
+   "scene": "客厅",
+   "plan": "P04/F04"
+  }
+ ]
+}

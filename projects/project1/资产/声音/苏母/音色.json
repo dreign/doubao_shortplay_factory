@@ -1,0 +1,11 @@
+{
+ "id": "S5",
+ "instruction_cn": "五十多岁的中国女性，声音偏尖、偏急，带疲惫感；语速快，像连珠炮，日常口语。",
+ "audition": "你还愣着干什么？人家都找上门了！",
+ "seed": 1205,
+ "accent": "普通话，带一点市井气",
+ "candidates": 1,
+ "picked": 1,
+ "reference": "参考.wav",
+ "reference_text": "你还愣着干什么？人家都找上门了！"
+}

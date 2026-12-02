@@ -1,0 +1,813 @@
+[
+ {
+  "id": "1130230759-1",
+  "p": "project1",
+  "ep": "E03",
+  "shot": "E03_S01",
+  "state": "done",
+  "prompt": "参考图说明：<image1>是人物造型；<image2>是人物造型；<image3>是场景环境；<image4>是道具。9:16竖屏，电影级写实：顾宅玄关内景，傍晚。深色木门与黄铜把手在画面左侧，浅色石材地面延伸到前景；右手边一排齐腰鞋柜，柜面放一只白瓷托盘。王姨站在门内半步，深蓝斜襟罩衣、白围裙、低髻罩发网，双手托着一双白色一次性拖鞋递向画面中。苏念念背对镜头刚进门，洗得发白的卡其色长风衣、米白针织衫，一手提帆布包，正低头看鞋。室内只开壁灯一盏暖光，明暗过渡柔和。画面内无任何文字、门牌、名条、标识、字幕。。9:16 竖屏构图，电影级写实质感，浅景深，人物面部与发型保持一致，光线自然，画面无任何文字、字幕、水印、台标",
+  "refs": [
+   "苏念念",
+   "王姨",
+   "玄关",
+   "一次性拖鞋"
+  ],
+  "files": [
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\资产\\人物\\苏念念_定妆底图.png",
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\资产\\人物\\王姨_定妆底图.png",
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\资产\\场景\\玄关.png",
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\资产\\道具\\一次性拖鞋.png"
+  ],
+  "roles": [
+   "人物造型",
+   "人物造型",
+   "场景环境",
+   "道具"
+  ],
+  "seed": 20261130,
+  "at": "2026-11-30 23:07:59",
+  "last": "已完成（补记）",
+  "file": "镜头/首帧/候选/首帧_E03_S01_20261130_230859.png",
+  "url": "/media?p=project1&f=%E9%95%9C%E5%A4%B4/%E9%A6%96%E5%B8%A7/%E5%80%99%E9%80%89/%E9%A6%96%E5%B8%A7_E03_S01_20261130_230859.png",
+  "bytes": 1248164
+ },
+ {
+  "id": "1130231420-2",
+  "p": "project1",
+  "ep": "E03",
+  "shot": "E03_S02",
+  "state": "done",
+  "prompt": "参考图说明：<image1>是人物造型；<image2>是场景环境；<image3>是道具。9:16竖屏，电影级写实：俯拍特写，苏念念的双手托着那双白色无纺布一次性拖鞋，鞋面压着浅纹、鞋底薄如纸；画面下沿露出她自己的白色帆布鞋鞋尖，鞋头泛黄。浅色石材地面与壁灯暖光落在手背上。画面内无任何文字、门牌、名条、标识、字幕。9:16 竖屏构图，电影级写实质感，浅景深，人物面部与发型保持一致，光线自然，画面无任何文字、字幕、水印、台标。",
+  "refs": [
+   "苏念念",
+   "一次性拖鞋",
+   "玄关"
+  ],
+  "files": [
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\资产\\人物\\苏念念_定妆底图.png",
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\资产\\场景\\玄关.png",
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\资产\\道具\\一次性拖鞋.png"
+  ],
+  "roles": [
+   "人物造型",
+   "场景环境",
+   "道具"
+  ],
+  "seed": 778899,
+  "at": "2026-11-30 23:14:20",
+  "last": "已提交 ComfyUI，prompt_id=6987efea-501c-4f86-834d-3a5447c2858e",
+  "started": "2026-11-30 23:14:20",
+  "sec": 48.3,
+  "finished": "2026-11-30 23:15:08",
+  "file": "镜头/首帧/候选/首帧_E03_S02_20261130_231420.png",
+  "url": "/media?p=project1&f=%E9%95%9C%E5%A4%B4/%E9%A6%96%E5%B8%A7/%E5%80%99%E9%80%89/%E9%A6%96%E5%B8%A7_E03_S02_20261130_231420.png",
+  "bytes": 1421270
+ },
+ {
+  "id": "1201023948-4",
+  "p": "project1",
+  "ep": "E02",
+  "shot": "E02_S13",
+  "state": "done",
+  "prompt": "参考图说明：<image1>是人物造型；<image2>是道具。9:16竖屏，电影级写实：近景，保姆车后排，深色真皮座椅与米色车顶内衬，右侧车窗贴膜、树影快速掠过并扫出光条；顾夫人六十岁上下、盘发、墨绿长外套配珍珠项链，右手把手机贴在耳侧，眉眼收紧、视线看向车窗外，嘴唇微张正在说话。画面内无任何文字、字幕、标志。9:16 竖屏构图，电影级写实质感，浅景深，人物面部与发型保持一致，光线自然，画面无任何文字、字幕、水印、台标。",
+  "refs": [
+   "顾夫人",
+   "保姆车"
+  ],
+  "files": [
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\资产\\人物\\顾夫人_定妆底图.png",
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\资产\\道具\\保姆车.png"
+  ],
+  "roles": [
+   "人物造型",
+   "道具"
+  ],
+  "seed": 187832852580295,
+  "auto": false,
+  "at": "2026-12-01 02:39:48",
+  "last": "已提交 ComfyUI，prompt_id=9a976195-3c98-41e1-bf2d-a3b93910a759",
+  "started": "2026-12-01 02:39:48",
+  "sec": 78.4,
+  "finished": "2026-12-01 02:41:06",
+  "file": "镜头/首帧/候选/首帧_E02_S13_20261201_023948.png",
+  "url": "/media?p=project1&f=%E9%95%9C%E5%A4%B4/%E9%A6%96%E5%B8%A7/%E5%80%99%E9%80%89/%E9%A6%96%E5%B8%A7_E02_S13_20261201_023948.png",
+  "bytes": 1440090
+ },
+ {
+  "id": "1201025549-4",
+  "p": "project1",
+  "ep": "E03",
+  "shot": "E03_S04",
+  "state": "done",
+  "prompt": "9:16竖屏，电影级写实：近景，苏念念站在玄关浅色石材地面上，半侧身，卡其色长风衣袖口磨毛，视线落在已经关上的鞋柜最下层柜门；柜门木纹上有一道浅色反光，穿衣镜在画面右后方只入画一角，镜侧壁灯亮着。画面内无任何文字、门牌、名条、标识、字幕。",
+  "refs": [
+   "苏念念",
+   "玄关"
+  ],
+  "files": [
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\资产\\人物\\苏念念_定妆底图.png",
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\资产\\场景\\玄关.png"
+  ],
+  "roles": [
+   "人物造型",
+   "场景环境"
+  ],
+  "seed": 348271480,
+  "auto": false,
+  "at": "2026-12-01 02:55:49",
+  "last": "已提交 ComfyUI，prompt_id=71789b72-cac7-4f6f-aaa1-069578da765b",
+  "started": "2026-12-01 02:55:49",
+  "sec": 212.4,
+  "finished": "2026-12-01 02:59:22",
+  "file": "镜头/首帧/候选/首帧_E03_S04_20261201_025549.png",
+  "url": "/media?p=project1&f=%E9%95%9C%E5%A4%B4/%E9%A6%96%E5%B8%A7/%E5%80%99%E9%80%89/%E9%A6%96%E5%B8%A7_E03_S04_20261201_025549.png",
+  "bytes": 1383035
+ },
+ {
+  "id": "1201035454-5",
+  "p": "project1",
+  "ep": "E03",
+  "shot": "E03_S03",
+  "state": "done",
+  "prompt": "参考图说明：<image1>是人物造型；<image2>是场景环境；<image3>是道具。9:16竖屏，电影级写实：中景，王姨弯下腰，把苏念念的白色帆布鞋并拢塞进一只透明塑料袋，袋口折了两折；右手的鞋柜最下层抽屉已经拉开，柜内光线发暗，木纹清楚。她的白围裙垂到膝前，围裙口袋插着圆珠笔与便签。画面内无任何文字、门牌、名条、标识、字幕。9:16 竖屏构图，电影级写实质感，浅景深，人物面部与发型保持一致，光线自然，画面无任何文字、字幕、水印、台标。",
+  "refs": [
+   "王姨",
+   "玄关",
+   "一次性拖鞋"
+  ],
+  "files": [
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\资产\\人物\\王姨_定妆底图.png",
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\资产\\场景\\玄关.png",
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\资产\\道具\\一次性拖鞋.png"
+  ],
+  "roles": [
+   "人物造型",
+   "场景环境",
+   "道具"
+  ],
+  "seed": 271415147411558,
+  "auto": true,
+  "at": "2026-12-01 03:54:54",
+  "last": "已提交 ComfyUI，prompt_id=78839c99-fea4-4f05-afe4-a820422508ed",
+  "started": "2026-12-01 03:54:54",
+  "sec": 48.3,
+  "finished": "2026-12-01 03:55:42",
+  "file": "镜头/首帧/候选/首帧_E03_S03_20261201_035454.png",
+  "url": "/media?p=project1&f=%E9%95%9C%E5%A4%B4/%E9%A6%96%E5%B8%A7/%E5%80%99%E9%80%89/%E9%A6%96%E5%B8%A7_E03_S03_20261201_035454.png",
+  "bytes": 1389800,
+  "adopted": true,
+  "official": "/media?p=project1&f=%E9%95%9C%E5%A4%B4/%E9%A6%96%E5%B8%A7/%E9%A6%96%E5%B8%A7_E03_S03.png"
+ },
+ {
+  "id": "1201035546-6",
+  "p": "project1",
+  "ep": "E03",
+  "shot": "E03_S04",
+  "state": "done",
+  "prompt": "参考图说明：<image1>是人物造型；<image2>是场景环境。9:16竖屏，电影级写实：近景，苏念念站在玄关浅色石材地面上，半侧身，卡其色长风衣袖口磨毛，视线落在已经关上的鞋柜最下层柜门；柜门木纹上有一道浅色反光，穿衣镜在画面右后方只入画一角，镜侧壁灯亮着。画面内无任何文字、门牌、名条、标识、字幕。9:16 竖屏构图，电影级写实质感，浅景深，人物面部与发型保持一致，光线自然，画面无任何文字、字幕、水印、台标。",
+  "refs": [
+   "苏念念",
+   "玄关"
+  ],
+  "files": [
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\资产\\人物\\苏念念_定妆底图.png",
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\资产\\场景\\玄关.png"
+  ],
+  "roles": [
+   "人物造型",
+   "场景环境"
+  ],
+  "seed": 55608598407062,
+  "auto": true,
+  "at": "2026-12-01 03:55:46",
+  "last": "已提交 ComfyUI，prompt_id=f3b582f8-11ba-4502-9fbf-3cc073c8c9ed",
+  "started": "2026-12-01 03:55:46",
+  "sec": 27.2,
+  "finished": "2026-12-01 03:56:13",
+  "file": "镜头/首帧/候选/首帧_E03_S04_20261201_035546.png",
+  "url": "/media?p=project1&f=%E9%95%9C%E5%A4%B4/%E9%A6%96%E5%B8%A7/%E5%80%99%E9%80%89/%E9%A6%96%E5%B8%A7_E03_S04_20261201_035546.png",
+  "bytes": 1349844,
+  "adopted": true,
+  "official": "/media?p=project1&f=%E9%95%9C%E5%A4%B4/%E9%A6%96%E5%B8%A7/%E9%A6%96%E5%B8%A7_E03_S04.png"
+ },
+ {
+  "id": "1201035614-7",
+  "p": "project1",
+  "ep": "E03",
+  "shot": "E03_S05",
+  "state": "done",
+  "prompt": "参考图说明：<image1>是人物造型；<image2>是人物造型；<image3>是场景环境。9:16竖屏，电影级写实：全景，主卧，入住夜。米灰墙面，king 床靠北墙、床头深灰软包；床对面一排白色衣柜，衣柜内侧通衣帽间、灯全开，衣架上挂着一排吊牌都没剪的衣服。南侧落地窗双层米色窗帘半开。王姨站在衣柜前侧身让开半步，苏念念站在衣帽间口，卡其长风衣还没脱。画面内无任何文字、门牌、名条、标识、字幕。9:16 竖屏构图，电影级写实质感，浅景深，人物面部与发型保持一致，光线自然，画面无任何文字、字幕、水印、台标。",
+  "refs": [
+   "苏念念",
+   "王姨",
+   "主卧"
+  ],
+  "files": [
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\资产\\人物\\苏念念_定妆底图.png",
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\资产\\人物\\王姨_定妆底图.png",
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\资产\\场景\\主卧.png"
+  ],
+  "roles": [
+   "人物造型",
+   "人物造型",
+   "场景环境"
+  ],
+  "seed": 4891386810863,
+  "auto": true,
+  "at": "2026-12-01 03:56:14",
+  "last": "已提交 ComfyUI，prompt_id=ec346450-0e2d-4a0e-9f4d-8b9fa6399e11",
+  "started": "2026-12-01 03:56:14",
+  "sec": 45.3,
+  "finished": "2026-12-01 03:56:59",
+  "file": "镜头/首帧/候选/首帧_E03_S05_20261201_035614.png",
+  "url": "/media?p=project1&f=%E9%95%9C%E5%A4%B4/%E9%A6%96%E5%B8%A7/%E5%80%99%E9%80%89/%E9%A6%96%E5%B8%A7_E03_S05_20261201_035614.png",
+  "bytes": 1318321,
+  "adopted": true,
+  "official": "/media?p=project1&f=%E9%95%9C%E5%A4%B4/%E9%A6%96%E5%B8%A7/%E9%A6%96%E5%B8%A7_E03_S05.png"
+ },
+ {
+  "id": "1201035702-8",
+  "p": "project1",
+  "ep": "E03",
+  "shot": "E03_S06",
+  "state": "done",
+  "prompt": "参考图说明：<image1>是人物造型；<image2>是场景环境。9:16竖屏，电影级写实：近景，王姨站在白色衣柜前，手拉开一只抽屉，抽屉里衣物叠得方正、颜色按深浅排开；她深蓝斜襟罩衣的袖口被灯照亮，白围裙带子在腰侧垂着。背景是衣柜内部的暖白灯带与挂着的一排衣服。画面内无任何文字、门牌、名条、标识、字幕。9:16 竖屏构图，电影级写实质感，浅景深，人物面部与发型保持一致，光线自然，画面无任何文字、字幕、水印、台标。",
+  "refs": [
+   "王姨",
+   "主卧"
+  ],
+  "files": [
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\资产\\人物\\王姨_定妆底图.png",
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\资产\\场景\\主卧.png"
+  ],
+  "roles": [
+   "人物造型",
+   "场景环境"
+  ],
+  "seed": 196843801438497,
+  "auto": true,
+  "at": "2026-12-01 03:57:02",
+  "last": "已提交 ComfyUI，prompt_id=3ab27aaa-03ee-4f4c-9260-e2abea7baa94",
+  "started": "2026-12-01 03:57:02",
+  "sec": 27.7,
+  "finished": "2026-12-01 03:57:30",
+  "file": "镜头/首帧/候选/首帧_E03_S06_20261201_035702.png",
+  "url": "/media?p=project1&f=%E9%95%9C%E5%A4%B4/%E9%A6%96%E5%B8%A7/%E5%80%99%E9%80%89/%E9%A6%96%E5%B8%A7_E03_S06_20261201_035702.png",
+  "bytes": 1350572,
+  "adopted": true,
+  "official": "/media?p=project1&f=%E9%95%9C%E5%A4%B4/%E9%A6%96%E5%B8%A7/%E9%A6%96%E5%B8%A7_E03_S06.png"
+ },
+ {
+  "id": "1201040313-9",
+  "p": "project1",
+  "ep": "E03",
+  "shot": "E03_S07",
+  "state": "failed",
+  "prompt": "参考图说明：<image1>是人物造型；<image2>是场景环境。9:16竖屏，电影级写实：近景，苏念念站在衣帽间口，取景从头顶到上胸，齐颈黑色短发、细眉、窄长脸，卡其色长风衣领口敞开、里面米白针织衫；身后的衣帽间灯带在她肩线上留一道亮边，背景衣服虚化。画面内无任何文字、门牌、名条、标识、字幕。9:16 竖屏构图，电影级写实质感，浅景深，人物面部与发型保持一致，光线自然，画面无任何文字、字幕、水印、台标。",
+  "refs": [
+   "苏念念",
+   "主卧"
+  ],
+  "files": [
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\资产\\人物\\苏念念_定妆底图.png",
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\资产\\场景\\主卧.png"
+  ],
+  "roles": [
+   "人物造型",
+   "场景环境"
+  ],
+  "seed": 225201099034486,
+  "auto": true,
+  "at": "2026-12-01 04:03:13",
+  "last": "已提交 ComfyUI，prompt_id=6aafa82f-44ed-4195-ad58-6d46f5da698f",
+  "started": "2026-12-01 04:03:13",
+  "sec": 30.15800929069519,
+  "finished": "2026-12-01 04:03:43",
+  "err": "ComfyUI 跑完但没有出图"
+ },
+ {
+  "id": "1201040345-10",
+  "p": "project1",
+  "ep": "E03",
+  "shot": "E03_S08",
+  "state": "done",
+  "prompt": "参考图说明：<image1>是人物造型；<image2>是人物造型；<image3>是场景环境。9:16竖屏，电影级写实：近景过肩，画面右侧三分之二是王姨的侧脸与深蓝罩衣肩线，左侧是苏念念虚焦的肩头与卡其风衣。王姨眼神平，白围裙领口干净，背景白色衣柜与灯带虚化。画面内无任何文字、门牌、名条、标识、字幕。9:16 竖屏构图，电影级写实质感，浅景深，人物面部与发型保持一致，光线自然，画面无任何文字、字幕、水印、台标。",
+  "refs": [
+   "王姨",
+   "苏念念",
+   "主卧"
+  ],
+  "files": [
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\资产\\人物\\王姨_定妆底图.png",
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\资产\\人物\\苏念念_定妆底图.png",
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\资产\\场景\\主卧.png"
+  ],
+  "roles": [
+   "人物造型",
+   "人物造型",
+   "场景环境"
+  ],
+  "seed": 150413907042684,
+  "auto": true,
+  "at": "2026-12-01 04:03:45",
+  "last": "已提交 ComfyUI，prompt_id=b66e5754-9599-4e5e-9716-1c1383fcf735",
+  "started": "2026-12-01 04:03:45",
+  "sec": 174.9,
+  "finished": "2026-12-01 04:06:40",
+  "file": "镜头/首帧/候选/首帧_E03_S08_20261201_040345.png",
+  "url": "/media?p=project1&f=%E9%95%9C%E5%A4%B4/%E9%A6%96%E5%B8%A7/%E5%80%99%E9%80%89/%E9%A6%96%E5%B8%A7_E03_S08_20261201_040345.png",
+  "bytes": 1369537,
+  "adopted": true,
+  "official": "/media?p=project1&f=%E9%95%9C%E5%A4%B4/%E9%A6%96%E5%B8%A7/%E9%A6%96%E5%B8%A7_E03_S08.png"
+ },
+ {
+  "id": "1201041537-11",
+  "p": "project1",
+  "ep": "E03",
+  "shot": "E03_S07",
+  "state": "done",
+  "prompt": "参考图说明：<image1>是人物造型；<image2>是场景环境。9:16竖屏，电影级写实：近景，苏念念站在衣帽间口，取景从头顶到上胸，齐颈黑色短发、细眉、窄长脸，卡其色长风衣领口敞开、里面米白针织衫；身后的衣帽间灯带在她肩线上留一道亮边，背景衣服虚化。画面内无任何文字、门牌、名条、标识、字幕。9:16 竖屏构图，电影级写实质感，浅景深，人物面部与发型保持一致，光线自然，画面无任何文字、字幕、水印、台标。",
+  "refs": [
+   "苏念念",
+   "主卧"
+  ],
+  "files": [
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\资产\\人物\\苏念念_定妆底图.png",
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\资产\\场景\\主卧.png"
+  ],
+  "roles": [
+   "人物造型",
+   "场景环境"
+  ],
+  "seed": 33564092353931,
+  "auto": true,
+  "at": "2026-12-01 04:15:37",
+  "last": "已提交 ComfyUI，prompt_id=f13708cd-9c99-4d66-9721-590fe9ae29ba",
+  "started": "2026-12-01 04:15:37",
+  "sec": 153.9,
+  "finished": "2026-12-01 04:18:11",
+  "file": "镜头/首帧/候选/首帧_E03_S07_20261201_041537.png",
+  "url": "/media?p=project1&f=%E9%95%9C%E5%A4%B4/%E9%A6%96%E5%B8%A7/%E5%80%99%E9%80%89/%E9%A6%96%E5%B8%A7_E03_S07_20261201_041537.png",
+  "bytes": 1322228,
+  "adopted": true,
+  "official": "/media?p=project1&f=%E9%95%9C%E5%A4%B4/%E9%A6%96%E5%B8%A7/%E9%A6%96%E5%B8%A7_E03_S07.png"
+ },
+ {
+  "id": "1201041813-12",
+  "p": "project1",
+  "ep": "E03",
+  "shot": "E03_S09",
+  "state": "done",
+  "prompt": "参考图说明：<image1>是人物造型；<image2>是场景环境；<image3>是道具。9:16竖屏，电影级写实：俯拍特写，床头柜最内层抽屉拉开一条缝，抽屉里只有一块浅灰衬布。苏念念的手把一块白色空白工牌平放进去——工牌表面没有任何文字、照片、条码与 logo，卡套有一层磨砂反光；她的指节细、右手中指第二节有浅茧。画面内无任何文字、门牌、名条、标识、字幕。9:16 竖屏构图，电影级写实质感，浅景深，人物面部与发型保持一致，光线自然，画面无任何文字、字幕、水印、台标。",
+  "refs": [
+   "苏念念",
+   "主卧",
+   "工牌"
+  ],
+  "files": [
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\资产\\人物\\苏念念_定妆底图.png",
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\资产\\场景\\主卧.png",
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\资产\\道具\\工牌.png"
+  ],
+  "roles": [
+   "人物造型",
+   "场景环境",
+   "道具"
+  ],
+  "seed": 189390309180248,
+  "auto": true,
+  "at": "2026-12-01 04:18:13",
+  "last": "已提交 ComfyUI，prompt_id=dbf2e206-82d7-42e3-aa84-b5784370a367",
+  "started": "2026-12-01 04:18:13",
+  "sec": 51.4,
+  "finished": "2026-12-01 04:19:04",
+  "file": "镜头/首帧/候选/首帧_E03_S09_20261201_041813.png",
+  "url": "/media?p=project1&f=%E9%95%9C%E5%A4%B4/%E9%A6%96%E5%B8%A7/%E5%80%99%E9%80%89/%E9%A6%96%E5%B8%A7_E03_S09_20261201_041813.png",
+  "bytes": 1352558,
+  "adopted": true,
+  "official": "/media?p=project1&f=%E9%95%9C%E5%A4%B4/%E9%A6%96%E5%B8%A7/%E9%A6%96%E5%B8%A7_E03_S09.png"
+ },
+ {
+  "id": "1201041905-13",
+  "p": "project1",
+  "ep": "E03",
+  "shot": "E03_S10",
+  "state": "done",
+  "prompt": "参考图说明：<image1>是人物造型；<image2>是场景环境。9:16竖屏，电影级写实：中景，苏念念坐在床沿，只坐床面前三分之一，卡其风衣脱在身后堆着，米白针织衫；手机贴在右耳，屏幕朝下无光。床头灯暖光从画面右侧打来，床单米灰、有细褶。背景白色衣柜与落地窗虚化。画面内无任何文字、门牌、名条、标识、字幕。9:16 竖屏构图，电影级写实质感，浅景深，人物面部与发型保持一致，光线自然，画面无任何文字、字幕、水印、台标。",
+  "refs": [
+   "苏念念",
+   "主卧"
+  ],
+  "files": [
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\资产\\人物\\苏念念_定妆底图.png",
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\资产\\场景\\主卧.png"
+  ],
+  "roles": [
+   "人物造型",
+   "场景环境"
+  ],
+  "seed": 148817048650052,
+  "auto": true,
+  "at": "2026-12-01 04:19:05",
+  "last": "已提交 ComfyUI，prompt_id=018e3f68-516b-40de-b14a-1bb537c1d809",
+  "started": "2026-12-01 04:19:05",
+  "sec": 27.1,
+  "finished": "2026-12-01 04:19:32",
+  "file": "镜头/首帧/候选/首帧_E03_S10_20261201_041905.png",
+  "url": "/media?p=project1&f=%E9%95%9C%E5%A4%B4/%E9%A6%96%E5%B8%A7/%E5%80%99%E9%80%89/%E9%A6%96%E5%B8%A7_E03_S10_20261201_041905.png",
+  "bytes": 1328382,
+  "adopted": true,
+  "official": "/media?p=project1&f=%E9%95%9C%E5%A4%B4/%E9%A6%96%E5%B8%A7/%E9%A6%96%E5%B8%A7_E03_S10.png"
+ },
+ {
+  "id": "1201041933-14",
+  "p": "project1",
+  "ep": "E03",
+  "shot": "E03_S11",
+  "state": "done",
+  "prompt": "参考图说明：<image1>是人物造型；<image2>是场景环境。9:16竖屏，电影级写实：近景，苏念念坐在床边，手机仍贴右耳，张嘴说话，唇形清楚；她另一只手掌压在膝上，指节放松。床头灯从右侧勾出她的侧脸轮廓，背景是米灰墙面与软包床头一角。画面内无任何文字、门牌、名条、标识、字幕。9:16 竖屏构图，电影级写实质感，浅景深，人物面部与发型保持一致，光线自然，画面无任何文字、字幕、水印、台标。",
+  "refs": [
+   "苏念念",
+   "主卧"
+  ],
+  "files": [
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\资产\\人物\\苏念念_定妆底图.png",
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\资产\\场景\\主卧.png"
+  ],
+  "roles": [
+   "人物造型",
+   "场景环境"
+  ],
+  "seed": 245832546525043,
+  "auto": true,
+  "at": "2026-12-01 04:19:33",
+  "last": "已提交 ComfyUI，prompt_id=3ac95ee7-648e-45f9-9854-8f5e6918b4bf",
+  "started": "2026-12-01 04:19:33",
+  "sec": 27.2,
+  "finished": "2026-12-01 04:20:00",
+  "file": "镜头/首帧/候选/首帧_E03_S11_20261201_041933.png",
+  "url": "/media?p=project1&f=%E9%95%9C%E5%A4%B4/%E9%A6%96%E5%B8%A7/%E5%80%99%E9%80%89/%E9%A6%96%E5%B8%A7_E03_S11_20261201_041933.png",
+  "bytes": 1381276,
+  "adopted": true,
+  "official": "/media?p=project1&f=%E9%95%9C%E5%A4%B4/%E9%A6%96%E5%B8%A7/%E9%A6%96%E5%B8%A7_E03_S11.png"
+ },
+ {
+  "id": "1201042001-15",
+  "p": "project1",
+  "ep": "E03",
+  "shot": "E03_S12",
+  "state": "done",
+  "prompt": "参考图说明：<image1>是人物造型；<image2>是场景环境。9:16竖屏，电影级写实：近景偏特写，苏念念的侧脸与右手入画，手机贴耳，屏幕朝下；她的手压在米灰床单上，手指一点点收拢，把床单攥出一道深褶。耳侧头发被压出一点形变，眼睫低垂。画面内无任何文字、门牌、名条、标识、字幕。9:16 竖屏构图，电影级写实质感，浅景深，人物面部与发型保持一致，光线自然，画面无任何文字、字幕、水印、台标。",
+  "refs": [
+   "苏念念",
+   "主卧"
+  ],
+  "files": [
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\资产\\人物\\苏念念_定妆底图.png",
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\资产\\场景\\主卧.png"
+  ],
+  "roles": [
+   "人物造型",
+   "场景环境"
+  ],
+  "seed": 142385762119334,
+  "auto": true,
+  "at": "2026-12-01 04:20:01",
+  "last": "已提交 ComfyUI，prompt_id=7bba393a-ce60-4426-b4d7-f7461411fc36",
+  "started": "2026-12-01 04:20:01",
+  "sec": 33.3,
+  "finished": "2026-12-01 04:20:34",
+  "file": "镜头/首帧/候选/首帧_E03_S12_20261201_042001.png",
+  "url": "/media?p=project1&f=%E9%95%9C%E5%A4%B4/%E9%A6%96%E5%B8%A7/%E5%80%99%E9%80%89/%E9%A6%96%E5%B8%A7_E03_S12_20261201_042001.png",
+  "bytes": 1297340,
+  "adopted": true,
+  "official": "/media?p=project1&f=%E9%95%9C%E5%A4%B4/%E9%A6%96%E5%B8%A7/%E9%A6%96%E5%B8%A7_E03_S12.png"
+ },
+ {
+  "id": "1201042037-16",
+  "p": "project1",
+  "ep": "E03",
+  "shot": "E03_S13",
+  "state": "done",
+  "prompt": "参考图说明：<image1>是人物造型；<image2>是场景环境。9:16竖屏，电影级写实：近景，苏念念正面偏侧，手机仍在耳侧，下巴略抬，眉压低；唇形开合清楚，说完抿住。背景米灰墙面与床头灯暖光，画面右侧露出一点软包床头。画面内无任何文字、门牌、名条、标识、字幕。9:16 竖屏构图，电影级写实质感，浅景深，人物面部与发型保持一致，光线自然，画面无任何文字、字幕、水印、台标。",
+  "refs": [
+   "苏念念",
+   "主卧"
+  ],
+  "files": [
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\资产\\人物\\苏念念_定妆底图.png",
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\资产\\场景\\主卧.png"
+  ],
+  "roles": [
+   "人物造型",
+   "场景环境"
+  ],
+  "seed": 8440233455363,
+  "auto": true,
+  "at": "2026-12-01 04:20:37",
+  "last": "已提交 ComfyUI，prompt_id=e1101c2b-2e42-4cc7-9977-68a8b3293253",
+  "started": "2026-12-01 04:20:37",
+  "sec": 33.3,
+  "finished": "2026-12-01 04:21:10",
+  "file": "镜头/首帧/候选/首帧_E03_S13_20261201_042037.png",
+  "url": "/media?p=project1&f=%E9%95%9C%E5%A4%B4/%E9%A6%96%E5%B8%A7/%E5%80%99%E9%80%89/%E9%A6%96%E5%B8%A7_E03_S13_20261201_042037.png",
+  "bytes": 1438858,
+  "adopted": true,
+  "official": "/media?p=project1&f=%E9%95%9C%E5%A4%B4/%E9%A6%96%E5%B8%A7/%E9%A6%96%E5%B8%A7_E03_S13.png"
+ },
+ {
+  "id": "1201042113-17",
+  "p": "project1",
+  "ep": "E03",
+  "shot": "E03_S14",
+  "state": "done",
+  "prompt": "参考图说明：<image1>是人物造型；<image2>是场景环境。9:16竖屏，电影级写实：俯拍特写，一部黑色全面屏手机被翻过去扣在米灰床单上，屏幕朝下、没有光；机身与床单之间漏出一道极细的白光，边缘照亮一小片布纹。苏念念的手背与腕骨在画面上沿入画。画面内无任何文字、门牌、名条、标识、字幕。9:16 竖屏构图，电影级写实质感，浅景深，人物面部与发型保持一致，光线自然，画面无任何文字、字幕、水印、台标。",
+  "refs": [
+   "苏念念",
+   "主卧"
+  ],
+  "files": [
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\资产\\人物\\苏念念_定妆底图.png",
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\资产\\场景\\主卧.png"
+  ],
+  "roles": [
+   "人物造型",
+   "场景环境"
+  ],
+  "seed": 108564098237672,
+  "auto": true,
+  "at": "2026-12-01 04:21:13",
+  "last": "已提交 ComfyUI，prompt_id=9c463357-3b6f-4eca-9d8c-9d9f3d1368fc",
+  "started": "2026-12-01 04:21:13",
+  "sec": 30.6,
+  "finished": "2026-12-01 04:21:44",
+  "file": "镜头/首帧/候选/首帧_E03_S14_20261201_042113.png",
+  "url": "/media?p=project1&f=%E9%95%9C%E5%A4%B4/%E9%A6%96%E5%B8%A7/%E5%80%99%E9%80%89/%E9%A6%96%E5%B8%A7_E03_S14_20261201_042113.png",
+  "bytes": 1308316,
+  "adopted": true,
+  "official": "/media?p=project1&f=%E9%95%9C%E5%A4%B4/%E9%A6%96%E5%B8%A7/%E9%A6%96%E5%B8%A7_E03_S14.png"
+ },
+ {
+  "id": "1201042145-18",
+  "p": "project1",
+  "ep": "E03",
+  "shot": "E03_S15",
+  "state": "done",
+  "prompt": "参考图说明：<image1>是人物造型；<image2>是场景环境。9:16竖屏，电影级写实：全景，苏念念站在南侧落地窗前，背影，卡其风衣已经脱下、只穿米白针织衫；双层米色窗帘半开，窗外是院子：低矮绿植、石板路与几盏正在亮起的路灯，室内没有开主灯，只有窗光与壁灯。画面内无任何文字、门牌、名条、标识、字幕。9:16 竖屏构图，电影级写实质感，浅景深，人物面部与发型保持一致，光线自然，画面无任何文字、字幕、水印、台标。",
+  "refs": [
+   "苏念念",
+   "主卧"
+  ],
+  "files": [
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\资产\\人物\\苏念念_定妆底图.png",
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\资产\\场景\\主卧.png"
+  ],
+  "roles": [
+   "人物造型",
+   "场景环境"
+  ],
+  "seed": 178760633838014,
+  "auto": true,
+  "at": "2026-12-01 04:21:45",
+  "last": "已提交 ComfyUI，prompt_id=dcf18576-7ac9-42dc-84f2-f4d979a0a2bb",
+  "started": "2026-12-01 04:21:45",
+  "sec": 39.2,
+  "finished": "2026-12-01 04:22:24",
+  "file": "镜头/首帧/候选/首帧_E03_S15_20261201_042145.png",
+  "url": "/media?p=project1&f=%E9%95%9C%E5%A4%B4/%E9%A6%96%E5%B8%A7/%E5%80%99%E9%80%89/%E9%A6%96%E5%B8%A7_E03_S15_20261201_042145.png",
+  "bytes": 1285112,
+  "adopted": true,
+  "official": "/media?p=project1&f=%E9%95%9C%E5%A4%B4/%E9%A6%96%E5%B8%A7/%E9%A6%96%E5%B8%A7_E03_S15.png"
+ },
+ {
+  "id": "1201042225-19",
+  "p": "project1",
+  "ep": "E03",
+  "shot": "E03_S16",
+  "state": "done",
+  "prompt": "参考图说明：<image1>是人物造型；<image2>是场景环境。9:16竖屏，电影级写实：中景，苏念念站在主卧门内，侧头朝门，深色木门板占画面右侧三分之一，门缝下漏进一线走廊光；她的手停在门把前两寸没有碰，米白针织衫袖口露出一截手腕。画面内无任何文字、门牌、名条、标识、字幕。9:16 竖屏构图，电影级写实质感，浅景深，人物面部与发型保持一致，光线自然，画面无任何文字、字幕、水印、台标。",
+  "refs": [
+   "苏念念",
+   "主卧"
+  ],
+  "files": [
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\资产\\人物\\苏念念_定妆底图.png",
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\资产\\场景\\主卧.png"
+  ],
+  "roles": [
+   "人物造型",
+   "场景环境"
+  ],
+  "seed": 154363427685946,
+  "auto": true,
+  "at": "2026-12-01 04:22:25",
+  "last": "已提交 ComfyUI，prompt_id=a1f44f71-74a5-4275-9f44-926dc74d2f42",
+  "started": "2026-12-01 04:22:25",
+  "sec": 33.2,
+  "finished": "2026-12-01 04:22:58",
+  "file": "镜头/首帧/候选/首帧_E03_S16_20261201_042225.png",
+  "url": "/media?p=project1&f=%E9%95%9C%E5%A4%B4/%E9%A6%96%E5%B8%A7/%E5%80%99%E9%80%89/%E9%A6%96%E5%B8%A7_E03_S16_20261201_042225.png",
+  "bytes": 1296084,
+  "adopted": true,
+  "official": "/media?p=project1&f=%E9%95%9C%E5%A4%B4/%E9%A6%96%E5%B8%A7/%E9%A6%96%E5%B8%A7_E03_S16.png"
+ },
+ {
+  "id": "1201042301-20",
+  "p": "project1",
+  "ep": "E03",
+  "shot": "E03_S17",
+  "state": "done",
+  "prompt": "参考图说明：<image1>是人物造型；<image2>是场景环境；<image3>是道具。9:16竖屏，电影级写实：特写，梳妆台浅色石材台面，贴西墙；一盏壁灯从侧上方打下来，把台面照出一小片亮。苏念念的手腕与指尖入画，把一张纯黑色哑光卡片放在台面上——卡面没有任何文字、数字与标识，边缘一道细高光。画面内无任何文字、门牌、名条、标识、字幕。9:16 竖屏构图，电影级写实质感，浅景深，人物面部与发型保持一致，光线自然，画面无任何文字、字幕、水印、台标。",
+  "refs": [
+   "苏念念",
+   "主卧",
+   "黑卡"
+  ],
+  "files": [
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\资产\\人物\\苏念念_定妆底图.png",
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\资产\\场景\\主卧.png",
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\资产\\道具\\黑卡.png"
+  ],
+  "roles": [
+   "人物造型",
+   "场景环境",
+   "道具"
+  ],
+  "seed": 197539115299689,
+  "auto": true,
+  "at": "2026-12-01 04:23:01",
+  "last": "已提交 ComfyUI，prompt_id=e7d5f0c7-9a14-4e79-b6ad-787022580ec5",
+  "started": "2026-12-01 04:23:01",
+  "sec": 42.3,
+  "finished": "2026-12-01 04:23:44",
+  "file": "镜头/首帧/候选/首帧_E03_S17_20261201_042301.png",
+  "url": "/media?p=project1&f=%E9%95%9C%E5%A4%B4/%E9%A6%96%E5%B8%A7/%E5%80%99%E9%80%89/%E9%A6%96%E5%B8%A7_E03_S17_20261201_042301.png",
+  "bytes": 1239501,
+  "adopted": true,
+  "official": "/media?p=project1&f=%E9%95%9C%E5%A4%B4/%E9%A6%96%E5%B8%A7/%E9%A6%96%E5%B8%A7_E03_S17.png"
+ },
+ {
+  "id": "1201195220-21",
+  "p": "project1",
+  "ep": "E05",
+  "shot": "E05_S01",
+  "state": "failed",
+  "prompt": "全景——她蹲在花圃边剪枝，围裙口袋露出手机边缘",
+  "refs": [
+   "苏念念"
+  ],
+  "files": [
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\资产\\人物\\苏念念_定妆底图.png"
+  ],
+  "roles": [
+   "苏念念（人物）"
+  ],
+  "seed": 965518269,
+  "auto": false,
+  "at": "2026-12-01 19:52:20",
+  "last": "排队中",
+  "started": "2026-12-01 19:52:20",
+  "err": "队列已空未出图（判死）"
+ },
+ {
+  "id": "1201214255-22",
+  "p": "project1",
+  "ep": "E01",
+  "shot": "E01_S14",
+  "state": "done",
+  "prompt": "9:16竖屏，电影级写实：中景，苏念念侧身坐在卡座里，手边桌面上一张素白卡纸与一杯没喝完的拿铁，卡纸无字；窗外有风，玻璃上水痕在动。背景绿丝绒与吊灯暖光虚化。画面内无任何文字、字幕。",
+  "refs": [
+   "苏念念",
+   "法式餐厅"
+  ],
+  "files": [
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\资产\\人物\\苏念念_定妆底图.png",
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\资产\\场景\\法式餐厅.png"
+  ],
+  "roles": [
+   "苏念念（人物）",
+   "法式餐厅（场景）"
+  ],
+  "seed": 730767042,
+  "auto": false,
+  "at": "2026-12-01 21:42:55",
+  "last": "已提交 ComfyUI，prompt_id=13220e31-cc02-4082-9bbb-812fafc926cc",
+  "started": "2026-12-01 21:42:55",
+  "sec": 33.7,
+  "finished": "2026-12-01 21:44:04",
+  "file": "镜头/首帧/候选/首帧_E01_S14_20261201_214255.png",
+  "url": "/media?p=project1&f=%E9%95%9C%E5%A4%B4/%E9%A6%96%E5%B8%A7/%E5%80%99%E9%80%89/%E9%A6%96%E5%B8%A7_E01_S14_20261201_214255.png",
+  "bytes": 1467667
+ },
+ {
+  "id": "1202074850-23",
+  "p": "project1",
+  "ep": "E17",
+  "shot": "E17_S01",
+  "state": "done",
+  "prompt": "全景——红木长桌上摆了寿桃，顾老爷子坐在主位，手里转着一枚旧玉扳指",
+  "refs": [
+   "顾老爷子"
+  ],
+  "files": [
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\资产\\人物\\顾老爷子_定妆底图.png"
+  ],
+  "roles": [
+   "顾老爷子（人物）"
+  ],
+  "seed": 656201885,
+  "auto": false,
+  "at": "2026-12-02 07:48:50",
+  "last": "已提交 ComfyUI，prompt_id=1a72ead4-55e2-4fa8-9c84-177165edcf35",
+  "started": "2026-12-02 07:48:50",
+  "sec": 15.1,
+  "finished": "2026-12-02 07:49:05",
+  "file": "镜头/首帧/候选/首帧_E17_S01_20261202_074850.png",
+  "url": "/media?p=project1&f=%E9%95%9C%E5%A4%B4/%E9%A6%96%E5%B8%A7/%E5%80%99%E9%80%89/%E9%A6%96%E5%B8%A7_E17_S01_20261202_074850.png",
+  "bytes": 1423150
+ },
+ {
+  "id": "1202075046-24",
+  "p": "project1",
+  "ep": "E17",
+  "shot": "E17_S04",
+  "state": "done",
+  "prompt": "近景——老爷子把扳指放下",
+  "refs": [
+   "宴会厅"
+  ],
+  "files": [
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\资产\\场景\\宴会厅.png"
+  ],
+  "roles": [
+   "宴会厅（场景）"
+  ],
+  "seed": 953623663,
+  "auto": false,
+  "at": "2026-12-02 07:50:46",
+  "last": "已提交 ComfyUI，prompt_id=c852781d-0335-41f6-9de7-14e0fe293241",
+  "started": "2026-12-02 07:50:46",
+  "sec": 21.8,
+  "finished": "2026-12-02 07:51:07",
+  "file": "镜头/首帧/候选/首帧_E17_S04_20261202_075046.png",
+  "url": "/media?p=project1&f=%E9%95%9C%E5%A4%B4/%E9%A6%96%E5%B8%A7/%E5%80%99%E9%80%89/%E9%A6%96%E5%B8%A7_E17_S04_20261202_075046.png",
+  "bytes": 1531384
+ },
+ {
+  "id": "1202075125-25",
+  "p": "project1",
+  "ep": "E17",
+  "shot": "E17_S05",
+  "state": "done",
+  "prompt": "近景——她走过去，老爷子看了她很久，抬手在她手背上拍了两下",
+  "refs": [
+   "顾老爷子",
+   "宴会厅"
+  ],
+  "files": [
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\资产\\人物\\顾老爷子_定妆底图.png",
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\资产\\场景\\宴会厅.png"
+  ],
+  "roles": [
+   "顾老爷子（人物）",
+   "宴会厅（场景）"
+  ],
+  "seed": 939416005,
+  "auto": false,
+  "at": "2026-12-02 07:51:25",
+  "last": "已提交 ComfyUI，prompt_id=f73162ad-82ff-4609-a88b-a6cc50024654",
+  "started": "2026-12-02 07:51:25",
+  "sec": 21.2,
+  "finished": "2026-12-02 07:51:46",
+  "file": "镜头/首帧/候选/首帧_E17_S05_20261202_075125.png",
+  "url": "/media?p=project1&f=%E9%95%9C%E5%A4%B4/%E9%A6%96%E5%B8%A7/%E5%80%99%E9%80%89/%E9%A6%96%E5%B8%A7_E17_S05_20261202_075125.png",
+  "bytes": 1541012
+ },
+ {
+  "id": "1202075343-26",
+  "p": "project1",
+  "ep": "E17",
+  "shot": "E17_S01",
+  "state": "done",
+  "prompt": "全景——红木长桌上摆了寿桃，顾老爷子坐在主位，手里转着一枚旧玉扳指",
+  "refs": [
+   "顾老爷子"
+  ],
+  "files": [
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\资产\\人物\\顾老爷子_定妆底图.png"
+  ],
+  "roles": [
+   "顾老爷子（人物）"
+  ],
+  "seed": 892637205,
+  "auto": false,
+  "at": "2026-12-02 07:53:43",
+  "last": "已提交 ComfyUI，prompt_id=32475ee4-e32c-41e2-9a5a-783bede8dce8",
+  "started": "2026-12-02 07:53:43",
+  "sec": 12.1,
+  "finished": "2026-12-02 07:53:55",
+  "file": "镜头/首帧/候选/首帧_E17_S01_20261202_075343.png",
+  "url": "/media?p=project1&f=%E9%95%9C%E5%A4%B4/%E9%A6%96%E5%B8%A7/%E5%80%99%E9%80%89/%E9%A6%96%E5%B8%A7_E17_S01_20261202_075343.png",
+  "bytes": 1443194
+ }
+]

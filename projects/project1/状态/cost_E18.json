@@ -1,0 +1,127 @@
+{
+ "ep": "E18",
+ "shots": {
+  "preview:E18_S01": {
+   "shot": "E18_S01",
+   "tier": "preview",
+   "min": 0.51,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-02 07:30:50"
+  },
+  "preview:E18_S02": {
+   "shot": "E18_S02",
+   "tier": "preview",
+   "min": 0.51,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-02 07:31:21"
+  },
+  "preview:E18_S03": {
+   "shot": "E18_S03",
+   "tier": "preview",
+   "min": 0.5,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-02 07:31:51"
+  },
+  "preview:E18_S04": {
+   "shot": "E18_S04",
+   "tier": "preview",
+   "min": 0.51,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-02 07:32:22"
+  },
+  "preview:E18_S05": {
+   "shot": "E18_S05",
+   "tier": "preview",
+   "min": 0.5,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-02 07:32:52"
+  },
+  "preview:E18_S06": {
+   "shot": "E18_S06",
+   "tier": "preview",
+   "min": 0.5,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-02 07:33:22"
+  },
+  "preview:E18_S07": {
+   "shot": "E18_S07",
+   "tier": "preview",
+   "min": 0.51,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-02 07:33:53"
+  },
+  "preview:E18_S08": {
+   "shot": "E18_S08",
+   "tier": "preview",
+   "min": 0.5,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-02 07:34:23"
+  },
+  "preview:E18_S09": {
+   "shot": "E18_S09",
+   "tier": "preview",
+   "min": 0.51,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-02 07:34:53"
+  },
+  "preview:E18_S10": {
+   "shot": "E18_S10",
+   "tier": "preview",
+   "min": 0.51,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-02 07:35:24"
+  },
+  "preview:E18_S11": {
+   "shot": "E18_S11",
+   "tier": "preview",
+   "min": 0.55,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-02 07:35:57"
+  },
+  "preview:E18_S12": {
+   "shot": "E18_S12",
+   "tier": "preview",
+   "min": 0.55,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-02 07:36:31"
+  },
+  "preview:E18_S13": {
+   "shot": "E18_S13",
+   "tier": "preview",
+   "min": 0.55,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-02 07:37:04"
+  },
+  "preview:E18_S14": {
+   "shot": "E18_S14",
+   "tier": "preview",
+   "min": 0.51,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-02 07:37:34"
+  },
+  "preview:E18_S15": {
+   "shot": "E18_S15",
+   "tier": "preview",
+   "min": 0.55,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-02 07:38:08"
+  }
+ },
+ "total_min": 7.77,
+ "total_attempts": 15
+}

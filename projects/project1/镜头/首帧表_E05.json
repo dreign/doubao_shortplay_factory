@@ -1,0 +1,248 @@
+{
+ "episode": "E05",
+ "source": "auto_from_shots",
+ "at": "2026-12-01 20:52:19",
+ "shots": [
+  {
+   "name": "E05_S01",
+   "refs": [
+    "苏念念",
+    "花园"
+   ],
+   "len": 120,
+   "frame": "全景——她蹲在花圃边剪枝，围裙口袋露出手机边缘",
+   "motion": "镜头缓慢升起，幅度约画幅百分之五。",
+   "line": "",
+   "motion_en": "Medium-wide shot: the young woman crouches beside a white-rose bed and clips stems one by one. The camera pushes in with small amplitude at slow speed while late-afternoon garden light slides across her back; the edge of her phone shows in the apron pocket. The camera pedestals up slowly with small amplitude. The camera pedestals up slowly with small amplitude.",
+   "loc": "内 · 顾宅花园 · 午后",
+   "sec": "SC001",
+   "refs_src": "script",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E05_S02",
+   "refs": [
+    "花园",
+    "白玫瑰"
+   ],
+   "len": 120,
+   "frame": "特写——剪刀停在一朵开得最盛的白玫瑰上，还是剪了下去",
+   "motion": "镜头轻微手持漂移，幅度约画幅百分之五。",
+   "line": "",
+   "motion_en": "Close-up on the rose bed: the shears hover for a beat over the fullest white rose, then close and cut the stem.  with a slight downward tilt as the bloom falls away. Handheld micro-drift, almost imperceptible. Handheld micro-drift, almost imperceptible.",
+   "loc": "内 · 顾宅花园 · 午后",
+   "sec": "SC001",
+   "refs_src": "",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E05_S03",
+   "refs": [
+    "王姨",
+    "花园"
+   ],
+   "len": 120,
+   "frame": "中景——王姨抱着账本从石板路上走过",
+   "motion": "镜头缓慢后拉，幅度约画幅百分之五。",
+   "line": "王姨：顾总这周没回来",
+   "motion_en": "Medium shot: the housekeeper walks along the stone path toward the camera, a ledger held against her chest. The camera trucks right with small amplitude at slow speed to keep her centered on the path. The camera pulls back slowly with small amplitude. The camera pulls back slowly with small amplitude.",
+   "loc": "内 · 顾宅花园 · 午后",
+   "sec": "SC001",
+   "refs_src": "text",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E05_S04",
+   "refs": [
+    "苏念念",
+    "花园"
+   ],
+   "len": 120,
+   "frame": "近景——她继续剪，没抬头",
+   "motion": "镜头缓慢横移半掌，幅度约画幅百分之五。",
+   "line": "苏念念：他忙。王姨：顾总说，顾太太只要待着就行",
+   "motion_en": "Close shot: the young woman keeps clipping without lifting her head. ; only her wrists and the shears move. The camera trucks sideways slowly by half a palm. The camera trucks sideways slowly by half a palm.",
+   "loc": "内 · 顾宅花园 · 午后",
+   "sec": "SC001",
+   "refs_src": "speaker",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E05_S05",
+   "refs": [
+    "王姨",
+    "花园"
+   ],
+   "len": 120,
+   "frame": "中景——王姨把账本翻到一页，又合上",
+   "motion": "镜头缓慢横移，幅度约画幅百分之五。",
+   "line": "王姨：这园子里的花，一周换一批",
+   "motion_en": "Medium shot: the housekeeper opens the ledger, flips one page and closes it with one hand. The camera pushes in with small amplitude at slow speed and rests on the closed book. The camera trucks sideways slowly with small amplitude. The camera trucks sideways slowly with small amplitude.",
+   "loc": "内 · 顾宅花园 · 午后",
+   "sec": "SC001",
+   "refs_src": "text",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E05_S06",
+   "refs": [
+    "苏念念",
+    "花园",
+    "白玫瑰"
+   ],
+   "len": 120,
+   "frame": "近景——她把剪下的白玫瑰放进藤编花篮",
+   "motion": "镜头轻微环绕，幅度约画幅百分之五。",
+   "line": "苏念念：那可惜了。王姨：顾总不问花",
+   "motion_en": "Close shot: she drops the cut white rose into a woven basket at her knee. The camera tilts down with small amplitude at slow speed and settles on the basket. The camera arcs slowly through about five degrees. The camera arcs slowly through about five degrees.",
+   "loc": "内 · 顾宅花园 · 午后",
+   "sec": "SC001",
+   "refs_src": "speaker",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E05_S07",
+   "refs": [
+    "花园"
+   ],
+   "len": 120,
+   "frame": "特写——短信进来，屏幕上是到账数字",
+   "motion": "镜头极缓推近，幅度约画幅百分之五。",
+   "line": "",
+   "motion_en": "Extreme close-up on the phone as an incoming bank message lights the screen.  while the glow rises across the glass. The camera pushes in very slowly with minimal amplitude. The camera pushes in very slowly with minimal amplitude.",
+   "loc": "内 · 顾宅花园 · 午后",
+   "sec": "SC001",
+   "refs_src": "",
+   "plan": "P04/F04"
+  },
+  {
+   "name": "E05_S08",
+   "refs": [
+    "苏念念",
+    "花园"
+   ],
+   "len": 120,
+   "frame": "近景——她盯着那个数字，把手机塞回围裙口袋，继续剪",
+   "motion": "镜头轻微环绕，幅度约画幅百分之五。",
+   "line": "",
+   "motion_en": "Close shot: she stares at the amount, pushes the phone back into her apron pocket and resumes clipping. The camera pushes in with small amplitude at slow speed and stops on her working hand. The camera arcs slowly through about five degrees. The camera arcs slowly through about five degrees.",
+   "loc": "内 · 顾宅花园 · 午后",
+   "sec": "SC001",
+   "refs_src": "prev",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E05_S09",
+   "refs": [
+    "小美",
+    "主卧"
+   ],
+   "len": 120,
+   "frame": "中景——主卧视频通话，小美把脸凑近镜头",
+   "motion": "镜头缓慢后拉，幅度约画幅百分之五。",
+   "line": "小美：三十万啊。苏念念：我能干嘛",
+   "motion_en": "Medium shot in the bedroom at night: the phone screen fills the frame as her friend leans in close to the lens.  while she moves nearer. The camera pulls back slowly with small amplitude. The camera pulls back slowly with small amplitude.",
+   "loc": "内 · 主卧 · 夜",
+   "sec": "SC002",
+   "refs_src": "text",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E05_S10",
+   "refs": [
+    "小美",
+    "主卧"
+   ],
+   "len": 120,
+   "frame": "近景——小美压低声音",
+   "motion": "镜头缓慢横移半掌，幅度约画幅百分之五。",
+   "line": "小美：主动啊",
+   "motion_en": "Close shot on the phone screen: the friend lowers her voice and glances off-screen. The camera pushes in with small amplitude at slow speed. The camera trucks sideways slowly by half a palm. The camera trucks sideways slowly by half a palm.",
+   "loc": "内 · 主卧 · 夜",
+   "sec": "SC002",
+   "refs_src": "text",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E05_S11",
+   "refs": [
+    "苏念念",
+    "主卧"
+   ],
+   "len": 120,
+   "frame": "特写——她把协议摊在腿上，指着「五年」两个字",
+   "motion": "镜头轻微手持漂移，幅度约画幅百分之五。",
+   "line": "苏念念：留给他解约。小美：那你就让他舍不得解",
+   "motion_en": "Extreme close-up: she spreads the marriage agreement across her lap and taps the two characters for the five-year term with one finger. Handheld micro-drift, almost imperceptible. Handheld micro-drift, almost imperceptible.",
+   "loc": "内 · 主卧 · 夜",
+   "sec": "SC002",
+   "refs_src": "speaker",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E05_S12",
+   "refs": [
+    "苏念念",
+    "顾北辰",
+    "厨房"
+   ],
+   "len": 120,
+   "frame": "中景——厨房门口她端着汤，玄关有人换鞋，他越过她上楼",
+   "motion": "镜头缓慢后拉，幅度约画幅百分之五。",
+   "line": "苏念念：你回来了。顾北辰：我在外面吃过了",
+   "motion_en": "Medium shot at the kitchen doorway: she stands holding a bowl of hot soup. In the background a man steps out of his shoes in the entrance hall and walks past her toward the stairs. The camera pans right with small amplitude at slow speed, following him out of frame. The camera pulls back slowly with small amplitude. The camera pulls back slowly with small amplitude.",
+   "loc": "内 · 顾宅厨房 · 深夜",
+   "sec": "SC003",
+   "refs_src": "two",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E05_S13",
+   "refs": [
+    "顾北辰",
+    "玄关"
+   ],
+   "len": 120,
+   "frame": "特写——他在楼梯第二级停住，没有回头",
+   "motion": "镜头极缓推近，幅度约画幅百分之五。",
+   "line": "顾北辰：以后不用等我",
+   "motion_en": "Close shot: the man stops on the second stair and does not turn back, his loosened tie catching the light. The camera pushes in very slowly with minimal amplitude. The camera pushes in very slowly with minimal amplitude.",
+   "loc": "内 · 顾宅玄关 · 深夜（楼梯口）",
+   "sec": "SC003",
+   "refs_src": "speaker",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E05_S14",
+   "refs": [
+    "苏念念",
+    "厨房"
+   ],
+   "len": 120,
+   "frame": "近景——她把汤倒进水槽，碗放进洗碗机，按下启动",
+   "motion": "镜头轻微环绕，幅度约画幅百分之五。",
+   "line": "",
+   "motion_en": "Close shot: she tips the soup into the sink, sets the bowl into the dishwasher and presses start. The camera tilts down with small amplitude at slow speed and rests on her hand on the button. The camera arcs slowly through about five degrees. The camera arcs slowly through about five degrees.",
+   "loc": "内 · 顾宅厨房 · 深夜",
+   "sec": "SC003",
+   "refs_src": "top",
+   "plan": "P04/F04"
+  },
+  {
+   "name": "E05_S15",
+   "refs": [
+    "苏念念",
+    "主卧"
+   ],
+   "len": 120,
+   "frame": "特写——她回房，手机上下单付款，屏幕亮起",
+   "motion": "镜头缓慢上摇，幅度约画幅百分之五。",
+   "line": "",
+   "motion_en": "Close shot in the bedroom: she sits on the edge of the bed and taps through a payment screen on her phone. The camera pushes in with small amplitude at slow speed and holds on the glowing screen. The camera tilts up slowly with minimal amplitude. The camera tilts up slowly with minimal amplitude.",
+   "loc": "内 · 主卧 · 深夜",
+   "sec": "SC003",
+   "refs_src": "prev",
+   "plan": "P01/F01"
+  }
+ ]
+}

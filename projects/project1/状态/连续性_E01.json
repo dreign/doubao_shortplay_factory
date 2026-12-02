@@ -1,0 +1,238 @@
+{
+ "ep": "E01",
+ "version": "v2",
+ "shots": [
+  {
+   "name": "E01_S01",
+   "sec": "SC001",
+   "loc": "内 · 南州中心法式餐厅 · 午后",
+   "characters": [],
+   "looks": {},
+   "handoff": "冷开场，无前置动作；只有男人的手入画。",
+   "anchors": [
+    "协议在桌面正中",
+    "水杯在左前景",
+    "桌沿木纹"
+   ],
+   "state_en": "Cold open: only a man's hand and the folded agreement on the dark wood table; no face and no one else in frame.",
+   "hook": ""
+  },
+  {
+   "name": "E01_S02",
+   "sec": "SC001",
+   "loc": "内 · 南州中心法式餐厅 · 午后",
+   "characters": [
+    "苏念念"
+   ],
+   "looks": {
+    "苏念念": "日常素装"
+   },
+   "handoff": "接 S01：协议停在桌面中央没被拿走；苏念念在同一张桌子前落座，位置在卡座右侧。",
+   "anchors": [
+    "协议仍在桌面正中",
+    "绿丝绒卡座",
+    "菜单在桌面右下",
+    "包在身侧"
+   ],
+   "state_en": "The agreement stays untouched at the center of the same table; Su Niannian settles into the green velvet banquette on the right, bag at her side.",
+   "hook": ""
+  },
+  {
+   "name": "E01_S03",
+   "sec": "SC001",
+   "loc": "内 · 南州中心法式餐厅 · 午后",
+   "characters": [
+    "顾北辰",
+    "苏念念"
+   ],
+   "looks": {
+    "苏念念": "日常素装",
+    "顾北辰": "深灰西装"
+   },
+   "handoff": "接 S02：她抬眼后，顾北辰才把拿铁从同一侧推过来，杯底沿桌面前缘停住。",
+   "anchors": [
+    "拿铁杯口拉花完整",
+    "协议在两人之间",
+    "桌沿前缘"
+   ],
+   "state_en": "Gu Beichen pushes the latte from the same side only after she looks up; the cup stops at the front edge, agreement still between them.",
+   "hook": ""
+  },
+  {
+   "name": "E01_S04",
+   "sec": "SC001",
+   "loc": "内 · 南州中心法式餐厅 · 午后",
+   "characters": [
+    "顾北辰",
+    "苏念念"
+   ],
+   "looks": {
+    "苏念念": "日常素装",
+    "顾北辰": "深灰西装"
+   },
+   "handoff": "接 S03：杯子停在她右手边；顾北辰身体前倾，协议仍在两人之间，没有换桌。",
+   "anchors": [
+    "对折协议在桌中",
+    "两杯水未动",
+    "他的左肩与她的右肩形成过肩"
+   ],
+   "state_en": "The latte rests by her right hand; he leans in over the same table, the folded agreement still between them, no change of seat or room.",
+   "hook": ""
+  },
+  {
+   "name": "E01_S05",
+   "sec": "SC001",
+   "loc": "内 · 南州中心法式餐厅 · 午后",
+   "characters": [
+    "苏念念"
+   ],
+   "looks": {
+    "苏念念": "日常素装"
+   },
+   "handoff": "接 S04：她的手从桌沿移到协议边缘，指尖压住纸角，没有翻开。",
+   "anchors": [
+    "协议边缘",
+    "她的指尖",
+    "米白袖口"
+   ],
+   "state_en": "Her hand moves from the table edge onto the agreement; fingertips pin the corner without opening it.",
+   "hook": ""
+  },
+  {
+   "name": "E01_S06",
+   "sec": "SC001",
+   "loc": "内 · 南州中心法式餐厅 · 午后",
+   "characters": [
+    "顾北辰"
+   ],
+   "looks": {
+    "顾北辰": "深灰西装"
+   },
+   "handoff": "接 S05：她抬眼问完，反打到顾北辰；同一桌位、同一盏暖光。",
+   "anchors": [
+    "窄条木桌",
+    "水杯杯沿虚化"
+   ],
+   "state_en": "Reverse to Gu Beichen at the same table position and the same warm pendant light; he answers after her question.",
+   "hook": ""
+  },
+  {
+   "name": "E01_S07",
+   "sec": "SC001",
+   "loc": "内 · 南州中心法式餐厅 · 午后",
+   "characters": [
+    "苏念念"
+   ],
+   "looks": {
+    "苏念念": "日常素装"
+   },
+   "handoff": "接 S06：他笑意收住；她低头落笔，协议仍在桌面同一位置。",
+   "anchors": [
+    "协议空白处",
+    "笔尖",
+    "包带在画面边缘"
+   ],
+   "state_en": "His smile fades; she lowers the pen onto the same agreement at the same table position, the stroke unfinished.",
+   "hook": ""
+  },
+  {
+   "name": "E01_S08",
+   "sec": "SC001",
+   "loc": "内 · 南州中心法式餐厅 · 午后",
+   "characters": [
+    "苏念念",
+    "顾北辰"
+   ],
+   "looks": {
+    "苏念念": "日常素装",
+    "顾北辰": "深灰西装"
+   },
+   "handoff": "接 S07：笔停住；她把笔递过去，他的手扣住笔杆，谁都没松。",
+   "anchors": [
+    "笔杆",
+    "两人手交叠在桌面上方",
+    "协议露出一角"
+   ],
+   "state_en": "The pen stops; she offers it across the table and his fingers close over the same pen; neither lets go.",
+   "hook": ""
+  },
+  {
+   "name": "E01_S09",
+   "sec": "SC001",
+   "loc": "内 · 南州中心法式餐厅 · 午后",
+   "characters": [
+    "顾北辰"
+   ],
+   "looks": {
+    "顾北辰": "深灰西装"
+   },
+   "handoff": "接 S08：他接过同一支笔，在同一张协议的右下角签名，她仍在画面右缘。",
+   "anchors": [
+    "协议右下角",
+    "笔尖",
+    "炭灰袖口"
+   ],
+   "state_en": "He signs the lower-right corner of the same agreement with the same pen; her hair stays soft at the right edge of frame.",
+   "hook": ""
+  },
+  {
+   "name": "E01_S10",
+   "sec": "SC001",
+   "loc": "内 · 南州中心法式餐厅 · 午后",
+   "characters": [
+    "苏念念"
+   ],
+   "looks": {
+    "苏念念": "日常素装"
+   },
+   "handoff": "接 S09：他签完起身离席；镜头后拉，露出空座、半张名片和那杯没动过的拿铁。",
+   "anchors": [
+    "空掉的卡座",
+    "半张素白名片",
+    "没动过的拿铁"
+   ],
+   "state_en": "He rises and leaves; the camera pulls back to the empty banquette, the half card and the untouched latte on the same table.",
+   "hook": ""
+  },
+  {
+   "name": "E01_S11",
+   "sec": "SC001",
+   "loc": "内 · 南州中心法式餐厅 · 午后",
+   "characters": [
+    "苏念念"
+   ],
+   "looks": {
+    "苏念念": "日常素装"
+   },
+   "handoff": "接 S10：她仍坐在原位没有去拿名片；手机在桌面震动，她接起贴到右耳。",
+   "anchors": [
+    "手机在桌面震动",
+    "她的右耳",
+    "空座在画面深处"
+   ],
+   "state_en": "She stays seated without reaching for the card; the phone vibrates on the table and she lifts it to her right ear.",
+   "hook": ""
+  },
+  {
+   "name": "E01_S12",
+   "sec": "SC001",
+   "loc": "内 · 南州中心法式餐厅 · 午后",
+   "characters": [
+    "苏念念",
+    "王姨"
+   ],
+   "looks": {
+    "苏念念": "日常素装",
+    "王姨": "定妆底图"
+   },
+   "handoff": "接 S11：手机还没放下；王姨从桌侧入画，外套搭在臂弯，空座与名片仍在原处。",
+   "anchors": [
+    "王姨臂弯的外套",
+    "手机仍贴在耳边",
+    "半张名片在画面深处"
+   ],
+   "state_en": "The phone is still at her ear; Wang Yi enters from the side of the table with a coat over her arm; the empty seat and half card remain.",
+   "hook": "结尾钩：王姨一句“顾总说，迟早要叫”，把已经被安排好的婚事变成下一集的悬念。"
+  }
+ ]
+}

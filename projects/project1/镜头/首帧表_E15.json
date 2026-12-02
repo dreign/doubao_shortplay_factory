@@ -1,0 +1,259 @@
+{
+ "episode": "E15",
+ "source": "auto_from_shots",
+ "at": "2026-12-01 17:11:24",
+ "shots": [
+  {
+   "name": "E15_S01",
+   "refs": [
+    "顾北辰",
+    "发布会厅"
+   ],
+   "len": 120,
+   "frame": "全景——镜头一排排亮着红灯，顾北辰站在台前，身后是顾氏的标识",
+   "motion": "镜头缓慢升起，幅度约画幅百分之五。",
+   "line": "",
+   "motion_en": "The camera pedestals up slowly with small amplitude. The camera pedestals up slowly with small amplitude.",
+   "refs_src": "text",
+   "loc": "内 · 发布会现场 · 下午",
+   "sec": "SC001",
+   "scene": "发布会厅",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E15_S02",
+   "refs": [
+    "发布会厅"
+   ],
+   "len": 120,
+   "frame": "特写——直播画面右下角在线人数跳动",
+   "motion": "镜头轻微手持漂移，幅度约画幅百分之五。",
+   "line": "",
+   "motion_en": "Handheld micro-drift, almost imperceptible. Handheld micro-drift, almost imperceptible.",
+   "loc": "内 · 发布会现场 · 下午",
+   "sec": "SC001",
+   "refs_src": "manual_patch",
+   "scene": "发布会厅",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E15_S03",
+   "refs": [
+    "顾北辰",
+    "发布会厅"
+   ],
+   "len": 120,
+   "frame": "近景——他抬手示意，现场静下来",
+   "motion": "镜头轻微环绕，幅度约画幅百分之五。",
+   "line": "顾北辰：今天开这个会，只回应一件事",
+   "motion_en": "The camera arcs slowly through about five degrees. The camera arcs slowly through about five degrees.",
+   "refs_src": "speaker",
+   "loc": "内 · 发布会现场 · 下午",
+   "sec": "SC001",
+   "scene": "发布会厅",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E15_S04",
+   "refs": [
+    "顾北辰",
+    "发布会厅"
+   ],
+   "len": 120,
+   "frame": "近景——他停了一拍，视线正对镜头",
+   "motion": "镜头极缓推近，幅度约画幅百分之五。",
+   "line": "顾北辰：关于我的妻子苏念念——她是我这辈子最正确的选择",
+   "motion_en": "The camera pushes in very slowly with minimal amplitude. The camera pushes in very slowly with minimal amplitude.",
+   "refs_src": "speaker",
+   "loc": "内 · 发布会现场 · 下午",
+   "sec": "SC001",
+   "scene": "发布会厅",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E15_S05",
+   "refs": [
+    "发布会厅"
+   ],
+   "len": 120,
+   "frame": "中景——台下快门声连成一片",
+   "motion": "镜头缓慢横移，幅度约画幅百分之五。",
+   "line": "",
+   "motion_en": "The camera trucks sideways slowly with small amplitude. The camera trucks sideways slowly with small amplitude.",
+   "loc": "内 · 发布会现场 · 下午",
+   "sec": "SC001",
+   "refs_src": "manual_patch",
+   "scene": "发布会厅",
+   "plan": "P04/F04"
+  },
+  {
+   "name": "E15_S06",
+   "refs": [
+    "顾北辰",
+    "发布会厅"
+   ],
+   "len": 120,
+   "frame": "近景——顾北辰的手按在讲台边缘",
+   "motion": "镜头轻微环绕，幅度约画幅百分之五。",
+   "line": "顾北辰：有人说她图我的钱",
+   "motion_en": "The camera arcs slowly through about five degrees. The camera arcs slowly through about five degrees.",
+   "refs_src": "text",
+   "loc": "内 · 发布会现场 · 下午",
+   "sec": "SC001",
+   "scene": "发布会厅",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E15_S07",
+   "refs": [
+    "顾北辰",
+    "发布会厅"
+   ],
+   "len": 120,
+   "frame": "近景——他的语气没有起伏",
+   "motion": "镜头缓慢横移半掌，幅度约画幅百分之五。",
+   "line": "顾北辰：我只知道，她进门先看菜单价格，再看我",
+   "motion_en": "The camera trucks sideways slowly by half a palm. The camera trucks sideways slowly by half a palm.",
+   "refs_src": "speaker",
+   "loc": "内 · 发布会现场 · 下午",
+   "sec": "SC001",
+   "scene": "发布会厅",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E15_S08",
+   "refs": [
+    "顾北辰",
+    "发布会厅"
+   ],
+   "len": 120,
+   "frame": "近景——他放慢语速，一字一顿，台下的快门声反而更密",
+   "motion": "镜头轻微环绕，幅度约画幅百分之五。",
+   "line": "顾北辰：有人攻击她的学历、工作、长相",
+   "motion_en": "The camera arcs slowly through about five degrees. The camera arcs slowly through about five degrees.",
+   "refs_src": "speaker",
+   "loc": "内 · 发布会现场 · 下午",
+   "sec": "SC001",
+   "scene": "发布会厅",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E15_S09",
+   "refs": [
+    "顾北辰",
+    "发布会厅"
+   ],
+   "len": 120,
+   "frame": "近景——他把手按实，身子略前倾",
+   "motion": "镜头缓慢横移半掌，幅度约画幅百分之五。",
+   "line": "顾北辰：造谣的，律师已经取证",
+   "motion_en": "The camera trucks sideways slowly by half a palm. The camera trucks sideways slowly by half a palm.",
+   "refs_src": "speaker",
+   "loc": "内 · 发布会现场 · 下午",
+   "sec": "SC001",
+   "scene": "发布会厅",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E15_S10",
+   "refs": [
+    "顾北辰",
+    "发布会厅"
+   ],
+   "len": 120,
+   "frame": "近景——他抬头看向镜头，声音低了一度",
+   "motion": "镜头轻微环绕，幅度约画幅百分之五。",
+   "line": "顾北辰：念念，对不起",
+   "motion_en": "The camera arcs slowly through about five degrees. The camera arcs slowly through about five degrees.",
+   "refs_src": "speaker",
+   "loc": "内 · 发布会现场 · 下午",
+   "sec": "SC001",
+   "scene": "发布会厅",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E15_S11",
+   "refs": [
+    "顾北辰",
+    "客厅"
+   ],
+   "len": 120,
+   "frame": "中景——客厅，她盯着手机，屏幕上是热搜第一",
+   "motion": "镜头缓慢横移，幅度约画幅百分之五。",
+   "line": "",
+   "motion_en": "The camera trucks sideways slowly with small amplitude. The camera trucks sideways slowly with small amplitude.",
+   "refs_src": "prev",
+   "loc": "内 · 顾宅客厅 · 傍晚",
+   "sec": "SC002",
+   "scene": "客厅",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E15_S12",
+   "refs": [
+    "客厅"
+   ],
+   "len": 120,
+   "frame": "特写——评论一条一条翻过去，眼泪掉在屏幕上",
+   "motion": "镜头缓慢上摇，幅度约画幅百分之五。",
+   "line": "",
+   "motion_en": "The camera tilts up slowly with minimal amplitude. The camera tilts up slowly with minimal amplitude.",
+   "refs_src": "+scene",
+   "loc": "内 · 顾宅客厅 · 傍晚",
+   "sec": "SC002",
+   "scene": "客厅",
+   "plan": "P04/F04"
+  },
+  {
+   "name": "E15_S13",
+   "refs": [
+    "顾北辰",
+    "客厅"
+   ],
+   "len": 120,
+   "frame": "近景——她抹了一把，站起来往门口跑",
+   "motion": "镜头缓慢横移半掌，幅度约画幅百分之五。",
+   "line": "",
+   "motion_en": "The camera trucks sideways slowly by half a palm. The camera trucks sideways slowly by half a palm.",
+   "refs_src": "script",
+   "loc": "内 · 顾宅客厅 · 傍晚",
+   "sec": "SC002",
+   "scene": "客厅",
+   "plan": "P04/F04"
+  },
+  {
+   "name": "E15_S14",
+   "refs": [
+    "苏念念",
+    "客厅"
+   ],
+   "len": 120,
+   "frame": "近景——门开了，他站在门外，手里还攥着车钥匙",
+   "motion": "镜头轻微环绕，幅度约画幅百分之五。",
+   "line": "苏念念：你怎么回来了。顾北辰：回来接你",
+   "motion_en": "The camera arcs slowly through about five degrees. The camera arcs slowly through about five degrees.",
+   "refs_src": "speaker+scene",
+   "loc": "内 · 顾宅客厅 · 傍晚",
+   "sec": "SC002",
+   "scene": "客厅",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E15_S15",
+   "refs": [
+    "苏念念",
+    "客厅"
+   ],
+   "len": 120,
+   "frame": "近景——她站在门内，没有让开",
+   "motion": "镜头缓慢横移半掌，幅度约画幅百分之五。",
+   "line": "苏念念：去哪。顾北辰：我们的家",
+   "motion_en": "The camera trucks sideways slowly by half a palm. The camera trucks sideways slowly by half a palm.",
+   "refs_src": "speaker",
+   "loc": "内 · 顾宅客厅 · 傍晚",
+   "sec": "SC002",
+   "scene": "客厅",
+   "plan": "P01/F01"
+  }
+ ]
+}

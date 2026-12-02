@@ -1,0 +1,301 @@
+{
+  "meta": {
+    "version": "2026.12.02.1", "version_rule": "YYYY.MM.DD.N —— 方案有改动就递增；同日多次改动加 .N。系统信息页读这个号",
+    "scope": "project1《闪婚后，霸总说我是他的命》，9:16 / 24fps / 每镜 4–7 s",
+    "source": [
+      "recipes.json（各档实测参数）",
+      "ComfyUI短剧工作流_扫描与编排.md（2026-11-26 扫描：模型清单、17k+5 帧网格、2.6 min/镜基准）",
+      "三条路径对比_20261202.md（预览 / 正式 / 导演台实测）"
+    ],
+    "naming": {
+      "Pxx": "预览档：最小分辨率、最快出片，只用于定节奏/口型/构图",
+      "Fxx": "正式档：720P 级画质与速度均衡，用于可交付版本",
+      "shot_field": "首帧表每个镜头写 plan 字段，格式 \"P01/F01\"，斜杠前预览、斜杠后正式",
+      "fallback": "plan 缺失时按 cast 数自动推断：1 人→P01/F01，2 人→P02/F02，3 人及以上→P03/F03"
+    }
+  },
+
+  "schemes": {
+    "P01": {
+      "tier": "preview",
+      "label": "对话·单人（主力）",
+      "recipe": "preview",
+      "mode": "fl2va",
+      "model": "minimax_h3_fl2va_pruned_int8_convrot.safetensors",
+      "clip": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+      "vae": "minimax_h3_video_vae_int8_convrot.safetensors",
+      "adapter": "pi_h3_2step_dwd_adapter_int8_convrot.safetensors",
+      "steps": 2,
+      "size": "480×864",
+      "sampler": "euler",
+      "scheduler": "pi-Flow Scheduler(max_raw_t 0.93) + SigmaShift(12/3)",
+      "ref": "仅首帧，ref_image_size=match",
+      "sec": 66.5,
+      "verified": true,
+      "best_for": ["单人台词镜", "单人反应镜", "简短对白", "全剧主力铺量"],
+      "avoid": ["双人同框说话", "三人以上群戏", "需要强运镜的动作镜"]
+    },
+
+    "P02": {
+      "tier": "preview",
+      "label": "对话·双人同框",
+      "recipe": "r2v_preview",
+      "mode": "ref2va",
+      "model": "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+      "clip": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+      "vae": "minimax_h3_video_vae_int8_convrot.safetensors",
+      "lora": "minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors",
+      "lora_str": 1.0,
+      "steps": 4,
+      "size": "480×864",
+      "sampler": "res_multistep",
+      "scheduler": "simple",
+      "ref": "<Picture 1>=首帧，<Picture 2..n>=人物定妆/造型，ref_image_size=max",
+      "sec": 100.0,
+      "verified": false,
+      "verified_note": "配方与组装已验证，未整集跑过",
+      "best_for": ["两人同框对话", "对峙镜", "一人说一人听的反应切换"],
+      "avoid": ["三人以上", "纯空镜（多余参考会抢构图）"]
+    },
+
+    "P03": {
+      "tier": "preview",
+      "label": "群戏·三人以上",
+      "recipe": "multi",
+      "mode": "ref2va",
+      "model": "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+      "clip": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+      "vae": "minimax_h3_video_vae_int8_convrot.safetensors",
+      "lora": "minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors",
+      "lora_str": 1.0,
+      "steps": 4,
+      "size": "608×1088",
+      "sampler": "res_multistep",
+      "scheduler": "simple",
+      "ref": "<Picture 1>=首帧，<Picture 2..n>=各人物，ref_image_size=max",
+      "sec": 128.0,
+      "verified": false,
+      "verified_note": "配方已验证，未整集跑过；参考图超过 4 张会明显变慢",
+      "best_for": ["董事会", "寿宴", "记者围堵", "三人以上同场"],
+      "avoid": ["单人镜（浪费显存）", "同一镜里两次说话（易抢戏）"]
+    },
+
+    "P04": {
+      "tier": "preview",
+      "label": "空镜·环境·道具特写",
+      "recipe": "preview",
+      "mode": "fl2va",
+      "model": "minimax_h3_fl2va_pruned_int8_convrot.safetensors",
+      "clip": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+      "vae": "minimax_h3_video_vae_int8_convrot.safetensors",
+      "adapter": "pi_h3_2step_dwd_adapter_int8_convrot.safetensors",
+      "steps": 2,
+      "size": "480×864",
+      "sampler": "euler",
+      "scheduler": "pi-Flow Scheduler(max_raw_t 0.93) + SigmaShift(12/3)",
+      "ref": "仅首帧，无人物参考",
+      "sec": 66.5,
+      "verified": true,
+      "best_for": ["餐厅/花园/走廊空镜", "协议、黑卡、手机屏等道具特写", "开场冷镜"],
+      "avoid": ["需要人物入画的镜（交给 P01）"]
+    },
+
+    "P05": {
+      "tier": "preview",
+      "label": "衔接·上下镜过渡",
+      "recipe": "link",
+      "mode": "flf",
+      "model": "minimax_h3_fl2va_pruned_int8_convrot.safetensors",
+      "clip": "qwen3vl_32b_minimax_h3_int8_convrot.safetensors",
+      "vae": "minimax_h3_video_vae_fp16.safetensors",
+      "lora": "minimax_h3_fl2v_lightx2v_turbo_4step_v0.1_comfy.safetensors",
+      "lora_str": 0.75,
+      "steps": 4,
+      "size": "480×864",
+      "sampler": "res_multistep",
+      "scheduler": "simple",
+      "ref": "首帧=本镜首帧；尾帧=尾帧_<镜名>.png，缺则用下一镜首帧",
+      "sec": 120.0,
+      "verified": false,
+      "verified_note": "依赖尾帧图，未批量跑",
+      "best_for": ["同场跨镜的连续动作", "推门/起身/转身这类过渡"],
+      "avoid": ["跨场景衔接（worker 已强制不接帧）", "首尾帧差异过大的镜"]
+    },
+
+    "P06": {
+      "tier": "preview",
+      "label": "动作·运镜（需保身份）",
+      "recipe": "r2v_preview",
+      "mode": "ref2va",
+      "model": "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+      "clip": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+      "vae": "minimax_h3_video_vae_int8_convrot.safetensors",
+      "lora": "minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors",
+      "lora_str": 1.0,
+      "steps": 4,
+      "size": "480×864",
+      "sampler": "res_multistep",
+      "scheduler": "simple",
+      "ref": "<Picture 1>=首帧，<Picture 2>=人物，ref_image_size=max",
+      "sec": 100.0,
+      "verified": false,
+      "best_for": ["抱、拉、挡、推这类有身体接触的镜", "需要推近/跟拍的镜"],
+      "avoid": ["纯静态对话（用 P01 更快）"]
+    },
+
+    "F01": {
+      "tier": "final",
+      "label": "对话·单人（正式主力）",
+      "recipe": "final",
+      "mode": "fl2va",
+      "model": "minimax_h3_fl2va_pruned_int8_convrot.safetensors",
+      "clip": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+      "vae": "minimax_h3_video_vae_int8_convrot.safetensors",
+      "adapter": "pi_h3_4step_dwd_adapter_int8_convrot.safetensors",
+      "steps": 4,
+      "size": "768×1376",
+      "sampler": "euler",
+      "scheduler": "pi-Flow Scheduler(max_raw_t 0.96) + SigmaShift(12/3)",
+      "ref": "仅首帧，ref_image_size=match",
+      "sec": 140.3,
+      "verified": true,
+      "best_for": ["可交付的单人对话镜", "需要布料/皮肤质感的中近景"],
+      "avoid": ["双人同框（走 F02）", "仅用于试构图（浪费 2.1 倍时间）"]
+    },
+
+    "F02": {
+      "tier": "final",
+      "label": "对话·双人同框（正式）",
+      "recipe": "multi",
+      "mode": "ref2va",
+      "model": "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+      "clip": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+      "vae": "minimax_h3_video_vae_int8_convrot.safetensors",
+      "lora": "minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors",
+      "lora_str": 1.0,
+      "steps": 4,
+      "size": "608×1088",
+      "sampler": "res_multistep",
+      "scheduler": "simple",
+      "ref": "<Picture 1>=首帧，<Picture 2..3>=两人，ref_image_size=max",
+      "sec": 128.0,
+      "verified": false,
+      "resolution_note": "608×1088 约 0.66MP，低于 720P 竖屏的 0.92MP；768×1376 的 ref2va 档尚未验证",
+      "best_for": ["双人对话交付"],
+      "avoid": ["需要严格 720P 的交付（先补 F02-HD 验证）"]
+    },
+
+    "F03": {
+      "tier": "final",
+      "label": "群戏·三人以上（正式）",
+      "recipe": "multi",
+      "mode": "ref2va",
+      "model": "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+      "clip": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+      "vae": "minimax_h3_video_vae_int8_convrot.safetensors",
+      "lora": "minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors",
+      "lora_str": 1.0,
+      "steps": 4,
+      "size": "608×1088",
+      "sampler": "res_multistep",
+      "scheduler": "simple",
+      "ref": "<Picture 1>=首帧，<Picture 2..n>=各人物，ref_image_size=max",
+      "sec": 128.0,
+      "verified": false,
+      "resolution_note": "同 F02，0.66MP，低于 720P",
+      "best_for": ["董事会", "寿宴群像"],
+      "avoid": ["人物超过 4 个（参考图稀释，脸会飘）"]
+    },
+
+    "F04": {
+      "tier": "final",
+      "label": "空镜·环境·道具（正式）",
+      "recipe": "final",
+      "mode": "fl2va",
+      "model": "minimax_h3_fl2va_pruned_int8_convrot.safetensors",
+      "clip": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+      "vae": "minimax_h3_video_vae_int8_convrot.safetensors",
+      "adapter": "pi_h3_4step_dwd_adapter_int8_convrot.safetensors",
+      "steps": 4,
+      "size": "768×1376",
+      "sampler": "euler",
+      "scheduler": "pi-Flow Scheduler(max_raw_t 0.96) + SigmaShift(12/3)",
+      "ref": "仅首帧",
+      "sec": 140.3,
+      "verified": true,
+      "best_for": ["道具特写交付（协议、黑卡、病历单）", "开场空镜"],
+      "avoid": ["有台词的空镜（口型对不上，改 P01）"]
+    },
+
+    "F05": {
+      "tier": "final",
+      "label": "衔接·过渡（正式）",
+      "recipe": "link",
+      "mode": "flf",
+      "model": "minimax_h3_fl2va_pruned_int8_convrot.safetensors",
+      "clip": "qwen3vl_32b_minimax_h3_int8_convrot.safetensors",
+      "vae": "minimax_h3_video_vae_fp16.safetensors",
+      "lora": "minimax_h3_fl2v_lightx2v_turbo_4step_v0.1_comfy.safetensors",
+      "lora_str": 0.75,
+      "steps": 4,
+      "size": "480×864",
+      "sampler": "res_multistep",
+      "scheduler": "simple",
+      "ref": "首帧 + 尾帧",
+      "sec": 120.0,
+      "verified": false,
+      "resolution_note": "转场镜时长多在 2–3 s，480×864 可接受；若入正式交付需升 768",
+      "best_for": ["2–3 秒过渡", "推门/落座/转身"],
+      "avoid": ["作为独立叙事镜"]
+    },
+
+    "F06": {
+      "tier": "final",
+      "label": "高光特写·关键镜重打",
+      "recipe": "hero",
+      "mode": "fl2va",
+      "model": "minimax_h3_fl2va_pruned_int8_convrot.safetensors",
+      "clip": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+      "vae": "minimax_h3_video_vae_fp16.safetensors",
+      "lora": "minimax_h3_fl2v_turbo_8step_v1.0_comfyui_bf16.safetensors",
+      "lora_str": 0.55,
+      "steps": 16,
+      "size": "608×1056",
+      "sampler": "res_multistep",
+      "scheduler": "simple",
+      "ref": "仅首帧",
+      "sec": 390.0,
+      "sec_range": "300–480",
+      "verified": true,
+      "best_for": ["每集 2–4 个决定性镜头：耳光、撕协议、落泪、玉扳指"],
+      "avoid": ["整集铺量（成本是 F01 的 3 倍）"]
+    }
+  },
+
+  "cast_rules": [
+    {"cast": 0, "plan": "P04/F04", "why": "无人物空镜或道具特写"},
+    {"cast": 1, "plan": "P01/F01", "why": "单人镜，主力档"},
+    {"cast": 2, "plan": "P02/F02", "why": "双人同框，必须走 ref2va，否则第二人会被删"},
+    {"cast": 3, "plan": "P03/F03", "why": "群戏，multiref"},
+    {"cast": 4, "plan": "P03/F03", "why": "群戏上限，超过 4 人需拆镜"}
+  ],
+
+  "lane_budget": {
+    "preview": {
+      "note": "按 15 镜/集估算，只用 P01，其他按需替换",
+      "per_shot_min": 1.1,
+      "per_ep_min": 16.6,
+      "per_18ep_h": 5.0
+    },
+    "final": {
+      "note": "按 15 镜/集估算，F01 为主",
+      "per_shot_min": 2.3,
+      "per_ep_min": 35.1,
+      "per_18ep_h": 10.5
+    },
+    "measured": {
+      "E01_preview": "14 镜 / 126 次尝试 / 219.6 分钟（含重试）",
+      "E01_final": "旧 8 步档 3–5.6 分钟/镜；4 步 768 档 140.3 s/镜（配方实测）"
+    }
+  }
+}

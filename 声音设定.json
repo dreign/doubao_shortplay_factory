@@ -1,0 +1,87 @@
+{
+  "_note": "配音一致性音色设定。instruction_cn 用于 BreezeTTS2 VoiceDesign 设计初版音色；audition 用于候选音试听；seed 为固定种子，保证同一角色每次重跑一致。",
+  "comfy_model": "int8 hybrid (recommended)",
+  "default_seed": 20261202,
+  "characters": {
+    "苏念念": {
+      "id": "S1",
+      "instruction_cn": "26岁中国女性，声音偏低、安静、略带一点沙哑；语速自然，克制但利落，不拖腔，不用播音腔。",
+      "audition": "不用查了。这份协议我不签，字我也不改。",
+      "seed": 1201,
+      "accent": "普通话，轻微南方口音",
+      "en_hint": "the young woman in her mid-twenties, long dark hair, the foreground subject"
+    },
+    "顾北辰": {
+      "id": "S2",
+      "instruction_cn": "32岁中国男性，低而稳的声音，略带磁性沙哑；语速平缓均匀、偏快，句子收得干脆，不油、不播音。",
+      "audition": "字可以不签。人，今天必须跟我走。",
+      "seed": 1202,
+      "accent": "普通话，标准北方口音",
+      "en_hint": "the tall man in his early thirties, short dark hair, black suit"
+    },
+    "小美": {
+      "id": "S3",
+      "instruction_cn": "25岁中国女性，声音明亮轻快，带一点活泼的笑意；语速快，吐字紧，不尖、不嗲。",
+      "audition": "念念姐，他真的来了！车都停到门口了！",
+      "seed": 1203,
+      "accent": "普通话，略带俏皮",
+      "en_hint": "the young woman in her mid-twenties, bright and lively"
+    },
+    "顾夫人": {
+      "id": "S4",
+      "instruction_cn": "五十多岁的中国女性，声音偏低偏冷，有压迫感；语速稳而快，句尾收得利落，绝不打弯。",
+      "audition": "顾家的门，不是什么人都能进的。",
+      "seed": 1204,
+      "accent": "普通话，标准",
+      "en_hint": "the elegant woman in her fifties, cold and imposing"
+    },
+    "苏母": {
+      "id": "S5",
+      "instruction_cn": "五十多岁的中国女性，声音偏尖、偏急，带疲惫感；语速快，像连珠炮，日常口语。",
+      "audition": "你还愣着干什么？人家都找上门了！",
+      "seed": 1205,
+      "accent": "普通话，带一点市井气",
+      "en_hint": "the older woman in her fifties, tired and sharp"
+    },
+    "王姨": {
+      "id": "S6",
+      "instruction_cn": "中年中国女性，声音温和朴实、偏软；语速自然，慢一点但不拖，像家里长辈说话。",
+      "audition": "姑娘，先喝口热水，别急。",
+      "seed": 1206,
+      "accent": "普通话，温和",
+      "en_hint": "the middle-aged woman with a gentle manner"
+    },
+    "顾老爷子": {
+      "id": "S7",
+      "instruction_cn": "七十岁左右的中国男性，声音低沉沙哑、有颗粒感；语速自然偏慢，重音落在关键词上，不拖腔。",
+      "audition": "这件事，到此为止。谁也别再提。",
+      "seed": 1207,
+      "accent": "普通话，略带老派腔",
+      "en_hint": "the elderly man in his seventies, grey hair"
+    },
+    "苏强": {
+      "id": "S8",
+      "instruction_cn": "二十出头的中国男性，声音偏亮偏冲，带火气；语速快、急躁，尾音上扬，日常口语。",
+      "audition": "姐，你疯了？这种人也敢惹？",
+      "seed": 1208,
+      "accent": "普通话，年轻人口语",
+      "en_hint": "the young man in his early twenties, hot-tempered"
+    },
+    "司机": {
+      "id": "S9",
+      "instruction_cn": "三十多岁的中国男性，声音克制、职业、干净；语速平稳，句子短，礼貌但不谄媚。",
+      "audition": "夫人，车已经备好了。",
+      "seed": 1209,
+      "accent": "普通话，标准",
+      "en_hint": "the man in his thirties in a driver's uniform"
+    },
+    "旁白": {
+      "id": "S10",
+      "instruction_cn": "中性旁白，低沉平稳，客观克制；语速均匀自然，不做戏剧化处理。",
+      "audition": "那天之后，苏念念再没回过头。",
+      "seed": 1210,
+      "accent": "普通话，标准",
+      "en_hint": "off-screen narrator"
+    }
+  }
+}

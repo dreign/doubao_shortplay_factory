@@ -1,0 +1,18 @@
+{
+ "stage": "render-done",
+ "frame": "12/12",
+ "frames_ok": 12,
+ "updated": "2026-12-02 07:39:18",
+ "mode": "preview",
+ "total": 1,
+ "plan": [
+  "E16_S02"
+ ],
+ "skipped": [],
+ "done": [
+  "E16_S02"
+ ],
+ "failed": [],
+ "blocked": [],
+ "shot": ""
+}

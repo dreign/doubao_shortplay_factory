@@ -1,0 +1,264 @@
+{
+ "episode": "E09",
+ "source": "auto_from_shots",
+ "at": "2026-12-01 17:11:24",
+ "shots": [
+  {
+   "name": "E09_S01",
+   "refs": [
+    "顾北辰",
+    "苏念念",
+    "农场"
+   ],
+   "len": 120,
+   "frame": "全景——两人坐在草地上，湖面被风吹出一层碎光",
+   "motion": "镜头缓慢升起，幅度约画幅百分之五。",
+   "line": "",
+   "motion_en": "The camera pedestals up slowly with small amplitude. The camera pedestals up slowly with small amplitude.",
+   "refs_src": "two+top+scene",
+   "loc": "外 · 农场湖边 · 傍晚",
+   "sec": "SC001",
+   "scene": "农场",
+   "plan": "P02/F02"
+  },
+  {
+   "name": "E09_S02",
+   "refs": [
+    "苏念念",
+    "农场"
+   ],
+   "len": 120,
+   "frame": "近景——她攥着一根草，指节用力",
+   "motion": "镜头极缓推近，幅度约画幅百分之五。",
+   "line": "苏念念：北辰，你为什么突然对我这么好",
+   "motion_en": "The camera pushes in very slowly with minimal amplitude. The camera pushes in very slowly with minimal amplitude.",
+   "refs_src": "speaker+scene",
+   "loc": "外 · 农场湖边 · 傍晚",
+   "sec": "SC001",
+   "scene": "农场",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E09_S03",
+   "refs": [
+    "顾北辰",
+    "农场"
+   ],
+   "len": 120,
+   "frame": "近景——他没有看她",
+   "motion": "镜头缓慢横移半掌，幅度约画幅百分之五。",
+   "line": "顾北辰：什么叫突然。苏念念：结婚两个月，你几乎不跟我说话",
+   "motion_en": "The camera trucks sideways slowly by half a palm. The camera trucks sideways slowly by half a palm.",
+   "refs_src": "speaker",
+   "loc": "外 · 农场湖边 · 傍晚",
+   "sec": "SC001",
+   "scene": "农场",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E09_S04",
+   "refs": [
+    "顾北辰",
+    "农场"
+   ],
+   "len": 120,
+   "frame": "中景——他看着湖面",
+   "motion": "镜头沿轴线缓慢环绕，幅度约画幅百分之五。",
+   "line": "顾北辰：你觉得我在对你好？ 苏念念：不是吗",
+   "motion_en": "The camera arcs slowly around the axis through about eight degrees. The camera arcs slowly around the axis through about eight degrees.",
+   "refs_src": "speaker+scene",
+   "loc": "外 · 农场湖边 · 傍晚",
+   "sec": "SC001",
+   "scene": "农场",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E09_S05",
+   "refs": [
+    "顾北辰",
+    "农场"
+   ],
+   "len": 120,
+   "frame": "近景——他侧脸的线条在冷光里很硬",
+   "motion": "镜头极缓推近，幅度约画幅百分之五。",
+   "line": "顾北辰：这只是正常的夫妻相处。苏念念：可我们是契约婚姻",
+   "motion_en": "The camera pushes in very slowly with minimal amplitude. The camera pushes in very slowly with minimal amplitude.",
+   "refs_src": "speaker",
+   "loc": "外 · 农场湖边 · 傍晚",
+   "sec": "SC001",
+   "scene": "农场",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E09_S06",
+   "refs": [
+    "苏念念",
+    "农场"
+   ],
+   "len": 120,
+   "frame": "特写——他沉默了很久，久到她以为说错了话",
+   "motion": "镜头缓慢上摇，幅度约画幅百分之五。",
+   "line": "",
+   "motion_en": "The camera tilts up slowly with minimal amplitude. The camera tilts up slowly with minimal amplitude.",
+   "refs_src": "script+scene",
+   "loc": "外 · 农场湖边 · 傍晚",
+   "sec": "SC001",
+   "scene": "农场",
+   "plan": "P04/F04"
+  },
+  {
+   "name": "E09_S07",
+   "refs": [
+    "顾北辰",
+    "农场"
+   ],
+   "len": 120,
+   "frame": "近景——他转向她",
+   "motion": "镜头缓慢横移半掌，幅度约画幅百分之五。",
+   "line": "顾北辰：念念，你有没有想过，我们的关系可以不只是契约",
+   "motion_en": "The camera trucks sideways slowly by half a palm. The camera trucks sideways slowly by half a palm.",
+   "refs_src": "speaker+scene",
+   "loc": "外 · 农场湖边 · 傍晚",
+   "sec": "SC001",
+   "scene": "农场",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E09_S08",
+   "refs": [
+    "苏念念",
+    "农场"
+   ],
+   "len": 120,
+   "frame": "近景——她愣住",
+   "motion": "镜头轻微环绕，幅度约画幅百分之五。",
+   "line": "苏念念：你……说什么。顾北辰：我想跟你是真的夫妻",
+   "motion_en": "The camera arcs slowly through about five degrees. The camera arcs slowly through about five degrees.",
+   "refs_src": "speaker",
+   "loc": "外 · 农场湖边 · 傍晚",
+   "sec": "SC001",
+   "scene": "农场",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E09_S09",
+   "refs": [
+    "苏念念",
+    "农场"
+   ],
+   "len": 120,
+   "frame": "特写——她把手里那根草掐断了",
+   "motion": "镜头缓慢上摇，幅度约画幅百分之五。",
+   "line": "苏念念：我们才认识一个多月",
+   "motion_en": "The camera tilts up slowly with minimal amplitude. The camera tilts up slowly with minimal amplitude.",
+   "refs_src": "speaker+scene",
+   "loc": "外 · 农场湖边 · 傍晚",
+   "sec": "SC001",
+   "scene": "农场",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E09_S10",
+   "refs": [
+    "顾北辰",
+    "农场"
+   ],
+   "len": 120,
+   "frame": "近景——顾北辰的视线没有移开",
+   "motion": "镜头缓慢横移半掌，幅度约画幅百分之五。",
+   "line": "顾北辰：时间不重要",
+   "motion_en": "The camera trucks sideways slowly by half a palm. The camera trucks sideways slowly by half a palm.",
+   "refs_src": "text",
+   "loc": "外 · 农场湖边 · 傍晚",
+   "sec": "SC001",
+   "scene": "农场",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E09_S11",
+   "refs": [
+    "苏念念",
+    "农场"
+   ],
+   "len": 120,
+   "frame": "近景——她眼眶发热，别过脸",
+   "motion": "镜头极缓推近，幅度约画幅百分之五。",
+   "line": "苏念念：那你怎么不说",
+   "motion_en": "The camera pushes in very slowly with minimal amplitude. The camera pushes in very slowly with minimal amplitude.",
+   "refs_src": "speaker+scene",
+   "loc": "外 · 农场湖边 · 傍晚",
+   "sec": "SC001",
+   "scene": "农场",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E09_S12",
+   "refs": [
+    "顾北辰",
+    "农场"
+   ],
+   "len": 120,
+   "frame": "近景——他低下头",
+   "motion": "镜头轻微环绕，幅度约画幅百分之五。",
+   "line": "顾北辰：我以为你会懂",
+   "motion_en": "The camera arcs slowly through about five degrees. The camera arcs slowly through about five degrees.",
+   "refs_src": "speaker",
+   "loc": "外 · 农场湖边 · 傍晚",
+   "sec": "SC001",
+   "scene": "农场",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E09_S13",
+   "refs": [
+    "顾北辰",
+    "苏念念",
+    "农场"
+   ],
+   "len": 120,
+   "frame": "特写——他伸出手，掌心向上，停在两人之间",
+   "motion": "镜头极缓推近，幅度约画幅百分之五。",
+   "line": "顾北辰：给我个机会，做个真正的丈夫",
+   "motion_en": "The camera pushes in very slowly with minimal amplitude. The camera pushes in very slowly with minimal amplitude.",
+   "refs_src": "two+top+scene",
+   "loc": "外 · 农场湖边 · 傍晚",
+   "sec": "SC001",
+   "scene": "农场",
+   "plan": "P02/F02"
+  },
+  {
+   "name": "E09_S14",
+   "refs": [
+    "顾北辰",
+    "农场"
+   ],
+   "len": 120,
+   "frame": "中景——她看了三秒，把手放进去，他把她拉进怀里",
+   "motion": "镜头缓慢横移，幅度约画幅百分之五。",
+   "line": "顾北辰：别哭",
+   "motion_en": "The camera trucks sideways slowly with small amplitude. The camera trucks sideways slowly with small amplitude.",
+   "refs_src": "speaker+scene",
+   "loc": "外 · 农场湖边 · 傍晚",
+   "sec": "SC001",
+   "scene": "农场",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E09_S15",
+   "refs": [
+    "顾北辰",
+    "农场"
+   ],
+   "len": 120,
+   "frame": "近景——回程车内，手机响「小林」，他接起听了一句就扣在腿上",
+   "motion": "镜头轻微环绕，幅度约画幅百分之五。",
+   "line": "顾北辰：回家再说",
+   "motion_en": "The camera arcs slowly through about five degrees. The camera arcs slowly through about five degrees.",
+   "refs_src": "speaker+scene",
+   "loc": "外 · 农场湖边 · 傍晚",
+   "sec": "SC001",
+   "scene": "农场",
+   "plan": "P01/F01"
+  }
+ ]
+}

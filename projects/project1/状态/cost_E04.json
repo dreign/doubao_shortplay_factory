@@ -1,0 +1,127 @@
+{
+ "ep": "E04",
+ "shots": {
+  "preview:E04_S01": {
+   "shot": "E04_S01",
+   "tier": "preview",
+   "min": 8.71,
+   "attempts": 8,
+   "failed": 0,
+   "at": "2026-12-02 03:25:29"
+  },
+  "preview:E04_S02": {
+   "shot": "E04_S02",
+   "tier": "preview",
+   "min": 8.5,
+   "attempts": 7,
+   "failed": 0,
+   "at": "2026-12-02 03:26:32"
+  },
+  "preview:E04_S03": {
+   "shot": "E04_S03",
+   "tier": "preview",
+   "min": 10.88,
+   "attempts": 9,
+   "failed": 0,
+   "at": "2026-12-02 03:27:54"
+  },
+  "preview:E04_S04": {
+   "shot": "E04_S04",
+   "tier": "preview",
+   "min": 9.73,
+   "attempts": 8,
+   "failed": 0,
+   "at": "2026-12-02 03:28:58"
+  },
+  "preview:E04_S05": {
+   "shot": "E04_S05",
+   "tier": "preview",
+   "min": 11.13,
+   "attempts": 8,
+   "failed": 0,
+   "at": "2026-12-02 03:30:25"
+  },
+  "preview:E04_S06": {
+   "shot": "E04_S06",
+   "tier": "preview",
+   "min": 7.13,
+   "attempts": 7,
+   "failed": 0,
+   "at": "2026-12-02 03:31:30"
+  },
+  "preview:E04_S07": {
+   "shot": "E04_S07",
+   "tier": "preview",
+   "min": 9.66,
+   "attempts": 8,
+   "failed": 0,
+   "at": "2026-12-02 03:32:54"
+  },
+  "preview:E04_S08": {
+   "shot": "E04_S08",
+   "tier": "preview",
+   "min": 9.4,
+   "attempts": 8,
+   "failed": 0,
+   "at": "2026-12-02 03:33:58"
+  },
+  "preview:E04_S09": {
+   "shot": "E04_S09",
+   "tier": "preview",
+   "min": 7.04,
+   "attempts": 6,
+   "failed": 0,
+   "at": "2026-12-02 03:35:13"
+  },
+  "preview:E04_S10": {
+   "shot": "E04_S10",
+   "tier": "preview",
+   "min": 6.28,
+   "attempts": 6,
+   "failed": 0,
+   "at": "2026-12-02 03:36:17"
+  },
+  "preview:E04_S11": {
+   "shot": "E04_S11",
+   "tier": "preview",
+   "min": 8.16,
+   "attempts": 7,
+   "failed": 0,
+   "at": "2026-12-02 03:37:39"
+  },
+  "preview:E04_S12": {
+   "shot": "E04_S12",
+   "tier": "preview",
+   "min": 6.45,
+   "attempts": 6,
+   "failed": 0,
+   "at": "2026-12-02 03:38:42"
+  },
+  "preview:E04_S13": {
+   "shot": "E04_S13",
+   "tier": "preview",
+   "min": 6.82,
+   "attempts": 6,
+   "failed": 0,
+   "at": "2026-12-02 03:39:58"
+  },
+  "preview:E04_S14": {
+   "shot": "E04_S14",
+   "tier": "preview",
+   "min": 6.54,
+   "attempts": 6,
+   "failed": 0,
+   "at": "2026-12-02 03:40:55"
+  },
+  "link:E04_S01": {
+   "shot": "E04_S01",
+   "tier": "link",
+   "min": 7.1,
+   "attempts": 2,
+   "failed": 1,
+   "at": "2026-12-01 16:02:07"
+  }
+ },
+ "total_min": 123.53,
+ "total_attempts": 102
+}

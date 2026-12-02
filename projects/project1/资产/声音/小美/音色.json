@@ -1,0 +1,11 @@
+{
+ "id": "S3",
+ "instruction_cn": "25岁中国女性，声音明亮轻快，带一点活泼的笑意；语速快，吐字紧，不尖、不嗲。",
+ "audition": "念念姐，他真的来了！车都停到门口了！",
+ "seed": 1203,
+ "accent": "普通话，略带俏皮",
+ "candidates": 1,
+ "picked": 1,
+ "reference": "参考.wav",
+ "reference_text": "念念姐，他真的来了！车都停到门口了！"
+}

@@ -1,0 +1,407 @@
+{
+ "comfy": "http://127.0.0.1:8188",
+ "comfy_input": "C:\\Users\\Administrator\\ComfyUI-Shared\\input",
+ "comfy_output": "C:\\Users\\Administrator\\ComfyUI-Shared\\output",
+ "ffmpeg": "C:\\Users\\Administrator\\AppData\\Local\\Doubao\\User Data\\sandbox_runtime\\bases\\fa694f517e5995233c80a9a8db5212c2\\python\\Lib\\site-packages\\imageio_ffmpeg\\binaries\\ffmpeg-win-x86_64-v9.0.2.exe",
+ "recipes": {
+  "preview": {
+   "label": "预览版 · piH3 2 步 480p（约 66 s/镜）",
+   "unet": "minimax_h3_fl2va_pruned_int8_convrot.safetensors",
+   "clip": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+   "vae": "minimax_h3_video_vae_int8_convrot.safetensors",
+   "steps": 2,
+   "width": 480,
+   "height": 864,
+   "sampler": "euler",
+   "pi_flow": {
+    "steps": 2,
+    "min_raw_t": 0.0,
+    "max_raw_t": 0.93,
+    "final_step_size_scale": 0.6
+   },
+   "sigma_shift": [
+    12,
+    3
+   ],
+   "block_sparse": true,
+   "decode": "dwd",
+   "note": "同一套 pi-Flow 口径的 2 步小样：找构图/动作/种子，实测 66.5 s/镜",
+   "dwd_adapter": "pi_h3_2step_dwd_adapter_int8_convrot.safetensors",
+   "dwd_str": 1
+  },
+  "final": {
+   "label": "正式版 · piH3 4 步 768p（约 140 s/镜）",
+   "unet": "minimax_h3_fl2va_pruned_int8_convrot.safetensors",
+   "clip": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+   "vae": "minimax_h3_video_vae_int8_convrot.safetensors",
+   "steps": 4,
+   "width": 768,
+   "height": 1376,
+   "sampler": "euler",
+   "pi_flow": {
+    "steps": 4,
+    "min_raw_t": 0.0,
+    "max_raw_t": 0.96,
+    "final_step_size_scale": 0.6
+   },
+   "sigma_shift": [
+    12,
+    3
+   ],
+   "block_sparse": true,
+   "decode": "dwd",
+   "note": "pi-Flow 官方 pi-H3-DWD 口径：4 步 pi-Flow Scheduler(max_raw_t 0.96) + SigmaShift(12/3) + BlockSparseAttention + DWD Decode；768×1376，实测 140.3 s/镜",
+   "dwd_adapter": "pi_h3_4step_dwd_adapter_int8_convrot.safetensors",
+   "dwd_str": 1
+  },
+  "hero": {
+   "label": "精修档 · 关键镜重打",
+   "unet": "minimax_h3_fl2va_pruned_int8_convrot.safetensors",
+   "lora": "minimax_h3_fl2v_turbo_8step_v1.0_comfyui_bf16.safetensors",
+   "lora_str": 0.55,
+   "clip": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+   "vae": "minimax_h3_video_vae_fp16.safetensors",
+   "steps": 16,
+   "width": 608,
+   "height": 1056,
+   "sampler": "res_multistep",
+   "sched": "simple",
+   "note": "16 步 + 8step LoRA 强度减半（0.55），只给每集 2–4 个关键镜用；约 5–8 分钟/镜"
+  },
+  "final8": {
+   "label": "旧正式版 · 8 步 turbo（备份口径）",
+   "unet": "minimax_h3_fl2va_pruned_int8_convrot.safetensors",
+   "lora": "minimax_h3_fl2v_turbo_8step_v1.0_comfyui_bf16.safetensors",
+   "lora_str": 1.0,
+   "clip": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+   "vae": "minimax_h3_video_vae_fp16.safetensors",
+   "steps": 8,
+   "width": 608,
+   "height": 1056,
+   "sampler": "res_multistep",
+   "sched": "simple",
+   "note": "8 步 + FP4 编码器，约 2.6 分钟/镜，帧间差实测 0.54（4 步为 2.08）"
+  },
+  "final_pika6": {
+   "label": "备用正式版 · Pika6（6 步 LCM，608p）",
+   "unet": "minimax_h3_fl2va_pruned_int8_convrot.safetensors",
+   "lora": "pika_h3_flex_fl2va_v1_bf16.safetensors",
+   "lora_str": 1.0,
+   "clip": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+   "vae": "minimax_h3_video_vae_int8_convrot.safetensors",
+   "steps": 6,
+   "width": 608,
+   "height": 1056,
+   "sampler": "lcm",
+   "sigmas": "1.0, 0.972973, 0.923077, 0.8, 0.571429, 0.333333, 0.0",
+   "note": "Pika6 LoRA + LCM 6 步手写 sigma；实测 5.2–6.5 分钟/镜，留作画风备选与回滚"
+  },
+  "alt_light": {
+   "label": "备选 · lightx2v 4 步 768p（冷调质感，约 186 s/镜）",
+   "unet": "minimax_h3_fl2va_pruned_int8_convrot.safetensors",
+   "lora": "minimax_h3_fl2v_lightx2v_turbo_4step_v0.1_comfy.safetensors",
+   "lora_str": 0.75,
+   "clip": "qwen3vl_32b_minimax_h3_int8_convrot.safetensors",
+   "vae": "minimax_h3_video_vae_fp16.safetensors",
+   "steps": 4,
+   "width": 768,
+   "height": 1376,
+   "sampler": "res_multistep",
+   "sched": "simple",
+   "note": "lightx2v 4 步 + simple/res_multistep + fp16 VAE；偏冷调，实测 186.0 s/镜，作画风备选"
+  },
+  "multi": {
+   "label": "多角色版 · Ref2VA 4 步 608p（双人及以上锁脸，约 128 s/镜）",
+   "mode": "ref2va",
+   "unet": "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+   "lora": "minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors",
+   "lora_str": 1.0,
+   "clip": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+   "vae": "minimax_h3_video_vae_int8_convrot.safetensors",
+   "sampler": "res_multistep",
+   "sched": "simple",
+   "steps": 4,
+   "width": 608,
+   "height": 1088,
+   "ref_image_size": "max",
+   "note": "<Picture 1>=首帧，<Picture 2..n>=人物定妆底图"
+  },
+  "link": {
+   "label": "衔接版 · 首尾帧 4 步 480p（上下镜过渡，约 120 s/镜）",
+   "mode": "flf",
+   "unet": "minimax_h3_fl2va_pruned_int8_convrot.safetensors",
+   "lora": "minimax_h3_fl2v_lightx2v_turbo_4step_v0.1_comfy.safetensors",
+   "lora_str": 0.75,
+   "clip": "qwen3vl_32b_minimax_h3_int8_convrot.safetensors",
+   "vae": "minimax_h3_video_vae_fp16.safetensors",
+   "sampler": "res_multistep",
+   "sched": "simple",
+   "steps": 4,
+   "width": 480,
+   "height": 864,
+   "note": "尾帧取 尾帧_<镜名>.png，缺则用下一镜首帧"
+  },
+  "r2v_preview": {
+   "label": "首帧+全参考 · Ref2VA 4 步 480p（人物/场景/道具一起锁，约 100 s/镜）",
+   "mode": "ref2va",
+   "unet": "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+   "lora": "minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors",
+   "lora_str": 1.0,
+   "clip": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+   "vae": "minimax_h3_video_vae_int8_convrot.safetensors",
+   "sampler": "res_multistep",
+   "sched": "simple",
+   "steps": 4,
+   "width": 480,
+   "height": 864,
+   "ref_image_size": "max",
+   "note": "<Picture 1>=首帧，<Picture 2..n>=人物造型/场景/道具；ref_image_size=max 实测更像本人"
+  }
+ },
+ "gate": {
+  "final_accept_ratio": 0.8,
+  "note": "整集正式档准入：通过的镜数达到 80%，且没有待处理的退回"
+ },
+ "audio": "native",
+ "audio_note": "native = 用 MiniMax H3 视频模型自带的语音（靠 prompt 约束台词与音色）；tts = 走 edge-tts 后期配音",
+ "speakers": {
+  "苏念念": {
+   "id": "S1",
+   "desc": "a 26-year-old Chinese woman with a low, quiet, slightly dry voice",
+   "delivery": "natural everyday pace, guarded but brisk, no drawn-out syllables"
+  },
+  "顾北辰": {
+   "id": "S2",
+   "desc": "a 32-year-old Chinese man in a charcoal suit with a low, calm, slightly husky voice",
+   "delivery": "natural pace, flat and even, slightly brisk, no broadcast tone"
+  },
+  "小美": {
+   "id": "S3",
+   "desc": "a 25-year-old Chinese woman with a bright, quick, cheerful voice",
+   "delivery": "fast and lively"
+  },
+  "顾夫人": {
+   "id": "S4",
+   "desc": "a cold, commanding woman in her fifties with a low voice",
+   "delivery": "firm and brisk, clipped word endings, never drawn out"
+  },
+  "苏母": {
+   "id": "S5",
+   "desc": "a Chinese woman in her fifties with a sharp, hurried voice",
+   "delivery": "quick and pressing, everyday pace"
+  },
+  "王姨": {
+   "id": "S6",
+   "desc": "a middle-aged Chinese woman with a plain, gentle voice",
+   "delivery": "natural everyday pace, soft but not slow"
+  },
+  "顾老爷子": {
+   "id": "S7",
+   "desc": "an elderly Chinese man with a deep, gravelly voice",
+   "delivery": "natural pace with weight on stressed words, never drawn out"
+  },
+  "苏强": {
+   "id": "S8",
+   "desc": "a young Chinese man in his early twenties with a loud, edgy voice",
+   "delivery": "quick and impatient, everyday pace"
+  },
+  "司机": {
+   "id": "S9",
+   "desc": "a Chinese man in his thirties with a restrained professional voice",
+   "delivery": "clipped and polite"
+  },
+  "旁白": {
+   "id": "S10",
+   "desc": "a neutral off-screen narrator with a low voice",
+   "delivery": "even, natural pace"
+  },
+  "_default": {
+   "id": "S0",
+   "desc": "a Chinese adult with a natural speaking voice",
+   "delivery": "natural everyday pace, slightly brisk"
+  }
+ },
+ "sound_beds": {
+  "民政局": "Dry hall tone, footsteps on tile, a stamp hitting paper and distant murmurs.",
+  "酒店": "Low lobby hum, distant cutlery, muted conversation from another table.",
+  "车内": "Steady engine hum, tires rolling on asphalt, muffled traffic outside the glass.",
+  "别墅": "Quiet garden air, birdsong far off, gravel crunching underfoot.",
+  "办公室": "Office air-conditioning hum, keyboard clicks, a distant phone ringing once.",
+  "_default": "Quiet natural ambience matching the location, soft air movement.",
+  "花园": "Open garden air with a light breeze through hedges, distant birdsong and the faint clink of pruning shears.",
+  "主卧": "Quiet bedroom room tone, soft fabric movement and a faint air-conditioning hum.",
+  "厨房": "Low kitchen hum of a refrigerator, the tick of a wall clock and ceramic ware settling on stone.",
+  "玄关": "Quiet entrance hall tone, a door latch, shoes scuffing on stone and a distant hall echo.",
+  "客厅": "Soft living-room ambience, distant traffic through glass and light fabric movement.",
+  "餐厅": "Restrained dining-room tone, cutlery on porcelain and a low room hum.",
+  "会议室": "Air-conditioned office hum, a chair rolling and papers sliding on a table.",
+  "商场": "Mall atrium echo, rolling footsteps, distant chatter and a soft background hum.",
+  "宴会厅": "Banquet-hall murmur, glass clinking, footsteps on carpet.",
+  "书房": "Quiet study tone, a page turning and a soft lamp buzz.",
+  "画室": "Studio quiet, brushes on canvas, a jar being set down.",
+  "湖边": "Water lapping at the embankment, wind over open ground, distant traffic.",
+  "农场": "Open field wind, rustling crops and a distant tractor.",
+  "顶层餐厅": "High-altitude city hush behind glass, cutlery on porcelain.",
+  "法式餐厅": "Restaurant murmur, cutlery on porcelain, a soft piano somewhere behind.",
+  "发布会厅": "Hall echo, camera shutters, chairs adjusting."
+ },
+ "music_beds": {
+  "民政局": "N/A",
+  "酒店": "N/A",
+  "车内": "A single low sustained string note at a very slow tempo, no percussion, fading under the dialogue.",
+  "别墅": "Sparse piano notes at a slow tempo over a sustained low string pad, restrained and cold.",
+  "_default": "N/A",
+  "花园": "Sparse piano notes at a slow tempo over a soft string pad, restrained and cool.",
+  "主卧": "Very low sustained strings at a slow tempo, no percussion, barely above room tone.",
+  "厨房": "A single muted piano note pattern at a slow tempo, sparse and dry.",
+  "玄关": "Low sustained strings at a slow tempo with a faint piano echo.",
+  "客厅": "Slow piano over a low string pad, restrained.",
+  "餐厅": "Warm muted strings at a slow tempo, no percussion.",
+  "湖边": "Wide sustained strings at a slow tempo over distant piano.",
+  "会议室": "N/A",
+  "商场": "N/A",
+  "宴会厅": "Soft strings at a slow tempo under the room tone.",
+  "书房": "Sparse piano at a slow tempo.",
+  "画室": "N/A",
+  "农场": "N/A",
+  "顶层餐厅": "Low strings at a slow tempo with a light piano figure.",
+  "法式餐厅": "N/A",
+  "发布会厅": "N/A"
+ },
+ "voices": {
+  "顾北辰": {
+   "voice": "zh-CN-YunxiNeural",
+   "rate": "-4%",
+   "pitch": "-10Hz",
+   "note": "候选B：年轻男声压低，冷但不油；不用 Yunjian（听着像四十多的播音）"
+  },
+  "苏念念": {
+   "voice": "zh-CN-XiaoxiaoNeural",
+   "rate": "-4%",
+   "pitch": "-12Hz",
+   "note": "候选B：同音色更慢更低，去掉甜腻"
+  },
+  "小美": {
+   "voice": "zh-CN-XiaoyiNeural",
+   "rate": "+4%",
+   "pitch": "+0Hz",
+   "note": "候选A：语快音亮但不尖"
+  },
+  "顾夫人": {
+   "voice": "zh-CN-XiaoyiNeural",
+   "rate": "-4%",
+   "pitch": "-22Hz",
+   "note": "候选C：冷硬慢低，必须和苏念念音色不同，否则一听就串"
+  },
+  "王姨": {
+   "voice": "zh-CN-XiaoxiaoNeural",
+   "rate": "-4%",
+   "pitch": "-12Hz",
+   "note": "保姆，温吞偏低，和苏母拉开"
+  },
+  "苏母": {
+   "voice": "zh-CN-XiaoyiNeural",
+   "rate": "-4%",
+   "pitch": "-10Hz",
+   "note": "中年妇人，疲惫"
+  },
+  "顾老爷子": {
+   "voice": "zh-CN-YunjianNeural",
+   "rate": "-4%",
+   "pitch": "-16Hz",
+   "note": "老年，更慢更低"
+  },
+  "苏强": {
+   "voice": "zh-CN-YunxiaNeural",
+   "rate": "+6%",
+   "pitch": "+0Hz",
+   "note": "候选A：少年音，躁"
+  },
+  "司机": {
+   "voice": "zh-CN-YunyangNeural",
+   "rate": "-2%",
+   "pitch": "-4Hz",
+   "note": "职业男声，克制"
+  },
+  "旁白": {
+   "voice": "zh-CN-YunyangNeural",
+   "rate": "-2%",
+   "pitch": "+0Hz",
+   "note": "客观陈述"
+  },
+  "_default": {
+   "voice": "zh-CN-XiaoxiaoNeural",
+   "rate": "-2%",
+   "pitch": "-6Hz",
+   "note": "未标注说话人时的兜底"
+  }
+ },
+ "comfy_launch": {
+  "py": "C:\\Users\\Administrator\\ComfyUI-Installs\\ComfyUI\\ComfyUI\\.venv\\Scripts\\python.exe",
+  "cwd": "C:\\Users\\Administrator\\ComfyUI-Installs\\ComfyUI",
+  "args": [
+   "-s",
+   "ComfyUI\\main.py",
+   "--feature-flag",
+   "show_signin_button=true",
+   "--feature-flag",
+   "enable_telemetry=true",
+   "--enable-assets",
+   "--enable-manager",
+   "--extra-model-paths-config",
+   "C:\\Users\\Administrator\\AppData\\Roaming\\Comfy Desktop\\instance-model-paths\\inst-1785862572705.yaml",
+   "--input-directory",
+   "C:\\Users\\Administrator\\ComfyUI-Shared\\input",
+   "--output-directory",
+   "C:\\Users\\Administrator\\ComfyUI-Shared\\output"
+  ],
+  "log": "C:\\Users\\Administrator\\ComfyUI-Installs\\comfyui_auto.log",
+  "note": "本机 ComfyUI 挂了由 worker 自动拉起；命令行与手动启动完全一致，改动这里即可换口径"
+ },
+ "speech_pace": {
+  "cps": 5.0,
+  "max_line_sec": 5.0,
+  "gap_sec": 0.18,
+  "zh": "语速自然偏快，像日常对话，句子之间几乎不留空档；不要拖音、不要播音腔、不要把每个字咬得很满",
+  "en": "natural conversational pace, slightly brisk, syllables tight, almost no pause between sentences; never a slow drawl, never broadcast announcer cadence",
+  "note": "cps=每秒字数，用来算整镜够不够放并自动切句；line_cps=每句口播的强制节拍（字/秒），写进提示词当作该句的时间窗；max_line_sec=单句上限5秒",
+  "line_cps": 6.0,
+  "tempo_cap": 1.45
+ },
+ "scene_en": {
+  "花园": "an enclosed garden of a modern villa, white rose beds, trimmed hedges, stone paving, soft late-afternoon light",
+  "主卧": "the master bedroom of a modern villa, king bed with grey upholstered headboard, white wardrobe, floor-to-ceiling window",
+  "厨房": "a modern villa kitchen, pale stone countertop, sink and dishwasher, a single warm light on",
+  "玄关": "the entrance hall of a modern villa, dark wood door, pale stone floor, low shoe cabinet, warm wall sconce",
+  "客厅": "the living room of a modern villa, cool grey sofa, marble coffee table, warm floor lamps",
+  "别墅客厅": "the living room of a modern villa, cool grey sofa, marble coffee table, warm floor lamps",
+  "餐厅": "a modern villa dining room, long pale table, white porcelain, warm pendant lights",
+  "顶层餐厅": "a rooftop fine-dining room with floor-to-ceiling windows and city lights below",
+  "法式餐厅": "a French-style restaurant interior with warm pendants, velvet chairs and marble tables",
+  "会议室": "a modern corporate meeting room with glass walls and a long table",
+  "民政局": "a civil affairs bureau marriage-registration hall, tiled floor, numbered windows",
+  "宴会厅": "a hotel banquet hall with chandeliers and round tables",
+  "书房": "a study with dark wood shelving and a reading lamp",
+  "画室": "an art studio with easels, canvases and paint jars",
+  "湖边": "a lakeside promenade at dusk, low railing and dark water",
+  "商场": "a modern shopping-mall atrium, glossy floor and glass storefronts",
+  "农场": "a rural vegetable farm with rows of crops and plastic greenhouses",
+  "发布会厅": "a press-conference hall with a dark stage backdrop and rows of seats"
+ },
+ "looks_en": {
+  "苏念念": "a cream-white cashmere knit top, dark grey straight trousers, white canvas sneakers, black hair tied back low",
+  "顾北辰": "a deep charcoal three-piece suit with a black tie, black hair slicked back",
+  "顾夫人": "a dark green wool coat with a pearl necklace, hair in a low bun",
+  "顾老爷子": "a navy mandarin-collar Chinese jacket, dark trousers, holding a dark cane",
+  "苏母": "a dark red cardigan over a small floral blouse",
+  "苏强": "a black leather jacket over a grey tee, blue jeans",
+  "王姨": "a dark navy cross-collar top with a white apron over black trousers, hair in a bun under a black hair net, black cloth shoes",
+  "小美": "a milk-white work T-shirt and a baseball cap"
+ },
+ "audio_policy": {
+  "music": "none",
+  "sfx": "allow",
+  "dialogue": "allow",
+  "note": "用户口径：可以有音效、有对话，禁止生成背景音乐；h3_prompt 的 non_diegetic_music 固定 N/A"
+ }
+}

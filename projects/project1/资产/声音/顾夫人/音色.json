@@ -1,0 +1,11 @@
+{
+ "id": "S4",
+ "instruction_cn": "五十多岁的中国女性，声音偏低偏冷，有压迫感；语速稳而快，句尾收得利落，绝不打弯。",
+ "audition": "顾家的门，不是什么人都能进的。",
+ "seed": 1204,
+ "accent": "普通话，标准",
+ "candidates": 1,
+ "picked": 1,
+ "reference": "参考.wav",
+ "reference_text": "顾家的门，不是什么人都能进的。"
+}

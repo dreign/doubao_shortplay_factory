@@ -1,0 +1,228 @@
+{
+ "episode": "E13",
+ "source": "auto_from_shots",
+ "at": "2026-12-01 17:11:24",
+ "shots": [
+  {
+   "name": "E13_S01",
+   "refs": [
+    "顾北辰",
+    "客厅"
+   ],
+   "len": 120,
+   "frame": "中景——她坐在沙发上，坐得笔直，茶几上放着协议副本；他进门",
+   "motion": "镜头沿轴线缓慢环绕，幅度约画幅百分之五。",
+   "line": "顾北辰：怎么还不睡",
+   "motion_en": "The camera arcs slowly around the axis through about eight degrees. The camera arcs slowly around the axis through about eight degrees.",
+   "refs_src": "speaker+scene",
+   "loc": "内 · 顾宅客厅 · 夜",
+   "sec": "SC001",
+   "scene": "客厅",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E13_S02",
+   "refs": [
+    "苏念念",
+    "客厅"
+   ],
+   "len": 120,
+   "frame": "近景——她抬头看他，没有起身",
+   "motion": "镜头极缓推近，幅度约画幅百分之五。",
+   "line": "苏念念：北辰，我们离婚吧",
+   "motion_en": "The camera pushes in very slowly with minimal amplitude. The camera pushes in very slowly with minimal amplitude.",
+   "refs_src": "speaker+scene",
+   "loc": "内 · 顾宅客厅 · 夜",
+   "sec": "SC001",
+   "scene": "客厅",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E13_S03",
+   "refs": [
+    "苏念念",
+    "客厅"
+   ],
+   "len": 120,
+   "frame": "特写——他脱外套的手停住",
+   "motion": "镜头轻微手持漂移，幅度约画幅百分之五。",
+   "line": "",
+   "motion_en": "Handheld micro-drift, almost imperceptible. Handheld micro-drift, almost imperceptible.",
+   "refs_src": "script+scene",
+   "loc": "内 · 顾宅客厅 · 夜",
+   "sec": "SC001",
+   "scene": "客厅",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E13_S04",
+   "refs": [
+    "顾北辰",
+    "客厅"
+   ],
+   "len": 120,
+   "frame": "近景——他把外套搭在椅背上",
+   "motion": "镜头缓慢横移半掌，幅度约画幅百分之五。",
+   "line": "顾北辰：理由。苏念念：他们骂的是我，烧的是你的公司",
+   "motion_en": "The camera trucks sideways slowly by half a palm. The camera trucks sideways slowly by half a palm.",
+   "refs_src": "speaker+scene",
+   "loc": "内 · 顾宅客厅 · 夜",
+   "sec": "SC001",
+   "scene": "客厅",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E13_S05",
+   "refs": [
+    "苏念念",
+    "客厅"
+   ],
+   "len": 120,
+   "frame": "近景——她站起来，声音很稳",
+   "motion": "镜头极缓推近，幅度约画幅百分之五。",
+   "line": "苏念念：我不该嫁给你",
+   "motion_en": "The camera pushes in very slowly with minimal amplitude. The camera pushes in very slowly with minimal amplitude.",
+   "refs_src": "speaker+scene",
+   "loc": "内 · 顾宅客厅 · 夜",
+   "sec": "SC001",
+   "scene": "客厅",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E13_S06",
+   "refs": [
+    "顾北辰",
+    "客厅"
+   ],
+   "len": 120,
+   "frame": "近景——他走近一步",
+   "motion": "镜头轻微环绕，幅度约画幅百分之五。",
+   "line": "顾北辰：这话你两个月前为什么不说。苏念念：两个月前我们只是契约",
+   "motion_en": "The camera arcs slowly through about five degrees. The camera arcs slowly through about five degrees.",
+   "refs_src": "speaker+scene",
+   "loc": "内 · 顾宅客厅 · 夜",
+   "sec": "SC001",
+   "scene": "客厅",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E13_S07",
+   "refs": [
+    "苏念念",
+    "客厅"
+   ],
+   "len": 120,
+   "frame": "特写——她抬头看他，眼睛红着",
+   "motion": "镜头极缓推近，幅度约画幅百分之五。",
+   "line": "苏念念：现在我喜欢你",
+   "motion_en": "The camera pushes in very slowly with minimal amplitude. The camera pushes in very slowly with minimal amplitude.",
+   "refs_src": "speaker+scene",
+   "loc": "内 · 顾宅客厅 · 夜",
+   "sec": "SC001",
+   "scene": "客厅",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E13_S08",
+   "refs": [
+    "顾北辰",
+    "客厅"
+   ],
+   "len": 120,
+   "frame": "近景——他站到她面前，声音很低",
+   "motion": "镜头轻微环绕，幅度约画幅百分之五。",
+   "line": "顾北辰：我不在乎那些舆论",
+   "motion_en": "The camera arcs slowly through about five degrees. The camera arcs slowly through about five degrees.",
+   "refs_src": "speaker+scene",
+   "loc": "内 · 顾宅客厅 · 夜",
+   "sec": "SC001",
+   "scene": "客厅",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E13_S09",
+   "refs": [
+    "苏念念",
+    "客厅"
+   ],
+   "len": 120,
+   "frame": "近景——她张了张嘴",
+   "motion": "镜头缓慢横移半掌，幅度约画幅百分之五。",
+   "line": "苏念念：可是—— 顾北辰：没有可是",
+   "motion_en": "The camera trucks sideways slowly by half a palm. The camera trucks sideways slowly by half a palm.",
+   "refs_src": "speaker",
+   "loc": "内 · 顾宅客厅 · 夜",
+   "sec": "SC001",
+   "scene": "客厅",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E13_S10",
+   "refs": [
+    "顾北辰",
+    "客厅"
+   ],
+   "len": 120,
+   "frame": "中景——他转身上楼，脚步很重",
+   "motion": "镜头沿轴线缓慢环绕，幅度约画幅百分之五。",
+   "line": "",
+   "motion_en": "The camera arcs slowly around the axis through about eight degrees. The camera arcs slowly around the axis through about eight degrees.",
+   "refs_src": "script+scene",
+   "loc": "内 · 顾宅客厅 · 夜",
+   "sec": "SC001",
+   "scene": "客厅",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E13_S11",
+   "refs": [
+    "顾北辰",
+    "玄关"
+   ],
+   "len": 120,
+   "frame": "中景——走廊，她端着水经过书房，门缝里漏出一线光",
+   "motion": "镜头缓慢横移，幅度约画幅百分之五。",
+   "line": "",
+   "motion_en": "The camera trucks sideways slowly with small amplitude. The camera trucks sideways slowly with small amplitude.",
+   "refs_src": "script",
+   "loc": "内 · 二楼走廊 · 深夜",
+   "sec": "SC002",
+   "scene": "玄关",
+   "plan": "P04/F04"
+  },
+  {
+   "name": "E13_S12",
+   "refs": [
+    "顾北辰",
+    "玄关"
+   ],
+   "len": 120,
+   "frame": "特写——门缝内：他趴在桌上睡着了，手边摊着律师函、股权质押协议，还有她画的那张速写压在最上面",
+   "motion": "镜头缓慢上摇，幅度约画幅百分之五。",
+   "line": "",
+   "motion_en": "The camera tilts up slowly with minimal amplitude. The camera tilts up slowly with minimal amplitude.",
+   "refs_src": "script",
+   "loc": "内 · 二楼走廊 · 深夜",
+   "sec": "SC002",
+   "scene": "玄关",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E13_S13",
+   "refs": [
+    "顾北辰",
+    "玄关"
+   ],
+   "len": 120,
+   "frame": "特写——她把手放在门把上，没有推开",
+   "motion": "镜头极缓推近，幅度约画幅百分之五。",
+   "line": "",
+   "motion_en": "The camera pushes in very slowly with minimal amplitude. The camera pushes in very slowly with minimal amplitude.",
+   "refs_src": "script",
+   "loc": "内 · 二楼走廊 · 深夜",
+   "sec": "SC002",
+   "scene": "玄关",
+   "plan": "P01/F01"
+  }
+ ]
+}

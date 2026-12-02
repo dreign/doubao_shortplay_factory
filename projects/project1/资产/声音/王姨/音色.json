@@ -1,0 +1,11 @@
+{
+ "id": "S6",
+ "instruction_cn": "中年中国女性，声音温和朴实、偏软；语速自然，慢一点但不拖，像家里长辈说话。",
+ "audition": "姑娘，先喝口热水，别急。",
+ "seed": 1206,
+ "accent": "普通话，温和",
+ "candidates": 1,
+ "picked": 1,
+ "reference": "参考.wav",
+ "reference_text": "姑娘，先喝口热水，别急。"
+}

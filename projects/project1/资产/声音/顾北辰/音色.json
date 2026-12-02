@@ -1,0 +1,11 @@
+{
+ "id": "S2",
+ "instruction_cn": "32岁中国男性，低而稳的声音，略带磁性沙哑；语速平缓均匀、偏快，句子收得干脆，不油、不播音。",
+ "audition": "字可以不签。人，今天必须跟我走。",
+ "seed": 1202,
+ "accent": "普通话，标准北方口音",
+ "candidates": 1,
+ "picked": 1,
+ "reference": "参考.wav",
+ "reference_text": "字可以不签。人，今天必须跟我走。"
+}

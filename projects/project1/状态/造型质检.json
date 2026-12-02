@@ -1,0 +1,1403 @@
+{
+ "at": "2026-12-02 07:39:17",
+ "lock_mtime": 1796167059.0763426,
+ "suspects": [
+  {
+   "ep": "E01",
+   "shot": "E01_S01",
+   "who": [
+    "苏念念",
+    "顾北辰"
+   ],
+   "sec": 124,
+   "mtime": "2026-12-02 06:40",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E01_S01.jpg"
+  },
+  {
+   "ep": "E01",
+   "shot": "E01_S02",
+   "who": [
+    "苏念念"
+   ],
+   "sec": 124,
+   "mtime": "2026-12-02 06:41",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E01_S02.jpg"
+  },
+  {
+   "ep": "E01",
+   "shot": "E01_S04",
+   "who": [
+    "苏念念",
+    "顾北辰"
+   ],
+   "sec": 192,
+   "mtime": "2026-12-02 06:41",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E01_S04.jpg"
+  },
+  {
+   "ep": "E01",
+   "shot": "E01_S05",
+   "who": [
+    "苏念念",
+    "顾北辰"
+   ],
+   "sec": 124,
+   "mtime": "2026-12-02 06:41",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E01_S05.jpg"
+  },
+  {
+   "ep": "E01",
+   "shot": "E01_S07",
+   "who": [
+    "苏念念"
+   ],
+   "sec": 124,
+   "mtime": "2026-12-02 02:32",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E01_S07.jpg"
+  },
+  {
+   "ep": "E01",
+   "shot": "E01_S08",
+   "who": [
+    "苏念念"
+   ],
+   "sec": 192,
+   "mtime": "2026-12-02 06:41",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E01_S08.jpg"
+  },
+  {
+   "ep": "E01",
+   "shot": "E01_S09",
+   "who": [
+    "苏念念",
+    "顾北辰"
+   ],
+   "sec": 124,
+   "mtime": "2026-12-02 06:41",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E01_S09.jpg"
+  },
+  {
+   "ep": "E01",
+   "shot": "E01_S10",
+   "who": [
+    "苏念念",
+    "顾北辰"
+   ],
+   "sec": 124,
+   "mtime": "2026-12-02 06:41",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E01_S10.jpg"
+  },
+  {
+   "ep": "E01",
+   "shot": "E01_S11",
+   "who": [
+    "苏念念",
+    "顾北辰"
+   ],
+   "sec": 141,
+   "mtime": "2026-12-02 06:42",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E01_S11.jpg"
+  },
+  {
+   "ep": "E01",
+   "shot": "E01_S12",
+   "who": [
+    "苏念念"
+   ],
+   "sec": 124,
+   "mtime": "2026-12-02 02:39",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E01_S12.jpg"
+  },
+  {
+   "ep": "E01",
+   "shot": "E01_S13",
+   "who": [
+    "苏念念"
+   ],
+   "sec": 124,
+   "mtime": "2026-12-02 06:42",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E01_S13.jpg"
+  },
+  {
+   "ep": "E01",
+   "shot": "E01_S14",
+   "who": [
+    "苏念念"
+   ],
+   "sec": 124,
+   "mtime": "2026-12-02 02:41",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E01_S14.jpg"
+  },
+  {
+   "ep": "E02",
+   "shot": "E02_S01",
+   "who": [
+    "苏念念",
+    "顾北辰"
+   ],
+   "sec": 124,
+   "mtime": "2026-12-02 02:42",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E02_S01.jpg"
+  },
+  {
+   "ep": "E02",
+   "shot": "E02_S02",
+   "who": [
+    "苏念念",
+    "顾北辰"
+   ],
+   "sec": 124,
+   "mtime": "2026-12-02 03:00",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E02_S02.jpg"
+  },
+  {
+   "ep": "E02",
+   "shot": "E02_S03",
+   "who": [
+    "苏念念"
+   ],
+   "sec": 192,
+   "mtime": "2026-12-02 03:00",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E02_S03.jpg"
+  },
+  {
+   "ep": "E02",
+   "shot": "E02_S05",
+   "who": [
+    "苏念念",
+    "顾北辰"
+   ],
+   "sec": 124,
+   "mtime": "2026-12-02 02:47",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E02_S05.jpg"
+  },
+  {
+   "ep": "E02",
+   "shot": "E02_S06",
+   "who": [
+    "苏念念",
+    "顾北辰"
+   ],
+   "sec": 192,
+   "mtime": "2026-12-02 02:49",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E02_S06.jpg"
+  },
+  {
+   "ep": "E02",
+   "shot": "E02_S08",
+   "who": [
+    "苏念念"
+   ],
+   "sec": 192,
+   "mtime": "2026-12-02 03:00",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E02_S08.jpg"
+  },
+  {
+   "ep": "E02",
+   "shot": "E02_S09",
+   "who": [
+    "苏念念",
+    "小美"
+   ],
+   "sec": 124,
+   "mtime": "2026-12-02 03:00",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E02_S09.jpg"
+  },
+  {
+   "ep": "E02",
+   "shot": "E02_S10",
+   "who": [
+    "苏念念",
+    "小美"
+   ],
+   "sec": 192,
+   "mtime": "2026-12-02 03:00",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E02_S10.jpg"
+  },
+  {
+   "ep": "E02",
+   "shot": "E02_S11",
+   "who": [
+    "苏念念",
+    "小美"
+   ],
+   "sec": 192,
+   "mtime": "2026-12-02 03:00",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E02_S11.jpg"
+  },
+  {
+   "ep": "E02",
+   "shot": "E02_S12",
+   "who": [
+    "苏念念",
+    "小美",
+    "司机"
+   ],
+   "sec": 192,
+   "mtime": "2026-12-02 03:00",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E02_S12.jpg"
+  },
+  {
+   "ep": "E02",
+   "shot": "E02_S14",
+   "who": [
+    "苏念念"
+   ],
+   "sec": 124,
+   "mtime": "2026-12-02 03:00",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E02_S14.jpg"
+  },
+  {
+   "ep": "E03",
+   "shot": "E03_S01",
+   "who": [
+    "苏念念",
+    "王姨"
+   ],
+   "sec": 192,
+   "mtime": "2026-12-02 03:24",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E03_S01.jpg"
+  },
+  {
+   "ep": "E03",
+   "shot": "E03_S02",
+   "who": [
+    "苏念念"
+   ],
+   "sec": 141,
+   "mtime": "2026-12-02 03:03",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E03_S02.jpg"
+  },
+  {
+   "ep": "E03",
+   "shot": "E03_S03",
+   "who": [
+    "苏念念",
+    "王姨"
+   ],
+   "sec": 158,
+   "mtime": "2026-12-02 03:24",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E03_S03.jpg"
+  },
+  {
+   "ep": "E03",
+   "shot": "E03_S04",
+   "who": [
+    "苏念念"
+   ],
+   "sec": 124,
+   "mtime": "2026-12-02 03:06",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E03_S04.jpg"
+  },
+  {
+   "ep": "E03",
+   "shot": "E03_S05",
+   "who": [
+    "苏念念",
+    "王姨"
+   ],
+   "sec": 192,
+   "mtime": "2026-12-02 03:24",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E03_S05.jpg"
+  },
+  {
+   "ep": "E03",
+   "shot": "E03_S07",
+   "who": [
+    "苏念念",
+    "王姨"
+   ],
+   "sec": 124,
+   "mtime": "2026-12-02 03:24",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E03_S07.jpg"
+  },
+  {
+   "ep": "E03",
+   "shot": "E03_S08",
+   "who": [
+    "苏念念",
+    "王姨"
+   ],
+   "sec": 158,
+   "mtime": "2026-12-02 03:24",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E03_S08.jpg"
+  },
+  {
+   "ep": "E03",
+   "shot": "E03_S09",
+   "who": [
+    "苏念念"
+   ],
+   "sec": 124,
+   "mtime": "2026-12-02 03:13",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E03_S09.jpg"
+  },
+  {
+   "ep": "E03",
+   "shot": "E03_S10",
+   "who": [
+    "苏念念",
+    "苏母"
+   ],
+   "sec": 192,
+   "mtime": "2026-12-02 03:24",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E03_S10.jpg"
+  },
+  {
+   "ep": "E03",
+   "shot": "E03_S11",
+   "who": [
+    "苏念念"
+   ],
+   "sec": 158,
+   "mtime": "2026-12-02 03:24",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E03_S11.jpg"
+  },
+  {
+   "ep": "E03",
+   "shot": "E03_S12",
+   "who": [
+    "苏念念",
+    "苏母"
+   ],
+   "sec": 192,
+   "mtime": "2026-12-02 03:24",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E03_S12.jpg"
+  },
+  {
+   "ep": "E03",
+   "shot": "E03_S13",
+   "who": [
+    "苏念念"
+   ],
+   "sec": 158,
+   "mtime": "2026-12-02 03:24",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E03_S13.jpg"
+  },
+  {
+   "ep": "E03",
+   "shot": "E03_S14",
+   "who": [
+    "苏念念",
+    "苏母"
+   ],
+   "sec": 124,
+   "mtime": "2026-12-02 03:24",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E03_S14.jpg"
+  },
+  {
+   "ep": "E03",
+   "shot": "E03_S15",
+   "who": [
+    "苏念念"
+   ],
+   "sec": 192,
+   "mtime": "2026-12-02 03:21",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E03_S15.jpg"
+  },
+  {
+   "ep": "E03",
+   "shot": "E03_S16",
+   "who": [
+    "苏念念",
+    "王姨"
+   ],
+   "sec": 158,
+   "mtime": "2026-12-02 03:24",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E03_S16.jpg"
+  },
+  {
+   "ep": "E03",
+   "shot": "E03_S17",
+   "who": [
+    "苏念念"
+   ],
+   "sec": 192,
+   "mtime": "2026-12-02 03:24",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E03_S17.jpg"
+  },
+  {
+   "ep": "E04",
+   "shot": "E04_S02",
+   "who": [
+    "苏念念",
+    "顾夫人"
+   ],
+   "sec": 120,
+   "mtime": "2026-12-02 03:40",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E04_S02.jpg"
+  },
+  {
+   "ep": "E04",
+   "shot": "E04_S03",
+   "who": [
+    "苏念念",
+    "顾夫人"
+   ],
+   "sec": 120,
+   "mtime": "2026-12-02 03:40",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E04_S03.jpg"
+  },
+  {
+   "ep": "E04",
+   "shot": "E04_S04",
+   "who": [
+    "苏念念",
+    "顾夫人"
+   ],
+   "sec": 120,
+   "mtime": "2026-12-02 03:40",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E04_S04.jpg"
+  },
+  {
+   "ep": "E04",
+   "shot": "E04_S05",
+   "who": [
+    "苏念念",
+    "顾夫人"
+   ],
+   "sec": 120,
+   "mtime": "2026-12-02 03:40",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E04_S05.jpg"
+  },
+  {
+   "ep": "E04",
+   "shot": "E04_S06",
+   "who": [
+    "苏念念",
+    "顾北辰"
+   ],
+   "sec": 120,
+   "mtime": "2026-12-02 03:40",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E04_S06.jpg"
+  },
+  {
+   "ep": "E04",
+   "shot": "E04_S07",
+   "who": [
+    "苏念念",
+    "顾北辰",
+    "顾夫人"
+   ],
+   "sec": 120,
+   "mtime": "2026-12-02 03:40",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E04_S07.jpg"
+  },
+  {
+   "ep": "E04",
+   "shot": "E04_S09",
+   "who": [
+    "苏念念",
+    "顾夫人"
+   ],
+   "sec": 120,
+   "mtime": "2026-12-02 03:40",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E04_S09.jpg"
+  },
+  {
+   "ep": "E04",
+   "shot": "E04_S10",
+   "who": [
+    "苏念念",
+    "顾北辰",
+    "顾夫人"
+   ],
+   "sec": 120,
+   "mtime": "2026-12-02 03:40",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E04_S10.jpg"
+  },
+  {
+   "ep": "E04",
+   "shot": "E04_S12",
+   "who": [
+    "苏念念",
+    "顾北辰"
+   ],
+   "sec": 120,
+   "mtime": "2026-12-02 03:40",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E04_S12.jpg"
+  },
+  {
+   "ep": "E04",
+   "shot": "E04_S13",
+   "who": [
+    "苏念念",
+    "顾北辰"
+   ],
+   "sec": 120,
+   "mtime": "2026-12-02 03:40",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E04_S13.jpg"
+  },
+  {
+   "ep": "E05",
+   "shot": "E05_S01",
+   "who": [
+    "苏念念"
+   ],
+   "sec": 120,
+   "mtime": "2026-12-02 03:42",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E05_S01.jpg"
+  },
+  {
+   "ep": "E05",
+   "shot": "E05_S04",
+   "who": [
+    "苏念念",
+    "王姨"
+   ],
+   "sec": 120,
+   "mtime": "2026-12-02 03:58",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E05_S04.jpg"
+  },
+  {
+   "ep": "E05",
+   "shot": "E05_S06",
+   "who": [
+    "苏念念",
+    "王姨"
+   ],
+   "sec": 120,
+   "mtime": "2026-12-02 03:58",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E05_S06.jpg"
+  },
+  {
+   "ep": "E05",
+   "shot": "E05_S08",
+   "who": [
+    "苏念念"
+   ],
+   "sec": 120,
+   "mtime": "2026-12-02 03:50",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E05_S08.jpg"
+  },
+  {
+   "ep": "E05",
+   "shot": "E05_S09",
+   "who": [
+    "苏念念",
+    "小美"
+   ],
+   "sec": 120,
+   "mtime": "2026-12-02 03:58",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E05_S09.jpg"
+  },
+  {
+   "ep": "E05",
+   "shot": "E05_S11",
+   "who": [
+    "苏念念",
+    "小美"
+   ],
+   "sec": 120,
+   "mtime": "2026-12-02 03:58",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E05_S11.jpg"
+  },
+  {
+   "ep": "E05",
+   "shot": "E05_S12",
+   "who": [
+    "苏念念",
+    "顾北辰"
+   ],
+   "sec": 120,
+   "mtime": "2026-12-02 03:58",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E05_S12.jpg"
+  },
+  {
+   "ep": "E05",
+   "shot": "E05_S14",
+   "who": [
+    "苏念念"
+   ],
+   "sec": 120,
+   "mtime": "2026-12-02 03:56",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E05_S14.jpg"
+  },
+  {
+   "ep": "E05",
+   "shot": "E05_S15",
+   "who": [
+    "苏念念"
+   ],
+   "sec": 120,
+   "mtime": "2026-12-02 03:58",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E05_S15.jpg"
+  },
+  {
+   "ep": "E06",
+   "shot": "E06_S01",
+   "who": [
+    "苏念念"
+   ],
+   "sec": 120,
+   "mtime": "2026-12-02 03:59",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E06_S01.jpg"
+  },
+  {
+   "ep": "E06",
+   "shot": "E06_S02",
+   "who": [
+    "苏念念"
+   ],
+   "sec": 120,
+   "mtime": "2026-12-02 04:00",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E06_S02.jpg"
+  },
+  {
+   "ep": "E06",
+   "shot": "E06_S03",
+   "who": [
+    "苏念念"
+   ],
+   "sec": 120,
+   "mtime": "2026-12-02 04:14",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E06_S03.jpg"
+  },
+  {
+   "ep": "E06",
+   "shot": "E06_S05",
+   "who": [
+    "苏念念"
+   ],
+   "sec": 120,
+   "mtime": "2026-12-02 04:03",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E06_S05.jpg"
+  },
+  {
+   "ep": "E06",
+   "shot": "E06_S06",
+   "who": [
+    "苏念念",
+    "顾北辰"
+   ],
+   "sec": 120,
+   "mtime": "2026-12-02 04:14",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E06_S06.jpg"
+  },
+  {
+   "ep": "E06",
+   "shot": "E06_S08",
+   "who": [
+    "苏念念"
+   ],
+   "sec": 120,
+   "mtime": "2026-12-02 04:14",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E06_S08.jpg"
+  },
+  {
+   "ep": "E06",
+   "shot": "E06_S10",
+   "who": [
+    "苏念念"
+   ],
+   "sec": 120,
+   "mtime": "2026-12-02 04:14",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E06_S10.jpg"
+  },
+  {
+   "ep": "E06",
+   "shot": "E06_S13",
+   "who": [
+    "苏念念"
+   ],
+   "sec": 120,
+   "mtime": "2026-12-02 04:13",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E06_S13.jpg"
+  },
+  {
+   "ep": "E06",
+   "shot": "E06_S14",
+   "who": [
+    "苏念念"
+   ],
+   "sec": 120,
+   "mtime": "2026-12-02 04:13",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E06_S14.jpg"
+  },
+  {
+   "ep": "E07",
+   "shot": "E07_S01",
+   "who": [
+    "苏念念",
+    "王姨"
+   ],
+   "sec": 120,
+   "mtime": "2026-12-02 04:26",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E07_S01.jpg"
+  },
+  {
+   "ep": "E07",
+   "shot": "E07_S04",
+   "who": [
+    "苏念念",
+    "顾北辰"
+   ],
+   "sec": 120,
+   "mtime": "2026-12-02 04:26",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E07_S04.jpg"
+  },
+  {
+   "ep": "E07",
+   "shot": "E07_S06",
+   "who": [
+    "苏念念"
+   ],
+   "sec": 120,
+   "mtime": "2026-12-02 04:26",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E07_S06.jpg"
+  },
+  {
+   "ep": "E07",
+   "shot": "E07_S08",
+   "who": [
+    "苏念念",
+    "顾北辰"
+   ],
+   "sec": 120,
+   "mtime": "2026-12-02 04:26",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E07_S08.jpg"
+  },
+  {
+   "ep": "E07",
+   "shot": "E07_S09",
+   "who": [
+    "苏念念",
+    "顾北辰"
+   ],
+   "sec": 120,
+   "mtime": "2026-12-02 04:26",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E07_S09.jpg"
+  },
+  {
+   "ep": "E07",
+   "shot": "E07_S10",
+   "who": [
+    "苏念念",
+    "顾北辰"
+   ],
+   "sec": 120,
+   "mtime": "2026-12-02 04:26",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E07_S10.jpg"
+  },
+  {
+   "ep": "E07",
+   "shot": "E07_S11",
+   "who": [
+    "苏念念"
+   ],
+   "sec": 120,
+   "mtime": "2026-12-02 04:26",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E07_S11.jpg"
+  },
+  {
+   "ep": "E08",
+   "shot": "E08_S01",
+   "who": [
+    "苏念念",
+    "顾北辰"
+   ],
+   "sec": 120,
+   "mtime": "2026-12-02 04:40",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E08_S01.jpg"
+  },
+  {
+   "ep": "E08",
+   "shot": "E08_S02",
+   "who": [
+    "苏念念",
+    "顾北辰"
+   ],
+   "sec": 120,
+   "mtime": "2026-12-02 04:40",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E08_S02.jpg"
+  },
+  {
+   "ep": "E08",
+   "shot": "E08_S03",
+   "who": [
+    "苏念念",
+    "顾北辰"
+   ],
+   "sec": 120,
+   "mtime": "2026-12-02 04:40",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E08_S03.jpg"
+  },
+  {
+   "ep": "E08",
+   "shot": "E08_S05",
+   "who": [
+    "苏念念"
+   ],
+   "sec": 120,
+   "mtime": "2026-12-02 04:32",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E08_S05.jpg"
+  },
+  {
+   "ep": "E08",
+   "shot": "E08_S06",
+   "who": [
+    "苏念念",
+    "顾北辰"
+   ],
+   "sec": 120,
+   "mtime": "2026-12-02 04:40",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E08_S06.jpg"
+  },
+  {
+   "ep": "E08",
+   "shot": "E08_S07",
+   "who": [
+    "苏念念"
+   ],
+   "sec": 120,
+   "mtime": "2026-12-02 04:40",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E08_S07.jpg"
+  },
+  {
+   "ep": "E08",
+   "shot": "E08_S08",
+   "who": [
+    "苏念念"
+   ],
+   "sec": 120,
+   "mtime": "2026-12-02 04:35",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E08_S08.jpg"
+  },
+  {
+   "ep": "E08",
+   "shot": "E08_S09",
+   "who": [
+    "苏念念",
+    "顾北辰"
+   ],
+   "sec": 120,
+   "mtime": "2026-12-02 04:40",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E08_S09.jpg"
+  },
+  {
+   "ep": "E09",
+   "shot": "E09_S01",
+   "who": [
+    "苏念念",
+    "顾北辰"
+   ],
+   "sec": 120,
+   "mtime": "2026-12-02 04:41",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E09_S01.jpg"
+  },
+  {
+   "ep": "E09",
+   "shot": "E09_S02",
+   "who": [
+    "苏念念"
+   ],
+   "sec": 120,
+   "mtime": "2026-12-02 04:56",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E09_S02.jpg"
+  },
+  {
+   "ep": "E09",
+   "shot": "E09_S03",
+   "who": [
+    "苏念念",
+    "顾北辰"
+   ],
+   "sec": 120,
+   "mtime": "2026-12-02 04:56",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E09_S03.jpg"
+  },
+  {
+   "ep": "E09",
+   "shot": "E09_S04",
+   "who": [
+    "苏念念",
+    "顾北辰"
+   ],
+   "sec": 120,
+   "mtime": "2026-12-02 04:56",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E09_S04.jpg"
+  },
+  {
+   "ep": "E09",
+   "shot": "E09_S05",
+   "who": [
+    "苏念念",
+    "顾北辰"
+   ],
+   "sec": 120,
+   "mtime": "2026-12-02 04:56",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E09_S05.jpg"
+  },
+  {
+   "ep": "E09",
+   "shot": "E09_S06",
+   "who": [
+    "苏念念"
+   ],
+   "sec": 120,
+   "mtime": "2026-12-02 04:46",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E09_S06.jpg"
+  },
+  {
+   "ep": "E09",
+   "shot": "E09_S08",
+   "who": [
+    "苏念念",
+    "顾北辰"
+   ],
+   "sec": 120,
+   "mtime": "2026-12-02 04:56",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E09_S08.jpg"
+  },
+  {
+   "ep": "E09",
+   "shot": "E09_S09",
+   "who": [
+    "苏念念"
+   ],
+   "sec": 120,
+   "mtime": "2026-12-02 04:56",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E09_S09.jpg"
+  },
+  {
+   "ep": "E09",
+   "shot": "E09_S11",
+   "who": [
+    "苏念念"
+   ],
+   "sec": 120,
+   "mtime": "2026-12-02 04:56",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E09_S11.jpg"
+  },
+  {
+   "ep": "E09",
+   "shot": "E09_S13",
+   "who": [
+    "苏念念",
+    "顾北辰"
+   ],
+   "sec": 120,
+   "mtime": "2026-12-02 04:56",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E09_S13.jpg"
+  },
+  {
+   "ep": "E10",
+   "shot": "E10_S02",
+   "who": [
+    "苏念念"
+   ],
+   "sec": 120,
+   "mtime": "2026-12-02 04:58",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E10_S02.jpg"
+  },
+  {
+   "ep": "E10",
+   "shot": "E10_S05",
+   "who": [
+    "苏念念",
+    "顾夫人"
+   ],
+   "sec": 120,
+   "mtime": "2026-12-02 05:11",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E10_S05.jpg"
+  },
+  {
+   "ep": "E10",
+   "shot": "E10_S12",
+   "who": [
+    "苏念念"
+   ],
+   "sec": 120,
+   "mtime": "2026-12-02 05:09",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E10_S12.jpg"
+  },
+  {
+   "ep": "E11",
+   "shot": "E11_S03",
+   "who": [
+    "苏念念"
+   ],
+   "sec": 120,
+   "mtime": "2026-12-02 05:15",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E11_S03.jpg"
+  },
+  {
+   "ep": "E11",
+   "shot": "E11_S04",
+   "who": [
+    "苏念念"
+   ],
+   "sec": 120,
+   "mtime": "2026-12-02 05:16",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E11_S04.jpg"
+  },
+  {
+   "ep": "E11",
+   "shot": "E11_S06",
+   "who": [
+    "苏念念",
+    "苏母"
+   ],
+   "sec": 120,
+   "mtime": "2026-12-02 05:29",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E11_S06.jpg"
+  },
+  {
+   "ep": "E11",
+   "shot": "E11_S08",
+   "who": [
+    "苏念念",
+    "小美"
+   ],
+   "sec": 120,
+   "mtime": "2026-12-02 05:29",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E11_S08.jpg"
+  },
+  {
+   "ep": "E11",
+   "shot": "E11_S10",
+   "who": [
+    "苏念念",
+    "顾夫人"
+   ],
+   "sec": 120,
+   "mtime": "2026-12-02 05:29",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E11_S10.jpg"
+  },
+  {
+   "ep": "E11",
+   "shot": "E11_S14",
+   "who": [
+    "苏念念",
+    "顾北辰"
+   ],
+   "sec": 120,
+   "mtime": "2026-12-02 05:29",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E11_S14.jpg"
+  },
+  {
+   "ep": "E11",
+   "shot": "E11_S15",
+   "who": [
+    "苏念念",
+    "顾北辰"
+   ],
+   "sec": 120,
+   "mtime": "2026-12-02 05:29",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E11_S15.jpg"
+  },
+  {
+   "ep": "E12",
+   "shot": "E12_S02",
+   "who": [
+    "苏念念",
+    "王姨"
+   ],
+   "sec": 120,
+   "mtime": "2026-12-02 05:47",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E12_S02.jpg"
+  },
+  {
+   "ep": "E12",
+   "shot": "E12_S04",
+   "who": [
+    "苏念念",
+    "王姨"
+   ],
+   "sec": 120,
+   "mtime": "2026-12-02 05:47",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E12_S04.jpg"
+  },
+  {
+   "ep": "E12",
+   "shot": "E12_S08",
+   "who": [
+    "苏念念"
+   ],
+   "sec": 120,
+   "mtime": "2026-12-02 05:38",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E12_S08.jpg"
+  },
+  {
+   "ep": "E12",
+   "shot": "E12_S14",
+   "who": [
+    "苏念念",
+    "顾北辰"
+   ],
+   "sec": 120,
+   "mtime": "2026-12-02 05:47",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E12_S14.jpg"
+  },
+  {
+   "ep": "E12",
+   "shot": "E12_S16",
+   "who": [
+    "苏念念",
+    "顾北辰"
+   ],
+   "sec": 120,
+   "mtime": "2026-12-02 05:47",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E12_S16.jpg"
+  },
+  {
+   "ep": "E13",
+   "shot": "E13_S02",
+   "who": [
+    "苏念念"
+   ],
+   "sec": 120,
+   "mtime": "2026-12-02 06:01",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E13_S02.jpg"
+  },
+  {
+   "ep": "E13",
+   "shot": "E13_S03",
+   "who": [
+    "苏念念"
+   ],
+   "sec": 120,
+   "mtime": "2026-12-02 05:50",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E13_S03.jpg"
+  },
+  {
+   "ep": "E13",
+   "shot": "E13_S04",
+   "who": [
+    "苏念念",
+    "顾北辰"
+   ],
+   "sec": 120,
+   "mtime": "2026-12-02 06:01",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E13_S04.jpg"
+  },
+  {
+   "ep": "E13",
+   "shot": "E13_S05",
+   "who": [
+    "苏念念"
+   ],
+   "sec": 120,
+   "mtime": "2026-12-02 06:01",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E13_S05.jpg"
+  },
+  {
+   "ep": "E13",
+   "shot": "E13_S06",
+   "who": [
+    "苏念念",
+    "顾北辰"
+   ],
+   "sec": 120,
+   "mtime": "2026-12-02 06:01",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E13_S06.jpg"
+  },
+  {
+   "ep": "E13",
+   "shot": "E13_S07",
+   "who": [
+    "苏念念"
+   ],
+   "sec": 120,
+   "mtime": "2026-12-02 06:01",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E13_S07.jpg"
+  },
+  {
+   "ep": "E13",
+   "shot": "E13_S09",
+   "who": [
+    "苏念念",
+    "顾北辰"
+   ],
+   "sec": 120,
+   "mtime": "2026-12-02 06:01",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E13_S09.jpg"
+  },
+  {
+   "ep": "E14",
+   "shot": "E14_S11",
+   "who": [
+    "苏念念"
+   ],
+   "sec": 120,
+   "mtime": "2026-12-02 06:14",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E14_S11.jpg"
+  },
+  {
+   "ep": "E14",
+   "shot": "E14_S13",
+   "who": [
+    "苏念念",
+    "顾夫人"
+   ],
+   "sec": 120,
+   "mtime": "2026-12-02 06:17",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E14_S13.jpg"
+  },
+  {
+   "ep": "E14",
+   "shot": "E14_S14",
+   "who": [
+    "苏念念",
+    "顾夫人"
+   ],
+   "sec": 120,
+   "mtime": "2026-12-02 06:17",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E14_S14.jpg"
+  },
+  {
+   "ep": "E15",
+   "shot": "E15_S04",
+   "who": [
+    "苏念念",
+    "顾北辰"
+   ],
+   "sec": 120,
+   "mtime": "2026-12-02 07:05",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E15_S04.jpg"
+  },
+  {
+   "ep": "E15",
+   "shot": "E15_S14",
+   "who": [
+    "苏念念",
+    "顾北辰"
+   ],
+   "sec": 120,
+   "mtime": "2026-12-02 07:06",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E15_S14.jpg"
+  },
+  {
+   "ep": "E15",
+   "shot": "E15_S15",
+   "who": [
+    "苏念念",
+    "顾北辰"
+   ],
+   "sec": 120,
+   "mtime": "2026-12-02 07:06",
+   "old": true,
+   "jpg": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project1\\产出\\质检\\造型\\E15_S15.jpg"
+  }
+ ],
+ "total": 256
+}

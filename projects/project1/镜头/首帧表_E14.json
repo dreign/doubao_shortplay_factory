@@ -1,0 +1,244 @@
+{
+ "episode": "E14",
+ "source": "auto_from_shots",
+ "at": "2026-12-01 17:11:24",
+ "shots": [
+  {
+   "name": "E14_S01",
+   "refs": [
+    "顾北辰",
+    "顾夫人",
+    "会议室"
+   ],
+   "len": 120,
+   "frame": "全景——长桌两侧坐七个人，顾夫人坐在主位旁边，顾北辰站在窗边",
+   "motion": "镜头缓慢升起，幅度约画幅百分之五。",
+   "line": "",
+   "motion_en": "The camera pedestals up slowly with small amplitude. The camera pedestals up slowly with small amplitude.",
+   "refs_src": "text",
+   "loc": "内 · 顾氏集团会议室 · 上午",
+   "sec": "SC001",
+   "scene": "会议室",
+   "plan": "P02/F02"
+  },
+  {
+   "name": "E14_S02",
+   "refs": [
+    "会议室"
+   ],
+   "len": 120,
+   "frame": "近景——股东甲把一份舆情报告推过桌面",
+   "motion": "镜头极缓推近，幅度约画幅百分之五。",
+   "line": "",
+   "motion_en": "The camera pushes in very slowly with minimal amplitude. The camera pushes in very slowly with minimal amplitude.",
+   "refs_src": "+scene",
+   "loc": "内 · 顾氏集团会议室 · 上午",
+   "sec": "SC001",
+   "scene": "会议室",
+   "plan": "P04/F04"
+  },
+  {
+   "name": "E14_S03",
+   "refs": [
+    "顾夫人",
+    "会议室"
+   ],
+   "len": 120,
+   "frame": "中景——顾夫人把另一份文件推到桌子中间",
+   "motion": "镜头缓慢后拉，幅度约画幅百分之五。",
+   "line": "顾夫人：董事会的意思很简单",
+   "motion_en": "The camera pulls back slowly with small amplitude. The camera pulls back slowly with small amplitude.",
+   "refs_src": "text",
+   "loc": "内 · 顾氏集团会议室 · 上午",
+   "sec": "SC001",
+   "scene": "会议室",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E14_S04",
+   "refs": [
+    "顾北辰",
+    "会议室"
+   ],
+   "len": 120,
+   "frame": "近景——顾北辰拿起笔，在最下面一栏写下名字，推回去",
+   "motion": "镜头缓慢横移半掌，幅度约画幅百分之五。",
+   "line": "顾北辰：我签第二份",
+   "motion_en": "The camera trucks sideways slowly by half a palm. The camera trucks sideways slowly by half a palm.",
+   "refs_src": "text",
+   "loc": "内 · 顾氏集团会议室 · 上午",
+   "sec": "SC001",
+   "scene": "会议室",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E14_S05",
+   "refs": [
+    "会议室"
+   ],
+   "len": 120,
+   "frame": "近景——股东甲愣住",
+   "motion": "镜头极缓推近，幅度约画幅百分之五。",
+   "line": "顾北辰：她不是风险",
+   "motion_en": "The camera pushes in very slowly with minimal amplitude. The camera pushes in very slowly with minimal amplitude.",
+   "refs_src": "+scene",
+   "loc": "内 · 顾氏集团会议室 · 上午",
+   "sec": "SC001",
+   "scene": "会议室",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E14_S06",
+   "refs": [
+    "顾夫人",
+    "会议室"
+   ],
+   "len": 120,
+   "frame": "中景——顾夫人站起来，声音第一次不稳",
+   "motion": "镜头缓慢后拉，幅度约画幅百分之五。",
+   "line": "顾夫人：你为了一个女人，把顾家三十年压上去？",
+   "motion_en": "The camera pulls back slowly with small amplitude. The camera pulls back slowly with small amplitude.",
+   "refs_src": "text",
+   "loc": "内 · 顾氏集团会议室 · 上午",
+   "sec": "SC001",
+   "scene": "会议室",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E14_S07",
+   "refs": [
+    "顾北辰",
+    "会议室"
+   ],
+   "len": 120,
+   "frame": "近景——顾北辰把西装扣好",
+   "motion": "镜头缓慢横移半掌，幅度约画幅百分之五。",
+   "line": "顾北辰：妈，三十年前，你也做过一样的选择",
+   "motion_en": "The camera trucks sideways slowly by half a palm. The camera trucks sideways slowly by half a palm.",
+   "refs_src": "text",
+   "loc": "内 · 顾氏集团会议室 · 上午",
+   "sec": "SC001",
+   "scene": "会议室",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E14_S08",
+   "refs": [
+    "会议室",
+    "顾北辰"
+   ],
+   "len": 120,
+   "frame": "近景——股东甲压低声音",
+   "motion": "镜头轻微环绕，幅度约画幅百分之五。",
+   "line": "顾北辰：我保她，就等于保我自己",
+   "motion_en": "The camera arcs slowly through about five degrees. The camera arcs slowly through about five degrees.",
+   "loc": "内 · 顾氏集团会议室 · 上午",
+   "sec": "SC001",
+   "refs_src": "manual_patch",
+   "scene": "会议室",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E14_S09",
+   "refs": [
+    "顾夫人",
+    "会议室"
+   ],
+   "len": 120,
+   "frame": "特写——顾夫人的手停在半空",
+   "motion": "镜头缓慢上摇，幅度约画幅百分之五。",
+   "line": "",
+   "motion_en": "The camera tilts up slowly with minimal amplitude. The camera tilts up slowly with minimal amplitude.",
+   "refs_src": "text",
+   "loc": "内 · 顾氏集团会议室 · 上午",
+   "sec": "SC001",
+   "scene": "会议室",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E14_S10",
+   "refs": [
+    "顾北辰",
+    "会议室"
+   ],
+   "len": 120,
+   "frame": "全景——七个人陆续起身离开，门关上，只剩她站在长桌旁，慢慢坐下去",
+   "motion": "镜头缓慢升起，幅度约画幅百分之五。",
+   "line": "顾北辰：散会",
+   "motion_en": "The camera pedestals up slowly with small amplitude. The camera pedestals up slowly with small amplitude.",
+   "refs_src": "speaker+scene",
+   "loc": "内 · 顾氏集团会议室 · 上午",
+   "sec": "SC001",
+   "scene": "会议室",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E14_S11",
+   "refs": [
+    "苏念念",
+    "玄关"
+   ],
+   "len": 120,
+   "frame": "中景——玄关，她手机弹出一条推送，屏幕亮起",
+   "motion": "镜头缓慢横移，幅度约画幅百分之五。",
+   "line": "",
+   "motion_en": "The camera trucks sideways slowly with small amplitude. The camera trucks sideways slowly with small amplitude.",
+   "refs_src": "script",
+   "loc": "内 · 顾宅玄关 · 下午",
+   "sec": "SC002",
+   "scene": "玄关",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E14_S12",
+   "refs": [
+    "顾夫人",
+    "玄关"
+   ],
+   "len": 120,
+   "frame": "近景——她抓起外套要出门，顾夫人站在门口挡住她",
+   "motion": "镜头轻微环绕，幅度约画幅百分之五。",
+   "line": "顾夫人：你要去，就是把他架在火上",
+   "motion_en": "The camera arcs slowly through about five degrees. The camera arcs slowly through about five degrees.",
+   "refs_src": "text",
+   "loc": "内 · 顾宅玄关 · 下午",
+   "sec": "SC002",
+   "scene": "玄关",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E14_S13",
+   "refs": [
+    "苏念念",
+    "玄关"
+   ],
+   "len": 120,
+   "frame": "近景——苏念念没有退",
+   "motion": "镜头缓慢横移半掌，幅度约画幅百分之五。",
+   "line": "苏念念：那我不去，他就一个人站在那儿。顾夫人：你知道他会输吗",
+   "motion_en": "The camera trucks sideways slowly by half a palm. The camera trucks sideways slowly by half a palm.",
+   "refs_src": "text",
+   "loc": "内 · 顾宅玄关 · 下午",
+   "sec": "SC002",
+   "scene": "玄关",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E14_S14",
+   "refs": [
+    "顾夫人",
+    "玄关"
+   ],
+   "len": 120,
+   "frame": "近景——她绕过顾夫人，推开门",
+   "motion": "镜头轻微环绕，幅度约画幅百分之五。",
+   "line": "苏念念：我知道他会为了我输",
+   "motion_en": "The camera arcs slowly through about five degrees. The camera arcs slowly through about five degrees.",
+   "refs_src": "text",
+   "loc": "内 · 顾宅玄关 · 下午",
+   "sec": "SC002",
+   "scene": "玄关",
+   "plan": "P01/F01"
+  }
+ ]
+}

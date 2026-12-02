@@ -1,0 +1,205 @@
+{
+ "episode": "E08",
+ "source": "auto_from_shots",
+ "at": "2026-12-01 17:11:24",
+ "shots": [
+  {
+   "name": "E08_S01",
+   "refs": [
+    "顾北辰",
+    "农场"
+   ],
+   "len": 120,
+   "frame": "全景——花海从车门一直铺到湖边，顾北辰穿灰色卫衣下车",
+   "motion": "镜头缓慢升起，幅度约画幅百分之五。",
+   "line": "苏念念：你今天不穿西装",
+   "motion_en": "The camera pedestals up slowly with small amplitude. The camera pedestals up slowly with small amplitude.",
+   "refs_src": "text",
+   "loc": "外 · 南郊农场 · 上午",
+   "sec": "SC001",
+   "scene": "农场",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E08_S02",
+   "refs": [
+    "顾北辰",
+    "农场"
+   ],
+   "len": 120,
+   "frame": "近景——他把车钥匙放进兜里",
+   "motion": "镜头极缓推近，幅度约画幅百分之五。",
+   "line": "顾北辰：来农场穿西装，是给人拍照用的。苏念念：穿卫衣也挺帅",
+   "motion_en": "The camera pushes in very slowly with minimal amplitude. The camera pushes in very slowly with minimal amplitude.",
+   "refs_src": "speaker",
+   "loc": "外 · 南郊农场 · 上午",
+   "sec": "SC001",
+   "scene": "农场",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E08_S03",
+   "refs": [
+    "顾北辰",
+    "农场"
+   ],
+   "len": 120,
+   "frame": "中景——他回头",
+   "motion": "镜头缓慢后拉，幅度约画幅百分之五。",
+   "line": "顾北辰：什么。苏念念：我说花好看！",
+   "motion_en": "The camera pulls back slowly with small amplitude. The camera pulls back slowly with small amplitude.",
+   "refs_src": "speaker",
+   "loc": "外 · 南郊农场 · 上午",
+   "sec": "SC001",
+   "scene": "农场",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E08_S04",
+   "refs": [
+    "顾北辰"
+   ],
+   "len": 120,
+   "frame": "中景——她蹲在围栏前，把手伸向一只白羊驼",
+   "motion": "镜头缓慢横移，幅度约画幅百分之五。",
+   "line": "顾北辰：别——",
+   "motion_en": "The camera trucks sideways slowly with small amplitude. The camera trucks sideways slowly with small amplitude.",
+   "refs_src": "speaker",
+   "loc": "外 · 羊驼馆 · 上午",
+   "sec": "SC002",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E08_S05",
+   "refs": [
+    "苏念念"
+   ],
+   "len": 120,
+   "frame": "特写——羊驼脖子一伸，一口口水喷在她袖子上",
+   "motion": "镜头轻微手持漂移，幅度约画幅百分之五。",
+   "line": "苏念念：啊！",
+   "motion_en": "Handheld micro-drift, almost imperceptible. Handheld micro-drift, almost imperceptible.",
+   "refs_src": "speaker",
+   "loc": "外 · 羊驼馆 · 上午",
+   "sec": "SC002",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E08_S06",
+   "refs": [
+    "苏念念"
+   ],
+   "len": 120,
+   "frame": "近景——他抽了纸巾蹲下来擦她的袖子，擦到最后自己先笑了",
+   "motion": "镜头轻微环绕，幅度约画幅百分之五。",
+   "line": "苏念念：你还笑。顾北辰：它是在跟你打招呼",
+   "motion_en": "The camera arcs slowly through about five degrees. The camera arcs slowly through about five degrees.",
+   "refs_src": "speaker",
+   "loc": "外 · 羊驼馆 · 上午",
+   "sec": "SC002",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E08_S07",
+   "refs": [
+    "苏念念",
+    "农场"
+   ],
+   "len": 120,
+   "frame": "中景——她把手机塞给他，站进花里，把下巴抬起来",
+   "motion": "镜头沿轴线缓慢环绕，幅度约画幅百分之五。",
+   "line": "苏念念：把花和我一起拍进去",
+   "motion_en": "The camera arcs slowly around the axis through about eight degrees. The camera arcs slowly around the axis through about eight degrees.",
+   "refs_src": "speaker+scene",
+   "loc": "外 · 农场花海 · 午后",
+   "sec": "SC003",
+   "scene": "农场",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E08_S08",
+   "refs": [
+    "苏念念",
+    "农场"
+   ],
+   "len": 120,
+   "frame": "近景——他退半步，蹲下，又站起来挪了挪，连拍七八张",
+   "motion": "镜头极缓推近，幅度约画幅百分之五。",
+   "line": "",
+   "motion_en": "The camera pushes in very slowly with minimal amplitude. The camera pushes in very slowly with minimal amplitude.",
+   "refs_src": "script+scene",
+   "loc": "外 · 农场花海 · 午后",
+   "sec": "SC003",
+   "scene": "农场",
+   "plan": "P04/F04"
+  },
+  {
+   "name": "E08_S09",
+   "refs": [
+    "苏念念",
+    "农场"
+   ],
+   "len": 120,
+   "frame": "特写——照片里的她站在花中，太阳落在肩上",
+   "motion": "镜头轻微手持漂移，幅度约画幅百分之五。",
+   "line": "苏念念：你研究过拍照？ 顾北辰：研究过",
+   "motion_en": "Handheld micro-drift, almost imperceptible. Handheld micro-drift, almost imperceptible.",
+   "refs_src": "speaker+scene",
+   "loc": "外 · 农场花海 · 午后",
+   "sec": "SC003",
+   "scene": "农场",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E08_S10",
+   "refs": [
+    "顾北辰",
+    "农场"
+   ],
+   "len": 120,
+   "frame": "近景——她抬头看他，他还举着手机，没放下",
+   "motion": "镜头缓慢横移半掌，幅度约画幅百分之五。",
+   "line": "",
+   "motion_en": "The camera trucks sideways slowly by half a palm. The camera trucks sideways slowly by half a palm.",
+   "refs_src": "script+scene",
+   "loc": "外 · 农场花海 · 午后",
+   "sec": "SC003",
+   "scene": "农场",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E08_S11",
+   "refs": [
+    "顾北辰",
+    "农场"
+   ],
+   "len": 120,
+   "frame": "中景——车门口，他背过身接电话，声音压得很低",
+   "motion": "镜头缓慢横移，幅度约画幅百分之五。",
+   "line": "顾北辰：压住",
+   "motion_en": "The camera trucks sideways slowly with small amplitude. The camera trucks sideways slowly with small amplitude.",
+   "refs_src": "speaker",
+   "loc": "外 · 农场门口 · 傍晚",
+   "sec": "SC004",
+   "scene": "农场",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E08_S12",
+   "refs": [
+    "顾北辰",
+    "农场"
+   ],
+   "len": 120,
+   "frame": "特写——她上车时，花丛后有个镜头反光闪了一下",
+   "motion": "镜头缓慢上摇，幅度约画幅百分之五。",
+   "line": "顾北辰：小事",
+   "motion_en": "The camera tilts up slowly with minimal amplitude. The camera tilts up slowly with minimal amplitude.",
+   "refs_src": "speaker+scene",
+   "loc": "外 · 农场门口 · 傍晚",
+   "sec": "SC004",
+   "scene": "农场",
+   "plan": "P01/F01"
+  }
+ ]
+}

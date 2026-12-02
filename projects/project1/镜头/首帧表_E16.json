@@ -1,0 +1,209 @@
+{
+ "episode": "E16",
+ "source": "auto_from_shots",
+ "at": "2026-12-01 17:11:24",
+ "shots": [
+  {
+   "name": "E16_S01",
+   "refs": [
+    "别墅客厅"
+   ],
+   "len": 120,
+   "frame": "全景——车停在一栋白色小楼前，院子里只亮着一盏灯",
+   "motion": "镜头缓慢升起，幅度约画幅百分之五。",
+   "line": "",
+   "motion_en": "The camera pedestals up slowly with small amplitude. The camera pedestals up slowly with small amplitude.",
+   "refs_src": "+scene",
+   "loc": "外 · 南郊别墅 · 傍晚",
+   "sec": "SC001",
+   "scene": "别墅客厅",
+   "plan": "P04/F04"
+  },
+  {
+   "name": "E16_S02",
+   "refs": [
+    "苏念念",
+    "玄关"
+   ],
+   "len": 120,
+   "frame": "近景——她站在门口，不敢进",
+   "motion": "镜头极缓推近，幅度约画幅百分之五。",
+   "line": "苏念念：这是谁的房子。顾北辰：上个月买的",
+   "motion_en": "The camera pushes in very slowly with minimal amplitude. The camera pushes in very slowly with minimal amplitude.",
+   "refs_src": "speaker",
+   "loc": "外 · 南郊别墅 · 傍晚",
+   "sec": "SC001",
+   "scene": "玄关",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E16_S03",
+   "refs": [
+    "顾北辰",
+    "别墅客厅"
+   ],
+   "len": 120,
+   "frame": "特写——他把钥匙放进她手心",
+   "motion": "镜头轻微手持漂移，幅度约画幅百分之五。",
+   "line": "顾北辰：以后只有我们两个人",
+   "motion_en": "Handheld micro-drift, almost imperceptible. Handheld micro-drift, almost imperceptible.",
+   "refs_src": "speaker+scene",
+   "loc": "外 · 南郊别墅 · 傍晚",
+   "sec": "SC001",
+   "scene": "别墅客厅",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E16_S04",
+   "refs": [
+    "别墅客厅"
+   ],
+   "len": 120,
+   "frame": "中景——餐桌上一支蜡烛，窗外能看到整片星",
+   "motion": "镜头沿轴线缓慢环绕，幅度约画幅百分之五。",
+   "line": "",
+   "motion_en": "The camera arcs slowly around the axis through about eight degrees. The camera arcs slowly around the axis through about eight degrees.",
+   "refs_src": "+scene",
+   "loc": "内 · 别墅客厅 · 夜",
+   "sec": "SC002",
+   "scene": "别墅客厅",
+   "plan": "P04/F04"
+  },
+  {
+   "name": "E16_S05",
+   "refs": [
+    "顾北辰",
+    "别墅客厅"
+   ],
+   "len": 120,
+   "frame": "近景——他给她倒酒，倒到一半放下瓶子",
+   "motion": "镜头极缓推近，幅度约画幅百分之五。",
+   "line": "顾北辰：念念，我之前对你很冷淡",
+   "motion_en": "The camera pushes in very slowly with minimal amplitude. The camera pushes in very slowly with minimal amplitude.",
+   "refs_src": "speaker+scene",
+   "loc": "内 · 别墅客厅 · 夜",
+   "sec": "SC002",
+   "scene": "别墅客厅",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E16_S06",
+   "refs": [
+    "苏念念",
+    "别墅客厅"
+   ],
+   "len": 120,
+   "frame": "近景——她握着杯子",
+   "motion": "镜头轻微环绕，幅度约画幅百分之五。",
+   "line": "苏念念：那你现在会了吗。顾北辰：在学",
+   "motion_en": "The camera arcs slowly through about five degrees. The camera arcs slowly through about five degrees.",
+   "refs_src": "speaker+scene",
+   "loc": "内 · 别墅客厅 · 夜",
+   "sec": "SC002",
+   "scene": "别墅客厅",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E16_S07",
+   "refs": [
+    "顾北辰",
+    "别墅客厅"
+   ],
+   "len": 120,
+   "frame": "特写——他从口袋里拿出一个盒子，打开，里面是一枚素圈戒指",
+   "motion": "镜头极缓推近，幅度约画幅百分之五。",
+   "line": "顾北辰：协议上的那枚戒指，是条款",
+   "motion_en": "The camera pushes in very slowly with minimal amplitude. The camera pushes in very slowly with minimal amplitude.",
+   "refs_src": "speaker+scene",
+   "loc": "内 · 别墅客厅 · 夜",
+   "sec": "SC002",
+   "scene": "别墅客厅",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E16_S08",
+   "refs": [
+    "苏念念",
+    "别墅客厅"
+   ],
+   "len": 120,
+   "frame": "近景——她眼睛发热",
+   "motion": "镜头轻微环绕，幅度约画幅百分之五。",
+   "line": "苏念念：顾北辰。顾北辰：我想和你过一辈子",
+   "motion_en": "The camera arcs slowly through about five degrees. The camera arcs slowly through about five degrees.",
+   "refs_src": "speaker+scene",
+   "loc": "内 · 别墅客厅 · 夜",
+   "sec": "SC002",
+   "scene": "别墅客厅",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E16_S09",
+   "refs": [
+    "苏念念",
+    "别墅客厅"
+   ],
+   "len": 120,
+   "frame": "特写——她伸出手，让他把戒指套上",
+   "motion": "镜头缓慢上摇，幅度约画幅百分之五。",
+   "line": "苏念念：我愿意",
+   "motion_en": "The camera tilts up slowly with minimal amplitude. The camera tilts up slowly with minimal amplitude.",
+   "refs_src": "speaker+scene",
+   "loc": "内 · 别墅客厅 · 夜",
+   "sec": "SC002",
+   "scene": "别墅客厅",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E16_S10",
+   "refs": [
+    "顾北辰",
+    "别墅客厅"
+   ],
+   "len": 120,
+   "frame": "近景——他清了清嗓子，坐直了一点",
+   "motion": "镜头缓慢横移半掌，幅度约画幅百分之五。",
+   "line": "顾北辰：楼上有个房间，落地窗",
+   "motion_en": "The camera trucks sideways slowly by half a palm. The camera trucks sideways slowly by half a palm.",
+   "refs_src": "speaker+scene",
+   "loc": "内 · 别墅客厅 · 夜",
+   "sec": "SC002",
+   "scene": "别墅客厅",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E16_S11",
+   "refs": [
+    "苏念念",
+    "别墅客厅"
+   ],
+   "len": 120,
+   "frame": "近景——她抬头",
+   "motion": "镜头极缓推近，幅度约画幅百分之五。",
+   "line": "苏念念：你早就留了？ 顾北辰：装修就留了",
+   "motion_en": "The camera pushes in very slowly with minimal amplitude. The camera pushes in very slowly with minimal amplitude.",
+   "refs_src": "speaker",
+   "loc": "内 · 别墅客厅 · 夜",
+   "sec": "SC002",
+   "scene": "别墅客厅",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E16_S12",
+   "refs": [
+    "顾夫人",
+    "别墅客厅"
+   ],
+   "len": 120,
+   "frame": "特写——他的耳朵红了；手机在桌上震动，屏幕「妈」",
+   "motion": "镜头缓慢上摇，幅度约画幅百分之五。",
+   "line": "",
+   "motion_en": "The camera tilts up slowly with minimal amplitude. The camera tilts up slowly with minimal amplitude.",
+   "refs_src": "script+scene",
+   "loc": "内 · 别墅客厅 · 夜",
+   "sec": "SC002",
+   "scene": "别墅客厅",
+   "plan": "P01/F01"
+  }
+ ]
+}

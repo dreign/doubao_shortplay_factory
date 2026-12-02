@@ -1,0 +1,11 @@
+{
+ "id": "S9",
+ "instruction_cn": "三十多岁的中国男性，声音克制、职业、干净；语速平稳，句子短，礼貌但不谄媚。",
+ "audition": "夫人，车已经备好了。",
+ "seed": 1209,
+ "accent": "普通话，标准",
+ "candidates": 2,
+ "picked": 1,
+ "reference": "参考.wav",
+ "reference_text": "夫人，车已经备好了。"
+}

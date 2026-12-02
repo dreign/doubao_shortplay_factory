@@ -1,0 +1,11 @@
+{
+ "id": "S7",
+ "instruction_cn": "七十岁左右的中国男性，声音低沉沙哑、有颗粒感；语速自然偏慢，重音落在关键词上，不拖腔。",
+ "audition": "这件事，到此为止。谁也别再提。",
+ "seed": 1207,
+ "accent": "普通话，略带老派腔",
+ "candidates": 2,
+ "picked": 1,
+ "reference": "参考.wav",
+ "reference_text": "这件事，到此为止。谁也别再提。"
+}

@@ -1,0 +1,277 @@
+{
+ "episode": "E12",
+ "source": "auto_from_shots",
+ "at": "2026-12-01 17:11:24",
+ "shots": [
+  {
+   "name": "E12_S01",
+   "refs": [
+    "客厅"
+   ],
+   "len": 120,
+   "frame": "全景——落地窗外七八支镜头隔着铁门举起来，闪光一下一下打在窗帘上",
+   "motion": "镜头缓慢升起，幅度约画幅百分之五。",
+   "line": "王姨：物业在拦，人越来越多",
+   "motion_en": "The camera pedestals up slowly with small amplitude. The camera pedestals up slowly with small amplitude.",
+   "refs_src": "+scene",
+   "loc": "内 · 顾宅客厅 · 上午",
+   "sec": "SC001",
+   "scene": "客厅",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E12_S02",
+   "refs": [
+    "苏念念",
+    "客厅"
+   ],
+   "len": 120,
+   "frame": "近景——她站在窗帘后面，不敢靠近",
+   "motion": "镜头极缓推近，幅度约画幅百分之五。",
+   "line": "苏念念：他们怎么知道我住这。王姨：夫人，您先回房",
+   "motion_en": "The camera pushes in very slowly with minimal amplitude. The camera pushes in very slowly with minimal amplitude.",
+   "refs_src": "speaker+scene",
+   "loc": "内 · 顾宅客厅 · 上午",
+   "sec": "SC001",
+   "scene": "客厅",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E12_S03",
+   "refs": [
+    "王姨",
+    "客厅"
+   ],
+   "len": 120,
+   "frame": "中景——她往门口走了两步，被王姨一把拽住手腕",
+   "motion": "镜头缓慢后拉，幅度约画幅百分之五。",
+   "line": "",
+   "motion_en": "The camera pulls back slowly with small amplitude. The camera pulls back slowly with small amplitude.",
+   "refs_src": "text",
+   "loc": "内 · 顾宅客厅 · 上午",
+   "sec": "SC001",
+   "scene": "客厅",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E12_S04",
+   "refs": [
+    "王姨",
+    "客厅"
+   ],
+   "len": 120,
+   "frame": "近景——王姨没有松手",
+   "motion": "镜头缓慢横移半掌，幅度约画幅百分之五。",
+   "line": "王姨：您出去一句话，明天就变成十个标题。苏念念：我什么都没做",
+   "motion_en": "The camera trucks sideways slowly by half a palm. The camera trucks sideways slowly by half a palm.",
+   "refs_src": "text",
+   "loc": "内 · 顾宅客厅 · 上午",
+   "sec": "SC001",
+   "scene": "客厅",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E12_S05",
+   "refs": [
+    "王姨",
+    "客厅"
+   ],
+   "len": 120,
+   "frame": "近景——王姨把窗帘又拉紧一寸",
+   "motion": "镜头极缓推近，幅度约画幅百分之五。",
+   "line": "王姨：他们不要您做什么",
+   "motion_en": "The camera pushes in very slowly with minimal amplitude. The camera pushes in very slowly with minimal amplitude.",
+   "refs_src": "text",
+   "loc": "内 · 顾宅客厅 · 上午",
+   "sec": "SC001",
+   "scene": "客厅",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E12_S06",
+   "refs": [
+    "顾北辰",
+    "客厅"
+   ],
+   "len": 120,
+   "frame": "全景——铁门外快门声更密，顾北辰从车上下来，径直走到门内侧，转过身",
+   "motion": "镜头缓慢横移，幅度约画幅百分之五。",
+   "line": "顾北辰：拍我",
+   "motion_en": "The camera trucks sideways slowly with small amplitude. The camera trucks sideways slowly with small amplitude.",
+   "refs_src": "text",
+   "loc": "内 · 顾宅客厅 · 中午",
+   "sec": "SC002",
+   "scene": "客厅",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E12_S07",
+   "refs": [
+    "顾北辰",
+    "客厅"
+   ],
+   "len": 120,
+   "frame": "近景——他站着不动，任闪光灯打在脸上",
+   "motion": "镜头缓慢横移半掌，幅度约画幅百分之五。",
+   "line": "顾北辰：她今天不出门",
+   "motion_en": "The camera trucks sideways slowly by half a palm. The camera trucks sideways slowly by half a palm.",
+   "refs_src": "speaker+scene",
+   "loc": "内 · 顾宅客厅 · 中午",
+   "sec": "SC002",
+   "scene": "客厅",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E12_S08",
+   "refs": [
+    "苏念念",
+    "客厅"
+   ],
+   "len": 120,
+   "frame": "特写——二楼窗帘后，她把手从帘子上放下来",
+   "motion": "镜头轻微手持漂移，幅度约画幅百分之五。",
+   "line": "",
+   "motion_en": "Handheld micro-drift, almost imperceptible. Handheld micro-drift, almost imperceptible.",
+   "refs_src": "script+scene",
+   "loc": "内 · 顾宅客厅 · 中午",
+   "sec": "SC002",
+   "scene": "客厅",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E12_S09",
+   "refs": [
+    "顾北辰",
+    "书房"
+   ],
+   "len": 120,
+   "frame": "中景——书房，公关负责人站在桌前推过一份方案；门虚掩，她端着水在门外",
+   "motion": "镜头缓慢后拉，幅度约画幅百分之五。",
+   "line": "",
+   "motion_en": "The camera pulls back slowly with small amplitude. The camera pulls back slowly with small amplitude.",
+   "refs_src": "script",
+   "loc": "内 · 顾宅书房 · 午后",
+   "sec": "SC003",
+   "scene": "书房",
+   "plan": "P04/F04"
+  },
+  {
+   "name": "E12_S10",
+   "refs": [
+    "书房"
+   ],
+   "len": 120,
+   "frame": "近景——门里安静了几秒",
+   "motion": "镜头缓慢横移半掌，幅度约画幅百分之五。",
+   "line": "顾北辰：还有别的方案吗",
+   "motion_en": "The camera trucks sideways slowly by half a palm. The camera trucks sideways slowly by half a palm.",
+   "refs_src": "+scene",
+   "loc": "内 · 顾宅书房 · 午后",
+   "sec": "SC003",
+   "scene": "书房",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E12_S11",
+   "refs": [
+    "顾北辰",
+    "书房"
+   ],
+   "len": 120,
+   "frame": "特写——她杯壁上的水珠滑到手指上",
+   "motion": "镜头轻微手持漂移，幅度约画幅百分之五。",
+   "line": "顾北辰：按第二个办",
+   "motion_en": "Handheld micro-drift, almost imperceptible. Handheld micro-drift, almost imperceptible.",
+   "refs_src": "speaker+scene",
+   "loc": "内 · 顾宅书房 · 午后",
+   "sec": "SC003",
+   "scene": "书房",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E12_S12",
+   "refs": [
+    "顾北辰",
+    "主卧"
+   ],
+   "len": 120,
+   "frame": "中景——主卧，她把行李箱从衣帽间拖出来，一件一件往里放",
+   "motion": "镜头缓慢后拉，幅度约画幅百分之五。",
+   "line": "",
+   "motion_en": "The camera pulls back slowly with small amplitude. The camera pulls back slowly with small amplitude.",
+   "refs_src": "script",
+   "loc": "内 · 主卧 · 傍晚",
+   "sec": "SC004",
+   "scene": "主卧",
+   "plan": "P04/F04"
+  },
+  {
+   "name": "E12_S13",
+   "refs": [
+    "顾北辰",
+    "主卧"
+   ],
+   "len": 120,
+   "frame": "近景——她拿出他送的那条裙子，叠好，放回柜子",
+   "motion": "镜头缓慢横移半掌，幅度约画幅百分之五。",
+   "line": "",
+   "motion_en": "The camera trucks sideways slowly by half a palm. The camera trucks sideways slowly by half a palm.",
+   "refs_src": "script+scene",
+   "loc": "内 · 主卧 · 傍晚",
+   "sec": "SC004",
+   "scene": "主卧",
+   "plan": "P04/F04"
+  },
+  {
+   "name": "E12_S14",
+   "refs": [
+    "顾北辰",
+    "主卧"
+   ],
+   "len": 120,
+   "frame": "近景——房门开了，他站在门口，看着地上的箱子",
+   "motion": "镜头轻微环绕，幅度约画幅百分之五。",
+   "line": "顾北辰：你要去哪。苏念念：回南州",
+   "motion_en": "The camera arcs slowly through about five degrees. The camera arcs slowly through about five degrees.",
+   "refs_src": "speaker",
+   "loc": "内 · 主卧 · 傍晚",
+   "sec": "SC004",
+   "scene": "主卧",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E12_S15",
+   "refs": [
+    "顾北辰",
+    "主卧"
+   ],
+   "len": 120,
+   "frame": "近景——他走进来，把箱子合上，按在床边",
+   "motion": "镜头缓慢横移半掌，幅度约画幅百分之五。",
+   "line": "顾北辰：谁让你走的",
+   "motion_en": "The camera trucks sideways slowly by half a palm. The camera trucks sideways slowly by half a palm.",
+   "refs_src": "speaker+scene",
+   "loc": "内 · 主卧 · 傍晚",
+   "sec": "SC004",
+   "scene": "主卧",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E12_S16",
+   "refs": [
+    "苏念念",
+    "主卧"
+   ],
+   "len": 120,
+   "frame": "近景——她终于抬头",
+   "motion": "镜头轻微环绕，幅度约画幅百分之五。",
+   "line": "苏念念：网上说的是我。顾北辰：网上说的是我妻子",
+   "motion_en": "The camera arcs slowly through about five degrees. The camera arcs slowly through about five degrees.",
+   "refs_src": "speaker+scene",
+   "loc": "内 · 主卧 · 傍晚",
+   "sec": "SC004",
+   "scene": "主卧",
+   "plan": "P01/F01"
+  }
+ ]
+}

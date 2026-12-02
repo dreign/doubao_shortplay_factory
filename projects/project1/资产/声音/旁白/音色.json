@@ -1,0 +1,11 @@
+{
+ "id": "S10",
+ "instruction_cn": "中性旁白，低沉平稳，客观克制；语速均匀自然，不做戏剧化处理。",
+ "audition": "那天之后，苏念念再没回过头。",
+ "seed": 1210,
+ "accent": "普通话，标准",
+ "candidates": 1,
+ "picked": 1,
+ "reference": "参考.wav",
+ "reference_text": "那天之后，苏念念再没回过头。"
+}

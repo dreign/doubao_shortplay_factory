@@ -1,0 +1,257 @@
+{
+ "episode": "E18",
+ "source": "auto_from_shots",
+ "at": "2026-12-01 17:11:24",
+ "shots": [
+  {
+   "name": "E18_S01",
+   "refs": [
+    "画室"
+   ],
+   "len": 120,
+   "frame": "全景——墙上挂满画，最中间那幅是一个男人坐在餐桌前的侧影，门牌写着「念念画室」",
+   "motion": "镜头缓慢升起，幅度约画幅百分之五。",
+   "line": "",
+   "motion_en": "The camera pedestals up slowly with small amplitude. The camera pedestals up slowly with small amplitude.",
+   "loc": "内 · 念念画室 · 上午",
+   "sec": "SC001",
+   "scene": "画室",
+   "plan": "P04/F04"
+  },
+  {
+   "name": "E18_S02",
+   "refs": [
+    "画室"
+   ],
+   "len": 120,
+   "frame": "中景——一个小女孩抱着一盒蜡笔跑过来，把画纸举高",
+   "motion": "镜头缓慢横移，幅度约画幅百分之五。",
+   "line": "",
+   "motion_en": "The camera trucks sideways slowly with small amplitude. The camera trucks sideways slowly with small amplitude.",
+   "refs_src": "+scene",
+   "loc": "内 · 念念画室 · 上午",
+   "sec": "SC001",
+   "scene": "画室",
+   "plan": "P04/F04"
+  },
+  {
+   "name": "E18_S03",
+   "refs": [
+    "苏念念",
+    "画室"
+   ],
+   "len": 120,
+   "frame": "近景——她蹲下来接过蜡笔，在纸上画了两个小人，一大一小",
+   "motion": "镜头轻微环绕，幅度约画幅百分之五。",
+   "line": "",
+   "motion_en": "The camera arcs slowly through about five degrees. The camera arcs slowly through about five degrees.",
+   "refs_src": "script+scene",
+   "loc": "内 · 念念画室 · 上午",
+   "sec": "SC001",
+   "scene": "画室",
+   "plan": "P04/F04"
+  },
+  {
+   "name": "E18_S04",
+   "refs": [
+    "顶层餐厅"
+   ],
+   "len": 120,
+   "frame": "全景——顶层餐厅，整层只开了一桌，窗外是南州的灯",
+   "motion": "镜头缓慢升起，幅度约画幅百分之五。",
+   "line": "",
+   "motion_en": "The camera pedestals up slowly with small amplitude. The camera pedestals up slowly with small amplitude.",
+   "loc": "内 · 南州顶层餐厅 · 夜",
+   "sec": "SC002",
+   "scene": "顶层餐厅",
+   "plan": "P04/F04"
+  },
+  {
+   "name": "E18_S05",
+   "refs": [
+    "顾北辰",
+    "顶层餐厅"
+   ],
+   "len": 120,
+   "frame": "近景——他把一个小盒子推过来，她打开",
+   "motion": "镜头极缓推近，幅度约画幅百分之五。",
+   "line": "",
+   "motion_en": "The camera pushes in very slowly with minimal amplitude. The camera pushes in very slowly with minimal amplitude.",
+   "refs_src": "script+scene",
+   "loc": "内 · 南州顶层餐厅 · 夜",
+   "sec": "SC002",
+   "scene": "顶层餐厅",
+   "plan": "P04/F04"
+  },
+  {
+   "name": "E18_S06",
+   "refs": [
+    "顶层餐厅"
+   ],
+   "len": 120,
+   "frame": "特写——戒圈内侧刻着一行小字",
+   "motion": "镜头缓慢上摇，幅度约画幅百分之五。",
+   "line": "",
+   "motion_en": "The camera tilts up slowly with minimal amplitude. The camera tilts up slowly with minimal amplitude.",
+   "refs_src": "+scene",
+   "loc": "内 · 南州顶层餐厅 · 夜",
+   "sec": "SC002",
+   "scene": "顶层餐厅",
+   "plan": "P04/F04"
+  },
+  {
+   "name": "E18_S07",
+   "refs": [
+    "苏念念",
+    "顶层餐厅"
+   ],
+   "len": 120,
+   "frame": "近景——她抬头",
+   "motion": "镜头缓慢横移半掌，幅度约画幅百分之五。",
+   "line": "苏念念：你还记得五年前。顾北辰：我记得那天你捏着结婚证，手一直在抖",
+   "motion_en": "The camera trucks sideways slowly by half a palm. The camera trucks sideways slowly by half a palm.",
+   "refs_src": "speaker",
+   "loc": "内 · 南州顶层餐厅 · 夜",
+   "sec": "SC002",
+   "scene": "顶层餐厅",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E18_S08",
+   "refs": [
+    "苏念念",
+    "顶层餐厅"
+   ],
+   "len": 120,
+   "frame": "近景——她把手伸过去",
+   "motion": "镜头轻微环绕，幅度约画幅百分之五。",
+   "line": "苏念念：我现在也抖",
+   "motion_en": "The camera arcs slowly through about five degrees. The camera arcs slowly through about five degrees.",
+   "refs_src": "speaker",
+   "loc": "内 · 南州顶层餐厅 · 夜",
+   "sec": "SC002",
+   "scene": "顶层餐厅",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E18_S09",
+   "refs": [
+    "顾北辰",
+    "顶层餐厅"
+   ],
+   "len": 120,
+   "frame": "特写——他握住她的手，把戒指套上去",
+   "motion": "镜头缓慢上摇，幅度约画幅百分之五。",
+   "line": "顾北辰：苏念念，我爱你",
+   "motion_en": "The camera tilts up slowly with minimal amplitude. The camera tilts up slowly with minimal amplitude.",
+   "refs_src": "speaker+scene",
+   "loc": "内 · 南州顶层餐厅 · 夜",
+   "sec": "SC002",
+   "scene": "顶层餐厅",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E18_S10",
+   "refs": [
+    "苏念念",
+    "顶层餐厅"
+   ],
+   "len": 120,
+   "frame": "近景——她收回手，看着无名指",
+   "motion": "镜头缓慢横移半掌，幅度约画幅百分之五。",
+   "line": "苏念念：我也爱你",
+   "motion_en": "The camera trucks sideways slowly by half a palm. The camera trucks sideways slowly by half a palm.",
+   "refs_src": "speaker",
+   "loc": "内 · 南州顶层餐厅 · 夜",
+   "sec": "SC002",
+   "scene": "顶层餐厅",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E18_S11",
+   "refs": [
+    "小美",
+    "顶层餐厅"
+   ],
+   "len": 120,
+   "frame": "近景——手机在桌上震，屏幕「小美」",
+   "motion": "镜头极缓推近，幅度约画幅百分之五。",
+   "line": "小美：念念！你老公又上热搜了！他投了一个亿，帮助家暴受害者！",
+   "motion_en": "The camera pushes in very slowly with minimal amplitude. The camera pushes in very slowly with minimal amplitude.",
+   "refs_src": "text",
+   "loc": "内 · 南州顶层餐厅 · 夜",
+   "sec": "SC002",
+   "scene": "顶层餐厅",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E18_S12",
+   "refs": [
+    "苏念念",
+    "小美",
+    "顶层餐厅"
+   ],
+   "len": 120,
+   "frame": "近景——她看向对面",
+   "motion": "镜头轻微环绕，幅度约画幅百分之五。",
+   "line": "苏念念：真的？ 顾北辰：你上次朋友圈说，你有个朋友被家暴",
+   "motion_en": "The camera arcs slowly through about five degrees. The camera arcs slowly through about five degrees.",
+   "refs_src": "two+scene",
+   "loc": "内 · 南州顶层餐厅 · 夜",
+   "sec": "SC002",
+   "scene": "顶层餐厅",
+   "plan": "P02/F02"
+  },
+  {
+   "name": "E18_S13",
+   "refs": [
+    "苏念念",
+    "顶层餐厅"
+   ],
+   "len": 120,
+   "frame": "近景——她放下手机",
+   "motion": "镜头缓慢横移半掌，幅度约画幅百分之五。",
+   "line": "苏念念：你怎么不早说。顾北辰：想给你个惊喜",
+   "motion_en": "The camera trucks sideways slowly by half a palm. The camera trucks sideways slowly by half a palm.",
+   "refs_src": "speaker+scene",
+   "loc": "内 · 南州顶层餐厅 · 夜",
+   "sec": "SC002",
+   "scene": "顶层餐厅",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E18_S14",
+   "refs": [
+    "苏念念",
+    "顶层餐厅"
+   ],
+   "len": 120,
+   "frame": "中景——她站起来，绕过桌子，扑进他怀里",
+   "motion": "镜头缓慢横移，幅度约画幅百分之五。",
+   "line": "苏念念：顾北辰，我越来越爱你了。顾北辰：我也是",
+   "motion_en": "The camera trucks sideways slowly with small amplitude. The camera trucks sideways slowly with small amplitude.",
+   "refs_src": "speaker+scene",
+   "loc": "内 · 南州顶层餐厅 · 夜",
+   "sec": "SC002",
+   "scene": "顶层餐厅",
+   "plan": "P01/F01"
+  },
+  {
+   "name": "E18_S15",
+   "refs": [
+    "小美",
+    "顶层餐厅"
+   ],
+   "len": 120,
+   "frame": "近景——窗外灯火连成一片，她的侧脸贴在窗前",
+   "motion": "镜头轻微环绕，幅度约画幅百分之五。",
+   "line": "",
+   "motion_en": "The camera arcs slowly through about five degrees. The camera arcs slowly through about five degrees.",
+   "refs_src": "prev",
+   "loc": "内 · 南州顶层餐厅 · 夜",
+   "sec": "SC002",
+   "scene": "顶层餐厅",
+   "plan": "P01/F01"
+  }
+ ]
+}
