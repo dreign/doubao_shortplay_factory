@@ -2,13 +2,13 @@
  "ep": "EP026",
  "doc": "剧本",
  "title": "你值得",
- "score": 55.5,
+ "score": 50.5,
  "grade": "D",
  "structure": {
   "scenes": 1,
   "shots": 16,
   "est_sec": 49.8,
-  "target_sec": 75.0,
+  "target_sec": 120.0,
   "dialogue_lines": 30,
   "dialogue_chars": 228,
   "action_chars": 0,
@@ -182,7 +182,7 @@
    "kind": "shot",
    "scene": "EP026-SC001",
    "shot": "S15",
-   "desc": "近景：陈知白愣了两秒，然后大笑起来。",
+   "desc": "近景：陈知白愣了半晌，然后大笑起来。",
    "sec": 2.0,
    "at": 46.0,
    "clock": 21,
@@ -311,12 +311,19 @@
    "line": 0,
    "msg": "最长 37 行没有爽点，节奏可能塌",
    "fix": "在空档处加一个信息差或小反转"
+  },
+  {
+   "level": "info",
+   "cat": "节奏",
+   "line": 0,
+   "msg": "估算 50s，明显短于目标 120s",
+   "fix": "补一场信息场或把关键反应拉长"
   }
  ],
  "counts": {
   "error": 0,
   "warn": 2,
-  "info": 1
+  "info": 2
  },
  "line_count": 82
 }

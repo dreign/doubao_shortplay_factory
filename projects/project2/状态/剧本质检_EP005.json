@@ -2,16 +2,16 @@
  "ep": "EP005",
  "doc": "剧本",
  "title": "美人刀",
- "score": 58.0,
+ "score": 46.5,
  "grade": "D",
  "structure": {
   "scenes": 1,
   "shots": 16,
-  "est_sec": 56.2,
-  "target_sec": 75.0,
+  "est_sec": 56.4,
+  "target_sec": 120.0,
   "dialogue_lines": 28,
   "dialogue_chars": 244,
-  "action_chars": 37,
+  "action_chars": 38,
   "open_hook": {
    "strength": "none",
    "hit": "",
@@ -95,7 +95,7 @@
    "scene": "EP005-SC001",
    "shot": "S07",
    "desc": "特写：陈知白端起酒杯，闻了闻，放下。",
-   "sec": 5.3,
+   "sec": 5.5,
    "at": 16.1,
    "clock": 21,
    "time": "夜",
@@ -107,7 +107,7 @@
    "shot": "S08",
    "desc": "中景：陈知白转向沈照夜，手指在桌面轻叩。",
    "sec": 2.8,
-   "at": 21.4,
+   "at": 21.6,
    "clock": 21,
    "time": "夜",
    "line": 38
@@ -118,7 +118,7 @@
    "shot": "S09",
    "desc": "近景：沈照夜启唇，烛光在她睫毛上跳。",
    "sec": 3.6,
-   "at": 24.2,
+   "at": 24.4,
    "clock": 21,
    "time": "夜",
    "line": 44
@@ -129,7 +129,7 @@
    "shot": "S10",
    "desc": "特写：陈知白的手指忽然停住。",
    "sec": 8.2,
-   "at": 27.8,
+   "at": 28.0,
    "clock": 21,
    "time": "夜",
    "line": 48
@@ -140,7 +140,7 @@
    "shot": "S11",
    "desc": "近景：他低下头，假装饮酒，喉结动了一下。",
    "sec": 3.7,
-   "at": 36.0,
+   "at": 36.2,
    "clock": 21,
    "time": "夜",
    "line": 53
@@ -151,7 +151,7 @@
    "shot": "S12",
    "desc": "特写：沈照夜的指尖，断了半拍。",
    "sec": 4.4,
-   "at": 39.7,
+   "at": 39.9,
    "clock": 21,
    "time": "夜",
    "line": 60
@@ -162,7 +162,7 @@
    "shot": "S13",
    "desc": "近景：他抬眼，目光像刀。",
    "sec": 3.0,
-   "at": 44.1,
+   "at": 44.3,
    "clock": 21,
    "time": "夜",
    "line": 67
@@ -173,7 +173,7 @@
    "shot": "S14",
    "desc": "中景：沈照夜垂下眼，长睫遮住情绪。周德海在一旁擦汗，手帕都湿透了。",
    "sec": 1.5,
-   "at": 47.1,
+   "at": 47.3,
    "clock": 21,
    "time": "夜",
    "line": 71
@@ -184,7 +184,7 @@
    "shot": "S15",
    "desc": "近景：陈知白起身。",
    "sec": 5.8,
-   "at": 48.6,
+   "at": 48.8,
    "clock": 21,
    "time": "夜",
    "line": 75
@@ -195,7 +195,7 @@
    "shot": "S16",
    "desc": "中景：沈照夜抬眼，与他对视。灯影在两人之间晃了一下。",
    "sec": 1.8,
-   "at": 54.4,
+   "at": 54.6,
    "clock": 21,
    "time": "夜",
    "line": 81
@@ -204,24 +204,18 @@
  "payoff": {
   "beats": [
    {
-    "type": "打脸/反击",
-    "line": 36,
-    "text": "（周德海的笑僵在脸上，像被人打了一巴掌。）",
-    "weight": 8
-   },
-   {
     "type": "反转/揭示",
     "line": 46,
     "text": "原来姹紫嫣红开遍，似这般都付与断井颓垣……",
     "weight": 6
    }
   ],
-  "types": 2,
-  "density": 14.9,
-  "max_gap_lines": 35,
+  "types": 1,
+  "density": 6.4,
+  "max_gap_lines": 45,
   "first_third": 0,
-  "last_third": 2,
-  "score": 9.0
+  "last_third": 1,
+  "score": 2.5
  },
  "foreshadow": {
   "items": [
@@ -332,21 +326,28 @@
    "level": "info",
    "cat": "爽点",
    "line": 0,
-   "msg": "爽点类型只有 2 种，密度 14.9",
+   "msg": "爽点类型只有 1 种，密度 6.4",
    "fix": "中段补一次打脸/护短/身份揭示"
   },
   {
    "level": "info",
    "cat": "爽点",
    "line": 0,
-   "msg": "最长 35 行没有爽点，节奏可能塌",
+   "msg": "最长 45 行没有爽点，节奏可能塌",
    "fix": "在空档处加一个信息差或小反转"
+  },
+  {
+   "level": "info",
+   "cat": "节奏",
+   "line": 0,
+   "msg": "估算 56s，明显短于目标 120s",
+   "fix": "补一场信息场或把关键反应拉长"
   }
  ],
  "counts": {
   "error": 0,
   "warn": 2,
-  "info": 2
+  "info": 3
  },
  "line_count": 89
 }

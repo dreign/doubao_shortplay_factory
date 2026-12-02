@@ -2,13 +2,13 @@
  "ep": "EP020",
  "doc": "剧本",
  "title": "两个骗子",
- "score": 42.5,
+ "score": 37.5,
  "grade": "D",
  "structure": {
   "scenes": 1,
   "shots": 16,
   "est_sec": 50.1,
-  "target_sec": 75.0,
+  "target_sec": 120.0,
   "dialogue_lines": 27,
   "dialogue_chars": 210,
   "action_chars": 0,
@@ -302,6 +302,13 @@
   },
   {
    "level": "info",
+   "cat": "节奏",
+   "line": 0,
+   "msg": "估算 50s，明显短于目标 120s",
+   "fix": "补一场信息场或把关键反应拉长"
+  },
+  {
+   "level": "info",
    "cat": "台词",
    "line": 35,
    "msg": "解释性台词（因为）：人物在替观众说明动机",
@@ -311,7 +318,7 @@
  "counts": {
   "error": 0,
   "warn": 3,
-  "info": 2
+  "info": 3
  },
  "line_count": 77
 }

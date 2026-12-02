@@ -2,13 +2,13 @@
  "ep": "EP009",
  "doc": "剧本",
  "title": "青天",
- "score": 60.5,
- "grade": "C",
+ "score": 55.5,
+ "grade": "D",
  "structure": {
   "scenes": 2,
   "shots": 16,
   "est_sec": 67.2,
-  "target_sec": 75.0,
+  "target_sec": 120.0,
   "dialogue_lines": 28,
   "dialogue_chars": 296,
   "action_chars": 0,
@@ -50,7 +50,7 @@
    "kind": "shot",
    "scene": "EP009-SC001",
    "shot": "S03",
-   "desc": "近景：陈知白弯腰扶他，手指碰到他额上的血印。",
+   "desc": "近景：陈知白弯腰扶他，手指碰到他额上的伤。",
    "sec": 8.0,
    "at": 4.6,
    "clock": null,
@@ -349,6 +349,13 @@
   },
   {
    "level": "info",
+   "cat": "节奏",
+   "line": 0,
+   "msg": "估算 67s，明显短于目标 120s",
+   "fix": "补一场信息场或把关键反应拉长"
+  },
+  {
+   "level": "info",
    "cat": "时间线",
    "line": 3,
    "msg": "场次「EP009-SC001」没有可识别的时间标识（上午/午后/夜…）",
@@ -379,7 +386,7 @@
  "counts": {
   "error": 0,
   "warn": 1,
-  "info": 5
+  "info": 6
  },
  "line_count": 80
 }

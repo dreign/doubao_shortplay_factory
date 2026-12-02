@@ -2,13 +2,13 @@
  "ep": "EP004",
  "doc": "剧本",
  "title": "县令跪得很快",
- "score": 51.0,
+ "score": 46.0,
  "grade": "D",
  "structure": {
   "scenes": 2,
   "shots": 16,
   "est_sec": 65.5,
-  "target_sec": 75.0,
+  "target_sec": 120.0,
   "dialogue_lines": 26,
   "dialogue_chars": 289,
   "action_chars": 14,
@@ -316,6 +316,13 @@
   },
   {
    "level": "info",
+   "cat": "节奏",
+   "line": 0,
+   "msg": "估算 66s，明显短于目标 120s",
+   "fix": "补一场信息场或把关键反应拉长"
+  },
+  {
+   "level": "info",
    "cat": "时间线",
    "line": 3,
    "msg": "场次「EP004-SC001」没有可识别的时间标识（上午/午后/夜…）",
@@ -332,7 +339,7 @@
  "counts": {
   "error": 0,
   "warn": 2,
-  "info": 4
+  "info": 5
  },
  "line_count": 87
 }

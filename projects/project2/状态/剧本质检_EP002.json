@@ -2,13 +2,13 @@
  "ep": "EP002",
  "doc": "剧本",
  "title": "假钦差",
- "score": 69.0,
+ "score": 64.0,
  "grade": "C",
  "structure": {
   "scenes": 1,
   "shots": 14,
   "est_sec": 53.4,
-  "target_sec": 75.0,
+  "target_sec": 120.0,
   "dialogue_lines": 22,
   "dialogue_chars": 233,
   "action_chars": 23,
@@ -278,6 +278,13 @@
   },
   {
    "level": "info",
+   "cat": "节奏",
+   "line": 0,
+   "msg": "估算 53s，明显短于目标 120s",
+   "fix": "补一场信息场或把关键反应拉长"
+  },
+  {
+   "level": "info",
    "cat": "人物",
    "line": 0,
    "msg": "「陈知白」独占 100% 台词，对手戏可能失衡",
@@ -287,7 +294,7 @@
  "counts": {
   "error": 0,
   "warn": 0,
-  "info": 3
+  "info": 4
  },
  "line_count": 72
 }

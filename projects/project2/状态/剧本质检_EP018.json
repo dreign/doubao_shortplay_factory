@@ -2,13 +2,13 @@
  "ep": "EP018",
  "doc": "剧本",
  "title": "剑锋",
- "score": 53.0,
+ "score": 48.0,
  "grade": "D",
  "structure": {
   "scenes": 1,
   "shots": 18,
   "est_sec": 52.6,
-  "target_sec": 75.0,
+  "target_sec": 120.0,
   "dialogue_lines": 22,
   "dialogue_chars": 182,
   "action_chars": 0,
@@ -116,7 +116,7 @@
    "kind": "shot",
    "scene": "EP018-SC001",
    "shot": "S09",
-   "desc": "特写：一滴血珠，从颈侧滚下来，落在玄色衣领上，不见了。",
+   "desc": "特写：一线红，从颈侧滚下来，滴进玄色衣领，看不见了。",
    "sec": 2.0,
    "at": 20.5,
    "clock": null,
@@ -331,6 +331,13 @@
   },
   {
    "level": "info",
+   "cat": "节奏",
+   "line": 0,
+   "msg": "估算 53s，明显短于目标 120s",
+   "fix": "补一场信息场或把关键反应拉长"
+  },
+  {
+   "level": "info",
    "cat": "人物",
    "line": 0,
    "msg": "「陈知白」独占 75% 台词，对手戏可能失衡",
@@ -347,7 +354,7 @@
  "counts": {
   "error": 0,
   "warn": 2,
-  "info": 4
+  "info": 5
  },
  "line_count": 76
 }

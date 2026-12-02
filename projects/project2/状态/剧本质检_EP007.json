@@ -2,13 +2,13 @@
  "ep": "EP007",
  "doc": "剧本",
  "title": "大牢",
- "score": 53.5,
+ "score": 48.5,
  "grade": "D",
  "structure": {
   "scenes": 1,
   "shots": 16,
   "est_sec": 54.7,
-  "target_sec": 75.0,
+  "target_sec": 120.0,
   "dialogue_lines": 29,
   "dialogue_chars": 238,
   "action_chars": 9,
@@ -94,7 +94,7 @@
    "kind": "shot",
    "scene": "EP007-SC001",
    "shot": "S07",
-   "desc": "近景：牢房深处，一个书生坐在草堆上，抬起头。",
+   "desc": "近景：牢房深处，一个书生从草堆上站起，抱拳行礼——右手在前。",
    "sec": 7.0,
    "at": 20.4,
    "clock": null,
@@ -237,7 +237,7 @@
      {
       "ep": "EP007",
       "line": 26,
-      "text": "**S07｜近景：牢房深处，一个书生坐在草堆上，抬起头。**"
+      "text": "**S07｜近景：牢房深处，一个书生从草堆上站起，抱拳行礼——右手在前。**"
      },
      {
       "ep": "EP007",
@@ -343,6 +343,13 @@
   },
   {
    "level": "info",
+   "cat": "节奏",
+   "line": 0,
+   "msg": "估算 55s，明显短于目标 120s",
+   "fix": "补一场信息场或把关键反应拉长"
+  },
+  {
+   "level": "info",
    "cat": "时间线",
    "line": 3,
    "msg": "场次「EP007-SC001」没有可识别的时间标识（上午/午后/夜…）",
@@ -352,7 +359,7 @@
  "counts": {
   "error": 0,
   "warn": 2,
-  "info": 3
+  "info": 4
  },
  "line_count": 82
 }

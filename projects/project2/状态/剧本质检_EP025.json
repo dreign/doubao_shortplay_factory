@@ -2,13 +2,13 @@
  "ep": "EP025",
  "doc": "剧本",
  "title": "诛心",
- "score": 43.5,
+ "score": 38.5,
  "grade": "D",
  "structure": {
   "scenes": 2,
   "shots": 18,
   "est_sec": 55.7,
-  "target_sec": 75.0,
+  "target_sec": 120.0,
   "dialogue_lines": 30,
   "dialogue_chars": 249,
   "action_chars": 0,
@@ -336,6 +336,13 @@
   },
   {
    "level": "info",
+   "cat": "节奏",
+   "line": 0,
+   "msg": "估算 56s，明显短于目标 120s",
+   "fix": "补一场信息场或把关键反应拉长"
+  },
+  {
+   "level": "info",
    "cat": "人物",
    "line": 0,
    "msg": "「陈知白」独占 73% 台词，对手戏可能失衡",
@@ -373,7 +380,7 @@
  "counts": {
   "error": 0,
   "warn": 2,
-  "info": 7
+  "info": 8
  },
  "line_count": 90
 }

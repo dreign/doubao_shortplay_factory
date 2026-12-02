@@ -2,13 +2,13 @@
  "ep": "EP021",
  "doc": "剧本",
  "title": "摄政王入城",
- "score": 46.5,
+ "score": 41.5,
  "grade": "D",
  "structure": {
   "scenes": 2,
   "shots": 17,
   "est_sec": 53.7,
-  "target_sec": 75.0,
+  "target_sec": 120.0,
   "dialogue_lines": 31,
   "dialogue_chars": 227,
   "action_chars": 0,
@@ -254,22 +254,7 @@
    "禁忌边界"
   ],
   "score": 10,
-  "issues": [
-   {
-    "level": "error",
-    "cat": "世界观",
-    "line": 44,
-    "msg": "出现时代锁定禁用词「演技」",
-    "fix": "改成当代器物/服装；或更新 项目设定/世界锁定.json"
-   },
-   {
-    "level": "error",
-    "cat": "世界观",
-    "line": 45,
-    "msg": "出现时代锁定禁用词「演技」",
-    "fix": "改成当代器物/服装；或更新 项目设定/世界锁定.json"
-   }
-  ]
+  "issues": []
  },
  "dialogue": {
   "lines": 31,
@@ -307,20 +292,6 @@
  },
  "issues": [
   {
-   "level": "error",
-   "cat": "世界观",
-   "line": 44,
-   "msg": "出现时代锁定禁用词「演技」",
-   "fix": "改成当代器物/服装；或更新 项目设定/世界锁定.json"
-  },
-  {
-   "level": "error",
-   "cat": "世界观",
-   "line": 45,
-   "msg": "出现时代锁定禁用词「演技」",
-   "fix": "改成当代器物/服装；或更新 项目设定/世界锁定.json"
-  },
-  {
    "level": "warn",
    "cat": "开场",
    "line": 0,
@@ -350,6 +321,13 @@
   },
   {
    "level": "info",
+   "cat": "节奏",
+   "line": 0,
+   "msg": "估算 54s，明显短于目标 120s",
+   "fix": "补一场信息场或把关键反应拉长"
+  },
+  {
+   "level": "info",
    "cat": "时间线",
    "line": 3,
    "msg": "场次「EP021-SC001」没有可识别的时间标识（上午/午后/夜…）",
@@ -357,9 +335,9 @@
   }
  ],
  "counts": {
-  "error": 2,
+  "error": 0,
   "warn": 2,
-  "info": 3
+  "info": 4
  },
  "line_count": 88
 }

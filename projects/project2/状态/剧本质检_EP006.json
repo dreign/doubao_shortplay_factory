@@ -2,13 +2,13 @@
  "ep": "EP006",
  "doc": "剧本",
  "title": "夜访",
- "score": 67.5,
+ "score": 62.5,
  "grade": "C",
  "structure": {
   "scenes": 1,
   "shots": 15,
   "est_sec": 55.2,
-  "target_sec": 75.0,
+  "target_sec": 120.0,
   "dialogue_lines": 26,
   "dialogue_chars": 243,
   "action_chars": 17,
@@ -303,12 +303,19 @@
    "line": 0,
    "msg": "最长 20 行没有爽点，节奏可能塌",
    "fix": "在空档处加一个信息差或小反转"
+  },
+  {
+   "level": "info",
+   "cat": "节奏",
+   "line": 0,
+   "msg": "估算 55s，明显短于目标 120s",
+   "fix": "补一场信息场或把关键反应拉长"
   }
  ],
  "counts": {
   "error": 0,
   "warn": 0,
-  "info": 2
+  "info": 3
  },
  "line_count": 82
 }

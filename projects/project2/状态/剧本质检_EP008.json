@@ -1,14 +1,14 @@
 {
  "ep": "EP008",
  "doc": "剧本",
- "title": "三秒破证",
- "score": 49.0,
+ "title": "一眼破证",
+ "score": 44.0,
  "grade": "D",
  "structure": {
   "scenes": 1,
   "shots": 17,
   "est_sec": 56.9,
-  "target_sec": 75.0,
+  "target_sec": 120.0,
   "dialogue_lines": 24,
   "dialogue_chars": 242,
   "action_chars": 0,
@@ -335,6 +335,13 @@
   },
   {
    "level": "info",
+   "cat": "节奏",
+   "line": 0,
+   "msg": "估算 57s，明显短于目标 120s",
+   "fix": "补一场信息场或把关键反应拉长"
+  },
+  {
+   "level": "info",
    "cat": "时间线",
    "line": 3,
    "msg": "场次「EP008-SC001」没有可识别的时间标识（上午/午后/夜…）",
@@ -344,7 +351,7 @@
  "counts": {
   "error": 0,
   "warn": 3,
-  "info": 2
+  "info": 3
  },
  "line_count": 77
 }

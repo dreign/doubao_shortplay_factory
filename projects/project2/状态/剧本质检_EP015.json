@@ -2,13 +2,13 @@
  "ep": "EP015",
  "doc": "剧本",
  "title": "审周德海",
- "score": 68.5,
+ "score": 63.5,
  "grade": "C",
  "structure": {
   "scenes": 1,
   "shots": 16,
   "est_sec": 66.6,
-  "target_sec": 75.0,
+  "target_sec": 120.0,
   "dialogue_lines": 29,
   "dialogue_chars": 314,
   "action_chars": 0,
@@ -337,6 +337,13 @@
   },
   {
    "level": "info",
+   "cat": "节奏",
+   "line": 0,
+   "msg": "估算 67s，明显短于目标 120s",
+   "fix": "补一场信息场或把关键反应拉长"
+  },
+  {
+   "level": "info",
    "cat": "时间线",
    "line": 3,
    "msg": "场次「EP015-SC001」没有可识别的时间标识（上午/午后/夜…）",
@@ -346,7 +353,7 @@
  "counts": {
   "error": 0,
   "warn": 1,
-  "info": 2
+  "info": 3
  },
  "line_count": 84
 }

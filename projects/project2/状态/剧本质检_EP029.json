@@ -2,13 +2,13 @@
  "ep": "EP029",
  "doc": "剧本",
  "title": "新的开始",
- "score": 43.0,
+ "score": 38.0,
  "grade": "D",
  "structure": {
   "scenes": 2,
   "shots": 16,
   "est_sec": 52.8,
-  "target_sec": 75.0,
+  "target_sec": 120.0,
   "dialogue_lines": 28,
   "dialogue_chars": 194,
   "action_chars": 0,
@@ -357,6 +357,13 @@
   },
   {
    "level": "info",
+   "cat": "节奏",
+   "line": 0,
+   "msg": "估算 53s，明显短于目标 120s",
+   "fix": "补一场信息场或把关键反应拉长"
+  },
+  {
+   "level": "info",
    "cat": "时间线",
    "line": 3,
    "msg": "场次「EP029-SC001」没有可识别的时间标识（上午/午后/夜…）",
@@ -401,7 +408,7 @@
  "counts": {
   "error": 0,
   "warn": 3,
-  "info": 7
+  "info": 8
  },
  "line_count": 77
 }

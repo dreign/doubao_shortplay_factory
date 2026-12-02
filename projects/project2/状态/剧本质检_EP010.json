@@ -2,13 +2,13 @@
  "ep": "EP010",
  "doc": "剧本",
  "title": "一样的纸条",
- "score": 51.5,
+ "score": 46.5,
  "grade": "D",
  "structure": {
   "scenes": 2,
   "shots": 18,
   "est_sec": 60.8,
-  "target_sec": 75.0,
+  "target_sec": 120.0,
   "dialogue_lines": 26,
   "dialogue_chars": 233,
   "action_chars": 9,
@@ -365,6 +365,13 @@
   },
   {
    "level": "info",
+   "cat": "节奏",
+   "line": 0,
+   "msg": "估算 61s，明显短于目标 120s",
+   "fix": "补一场信息场或把关键反应拉长"
+  },
+  {
+   "level": "info",
    "cat": "时间线",
    "line": 3,
    "msg": "场次「EP010-SC001」没有可识别的时间标识（上午/午后/夜…）",
@@ -374,7 +381,7 @@
  "counts": {
   "error": 0,
   "warn": 2,
-  "info": 3
+  "info": 4
  },
  "line_count": 83
 }

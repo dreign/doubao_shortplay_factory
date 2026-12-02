@@ -2,15 +2,15 @@
  "ep": "EP027",
  "doc": "剧本",
  "title": "坦白",
- "score": 42.5,
+ "score": 39.0,
  "grade": "D",
  "structure": {
   "scenes": 2,
   "shots": 16,
-  "est_sec": 56.2,
-  "target_sec": 75.0,
-  "dialogue_lines": 22,
-  "dialogue_chars": 211,
+  "est_sec": 58.8,
+  "target_sec": 120.0,
+  "dialogue_lines": 24,
+  "dialogue_chars": 224,
   "action_chars": 0,
   "open_hook": {
    "strength": "none",
@@ -62,7 +62,7 @@
    "scene": "EP027-SC001",
    "shot": "S04",
    "desc": "特写：他伸出手，指尖轻轻摸过那道墨痕。",
-   "sec": 6.0,
+   "sec": 6.4,
    "at": 6.0,
    "clock": null,
    "time": "日",
@@ -74,7 +74,7 @@
    "shot": "S05",
    "desc": "中景：身后有脚步声。",
    "sec": 2.0,
-   "at": 12.0,
+   "at": 12.4,
    "clock": null,
    "time": "日",
    "line": 16
@@ -85,7 +85,7 @@
    "shot": "S06",
    "desc": "近景：沈照夜抱着一套衣服走来，衣料是玄色的。",
    "sec": 3.2,
-   "at": 14.0,
+   "at": 14.4,
    "clock": null,
    "time": "日",
    "line": 18
@@ -96,7 +96,7 @@
    "shot": "S07",
    "desc": "特写：衣服抖开——玄色缎面，金线蟒纹。那套钦差服。",
    "sec": 2.0,
-   "at": 17.2,
+   "at": 17.6,
    "clock": null,
    "time": "日",
    "line": 23
@@ -107,7 +107,7 @@
    "shot": "S08",
    "desc": "近景：陈知白伸手接过，抱在怀里，很轻。",
    "sec": 1.8,
-   "at": 19.2,
+   "at": 19.6,
    "clock": null,
    "time": "日",
    "line": 25
@@ -118,7 +118,7 @@
    "shot": "S09",
    "desc": "中景：她看着榜上那道墨痕。",
    "sec": 4.2,
-   "at": 21.0,
+   "at": 21.4,
    "clock": null,
    "time": "日",
    "line": 31
@@ -129,7 +129,7 @@
    "shot": "S10",
    "desc": "近景：她转头看他。",
    "sec": 2.8,
-   "at": 25.2,
+   "at": 25.6,
    "clock": null,
    "time": "日",
    "line": 37
@@ -139,8 +139,8 @@
    "scene": "EP027-SC001",
    "shot": "S11",
    "desc": "特写：陈知白笑了，低头看着怀里的衣服。",
-   "sec": 8.8,
-   "at": 28.0,
+   "sec": 11.0,
+   "at": 28.4,
    "clock": null,
    "time": "日",
    "line": 41
@@ -151,18 +151,7 @@
    "shot": "S12",
    "desc": "全景：夜里的贡院，只有一盏灯笼。红榜在风里轻轻晃。",
    "sec": 2.0,
-   "at": 36.8,
-   "clock": 21,
-   "time": "夜",
-   "line": 50
-  },
-  {
-   "kind": "shot",
-   "scene": "EP027-SC002",
-   "shot": "S13",
-   "desc": "中景：陈知白站在榜前，手里还抱着那套衣服。",
-   "sec": 5.2,
-   "at": 38.8,
+   "at": 39.4,
    "clock": 21,
    "time": "夜",
    "line": 52
@@ -170,13 +159,24 @@
   {
    "kind": "shot",
    "scene": "EP027-SC002",
+   "shot": "S13",
+   "desc": "中景：陈知白站在榜前，手里还抱着那套衣服。",
+   "sec": 5.2,
+   "at": 41.4,
+   "clock": 21,
+   "time": "夜",
+   "line": 54
+  },
+  {
+   "kind": "shot",
+   "scene": "EP027-SC002",
    "shot": "S14",
    "desc": "近景：他低下头，把衣服抱得更紧。",
    "sec": 5.0,
-   "at": 44.0,
+   "at": 46.6,
    "clock": 21,
    "time": "夜",
-   "line": 58
+   "line": 60
   },
   {
    "kind": "shot",
@@ -184,10 +184,10 @@
    "shot": "S15",
    "desc": "特写：灯笼的火苗，映在他眼睛里。",
    "sec": 5.2,
-   "at": 49.0,
+   "at": 51.6,
    "clock": 21,
    "time": "夜",
-   "line": 63
+   "line": 65
   },
   {
    "kind": "shot",
@@ -195,17 +195,17 @@
    "shot": "S16",
    "desc": "全景：他转身离开。红榜在他身后，被风掀起一角。",
    "sec": 2.0,
-   "at": 54.2,
+   "at": 56.8,
    "clock": 21,
    "time": "夜",
-   "line": 68
+   "line": 70
   }
  ],
  "payoff": {
   "beats": [],
   "types": 0,
   "density": 0.0,
-  "max_gap_lines": 22,
+  "max_gap_lines": 24,
   "first_third": 0,
   "last_third": 0,
   "score": 0.0
@@ -239,37 +239,31 @@
   "issues": []
  },
  "dialogue": {
-  "lines": 22,
-  "avg_chars": 9.6,
+  "lines": 24,
+  "avg_chars": 9.3,
   "max_chars": 21,
   "long": [],
-  "on_nose": [
-   {
-    "line": 46,
-    "text": "因为你就是这样的人。",
-    "word": "因为"
-   }
-  ],
+  "on_nose": [],
   "written": [],
   "repeats": [],
   "static": [],
   "characters": [
    {
     "name": "陈知白",
-    "lines": 14,
-    "chars": 137,
+    "lines": 15,
+    "chars": 140,
     "first": 13,
-    "last": 66
+    "last": 68
    },
    {
     "name": "沈照夜",
-    "lines": 8,
-    "chars": 74,
+    "lines": 9,
+    "chars": 84,
     "first": 21,
-    "last": 46
+    "last": 48
    }
   ],
-  "score": 13.5
+  "score": 15.0
  },
  "issues": [
   {
@@ -297,8 +291,15 @@
    "level": "info",
    "cat": "爽点",
    "line": 0,
-   "msg": "最长 22 行没有爽点，节奏可能塌",
+   "msg": "最长 24 行没有爽点，节奏可能塌",
    "fix": "在空档处加一个信息差或小反转"
+  },
+  {
+   "level": "info",
+   "cat": "节奏",
+   "line": 0,
+   "msg": "估算 59s，明显短于目标 120s",
+   "fix": "补一场信息场或把关键反应拉长"
   },
   {
    "level": "info",
@@ -306,13 +307,6 @@
    "line": 3,
    "msg": "场次「EP027-SC001」没有可识别的时间标识（上午/午后/夜…）",
    "fix": "在场景标题末尾补时间标识，例如「· 午后」"
-  },
-  {
-   "level": "info",
-   "cat": "台词",
-   "line": 46,
-   "msg": "解释性台词（因为）：人物在替观众说明动机",
-   "fix": "删掉解释，改成动作或反问"
   }
  ],
  "counts": {
@@ -320,5 +314,5 @@
   "warn": 3,
   "info": 3
  },
- "line_count": 71
+ "line_count": 73
 }

@@ -2,13 +2,13 @@
  "ep": "EP016",
  "doc": "剧本",
  "title": "真钦差登场",
- "score": 53.0,
+ "score": 48.0,
  "grade": "D",
  "structure": {
   "scenes": 1,
   "shots": 18,
   "est_sec": 51.9,
-  "target_sec": 75.0,
+  "target_sec": 120.0,
   "dialogue_lines": 23,
   "dialogue_chars": 206,
   "action_chars": 0,
@@ -338,6 +338,13 @@
   },
   {
    "level": "info",
+   "cat": "节奏",
+   "line": 0,
+   "msg": "估算 52s，明显短于目标 120s",
+   "fix": "补一场信息场或把关键反应拉长"
+  },
+  {
+   "level": "info",
    "cat": "时间线",
    "line": 3,
    "msg": "场次「EP016-SC001」没有可识别的时间标识（上午/午后/夜…）",
@@ -347,7 +354,7 @@
  "counts": {
   "error": 0,
   "warn": 2,
-  "info": 3
+  "info": 4
  },
  "line_count": 78
 }

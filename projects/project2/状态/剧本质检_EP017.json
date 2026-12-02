@@ -2,15 +2,15 @@
  "ep": "EP017",
  "doc": "剧本",
  "title": "以假乱真",
- "score": 39.5,
+ "score": 34.5,
  "grade": "D",
  "structure": {
   "scenes": 1,
   "shots": 18,
-  "est_sec": 61.6,
-  "target_sec": 75.0,
-  "dialogue_lines": 23,
-  "dialogue_chars": 238,
+  "est_sec": 65.4,
+  "target_sec": 120.0,
+  "dialogue_lines": 25,
+  "dialogue_chars": 257,
   "action_chars": 0,
   "open_hook": {
    "strength": "none",
@@ -116,8 +116,8 @@
    "kind": "shot",
    "scene": "EP017-SC001",
    "shot": "S09",
-   "desc": "中景：陈知白把玉收回掌心，慢慢握紧。",
-   "sec": 7.2,
+   "desc": "中景：他把合拢的玉举在两人之间看了一眼，忽然松手——太后那半落回李大人掌心。",
+   "sec": 11.0,
    "at": 21.4,
    "clock": null,
    "time": "日",
@@ -129,10 +129,10 @@
    "shot": "S10",
    "desc": "近景：他往前一步，李大人退一步。",
    "sec": 6.6,
-   "at": 28.6,
+   "at": 32.4,
    "clock": null,
    "time": "日",
-   "line": 36
+   "line": 38
   },
   {
    "kind": "shot",
@@ -140,10 +140,10 @@
    "shot": "S11",
    "desc": "中景：李大人稳住脚，勉强开口。",
    "sec": 3.8,
-   "at": 35.2,
+   "at": 39.0,
    "clock": null,
    "time": "日",
-   "line": 41
+   "line": 43
   },
   {
    "kind": "shot",
@@ -151,10 +151,10 @@
    "shot": "S12",
    "desc": "近景：李大人盯着他的脸，眼神开始游移。",
    "sec": 3.2,
-   "at": 39.0,
+   "at": 42.8,
    "clock": null,
    "time": "日",
-   "line": 46
+   "line": 48
   },
   {
    "kind": "shot",
@@ -162,10 +162,10 @@
    "shot": "S13",
    "desc": "中景：陈知白往前又走了一步，声音压得更低。",
    "sec": 6.2,
-   "at": 42.2,
+   "at": 46.0,
    "clock": null,
    "time": "日",
-   "line": 51
+   "line": 53
   },
   {
    "kind": "shot",
@@ -173,10 +173,10 @@
    "shot": "S14",
    "desc": "特写：李大人的嘴唇动了动，没出声。",
    "sec": 3.4,
-   "at": 48.4,
+   "at": 52.2,
    "clock": null,
    "time": "日",
-   "line": 57
+   "line": 59
   },
   {
    "kind": "shot",
@@ -184,10 +184,10 @@
    "shot": "S15",
    "desc": "近景：他抬手，指向县衙大门。",
    "sec": 2.2,
-   "at": 51.8,
+   "at": 55.6,
    "clock": null,
    "time": "日",
-   "line": 62
+   "line": 64
   },
   {
    "kind": "shot",
@@ -195,18 +195,7 @@
    "shot": "S16",
    "desc": "特写：李大人的手，按在剑柄上，指节泛白。",
    "sec": 2.0,
-   "at": 54.0,
-   "clock": null,
-   "time": "日",
-   "line": 66
-  },
-  {
-   "kind": "shot",
-   "scene": "EP017-SC001",
-   "shot": "S17",
-   "desc": "中景：两人对峙。风停了，连旗子都不动。",
-   "sec": 3.6,
-   "at": 56.0,
+   "at": 57.8,
    "clock": null,
    "time": "日",
    "line": 68
@@ -214,20 +203,31 @@
   {
    "kind": "shot",
    "scene": "EP017-SC001",
+   "shot": "S17",
+   "desc": "中景：两人对峙。风停了，连旗子都不动。",
+   "sec": 3.6,
+   "at": 59.8,
+   "clock": null,
+   "time": "日",
+   "line": 70
+  },
+  {
+   "kind": "shot",
+   "scene": "EP017-SC001",
    "shot": "S18",
    "desc": "近景：李大人的手，从剑柄上松开了半寸。",
    "sec": 2.0,
-   "at": 59.6,
+   "at": 63.4,
    "clock": null,
    "time": "日",
-   "line": 73
+   "line": 75
   }
  ],
  "payoff": {
   "beats": [],
   "types": 0,
   "density": 0.0,
-  "max_gap_lines": 23,
+  "max_gap_lines": 25,
   "first_third": 0,
   "last_third": 0,
   "score": 0.0
@@ -261,23 +261,23 @@
   "issues": []
  },
  "dialogue": {
-  "lines": 23,
+  "lines": 25,
   "avg_chars": 10.3,
   "max_chars": 21,
   "long": [],
   "on_nose": [
    {
-    "line": 38,
+    "line": 40,
     "text": "所以太后能垂帘，却始终坐不上那把椅子。",
     "word": "所以"
    },
    {
-    "line": 39,
+    "line": 41,
     "text": "因为她手里，从来就不是完整的传国玺。",
     "word": "因为"
    },
    {
-    "line": 60,
+    "line": 62,
     "text": "因为她自己也知道，她是假的。",
     "word": "因为"
    }
@@ -288,17 +288,17 @@
   "characters": [
    {
     "name": "陈知白",
-    "lines": 13,
-    "chars": 156,
+    "lines": 15,
+    "chars": 175,
     "first": 14,
-    "last": 71
+    "last": 73
    },
    {
     "name": "李大人",
     "lines": 10,
     "chars": 82,
     "first": 13,
-    "last": 70
+    "last": 72
    }
   ],
   "score": 10.5
@@ -329,8 +329,15 @@
    "level": "info",
    "cat": "爽点",
    "line": 0,
-   "msg": "最长 23 行没有爽点，节奏可能塌",
+   "msg": "最长 25 行没有爽点，节奏可能塌",
    "fix": "在空档处加一个信息差或小反转"
+  },
+  {
+   "level": "info",
+   "cat": "节奏",
+   "line": 0,
+   "msg": "估算 65s，明显短于目标 120s",
+   "fix": "补一场信息场或把关键反应拉长"
   },
   {
    "level": "info",
@@ -342,21 +349,21 @@
   {
    "level": "info",
    "cat": "台词",
-   "line": 38,
+   "line": 40,
    "msg": "解释性台词（所以）：人物在替观众说明动机",
    "fix": "删掉解释，改成动作或反问"
   },
   {
    "level": "info",
    "cat": "台词",
-   "line": 39,
+   "line": 41,
    "msg": "解释性台词（因为）：人物在替观众说明动机",
    "fix": "删掉解释，改成动作或反问"
   },
   {
    "level": "info",
    "cat": "台词",
-   "line": 60,
+   "line": 62,
    "msg": "解释性台词（因为）：人物在替观众说明动机",
    "fix": "删掉解释，改成动作或反问"
   }
@@ -364,7 +371,7 @@
  "counts": {
   "error": 0,
   "warn": 3,
-  "info": 5
+  "info": 6
  },
- "line_count": 76
+ "line_count": 78
 }

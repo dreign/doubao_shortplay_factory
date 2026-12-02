@@ -2,13 +2,13 @@
  "ep": "EP019",
  "doc": "剧本",
  "title": "审真钦差",
- "score": 65.5,
+ "score": 60.5,
  "grade": "C",
  "structure": {
   "scenes": 1,
   "shots": 16,
   "est_sec": 59.4,
-  "target_sec": 75.0,
+  "target_sec": 120.0,
   "dialogue_lines": 27,
   "dialogue_chars": 264,
   "action_chars": 6,
@@ -358,6 +358,13 @@
   },
   {
    "level": "info",
+   "cat": "节奏",
+   "line": 0,
+   "msg": "估算 59s，明显短于目标 120s",
+   "fix": "补一场信息场或把关键反应拉长"
+  },
+  {
+   "level": "info",
    "cat": "人物",
    "line": 0,
    "msg": "「陈知白」独占 92% 台词，对手戏可能失衡",
@@ -381,7 +388,7 @@
  "counts": {
   "error": 0,
   "warn": 1,
-  "info": 4
+  "info": 5
  },
  "line_count": 82
 }

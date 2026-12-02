@@ -2,15 +2,15 @@
  "ep": "EP022",
  "doc": "剧本",
  "title": "周德海的结局",
- "score": 50.0,
+ "score": 45.0,
  "grade": "D",
  "structure": {
   "scenes": 2,
   "shots": 17,
-  "est_sec": 61.7,
-  "target_sec": 75.0,
+  "est_sec": 61.5,
+  "target_sec": 120.0,
   "dialogue_lines": 27,
-  "dialogue_chars": 246,
+  "dialogue_chars": 245,
   "action_chars": 0,
   "open_hook": {
    "strength": "none",
@@ -84,7 +84,7 @@
    "scene": "EP022-SC001",
    "shot": "S06",
    "desc": "近景：周德海后退一步，包袱掉在地上，银票散了一地。",
-   "sec": 9.0,
+   "sec": 8.8,
    "at": 9.5,
    "clock": null,
    "time": "日",
@@ -96,7 +96,7 @@
    "shot": "S07",
    "desc": "中景：她往前走一步，剑尖抬起。",
    "sec": 6.0,
-   "at": 18.5,
+   "at": 18.3,
    "clock": null,
    "time": "日",
    "line": 23
@@ -107,7 +107,7 @@
    "shot": "S08",
    "desc": "特写：周德海的脸，抖得不成样子。",
    "sec": 6.6,
-   "at": 24.5,
+   "at": 24.3,
    "clock": null,
    "time": "日",
    "line": 28
@@ -118,7 +118,7 @@
    "shot": "S09",
    "desc": "近景：剑尖抵住他的喉咙。",
    "sec": 2.8,
-   "at": 31.1,
+   "at": 30.9,
    "clock": null,
    "time": "日",
    "line": 34
@@ -129,7 +129,7 @@
    "shot": "S10",
    "desc": "特写：周德海张嘴，还想说什么。",
    "sec": 4.6,
-   "at": 33.9,
+   "at": 33.7,
    "clock": null,
    "time": "日",
    "line": 40
@@ -138,9 +138,9 @@
    "kind": "shot",
    "scene": "EP022-SC001",
    "shot": "S11",
-   "desc": "中景：剑光一闪。血溅在青砖墙上，像一朵开败的红花。",
+   "desc": "中景：剑光一闪。青砖墙上，溅开一朵红花。",
    "sec": 2.0,
-   "at": 38.5,
+   "at": 38.3,
    "clock": null,
    "time": "日",
    "line": 45
@@ -151,7 +151,7 @@
    "shot": "S12",
    "desc": "近景：周德海倒下，眼睛还睁着。",
    "sec": 2.0,
-   "at": 40.5,
+   "at": 40.3,
    "clock": null,
    "time": "日",
    "line": 47
@@ -162,7 +162,7 @@
    "shot": "S13",
    "desc": "中景：陈知白站在门口，看着院里。沈照夜正在擦剑。",
    "sec": 1.6,
-   "at": 42.5,
+   "at": 42.3,
    "clock": null,
    "time": "日",
    "line": 51
@@ -171,9 +171,9 @@
    "kind": "shot",
    "scene": "EP022-SC002",
    "shot": "S14",
-   "desc": "近景：她抬起头，剑上的血擦在布上，一道一道。",
+   "desc": "近景：她抬起头，剑上的红擦在布上，一道一道。",
    "sec": 5.6,
-   "at": 44.1,
+   "at": 43.9,
    "clock": null,
    "time": "日",
    "line": 57
@@ -184,7 +184,7 @@
    "shot": "S15",
    "desc": "特写：她把剑收回鞘里，看向他。",
    "sec": 2.0,
-   "at": 49.7,
+   "at": 49.5,
    "clock": null,
    "time": "日",
    "line": 62
@@ -195,7 +195,7 @@
    "shot": "S16",
    "desc": "中景：陈知白沉默很久。",
    "sec": 3.6,
-   "at": 51.7,
+   "at": 51.5,
    "clock": null,
    "time": "日",
    "line": 66
@@ -206,7 +206,7 @@
    "shot": "S17",
    "desc": "近景：沈照夜笑了，笑得很淡。",
    "sec": 6.4,
-   "at": 55.3,
+   "at": 55.1,
    "clock": null,
    "time": "日",
    "line": 72
@@ -234,7 +234,7 @@
    }
   ],
   "types": 2,
-  "density": 16.5,
+  "density": 16.6,
   "max_gap_lines": 24,
   "first_third": 0,
   "last_third": 3,
@@ -292,7 +292,7 @@
    {
     "name": "沈照夜",
     "lines": 19,
-    "chars": 178,
+    "chars": 177,
     "first": 15,
     "last": 77
    },
@@ -332,7 +332,7 @@
    "level": "info",
    "cat": "爽点",
    "line": 0,
-   "msg": "爽点类型只有 2 种，密度 16.5",
+   "msg": "爽点类型只有 2 种，密度 16.6",
    "fix": "中段补一次打脸/护短/身份揭示"
   },
   {
@@ -341,6 +341,13 @@
    "line": 0,
    "msg": "最长 24 行没有爽点，节奏可能塌",
    "fix": "在空档处加一个信息差或小反转"
+  },
+  {
+   "level": "info",
+   "cat": "节奏",
+   "line": 0,
+   "msg": "估算 62s，明显短于目标 120s",
+   "fix": "补一场信息场或把关键反应拉长"
   },
   {
    "level": "info",
@@ -381,7 +388,7 @@
  "counts": {
   "error": 0,
   "warn": 2,
-  "info": 7
+  "info": 8
  },
  "line_count": 80
 }

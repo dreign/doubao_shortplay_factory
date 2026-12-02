@@ -2,13 +2,13 @@
  "ep": "EP003",
  "doc": "剧本",
  "title": "唬开城门",
- "score": 48.5,
+ "score": 43.5,
  "grade": "D",
  "structure": {
   "scenes": 2,
   "shots": 16,
   "est_sec": 51.5,
-  "target_sec": 75.0,
+  "target_sec": 120.0,
   "dialogue_lines": 25,
   "dialogue_chars": 221,
   "action_chars": 14,
@@ -310,6 +310,13 @@
   },
   {
    "level": "info",
+   "cat": "节奏",
+   "line": 0,
+   "msg": "估算 52s，明显短于目标 120s",
+   "fix": "补一场信息场或把关键反应拉长"
+  },
+  {
+   "level": "info",
    "cat": "人物",
    "line": 0,
    "msg": "「陈知白」独占 78% 台词，对手戏可能失衡",
@@ -319,7 +326,7 @@
  "counts": {
   "error": 0,
   "warn": 2,
-  "info": 3
+  "info": 4
  },
  "line_count": 85
 }
