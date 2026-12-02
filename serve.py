@@ -1100,7 +1100,9 @@ class H(BaseHTTPRequestHandler):
                             label = f
                         eps.append({"ep": label, "dir": f, "docs": docs})
             return self.send_json({"eps": eps,
-                                   "collection": os.path.exists(os.path.join(d, "剧本合集.md")),
+                                   "collection": any(os.path.exists(x) for x in (
+                                       os.path.join(d, "剧本合集.md"),
+                                       os.path.join(pdir(p), "状态", "全剧剧本_30集.md"))),
                                    "visual_setting": os.path.exists(gvs)})
         if u.path == "/api/script_work":
             ep = q.get("ep", ["E01"])[0]
@@ -1126,14 +1128,16 @@ class H(BaseHTTPRequestHandler):
             doc = q.get("doc", [""])[0] or None
             return self.send_json({"ep": ep, "doc": doc or "", "history": SE.history(p, ep, doc)})
         if u.path == "/api/script":
-            ep = q.get("ep", ["E01"])[0]
+            ep = norm_ep(q.get("ep", ["E01"])[0])
             doc = q.get("doc", ["剧本"])[0]
             try:
                 ed = os.path.join(pdir(p), "剧本", "EP%03d" % int(ep[1:]))
             except Exception:
-                ed = os.path.join(pdir(p), "剧本", "剧本合集.md").rsplit(os.sep, 1)[0]
+                ed = os.path.join(pdir(p), "剧本")
+            collection = [os.path.join(pdir(p), "剧本", "剧本合集.md"),
+                          os.path.join(pdir(p), "状态", "全剧剧本_30集.md")]
             if doc == "合集":
-                fp = os.path.join(pdir(p), "剧本", "剧本合集.md")
+                fp = next((x for x in collection if os.path.exists(x)), collection[0])
             elif doc == "视觉设定":
                 fp = os.path.join(pdir(p), "项目设定", "视觉设定.md")
             else:
@@ -1141,8 +1145,8 @@ class H(BaseHTTPRequestHandler):
             if not os.path.exists(fp):
                 if doc == "视觉设定":
                     return self.send_json({"error": "项目设定/视觉设定.md 不存在"}, 404)
-                fp = os.path.join(pdir(p), "剧本", "剧本合集.md")
-            if not os.path.exists(fp):
+                fp = next((x for x in collection if os.path.exists(x)), "")
+            if not fp or not os.path.exists(fp):
                 return self.send_json({"error": "没有剧本"}, 404)
             txt = open(fp, encoding="utf-8").read()
             if q.get("ep_only", [""])[0] == "1":
