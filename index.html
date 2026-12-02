@@ -2516,8 +2516,15 @@ function openAssetsPage(){
       g.appendChild(grid); wrap.appendChild(g);
     });
     if(n) document.getElementById('mTitle').textContent='资产库 · '+n+' 项';
-    watchAssets();
+    probeAssets();
   }).catch(e=>{ const w=document.getElementById('aWrap'); if(w) w.textContent='读取失败'; });
+}
+/* 进页面只探一次：确实有资产作业在跑才开轮询，避免空转反复重建资产库 */
+async function probeAssets(){
+  if(ASSET_TIMER) return;
+  let d; try{ d = await j('/api/jobs?p='+encodeURIComponent(P)); }catch(e){ return; }
+  const live=(d.jobs||[]).filter(x=>(x.op==='asset_gen'||x.op==='assets_all')&&(x.state==='queued'||x.state==='running'));
+  if(live.length) watchAssets();
 }
 
 function openAssetDetail(kind,name){
