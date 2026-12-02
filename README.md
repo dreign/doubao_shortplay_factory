@@ -194,3 +194,23 @@
 - 导演台对话镜会烧镜面乱码
 - `do_pace`（语速校准）备份路径曾不分档位，正式档命中预览档 480×864 备份，把 768×1376 正式片覆盖成预览尺寸 → 已改为 `备份/语速校准/{preview|final}/{EP}` 并加尺寸闸
 - 作业提交是 `POST /api/action`，作业操作是 `POST /api/job`；`/api/schemes` 改动后必须重启 serve 才生效
+
+---
+
+## 十、推送到 GitHub
+
+仓库已 `git init -b main` 并完成首次提交（299 个文件，0.82 MB，媒体与日志全部忽略）。本机没有 `gh` CLI，remote 需要手动接上：
+
+```bat
+:: 1) HTTPS
+git remote add origin https://github.com/<用户名>/<仓库名>.git
+git push -u origin main
+
+:: 2) SSH
+git remote add origin git@github.com:<用户名>/<仓库名>.git
+git push -u origin main
+```
+
+认证：HTTPS 用 Personal Access Token（需 `repo` 权限）当密码；SSH 需先把公钥加到 GitHub 账号。
+
+方案版本号有变动时，先改 `方案注册表.json` 的 `meta.version`，再 `git add -A && git commit -m "chore: 方案 v<新版本号> …"`，系统信息页会自动跟着变。
