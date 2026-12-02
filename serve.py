@@ -342,6 +342,15 @@ def asset_refs(p, kind, nm):
     return rdx.get(nm.replace("_定妆底图", ""), [])
 
 
+def asset_file(p, kind, nm):
+    """资产条目 -> 图片绝对路径。造型和它的角色共用 资产/人物/，文件名 角色_造型.png。"""
+    nm = os.path.splitext(os.path.basename(str(nm or "")))[0]
+    if kind == "造型" and "·" in nm:
+        who, _, look = nm.partition("·")
+        return os.path.join(pdir(p), "资产", "人物", "%s_%s.png" % (who, look))
+    return os.path.join(pdir(p), "资产", kind, nm + ".png")
+
+
 def norm_ep(ep):
     """EP001 -> E01；其它原样返回（剧本目录仍按 EP001，只在镜头/产出侧用）"""
     m = re.match(r"^EP0*(\d+)$", str(ep or ""), re.I)
@@ -881,11 +890,24 @@ def build_overview(p):
                     "cost_min": cost.get("total_min", 0), "cost_attempts": cost.get("total_attempts", 0),
                     "burn": burn_ok})
     vsc = {}
+    vsk = set()
     for kind, _nm in vs_entries(p):
         vsc[kind] = vsc.get(kind, 0) + 1
-    assets_img = {k: len([f for f in os.listdir(os.path.join(pdir(p), "资产", k))
-                          if f.lower().endswith((".png", ".jpg", ".jpeg"))]) if os.path.isdir(os.path.join(pdir(p), "资产", k)) else 0
-                  for k in ("人物", "造型", "场景", "道具")}
+        vsk.add((kind, _nm))
+
+    def _imgs(sub):
+        d = os.path.join(pdir(p), "资产", sub)
+        return [f for f in os.listdir(d) if f.lower().endswith((".png", ".jpg", ".jpeg"))] if os.path.isdir(d) else []
+    _pf = _imgs("人物")
+    _looks = 0
+    for f in _pf:                       # 造型图和角色同目录，按视觉设定认领
+        nm = os.path.splitext(f)[0]
+        if "_" in nm:
+            who, _, look = nm.partition("_")
+            if ("造型", who + "·" + look) in vsk:
+                _looks += 1
+    assets_img = {"人物": len(_pf) - _looks, "造型": _looks,
+                  "场景": len(_imgs("场景")), "道具": len(_imgs("道具"))}
     # 有定妆图按图数，没有图时按视觉设定条目数——保证“这个项目要多少角色/场景/造型”看得见
     assets = {k: max(assets_img.get(k, 0), vsc.get(k, 0)) for k in ("人物", "造型", "场景", "道具")}
     total = sum(e["shots"] for e in eps)
@@ -1042,6 +1064,8 @@ class H(BaseHTTPRequestHandler):
             p = q.get("p", ["project1"])[0]
             kind = q.get("kind", ["人物"])[0]
             name = q.get("name", [""])[0]
+            if kind == "造型" and "·" in name:      # 造型和它的角色共用 人物 索引
+                name, kind = name.partition("·")[0], "人物"
             idx = A.load_index(p)
             entry = (idx.get(kind) or {}).get(name) or {}
             looks = []
@@ -1054,17 +1078,24 @@ class H(BaseHTTPRequestHandler):
             ver = json.load(open(vfp, encoding="utf-8")) if os.path.exists(vfp) else {}
             rows = []
             sidx = {}
+            vsk = {(k, n) for k, n in vs_entries(p)}
             for sub in ("人物", "场景", "道具"):
                 d = os.path.join(pdir(p), "资产", sub)
                 if os.path.isdir(d):
                     for f in sorted(os.listdir(d)):
                         if f.lower().endswith((".png", ".jpg", ".jpeg")):
                             nm = os.path.splitext(f)[0]
-                            r = (ver.get(sub) or {}).get(nm) or {}
-                            rows.append({"kind": sub, "name": f, "url": media_url(p, os.path.join("资产", sub, f)),
+                            kind, disp = sub, nm
+                            if sub == "人物" and "_" in nm:      # 造型图和角色共目录，按视觉设定认领
+                                who, _, look = nm.partition("_")
+                                if ("造型", who + "·" + look) in vsk:
+                                    kind, disp = "造型", who + "·" + look
+                            r = (ver.get(kind) or {}).get(disp) or {}
+                            rows.append({"kind": kind, "name": disp + ".png",
+                                         "url": media_url(p, os.path.join("资产", sub, f)),
                                          "version": r.get("current", ""), "versions": len(r.get("versions", [])),
                                          "sha1": (r.get("versions") or [{}])[-1].get("sha1", "")})
-                            sidx[nm] = len(rows) - 1
+                            sidx[disp] = len(rows) - 1
             rdx = refs_index(p)
             for r in rows:
                 nm2 = os.path.splitext(r["name"])[0]
@@ -1226,7 +1257,7 @@ class H(BaseHTTPRequestHandler):
                     if kk == nm or kk.startswith(nm) or nm in kk:
                         cur = grp[kk]
                         break
-            fp = os.path.join(pdir(p), "资产", kind, name)
+            fp = asset_file(p, kind, nm)
             hist = []
             for h in cur.get("versions", []):
                 h2 = dict(h)
@@ -1234,7 +1265,8 @@ class H(BaseHTTPRequestHandler):
                 hist.append(h2)
             return self.send_json({
                 "kind": kind, "name": nm,
-                "url": media_url(p, os.path.join("资产", kind, nm + ".png")) if os.path.exists(fp) else "",
+                "url": media_url(p, os.path.join("资产", "人物" if kind == "造型" else kind,
+                                                 os.path.basename(fp))) if os.path.exists(fp) else "",
                 "version": cur.get("current", ""), "sha1": (hist[-1]["sha1"] if hist else ""),
                 "history": hist, "refs": asset_refs(p, kind, nm),
                 "used": len(asset_refs(p, kind, nm))})
@@ -1482,6 +1514,46 @@ class H(BaseHTTPRequestHandler):
                                    "backup": os.path.relpath(bak, pdir(p)) if bak else "",
                                    "prefix": lock_prefix(p),
                                    "lock": lock_of(p)})
+        if u.path == "/api/assets":
+            import asset_gen as AG
+            p = body.get("p")
+            if not p:
+                return self.send_json({"error": "缺少 p"}, 400)
+            kinds = body.get("kinds") or None
+            if kinds in ("all", "ALL", "全部"):
+                kinds = None
+            if isinstance(kinds, str):
+                kinds = [x for x in kinds.split(",") if x]
+            dry = body.get("dry", False)
+            items = AG.todo(p, kinds, bool(body.get("force")))
+            if dry:
+                return self.send_json({"ok": True, "total": len(items),
+                                       "items": [{"kind": k, "name": n} for k, n in items[:50]]})
+            if not items:
+                return self.send_json({"ok": True, "total": 0, "job": None,
+                                       "message": "所有资产都已有图，要重出请勾“重出全部”"})
+            shot = ",".join(kinds) if kinds else "ALL"
+            with JLOCK:
+                dup = [j for j in JOBS if j["p"] == p and j["op"] == "assets_all"
+                       and j["state"] in ("queued", "running")]
+                if dup:
+                    return self.send_json({"ok": True, "dup": True, "job": job_public(dup[0]), "total": len(items)})
+                job = new_job(p, "assets_all", "ASSETS", shot, bool(body.get("force")))
+                save_jobs()
+            return self.send_json({"ok": True, "job": job_public(job), "total": len(items)})
+        if u.path == "/api/asset_gen":
+            p, kind, name = body.get("p"), body.get("kind"), body.get("name")
+            if not (p and kind and name):
+                return self.send_json({"error": "缺少 p / kind / name"}, 400)
+            nm = os.path.splitext(os.path.basename(str(name)))[0]
+            with JLOCK:
+                dup = [j for j in JOBS if j["p"] == p and j["op"] == "asset_gen"
+                       and j["shot"] == kind + "|" + nm and j["state"] in ("queued", "running")]
+                if dup:
+                    return self.send_json({"ok": True, "dup": True, "job": job_public(dup[0])})
+                job = new_job(p, "asset_gen", "ASSETS", kind + "|" + nm, True)
+                save_jobs()
+            return self.send_json({"ok": True, "job": job_public(job)})
         if u.path == "/api/asset_look":
             import assets as A
             p, kind, name, look = body.get("p"), body.get("kind"), body.get("name"), body.get("look")

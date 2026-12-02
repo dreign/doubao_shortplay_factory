@@ -3059,6 +3059,22 @@ if __name__ == "__main__":
         pack_ep(p, ep, pfile(p, "产出", "成片", "%s_%s.mp4" % (ep, tier)), tier)
     elif op == "stamp":
         backfill_stamps(p, ep)
+    elif op == "assets_all":
+        import asset_gen as AG
+        sel = (only[0] if only else "") or ""
+        kinds = None if sel in ("", "ALL", "ASSETS") else [x for x in sel.split(",") if x]
+        AG.run_all(p, kinds, force=("--force" in sys.argv), log=lambda m: log(p, m))
+    elif op == "asset_gen":
+        import asset_gen as AG
+        sel = (only[0] if only else "") or ""
+        kind, _, nm = sel.partition("|")
+        if not (kind and nm):
+            log(p, "asset_gen 参数应为 类型|名字")
+            sys.exit(2)
+        r = AG.gen_one(p, kind, nm, log=lambda m: log(p, m))
+        log(p, "资产重出：%s · %s → %s" % (kind, nm, "成功" if r.get("ok") else ("失败：" + str(r.get("msg")))))
+        if not r.get("ok"):
+            sys.exit(1)
     elif op == "frames_all":
         frames_all(p, None if ep in (None, "ALL") else ep)
     elif op == "lock_scenes":

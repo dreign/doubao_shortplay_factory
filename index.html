@@ -238,7 +238,7 @@
   .agrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(158px,1fr));gap:12px}
   .acard{background:#0f151c;border:1px solid var(--line);border-radius:10px;overflow:hidden;cursor:pointer}
   .acard:hover{border-color:rgba(79,141,255,.45)}
-  .acard img{width:100%;aspect-ratio:1/1;object-fit:cover;display:block;background:#0a0d11}
+  .acard img{width:100%;height:210px;object-fit:contain;display:block;background:#0a0d11}
   .acard .nm{font-size:12.5px;padding:7px 9px 2px}
   .acard .mt{font-size:11px;color:var(--dim);padding:0 9px 8px;display:flex;justify-content:space-between}
   .agroup{margin-bottom:18px}
@@ -2374,6 +2374,46 @@ window.addEventListener('keydown',e=>{
   }
 });
 
+let ASSET_TIMER=null;
+function sayJSON(u,b){
+  return fetch(u,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b)}).then(r=>r.json());
+}
+function watchAssets(){
+  if(ASSET_TIMER) return;
+  let seen=false;
+  ASSET_TIMER=setInterval(async()=>{
+    let d; try{ d=await j('/api/jobs?p='+encodeURIComponent(P)); }catch(e){ return; }
+    const act=(d.jobs||[]).filter(x=>x.op==='asset_gen'||x.op==='assets_all');
+    const live=act.filter(x=>x.state==='queued'||x.state==='running');
+    const tip=document.getElementById('aTip');
+    const run=live.find(x=>x.state==='running');
+    if(live.length){
+      seen=true;
+      if(tip){
+        const pg=(run&&run.progress)||{};
+        tip.textContent='正在出图'+(pg.cur?(' · '+pg.cur):'')+' · 完成 '+(pg.done||0)+'/'+(pg.total||'?')+' · 排队 '+Math.max(0,live.length-(run?1:0));
+      }
+      return;
+    }
+    clearInterval(ASSET_TIMER); ASSET_TIMER=null;
+    if(seen) openAssetsPage();
+  }, 4000);
+}
+function genOneAsset(kind,name,btn){
+  const old=btn.textContent; btn.disabled=true; btn.textContent='提交中';
+  sayJSON('/api/asset_gen',{p:P,kind:kind,name:name}).then(d=>{
+    if(d&&d.ok){ btn.textContent='排队中'; toast('已排进作业队列'); watchAssets(); }
+    else { btn.disabled=false; btn.textContent=old; alert((d&&d.error)||'提交失败'); }
+  }).catch(()=>{ btn.disabled=false; btn.textContent=old; alert('提交失败'); });
+}
+function askGenAll(force){
+  sayJSON('/api/assets',{p:P,force:!!force}).then(d=>{
+    if(d&&d.ok&&d.job){ toast('已排 '+d.total+' 张，串行出图'); watchAssets(); }
+    else if(d&&d.ok){ toast(d.message||'没有需要生成的'); }
+    else alert((d&&d.error)||'提交失败');
+  }).catch(()=>alert('提交失败'));
+}
+
 function openAssetsPage(){
   mBox().classList.add('lib-wide');
   openModal('资产库','<div id="aWrap"><div class="muted">载入…</div></div>');
@@ -2381,11 +2421,22 @@ function openAssetsPage(){
     const list=r.assets||[];
     const wrap=document.getElementById('aWrap'); wrap.innerHTML='';
     if(!list.length){ wrap.appendChild(el('div','muted','这个项目还没有资产')); return; }
+    const miss=list.filter(a=>a.has_image===false).length;
+    const bar=el('div','');
+    bar.style.cssText='display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:0 0 12px';
+    const tip=el('span','muted','共 '+list.length+' 项 · 缺图 '+miss+' 张'); tip.id='aTip';
+    const b1=el('button','btn','一键生成缺图'+(miss?'（'+miss+'）':''));
+    b1.onclick=()=>askGenAll(false);
+    b1.disabled=!miss;
+    const b2=el('button','btn','重出全部（'+list.length+'）');
+    b2.onclick=()=>{ if(confirm('全部 '+list.length+' 张重出一遍？会排队串行跑，约 1 分钟/张。')) askGenAll(true); };
+    bar.append(tip,b1,b2); wrap.appendChild(bar);
     let n=0;
     ['人物','造型','场景','道具'].forEach(kind=>{
       const items=list.filter(a=>a.kind===kind);
       if(!items.length) return; n+=items.length;
-      const g=el('div','agroup'); g.appendChild(el('h3','',kind+' · '+items.length));
+      const done=items.filter(a=>a.has_image!==false).length;
+      const g=el('div','agroup'); g.appendChild(el('h3','',kind+' · '+done+'/'+items.length));
       const grid=el('div','agrid');
       items.forEach(a=>{
         const c=el('div','acard');
@@ -2397,10 +2448,15 @@ function openAssetsPage(){
             'color:#666;font-size:12px;background:#161616;border:1px dashed #333;border-radius:6px';
           c.appendChild(ph);
         }
+        const gb=el('button','btn',a.has_image===false?'生成':'重新生成');
+        gb.title=a.has_image===false?'按视觉设定出这张图':'换个种子重出这一张，旧图进版本历史';
+        gb.style.cssText='margin-left:auto;padding:2px 7px;font-size:11px';
+        gb.onclick=(ev)=>{ ev.stopPropagation(); genOneAsset(a.kind,a.name,gb); };
         c.appendChild(el('div','nm',a.name));
         const mt=el('div','mt');
         mt.appendChild(el('span','',a.version||'—'));
         mt.appendChild(el('span','',(a.used||0)+' 镜'));
+        mt.appendChild(gb);
         c.appendChild(mt);
         c.onclick=()=>openAssetDetail(a.kind,a.name);
         grid.appendChild(c);
@@ -2408,6 +2464,7 @@ function openAssetsPage(){
       g.appendChild(grid); wrap.appendChild(g);
     });
     if(n) document.getElementById('mTitle').textContent='资产库 · '+n+' 项';
+    watchAssets();
   }).catch(e=>{ const w=document.getElementById('aWrap'); if(w) w.textContent='读取失败'; });
 }
 
