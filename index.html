@@ -650,7 +650,9 @@ function hashOpen(){
 }
 /* 深链跳镜头：镜头不在当前集就先切集再开 */
 function jumpShot(nm, cb){
-  const ep = nm.split('_')[0];
+  let ep = nm.split('_')[0];
+  const mm = ep.match(/^EP0*(\d+)$/i);          // EP001 -> E01
+  if(mm) ep = 'E'+String(+mm[1]).padStart(2,'0');
   const fire = ()=>{ const sh=(DATA.shots||[]).find(x=>x.name===nm); if(sh) setTimeout(()=>cb(sh), 300); };
   if(EP===ep){ fire(); }
   else if(ep && /^E\d{2}$/.test(ep)){ loadEp(ep).then(fire); }
@@ -1284,7 +1286,7 @@ let EDIT_REFS = [];
 function openShotEditor(s0){
   mBox().classList.add('lib-wide');
   openModal('编辑 '+s0.name, '<div class="muted">载入…</div>');
-  const ep = s0.name.split('_')[0];
+  const ep = EP;                       // 全局集号是 E01，别从镜头名 EP001 反推（首帧表/产出按 E01 命名）
   Promise.all([
     j('/api/shot?p='+encodeURIComponent(P)+'&ep='+ep+'&shot='+encodeURIComponent(s0.name)),
     j('/api/assets?p='+encodeURIComponent(P))

@@ -336,7 +336,14 @@ def asset_refs(p, kind, nm):
     return rdx.get(nm.replace("_定妆底图", ""), [])
 
 
+def norm_ep(ep):
+    """EP001 -> E01；其它原样返回（剧本目录仍按 EP001，只在镜头/产出侧用）"""
+    m = re.match(r"^EP0*(\d+)$", str(ep or ""), re.I)
+    return "E%02d" % int(m.group(1)) if m else ep
+
+
 def shots_meta(p, ep):
+    ep = norm_ep(ep)
     spec = os.path.join(pdir(p), "镜头", f"首帧表_{ep}.json")
     if os.path.exists(spec):
         d = json.load(open(spec, encoding="utf-8"))
@@ -933,7 +940,7 @@ class H(BaseHTTPRequestHandler):
         if u.path == "/api/overview":
             return self.send_json(build_overview(p))
         if u.path == "/api/ep":
-            ep = q.get("ep", ["E01"])[0]
+            ep = norm_ep(q.get("ep", ["E01"])[0])
             ss = shots_meta(p, ep)
             rv = review_load(p)
             import worker as W
@@ -1157,6 +1164,9 @@ class H(BaseHTTPRequestHandler):
                                    "lines": len([x for x in txt.split("\n") if x.strip()])})
         if u.path == "/api/shot":
             ep = q.get("ep", [""])[0]
+            m = re.match(r"^EP0*(\d+)$", ep, re.I)     # 镜头名带 EP001 前缀，首帧表按 E01 命名
+            if m:
+                ep = "E%02d" % int(m.group(1))
             shot = q.get("shot", [""])[0]
             fp = os.path.join(pdir(p), "镜头", f"首帧表_{ep}.json")
             if not os.path.exists(fp):
@@ -1186,8 +1196,12 @@ class H(BaseHTTPRequestHandler):
         if u.path == "/api/frames":
             ep = q.get("ep", [""])[0]
             shot = q.get("shot", [""])[0]
+            alt = ""
+            m = re.match(r"^EP0*(\d+)$", ep, re.I)
+            if m:
+                alt = "E%02d" % int(m.group(1))
             items = [x for x in frame_scope(p)
-                     if (not ep or x.get("ep") == ep) and (not shot or x.get("shot") == shot)]
+                     if (not ep or x.get("ep") in (ep, alt)) and (not shot or x.get("shot") == shot)]
             return self.send_json({"ok": True, "items": items[-12:][::-1]})
         if u.path == "/api/pacing":
             ep = q.get("ep", ["E01"])[0]
@@ -1352,6 +1366,9 @@ class H(BaseHTTPRequestHandler):
             patch = body.get("patch") or {}
             if not (p and ep and shot):
                 return self.send_json({"error": "缺少 p / ep / shot"}, 400)
+            m = re.match(r"^EP0*(\d+)$", str(ep), re.I)   # 页面用 EP001，首帧表按 E01 命名
+            if m:
+                ep = "E%02d" % int(m.group(1))
             fp = os.path.join(pdir(p), "镜头", f"首帧表_{ep}.json")
             if not os.path.exists(fp):
                 return self.send_json({"error": "没有这一集的首帧表"}, 404)
