@@ -1,0 +1,31 @@
+{
+  "schema": "short-drama/1",
+  "project": "project2",
+  "title": "假钦差",
+  "format": {
+    "aspect": "9:16",
+    "fps": 24,
+    "episodes": 30,
+    "target_seconds_per_episode": 150,
+    "prompt_language": "en",
+    "text_language": "zh"
+  },
+  "creator_authority": {
+    "production_profile": {
+      "choices": {
+        "native_duration_seconds": [4, 8],
+        "model": "seedance-2.5",
+        "keyframe_model": "seedream-5.5"
+      }
+    },
+    "rhythm_profile": {
+      "target_avg_shot_seconds": 8,
+      "close_shot_share_min": 0.45
+    }
+  },
+  "visual": {
+    "look": "电影级写实，冷峻低饱和，实景受光",
+    "lens_bias": "35mm 与 50mm 为主，关键重音上 85mm",
+    "grain": "细颗粒胶片质感"
+  }
+}
