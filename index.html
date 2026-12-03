@@ -202,6 +202,8 @@
   .sw-tb td{padding:3px 5px;border-bottom:1px dashed #1b232e;color:var(--text);white-space:nowrap}
   .qc-scroll{max-height:340px;overflow:auto}
   .qc-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin:6px 0}
+  .sw-ck{display:flex;align-items:center;gap:4px;font-size:10.5px;color:var(--dim);white-space:nowrap;cursor:pointer}
+  .sw-ck input{width:12px;height:12px;accent-color:#3d638f}
   .sw-right{border-left:1px solid var(--line);padding-left:10px;overflow:auto;min-height:0;display:flex;flex-direction:column}
   .sw-tabs{display:flex;gap:4px;flex:none;padding-bottom:8px;border-bottom:1px solid var(--line)}
   .sw-tabs .chip{cursor:pointer;padding:3px 9px}
@@ -2153,6 +2155,8 @@ async function openScriptWork(epSel, docSel){
           '<button class="btn" id="swNovelSave">保存原文</button>'+
           '<button class="btn" id="swNovelImport">导入剧本</button>'+
           '<button class="btn" id="swAssets">资产提取</button>'+
+          '<label class="sw-ck" title="勾上则覆盖已有的 剧本.md（覆盖前仍会存历史版本）">'+
+            '<input type="checkbox" id="swNovelOverwrite"> 覆盖已有剧本</label>'+
         '</div>'+
         '<textarea class="sw-editor" id="swEditor" spellcheck="false" placeholder="剧本正文…"></textarea>'+
         '<div class="sw-status" id="swStatus">就绪</div>'+
@@ -2331,11 +2335,13 @@ async function swNovelImport(){
   if(!text.trim()) return toast('先粘贴小说正文');
   const eps=parseInt(document.getElementById('swNovelEps').value||'30',10)||30;
   const mode=document.getElementById('swNovelMode').value||'auto';
-  if(!confirm('将按 '+eps+' 集拆分，并自动写入：世界锁定、每集剧本初稿、视觉设定条目、资产索引。\n已有剧本的集不会被覆盖。继续？')) return;
+  const ow=!!document.getElementById('swNovelOverwrite').checked;
+  if(!confirm('将按 '+eps+' 集拆分，并自动写入：世界锁定、每集剧本初稿、视觉设定条目、资产索引。\n'+
+              (ow?'已有剧本会被覆盖（先存历史版本）。':'已有剧本的集不会覆盖。')+'\n继续？')) return;
   swStatus('正在拆集、生成剧本、抽资产…');
   try{
     const res=await fetch('/api/novel_to_script',{method:'POST',headers:{'Content-Type':'application/json'},
-      body:JSON.stringify({p:P,text,fmt:SW.novel.fmt,episodes:eps,mode,write:true,overwrite:false,
+      body:JSON.stringify({p:P,text,fmt:SW.novel.fmt,episodes:eps,mode,write:true,overwrite:ow,
         title:document.getElementById('swNovelTitle').textContent.replace(/^小说原文\s*·?\s*/,'')})});
     const r=await res.json();
     if(!r.ok) throw new Error(r.error||'导入失败');
