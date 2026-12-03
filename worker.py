@@ -2396,8 +2396,10 @@ def frame_prompt(shot, roles, p=None):
     return "。".join(x.strip().rstrip("。. ") for x in parts if x) + "。"
 
 
-def _wait_frame_lock(p, limit=720):
-    """serve 的首帧任务在跑时先让位：两个进程同时喂 Qwen 会抢显存。"""
+def _wait_frame_lock(p, limit=720, stale_min=20):
+    """serve 的首帧任务在跑时先让位：两个进程同时喂 Qwen 会抢显存。
+    超过 stale_min 分钟还挂着的 running 记录视为残留（进程早退了、没人改状态），
+    不再让位——否则一条昨晚的僵尸记录能让整剧首帧白等 12 分钟。"""
     fp = pfile(p, "状态", "帧任务.json")
     t0 = time.time()
     while time.time() - t0 < limit:
@@ -2405,7 +2407,20 @@ def _wait_frame_lock(p, limit=720):
             tasks = json.load(open(fp, encoding="utf-8"))
         except Exception:
             return True
-        if not any(t.get("state") == "running" for t in tasks):
+        now = time.time()
+        live = 0
+        for t in tasks:
+            if t.get("state") != "running":
+                continue
+            st = (t.get("started") or t.get("at") or "").strip()
+            try:
+                ts = time.mktime(time.strptime(st, "%Y-%m-%d %H:%M:%S"))
+            except Exception:
+                ts = 0
+            if ts and (now - ts) > stale_min * 60:
+                continue
+            live += 1
+        if not live:
             return True
         time.sleep(10)
     return False
