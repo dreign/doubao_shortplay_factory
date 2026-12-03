@@ -194,6 +194,14 @@
     font-size:13px;line-height:1.7;white-space:pre-wrap;outline:none;tab-size:2}
   .sw-editor:focus{border-color:#3d638f;box-shadow:0 0 0 2px rgba(79,141,255,.12)}
   .sw-status{font-size:10.5px;color:var(--mute);padding:5px 0 0;min-height:16px}
+  .sw-modes{display:flex;gap:6px;padding:0 0 8px}
+  .sw-modes .chip{cursor:pointer;font-size:11.5px;padding:3px 10px;border-radius:6px;border:1px solid #26313f;color:#9fb8d6}
+  .sw-modes .chip.on{background:#16324f;border-color:#3d638f;color:#dceaff;font-weight:700}
+  .sw-tb{width:100%;border-collapse:collapse;font-size:11px}
+  .sw-tb th{text-align:left;color:#9fd0ff;font-weight:600;padding:4px 5px;border-bottom:1px solid #223041;white-space:nowrap}
+  .sw-tb td{padding:3px 5px;border-bottom:1px dashed #1b232e;color:var(--text);white-space:nowrap}
+  .qc-scroll{max-height:340px;overflow:auto}
+  .qc-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin:6px 0}
   .sw-right{border-left:1px solid var(--line);padding-left:10px;overflow:auto;min-height:0;display:flex;flex-direction:column}
   .sw-tabs{display:flex;gap:4px;flex:none;padding-bottom:8px;border-bottom:1px solid var(--line)}
   .sw-tabs .chip{cursor:pointer;padding:3px 9px}
@@ -2105,7 +2113,8 @@ function loadScript(ep, doc){
 }
 
 /* ---------- 剧本工作台：编辑 / 润色 / 质检 ---------- */
-const SW = {ep:'', doc:'', text:'', qc:null, sugs:[], tab:'qc', dirty:false, overview:null, hist:[]};
+const SW = {ep:'', doc:'', text:'', qc:null, sugs:[], tab:'qc', dirty:false, overview:null, hist:[],
+            mode:'script', novel:{file:'', fmt:'txt', text:'', stats:{}, novels:[]}};
 
 document.getElementById('scriptWorkBtn').onclick = ()=>openScriptWork(EP||'E01', '');
 
@@ -2115,7 +2124,11 @@ async function openScriptWork(epSel, docSel){
     '<div class="sw">'+
       '<div class="sw-side" id="swSide"><div class="muted">载入…</div></div>'+
       '<div class="sw-main">'+
-        '<div class="sw-tools">'+
+        '<div class="sw-modes">'+
+          '<span class="chip on" data-swmode="script">剧本</span>'+
+          '<span class="chip" data-swmode="novel">小说</span>'+
+        '</div>'+
+        '<div class="sw-tools" id="swScriptTools">'+
           '<span class="sw-title" id="swTitle">剧本</span>'+
           '<span class="sw-meta" id="swMeta"></span>'+
           '<span class="grow"></span>'+
@@ -2126,11 +2139,26 @@ async function openScriptWork(epSel, docSel){
           '<button class="btn" id="swPolish">润色</button>'+
           '<button class="btn" id="swOverview">全剧质检</button>'+
         '</div>'+
+        '<div class="sw-tools" id="swNovelTools" style="display:none">'+
+          '<span class="sw-title" id="swNovelTitle">小说原文</span>'+
+          '<span class="chip on" data-swnf="txt">TXT</span>'+
+          '<span class="chip" data-swnf="md">Markdown</span>'+
+          '<span class="grow"></span>'+
+          '<input id="swNovelEps" class="sw-note" type="number" min="1" max="120" value="30" title="目标集数（留空按字数自动）" style="width:70px">'+
+          '<select id="swNovelMode" class="btn" style="max-width:140px;padding:4px 6px" title="时代">'+
+            '<option value="auto">自动识别时代</option>'+
+            '<option value="period">古装</option>'+
+            '<option value="modern">现代</option>'+
+          '</select>'+
+          '<button class="btn" id="swNovelSave">保存原文</button>'+
+          '<button class="btn" id="swNovelImport">导入剧本</button>'+
+          '<button class="btn" id="swAssets">资产提取</button>'+
+        '</div>'+
         '<textarea class="sw-editor" id="swEditor" spellcheck="false" placeholder="剧本正文…"></textarea>'+
         '<div class="sw-status" id="swStatus">就绪</div>'+
       '</div>'+
       '<div class="sw-right">'+
-        '<div class="sw-tabs">'+
+        '<div class="sw-tabs" id="swTabs">'+
           '<span class="chip on" data-swt="qc">质检</span>'+
           '<span class="chip" data-swt="polish">润色</span>'+
           '<span class="chip" data-swt="overview">全剧</span>'+
@@ -2140,7 +2168,15 @@ async function openScriptWork(epSel, docSel){
       '</div>'+
     '</div>');
   const ta = document.getElementById('swEditor');
-  ta.addEventListener('input', ()=>{ SW.text=ta.value; if(!SW.dirty){ SW.dirty=true; swStatus('未保存'); } });
+  ta.addEventListener('input', ()=>{
+    if(SW.mode==='novel'){ SW.novel.text=ta.value; if(!SW.dirty){ SW.dirty=true; swStatus('小说未保存'); } return; }
+    SW.text=ta.value; if(!SW.dirty){ SW.dirty=true; swStatus('未保存'); }
+  });
+  document.querySelectorAll('[data-swmode]').forEach(c=>c.onclick=()=>swMode(c.dataset.swmode));
+  document.querySelectorAll('[data-swnf]').forEach(c=>c.onclick=()=>swNovelFmt(c.dataset.swnf));
+  document.getElementById('swNovelSave').onclick=()=>swNovelSave();
+  document.getElementById('swNovelImport').onclick=()=>swNovelImport();
+  document.getElementById('swAssets').onclick=()=>swAssetsExtract();
   document.querySelectorAll('[data-swt]').forEach(c=>c.onclick=()=>swTab(c.dataset.swt));
   document.getElementById('swSave').onclick=()=>swSave();
   document.getElementById('swQcNow').onclick=()=>swQcNow();
@@ -2161,6 +2197,174 @@ async function openScriptWork(epSel, docSel){
 }
 
 function swStatus(t){ const x=document.getElementById('swStatus'); if(x) x.textContent=t; }
+
+/* ---------- 小说 → 剧本：原文、拆集、资产 ---------- */
+function swMode(m){
+  if(SW.mode===m) return;
+  SW.mode=m;
+  document.querySelectorAll('[data-swmode]').forEach(c=>c.classList.toggle('on',c.dataset.swmode===m));
+  document.getElementById('swScriptTools').style.display=m==='script'?'':'none';
+  document.getElementById('swNovelTools').style.display=m==='novel'?'':'none';
+  const tabs=document.getElementById('swTabs');
+  if(m==='novel'){
+    tabs.innerHTML='<span class="chip on" data-swt="parse">解析</span><span class="chip" data-swt="assets">资产</span>';
+    document.querySelectorAll('[data-swt]').forEach(c=>c.onclick=()=>swTab(c.dataset.swt));
+    swLoadNovel(SW.novel.file);
+  }else{
+    tabs.innerHTML='<span class="chip on" data-swt="qc">质检</span><span class="chip" data-swt="polish">润色</span>'+
+                   '<span class="chip" data-swt="overview">全剧</span><span class="chip" data-swt="history">历史</span>';
+    document.querySelectorAll('[data-swt]').forEach(c=>c.onclick=()=>swTab(c.dataset.swt));
+    swLoad(SW.ep, SW.doc);
+  }
+}
+
+function swNovelFmt(f){
+  SW.novel.fmt=f;
+  document.querySelectorAll('[data-swnf]').forEach(c=>c.classList.toggle('on',c.dataset.swnf===f));
+}
+
+function swRenderNovelSide(list, cur){
+  const side=document.getElementById('swSide'); if(!side) return;
+  side.innerHTML='';
+  const add=el('div','sitem');
+  add.innerHTML='<b>＋</b><span>粘贴新原文</span>';
+  add.onclick=()=>{
+    if(SW.dirty && !confirm('当前原文未保存，清空会丢掉吗？')) return;
+    const ta=document.getElementById('swEditor'); ta.value='';
+    SW.novel.file=''; SW.novel.text=''; SW.novel.stats={};
+    swRenderParse(); swStatus('已清空，粘贴小说原文后点「保存原文」');
+  };
+  side.appendChild(add);
+  (list||[]).forEach(n=>{
+    const it=el('div','sitem'+(n.file===cur?' on':''));
+    it.appendChild(el('b','',String(n.fmt||'').toUpperCase()));
+    it.appendChild(el('span','',n.file+' · '+Math.max(1,Math.round((n.bytes||0)/1024))+'KB'));
+    it.onclick=()=>{ if(SW.dirty && !confirm('当前有未保存修改，切换会丢掉吗？')) return; swLoadNovel(n.file); };
+    side.appendChild(it);
+  });
+}
+
+async function swLoadNovel(file){
+  swStatus('载入小说…');
+  try{
+    const r=await j('/api/novel?p='+encodeURIComponent(P)+(file?('&file='+encodeURIComponent(file)):''));
+    if(r.error) throw new Error(r.error);
+    SW.novel={file:r.file||'',fmt:r.fmt||'txt',text:r.text||'',stats:r.stats||{},
+              novels:r.novels||[],imported:SW.novel.imported||null};
+    const ta=document.getElementById('swEditor');
+    ta.value=SW.novel.text;
+    ta.placeholder='粘贴小说原文：TXT（按「第X章」切章）或 Markdown（按 # 标题切章）。'+
+                   '点「导入剧本」按项目 1/2 的格式拆集、补世界观、抽资产。';
+    document.getElementById('swNovelTitle').textContent='小说原文'+(r.file?(' · '+r.file):'');
+    swNovelFmt(SW.novel.fmt);
+    swRenderNovelSide(SW.novel.novels, SW.novel.file);
+    swTab(SW.tab==='assets'?'assets':'parse');
+    swStatus(SW.novel.text?('已载入 '+r.file+' · '+(SW.novel.stats.chars||0)+' 字'):
+             '还没有小说原文，粘贴后点「保存原文」');
+  }catch(e){ swStatus('小说读取失败：'+e.message); }
+}
+
+function swRenderParse(){
+  const box=document.getElementById('swQc'); if(!box) return;
+  if(SW.novel.imported){ swRenderImport(SW.novel.imported); return; }
+  const s=SW.novel.stats||{};
+  const chips=(arr,k)=> (arr&&arr.length)
+    ? arr.slice(0,14).map(x=>'<span class="tag">'+esc(x.name)+' ×'+x.hits+'</span>').join('')
+    : '<span class="m">未识别（出现不足 3 次）</span>';
+  box.innerHTML=
+    '<div class="qc-sec"><div class="qc-h">原文</div><div class="qc-grid">'+
+      swStatBox(s.chars||0,'字数')+swStatBox(s.chapters||0,'章节')+
+      swStatBox((s.characters||[]).length,'人物')+swStatBox((s.places||[]).length,'地点')+
+      swStatBox((s.props||[]).length,'道具')+
+    '</div></div>'+
+    '<div class="qc-sec"><div class="qc-h">人物候选</div><div class="qc-row">'+chips(s.characters)+'</div></div>'+
+    '<div class="qc-sec"><div class="qc-h">地点候选</div><div class="qc-row">'+chips(s.places)+'</div></div>'+
+    '<div class="qc-sec"><div class="qc-h">道具候选</div><div class="qc-row">'+chips(s.props)+'</div></div>'+
+    '<div class="qc-sec"><div class="qc-h">导入规则</div><div class="m">'+
+      '成稿格式：<b># EP001 标题</b> / <b>## EP001-SC001 内 · 地点 · 时段</b> / <b>**S01｜描述**</b> / <b>角色（情绪）：台词</b>，'+
+      '与项目 1/2 的剧本同构，分镜与首帧表可直接读取。地点认不出就写「未定场景」，不编。</div></div>';
+}
+
+function swRenderImport(r){
+  const box=document.getElementById('swQc'); if(!box) return;
+  const rows=(r.reports||[]).map(x=>
+    '<tr><td>'+esc(x.ep)+'</td><td>'+esc(x.title||'')+'</td><td>'+x.chars+'</td><td>'+x.scenes+'</td>'+
+    '<td>'+x.shots+'</td><td>'+x.lines+'</td><td>'+Math.round(x.est_sec)+'s</td>'+
+    '<td>'+esc(x.skipped||(x.written?'已写入':'预览'))+'</td></tr>').join('');
+  const ad=(r.assets&&r.assets.added)||{};
+  box.innerHTML=
+    '<div class="qc-sec"><div class="qc-h">导入结果</div><div class="qc-grid">'+
+      swStatBox(r.episodes,'集')+swStatBox(r.total_chars,'原文字数')+
+      swStatBox((ad['人物']||[]).length,'新增人物')+swStatBox((ad['地点']||[]).length,'新增地点')+
+      swStatBox((ad['道具']||[]).length,'新增道具')+
+    '</div><div class="m">时代锚：<b>'+esc(r.lock&&r.lock.anchor_zh||'')+'</b>（'+esc(r.lock_why||'')+'）</div></div>'+
+    '<div class="qc-sec"><div class="qc-h">分集</div><div class="qc-scroll"><table class="sw-tb">'+
+      '<thead><tr><th>集</th><th>标题</th><th>字</th><th>场</th><th>镜</th><th>句</th><th>估时</th><th>状态</th></tr></thead>'+
+      '<tbody>'+rows+'</tbody></table></div></div>'+
+    '<div class="qc-sec"><div class="qc-h">资产</div><div class="qc-row">'+
+      ['人物','地点','道具'].map(k=>'<span class="tag">'+k+' +'+((ad[k]||[]).length)+'</span>').join('')+
+    '</div><div class="m">'+(r.assets&&r.assets.written?'已写入 项目设定/视觉设定.md 与 资产/资产索引.json':'未写盘')+'</div></div>';
+}
+
+async function swNovelSave(){
+  const ta=document.getElementById('swEditor');
+  const text=ta.value;
+  if(!text.trim()) return toast('先粘贴小说正文');
+  swStatus('保存原文…');
+  try{
+    const res=await fetch('/api/novel_save',{method:'POST',headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({p:P,text,fmt:SW.novel.fmt,
+        name:(SW.novel.file||'小说').replace(/\.(txt|md)$/i,'')})});
+    const r=await res.json();
+    if(!r.ok) throw new Error(r.error||'保存失败');
+    SW.dirty=false; SW.novel.file=r.novel.file; SW.novel.text=text;
+    SW.novel.stats=r.stats||{}; SW.novel.novels=r.novels||[]; SW.novel.imported=null;
+    document.getElementById('swNovelTitle').textContent='小说原文 · '+r.novel.file;
+    swRenderNovelSide(SW.novel.novels, SW.novel.file); swRenderParse();
+    swStatus('已保存 '+r.novel.path+' · '+(r.stats&&r.stats.chars||0)+' 字');
+    toast('小说已入库');
+  }catch(e){ swStatus('保存失败：'+e.message); toast('保存失败'); }
+}
+
+async function swNovelImport(){
+  const text=document.getElementById('swEditor').value;
+  if(!text.trim()) return toast('先粘贴小说正文');
+  const eps=parseInt(document.getElementById('swNovelEps').value||'30',10)||30;
+  const mode=document.getElementById('swNovelMode').value||'auto';
+  if(!confirm('将按 '+eps+' 集拆分，并自动写入：世界锁定、每集剧本初稿、视觉设定条目、资产索引。\n已有剧本的集不会被覆盖。继续？')) return;
+  swStatus('正在拆集、生成剧本、抽资产…');
+  try{
+    const res=await fetch('/api/novel_to_script',{method:'POST',headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({p:P,text,fmt:SW.novel.fmt,episodes:eps,mode,write:true,overwrite:false,
+        title:document.getElementById('swNovelTitle').textContent.replace(/^小说原文\s*·?\s*/,'')})});
+    const r=await res.json();
+    if(!r.ok) throw new Error(r.error||'导入失败');
+    SW.novel.imported=r;
+    const ok=(r.reports||[]).filter(x=>x.written).length;
+    swRenderImport(r);
+    document.querySelectorAll('[data-swt]').forEach(c=>c.classList.toggle('on',c.dataset.swt==='parse'));
+    swStatus('已生成 '+r.episodes+' 集，新写入 '+ok+' 集；时代 '+r.lock.anchor_zh);
+    toast('剧本已生成：'+r.episodes+' 集');
+  }catch(e){ swStatus('导入失败：'+e.message); toast('导入失败'); }
+}
+
+async function swAssetsExtract(){
+  const text=document.getElementById('swEditor').value;
+  if(!text.trim()) return toast('先粘贴小说正文');
+  swStatus('抽取人物 / 地点 / 道具…');
+  try{
+    const res=await fetch('/api/assets_extract',{method:'POST',headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({p:P,text,write:true,kinds:['人物','地点','道具']})});
+    const r=await res.json();
+    if(!r.ok) throw new Error(r.error||'提取失败');
+    SW.novel.assets=r;
+    const ad=r.added||{};
+    swTabAssets(r);
+    document.querySelectorAll('[data-swt]').forEach(c=>c.classList.toggle('on',c.dataset.swt==='assets'));
+    swStatus('资产已提取：人物 +'+((ad['人物']||[]).length)+' / 地点 +'+((ad['地点']||[]).length)+' / 道具 +'+((ad['道具']||[]).length));
+    toast('资产已更新');
+  }catch(e){ swStatus('提取失败：'+e.message); toast('提取失败'); }
+}
 
 function swRenderSide(eps, cur){
   const side=document.getElementById('swSide'); if(!side) return;
@@ -2210,6 +2414,21 @@ function swTab(t){
   else if(t==='polish') swRenderPolish();
   else if(t==='overview') swRenderOverview();
   else if(t==='history') swLoadHistory();
+  else if(t==='parse') swRenderParse();
+  else if(t==='assets'){
+    if(SW.novel.assets) swTabAssets(SW.novel.assets); else swRenderParse();
+  }
+}
+
+function swTabAssets(r){
+  const box=document.getElementById('swQc'); if(!box) return;
+  const ad=r.added||{};
+  const sec=(k)=>'<div class="qc-sec"><div class="qc-h">'+k+'（新增 '+((ad[k]||[]).length)+'）</div><div class="qc-row">'+
+    (((ad[k]||[]).length)?(ad[k]).map(x=>'<span class="tag">'+esc(x.name)+' ×'+x.hits+'</span>').join(''):'<span class="m">无新增</span>')+'</div></div>';
+  box.innerHTML=sec('人物')+sec('地点')+sec('道具')+
+    '<div class="qc-sec"><div class="qc-h">落盘</div><div class="m">'+
+    (r.written?'视觉设定.md 与 资产索引.json 已更新':'仅预览，未写盘')+
+    '；已有条目不会重复添加，也不覆盖你填过的描述。</div></div>';
 }
 
 function swStatBox(n,l){ return '<div class="sw-st"><b>'+esc(n)+'</b><span>'+esc(l)+'</span></div>'; }

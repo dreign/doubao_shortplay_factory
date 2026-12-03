@@ -1130,6 +1130,29 @@ class H(BaseHTTPRequestHandler):
             if not p:
                 return self.send_json({"error": "缺少 p"}, 400)
             return self.send_json(comfy_board(p))
+        if u.path == "/api/novel":
+            if not p:
+                return self.send_json({"error": "缺少 p"}, 400)
+            import novel_import as NI
+            file = q.get("file", [""])[0]
+            lists = NI.list_novels(p)
+            if not file:
+                file = lists[0]["file"] if lists else ""
+            text, fmt, stats = "", "", {}
+            if file:
+                try:
+                    text = NI.read_novel(p, file)
+                except Exception as e:
+                    return self.send_json({"error": str(e)}, 404)
+                fmt = file.rsplit(".", 1)[-1].lower()
+                clean = NI.preclean(text)
+                stats = {"chars": len(NI.cp(text)),
+                         "chapters": len(NI.split_chapters(clean, "md" if fmt == "md" else "txt")),
+                         "characters": NI.find_characters(clean)[:12],
+                         "places": NI.find_places(clean)[:12],
+                         "props": NI.find_props(clean)[:12]}
+            return self.send_json({"ok": True, "novels": lists, "file": file,
+                                   "fmt": fmt, "text": text, "stats": stats})
         if u.path == "/api/scripts":
             d = os.path.join(pdir(p), "剧本")
             eps = []
@@ -1329,6 +1352,77 @@ class H(BaseHTTPRequestHandler):
     def do_POST(self):
         u = urllib.parse.urlparse(self.path)
         body = json.loads(self.rfile.read(int(self.headers.get("Content-Length", 0))).decode() or "{}")
+        if u.path == "/api/novel_save":
+            import novel_import as NI
+            p = body.get("p")
+            if not p:
+                return self.send_json({"ok": False, "error": "缺少 p"}, 400)
+            text = body.get("text") or ""
+            if len(text) > 8 * 1024 * 1024:
+                return self.send_json({"ok": False, "error": "原文超过 8MB，拒绝写入"}, 400)
+            try:
+                info = NI.save_novel(p, text, body.get("fmt") or "txt", body.get("name") or "")
+            except ValueError as e:
+                return self.send_json({"ok": False, "error": str(e)}, 400)
+            clean = NI.preclean(text)
+            return self.send_json({"ok": True, "novel": info, "novels": NI.list_novels(p),
+                                   "stats": {"chars": len(NI.cp(text)),
+                                             "chapters": len(NI.split_chapters(clean, info["fmt"])),
+                                             "characters": NI.find_characters(clean)[:12],
+                                             "places": NI.find_places(clean)[:12],
+                                             "props": NI.find_props(clean)[:12]}})
+        if u.path == "/api/novel_to_script":
+            import novel_import as NI
+            p = body.get("p")
+            if not p:
+                return self.send_json({"ok": False, "error": "缺少 p"}, 400)
+            text = body.get("text") or ""
+            if not text.strip():
+                try:
+                    text = NI.read_novel(p, body.get("file") or "")
+                except Exception as e:
+                    return self.send_json({"ok": False, "error": str(e)}, 400)
+            try:
+                r = NI.import_novel(p, text, fmt=body.get("fmt") or "txt",
+                                    episodes=int(body.get("episodes") or NI.DEFAULT_EPS),
+                                    ep_chars=int(body.get("ep_chars") or 0),
+                                    mode=body.get("mode") or "auto",
+                                    book_title=body.get("title") or "",
+                                    overwrite=bool(body.get("overwrite")),
+                                    write=bool(body.get("write", True)))
+            except ValueError as e:
+                return self.send_json({"ok": False, "error": str(e)}, 400)
+            except Exception as e:
+                return self.send_json({"ok": False, "error": "导入失败：" + str(e)}, 500)
+            for x in r["reports"]:
+                x.pop("md", None)
+            return self.send_json(r)
+        if u.path == "/api/assets_extract":
+            import novel_import as NI
+            p = body.get("p")
+            if not p:
+                return self.send_json({"ok": False, "error": "缺少 p"}, 400)
+            text = body.get("text") or ""
+            if not text.strip():
+                src = body.get("source") or "novel"
+                try:
+                    if src == "scripts":
+                        text = "\n".join(
+                            open(os.path.join(pdir(p), "剧本", d, "剧本.md"), encoding="utf-8").read()
+                            for d in sorted(os.listdir(os.path.join(pdir(p), "剧本")))
+                            if d.startswith("EP") and os.path.exists(
+                                os.path.join(pdir(p), "剧本", d, "剧本.md")))
+                    else:
+                        text = NI.read_novel(p, body.get("file") or "")
+                except Exception as e:
+                    return self.send_json({"ok": False, "error": str(e)}, 400)
+            kinds = body.get("kinds") or ["人物", "地点", "道具"]
+            try:
+                r = NI.extract_assets(p, NI.preclean(text), write=bool(body.get("write", True)),
+                                      kinds=tuple(k for k in kinds if k in ("人物", "地点", "道具")))
+            except Exception as e:
+                return self.send_json({"ok": False, "error": "提取失败：" + str(e)}, 500)
+            return self.send_json({"ok": True, **r})
         if u.path == "/api/project_new":
             import new_project as NP
             pid = (body.get("id") or "").strip() or NP.next_id()
