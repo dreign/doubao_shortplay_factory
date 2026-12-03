@@ -373,6 +373,60 @@ def _pid_alive(pid):
         return True      # 查不了就当作还活着，宁可多等一会儿也不抢卡
 
 
+def _proc_info(pid):
+    """(进程创建时间 FILETIME, exe 文件名)。用来识破 PID 复用：
+    Windows 回收 PID 后会把同一个号发给别的进程（常是 svchost），
+    只看「号还在不在」会把系统进程当成作业还在跑，锁永远解不开。"""
+    try:
+        import ctypes
+        from ctypes import wintypes
+        k = ctypes.windll.kernel32
+        k.OpenProcess.restype = ctypes.c_void_p
+        k.OpenProcess.argtypes = [wintypes.DWORD, wintypes.BOOL, wintypes.DWORD]
+        k.QueryFullProcessImageNameW.restype = wintypes.BOOL
+        k.QueryFullProcessImageNameW.argtypes = [ctypes.c_void_p, wintypes.DWORD,
+                                                 wintypes.LPWSTR, ctypes.POINTER(wintypes.DWORD)]
+        h = k.OpenProcess(0x1000, False, int(pid))
+        if not h:
+            return (None, "")
+        born = None
+        c, e, kt, ut = (wintypes.FILETIME() for _ in range(4))
+        if k.GetProcessTimes(h, ctypes.byref(c), ctypes.byref(e),
+                             ctypes.byref(kt), ctypes.byref(ut)):
+            born = (c.dwHighDateTime << 32) | c.dwLowDateTime
+        buf = ctypes.create_unicode_buffer(1024)
+        n = wintypes.DWORD(1024)
+        name = ""
+        if k.QueryFullProcessImageNameW(h, 0, buf, ctypes.byref(n)):
+            name = os.path.basename(buf.value)
+        k.CloseHandle(h)
+        return (born, name)
+    except Exception:
+        return (None, "")
+
+
+def _holder_alive(holder):
+    """锁文件里的持有者是否真的是那个还在跑的 worker（而不是被复用了 PID 的别人）。
+    判据：能拿到它的创建时间与 exe；拿不到说明号已经不是我方 python 了
+    （进程已退出，或号被 svchost 这类更高权限进程占走，OpenProcess 会被拒）。"""
+    pid = holder.get("pid")
+    if not pid:
+        return False
+    born, name = _proc_info(pid)
+    if not name and born is None:
+        return False
+    wb = holder.get("born")
+    if wb and born and abs(int(born) - int(wb)) > 20000000:   # 2 秒（FILETIME 100ns 单位）
+        return False
+    we = (holder.get("exe") or "").lower()
+    if we:
+        if name and name.lower() != we:
+            return False
+    elif name and not name.lower().startswith("python"):
+        return False       # 老锁没有 exe 字段：被系统进程顶了号就当过期
+    return True
+
+
 @contextlib.contextmanager
 def gpu_lock(reason="", p=None, wait_s=1800):
     """跨进程 GPU 互斥：同进程内可重入（do_direct 里套 do_render 不会被自己卡住）。
@@ -391,7 +445,7 @@ def gpu_lock(reason="", p=None, wait_s=1800):
             holder = json.load(open(LOCK_FP, encoding="utf-8"))
         except Exception:
             holder = None
-        if not holder or not _pid_alive(holder.get("pid")):
+        if not holder or not _holder_alive(holder):
             break
         if time.time() - t0 > wait_s:
             raise RuntimeError("GPU 被「%s」（PID %s，%s 开始）占着，已等 %.0f 分钟，先停掉那个作业"
@@ -404,7 +458,9 @@ def gpu_lock(reason="", p=None, wait_s=1800):
                       % (holder.get("reason") or "作业", holder.get("pid"), (time.time() - t0) / 60))
         time.sleep(5)
     with open(LOCK_FP, "w", encoding="utf-8") as f:
-        json.dump({"pid": os.getpid(), "at": time.strftime("%H:%M:%S"), "reason": reason}, f)
+        json.dump({"pid": os.getpid(), "born": _proc_info(os.getpid())[0],
+                   "exe": os.path.basename(sys.executable),
+                   "at": time.strftime("%H:%M:%S"), "reason": reason}, f)
     _LCK_DEPTH[0] = 1
     try:
         yield True
