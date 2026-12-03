@@ -1,0 +1,109 @@
+{
+  "_note": "project2《假钦差》专用英文词表。h3_prompt 优先读这里，读不到才回落 recipes.json（那份是 project1 现代剧的，混用会把古装镜写成现代别墅）。",
+  "speakers": {
+    "陈知白": {
+      "id": "S1",
+      "desc": "a lean Chinese man in his early twenties, a poor scholar, with a clear, low, tightly controlled voice",
+      "delivery": "quiet and deliberate, short clipped phrases, almost flat, never raised"
+    },
+    "沈照夜": {
+      "id": "S2",
+      "desc": "a Chinese woman in her early twenties, calm and guarded, with a light, cool, slightly breathy voice",
+      "delivery": "low and even, few words, no rising inflection"
+    },
+    "周德海": {
+      "id": "S3",
+      "desc": "a heavy Chinese man in his forties, a county magistrate, with a greasy, wheedling voice",
+      "delivery": "oily and quick when flattering, loud and sharp when angry"
+    },
+    "李大人": {
+      "id": "S4",
+      "desc": "a Chinese official in his fifties with a dry, formal, official tone",
+      "delivery": "measured official cadence, clipped word endings"
+    },
+    "李崇": {
+      "id": "S4",
+      "desc": "a Chinese official in his fifties with a dry, formal, official tone",
+      "delivery": "measured official cadence, clipped word endings"
+    },
+    "太后": {
+      "id": "S5",
+      "desc": "an elderly Chinese woman, the dowager empress, with a low, slow, iron-hard voice",
+      "delivery": "slow and heavy, each word placed like a weight"
+    },
+    "摄政王": {
+      "id": "S6",
+      "desc": "a Chinese man in his forties, a prince regent, with a deep, cold, unhurried voice",
+      "delivery": "deep and unhurried, no warmth, no filler"
+    },
+    "赵文远": {
+      "id": "S7",
+      "desc": "a Chinese man in his thirties, a post-station clerk, with a fawning, quick voice",
+      "delivery": "fast and eager, slightly nasal"
+    },
+    "陈母": {
+      "id": "S8",
+      "desc": "a Chinese peasant woman in her fifties with a worn, hoarse, wavering voice",
+      "delivery": "thin and unsteady, half a breath behind her words"
+    },
+    "陈父": {
+      "id": "S9",
+      "desc": "a Chinese peasant man in his fifties with a rough, low, tired voice",
+      "delivery": "rough and slow, words dragged at the ends"
+    },
+    "_default": {
+      "id": "S0",
+      "desc": "a Chinese adult with a plain, natural voice",
+      "delivery": "natural everyday pace, slightly brisk, no broadcast tone"
+    }
+  },
+  "scenes": {
+    "贡院门口": "the stone gate of the imperial examination hall, with a notice board, a queue of waiting candidates and bare winter trees beyond",
+    "乱葬岗土坑": "a shallow earthen pit on a barren hillside, loose yellow earth, dead grass and a cold overcast sky",
+    "驿亭": "a roadside post-station pavilion, timber posts, a thatched roof and a stone water trough",
+    "清河县城门": "the grey brick city gate of Qinghe county, a weathered gate tower and a mud road running through it",
+    "县衙前堂": "the front hall of the county yamen, a raised platform, red-lacquered pillars and a plaque over the bench",
+    "县衙二堂": "the inner hall of the county yamen, dark timber furniture, stacked ledgers and a tea set on a side table",
+    "县衙书房": "the yamen study, a writing desk, brush racks, stacked scrolls and a lattice window",
+    "县衙大牢": "the county jail, a stone corridor, wooden bars, straw on the floor and a single oil lamp",
+    "县衙东厢客房": "the east wing guest room of the yamen, a wooden bed, a folding screen and a small side table",
+    "清河客栈": "a county inn, wooden stairs, square tables, hanging cloth banners and paper lanterns",
+    "宫墙夹道": "a narrow alley between high vermilion palace walls, worn flagstones and a thin strip of sky",
+    "太后宫殿": "the dowager empress's palace hall, carved beams, silk hangings and bronze incense burners",
+    "金銮大殿": "the imperial throne hall, ranked columns, a gold-dragon ceiling and a long red carpet",
+    "城外乱坟": "a burial slope outside the city, low mounds, dry grass and a newly turned earth grave",
+    "清河茶馆": "a county teahouse, low benches, steam rising from copper kettles and paper lanterns",
+    "县衙门口": "the street entrance of the county yamen, stone lions, a complaint drum and yamen runners on duty",
+    "县衙回廊": "a covered corridor inside the yamen, timber pillars, a tiled eave and a courtyard beyond",
+    "县衙证物房": "the yamen evidence room, shelves of labelled boxes and sealed cloth bundles",
+    "县衙庭院": "the yamen courtyard, packed earth, a stone well and one old tree",
+    "城中街市": "a busy county market street, stalls, cloth awnings, baskets and a moving crowd",
+    "清河县街道": "a narrow county street, whitewashed walls, tiled eaves and hanging shop signs",
+    "回京马车": "a horse-drawn carriage on the road to the capital, wooden body and heavy cloth curtains",
+    "马车": "inside a moving carriage, padded benches, a small lacquered box and curtained windows",
+    "梦境·贡院": "a dreamlike examination compound, fog, rows of cell blocks and cold blue light"
+  },
+  "names_en": {
+    "陈知白": "the young scholar in the indigo robe",
+    "沈照夜": "the young woman in pale robes",
+    "周德海": "the county magistrate",
+    "李大人": "the senior official in crimson",
+    "李崇": "the senior official in crimson",
+    "太后": "the dowager empress",
+    "摄政王": "the prince regent",
+    "赵文远": "the post-station clerk",
+    "陈母": "the old peasant woman",
+    "陈父": "the old peasant man"
+  },
+  "looks": {
+    "陈知白": "a worn indigo cotton scholar's robe, a soft black cloth cap tied flat at the back, a bamboo book case slung on his back",
+    "沈照夜": "a pale moon-white ruqun with a grey half-sleeve jacket, hair in a low bun with a plain silver pin, a small medicine pouch",
+    "周德海": "a blue-green county magistrate's robe, a black gauze cap and a leather belt",
+    "李大人": "a crimson official robe, a black gauze cap and a jade belt",
+    "太后": "a dark blue gold-woven court robe, a phoenix crown, pearl earrings and long gold nail guards",
+    "摄政王": "a stone-blue court robe, a seven-beam crown, a jade belt and a dark jade thumb ring",
+    "赵文远": "a black post-station clerk's short robe, a soft cloth cap and a waist tally",
+    "陈母": "a rough prison shift, hair loose and uncombed",
+    "陈父": "a coarse brown short jacket and trousers, a cloth belt and muddy straw shoes"
+  }
+}

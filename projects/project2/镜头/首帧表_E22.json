@@ -29,7 +29,7 @@
    "hook": "",
    "looks": {},
    "seed": 2026122201,
-   "plan": "P02/F02",
+   "plan": "P01/F01",
    "storyboard": false
   },
   {
@@ -55,7 +55,7 @@
    "hook": "",
    "looks": {},
    "seed": 2026122202,
-   "plan": "P03/F03",
+   "plan": "P01/F01",
    "storyboard": false
   },
   {
@@ -82,7 +82,7 @@
    "hook": "",
    "looks": {},
    "seed": 2026122203,
-   "plan": "P01/F01",
+   "plan": "P04/F04",
    "storyboard": false
   },
   {
@@ -114,7 +114,7 @@
     "周德海": "逃命软巾"
    },
    "seed": 2026122204,
-   "plan": "P02/F02",
+   "plan": "P01/F01",
    "storyboard": false
   },
   {
@@ -146,7 +146,7 @@
     "周德海": "逃命软巾"
    },
    "seed": 2026122205,
-   "plan": "P03/F03",
+   "plan": "P01/F01",
    "storyboard": false
   },
   {
@@ -210,7 +210,7 @@
     "周德海": "逃命软巾"
    },
    "seed": 2026122207,
-   "plan": "P02/F02",
+   "plan": "P04/F04",
    "storyboard": false
   },
   {
@@ -240,7 +240,7 @@
     "周德海": "逃命软巾"
    },
    "seed": 2026122208,
-   "plan": "P03/F03",
+   "plan": "P01/F01",
    "storyboard": false
   },
   {
@@ -268,7 +268,7 @@
     "沈照夜": "素衣医女"
    },
    "seed": 2026122209,
-   "plan": "P01/F01",
+   "plan": "P04/F04",
    "storyboard": false
   },
   {
@@ -298,7 +298,7 @@
     "周德海": "逃命软巾"
    },
    "seed": 2026122210,
-   "plan": "P02/F02",
+   "plan": "P01/F01",
    "storyboard": false
   },
   {
@@ -330,7 +330,7 @@
     "周德海": "逃命软巾"
    },
    "seed": 2026122211,
-   "plan": "P03/F03",
+   "plan": "P01/F01",
    "storyboard": false
   },
   {
@@ -385,7 +385,7 @@
     "沈照夜": "素衣医女"
    },
    "seed": 2026122213,
-   "plan": "P02/F02",
+   "plan": "P01/F01",
    "storyboard": false
   },
   {
@@ -413,7 +413,7 @@
     "周德海": "逃命软巾"
    },
    "seed": 2026122214,
-   "plan": "P03/F03",
+   "plan": "P01/F01",
    "storyboard": false
   },
   {
@@ -438,7 +438,7 @@
    "hook": "",
    "looks": {},
    "seed": 2026122215,
-   "plan": "P01/F01",
+   "plan": "P04/F04",
    "storyboard": false
   },
   {
@@ -469,7 +469,7 @@
     "周德海": "逃命软巾"
    },
    "seed": 2026122216,
-   "plan": "P02/F02",
+   "plan": "P01/F01",
    "storyboard": false
   },
   {
@@ -500,7 +500,7 @@
     "周德海": "逃命软巾"
    },
    "seed": 2026122217,
-   "plan": "P03/F03",
+   "plan": "P01/F01",
    "storyboard": false
   },
   {
@@ -588,7 +588,7 @@
     "周德海": "逃命软巾"
    },
    "seed": 2026122220,
-   "plan": "P03/F03",
+   "plan": "P02/F02",
    "storyboard": false
   }
  ]

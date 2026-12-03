@@ -32,7 +32,7 @@
     "陈知白": "钦差蟒袍"
    },
    "seed": 2026122001,
-   "plan": "P02/F02",
+   "plan": "P01/F01",
    "storyboard": false
   },
   {
@@ -58,7 +58,7 @@
    "hook": "",
    "looks": {},
    "seed": 2026122002,
-   "plan": "P03/F03",
+   "plan": "P01/F01",
    "storyboard": false
   },
   {
@@ -119,7 +119,7 @@
     "沈照夜": "素衣医女"
    },
    "seed": 2026122004,
-   "plan": "P02/F02",
+   "plan": "P01/F01",
    "storyboard": false
   },
   {
@@ -147,7 +147,7 @@
     "陈知白": "钦差蟒袍"
    },
    "seed": 2026122005,
-   "plan": "P03/F03",
+   "plan": "P01/F01",
    "storyboard": false
   },
   {
@@ -206,7 +206,7 @@
     "沈照夜": "素衣医女"
    },
    "seed": 2026122007,
-   "plan": "P02/F02",
+   "plan": "P01/F01",
    "storyboard": false
   },
   {
@@ -236,7 +236,7 @@
     "沈照夜": "素衣医女"
    },
    "seed": 2026122008,
-   "plan": "P03/F03",
+   "plan": "P04/F04",
    "storyboard": false
   },
   {
@@ -325,7 +325,7 @@
     "沈照夜": "素衣医女"
    },
    "seed": 2026122011,
-   "plan": "P03/F03",
+   "plan": "P01/F01",
    "storyboard": false
   },
   {
@@ -384,7 +384,7 @@
     "沈照夜": "素衣医女"
    },
    "seed": 2026122013,
-   "plan": "P02/F02",
+   "plan": "P01/F01",
    "storyboard": false
   },
   {
@@ -412,7 +412,7 @@
     "陈知白": "钦差蟒袍"
    },
    "seed": 2026122014,
-   "plan": "P03/F03",
+   "plan": "P04/F04",
    "storyboard": false
   },
   {
@@ -472,7 +472,7 @@
     "沈照夜": "素衣医女"
    },
    "seed": 2026122016,
-   "plan": "P02/F02",
+   "plan": "P04/F04",
    "storyboard": false
   },
   {
@@ -502,7 +502,7 @@
     "沈照夜": "素衣医女"
    },
    "seed": 2026122017,
-   "plan": "P03/F03",
+   "plan": "P01/F01",
    "storyboard": false
   },
   {
@@ -558,7 +558,7 @@
     "陈知白": "钦差蟒袍"
    },
    "seed": 2026122019,
-   "plan": "P02/F02",
+   "plan": "P01/F01",
    "storyboard": false
   },
   {
@@ -584,7 +584,7 @@
    "hook": "天亮时，城外扬起漫天尘土。十万大军，到了。",
    "looks": {},
    "seed": 2026122020,
-   "plan": "P03/F03",
+   "plan": "P04/F04",
    "storyboard": false
   }
  ]

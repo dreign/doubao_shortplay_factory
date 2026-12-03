@@ -757,6 +757,37 @@ def loc_pass(p, ep):
     return n
 
 
+def proj_en(p):
+    """项目级英文词表（项目设定/提示词英文.json）：speakers / scenes / looks。
+    recipes.json 里的这几张表是按项目写的，跨项目复用会把《假钦差》的镜头写成现代别墅玄关。"""
+    if not p:
+        return {}
+    key = "_pj_" + p
+    if key in globals():
+        return globals()[key]
+    try:
+        d = json.load(open(pfile(p, "项目设定", "提示词英文.json"), encoding="utf-8"))
+    except Exception:
+        d = {}
+    globals()[key] = d
+    return d
+
+
+def speakers_of(p):
+    d = (proj_en(p).get("speakers") or {})
+    return d if d else SPEAKERS
+
+
+def scenes_of(p):
+    d = (proj_en(p).get("scenes") or {})
+    return d if d else (CFG.get("scene_en") or {})
+
+
+def looks_of(p):
+    d = (proj_en(p).get("looks") or {})
+    return d if d else (CFG.get("looks_en") or {})
+
+
 def h3_prompt(s, p=None):
     """按 H3 官方 I2VA 结构组装 prompt：对齐指令 + 三字段。
     主体必须是英文——实测把中文动作描述放进 integrated_multimodal_description，
@@ -774,8 +805,9 @@ def h3_prompt(s, p=None):
     lcps = float(pc.get("line_cps", 6.0))
     spec, cur = [], 0.50
     prev_who = None
+    spk = speakers_of(p)
     for i, (who, txt) in enumerate(segs):
-        sp = SPEAKERS.get(who) or SPEAKERS.get("_default") or {}
+        sp = spk.get(who) or spk.get("_default") or SPEAKERS.get("_default") or {}
         desc_ = sp.get("desc", "a person")
         pieces = split_speech(txt, maxl, cps)
         for j, piece in enumerate(pieces):
@@ -814,18 +846,20 @@ def h3_prompt(s, p=None):
     # 资产上下文：一集拆成多镜后，每一条 prompt 都要自己把"这是同一个地方、同一身衣服、
     # 同一批道具"说清楚——H3 只看这一镜的首帧，上一镜的上下文它并不知道。
     refs_ = s.get("refs") or []
-    scen = next((r for r in refs_ if r in (CFG.get("scene_en") or {})), "")
+    scen_en = scenes_of(p)
+    looks_ = looks_of(p)
+    syn = SCENE_SYN if not (proj_en(p).get("scenes")) else {}
+    scen = next((r for r in refs_ if r in scen_en), "")
     if not scen and (s.get("loc") or "").strip():
-        # 没挂场景图不等于没有地点：分场标题里的"顾宅花园"也能给出英文场景锚，
+        # 没挂场景图不等于没有地点：分场标题里的"县衙二堂"也能给出英文场景锚，
         # 让这一镜和上一镜说成同一个空间（不新增参考图，不动已出的首帧）。
-        scen = _scene_of_head(s["loc"], CFG.get("scene_en") or {})
-    has_person_ref = any(r in (CFG.get("looks_en") or {}) for r in refs_)
-    looks_ = CFG.get("looks_en") or {}
+        scen = _scene_of_head(s["loc"], scen_en, syn)
+    has_person_ref = any(r in looks_ for r in refs_)
     names_ = [n for n in looks_ if n in ((s.get("line") or "") + (s.get("frame") or ""))]
     ctx = []
-    if scen:
+    if scen and scen in scen_en:
         ctx.append("Scene: %s, with the same set, materials and light as the previous shot."
-                   % CFG["scene_en"][scen])
+                   % scen_en[scen])
     elif (s.get("loc") or "").strip():
         ctx.append("Scene: the same room and the same set as <Picture 1> and the previous shot, "
                    "with no change of location inside the shot.")
@@ -834,11 +868,15 @@ def h3_prompt(s, p=None):
                    "accessories and prop appearance of <Picture 1> and the previous shot; no costume change, "
                    "no added coat or layers, no swapped actor, no extra people.")
     elif names_:
-        ctx.append("Wardrobe and identity: " + "; ".join("%s wears %s" % (n, looks_[n]) for n in names_[:2]) +
+        nm_en = (proj_en(p).get("names_en") or {})
+        ctx.append("Wardrobe and identity: " + "; ".join(
+            "%s wears %s" % (nm_en.get(n, "the on-screen character"), looks_[n]) for n in names_[:2]) +
                    ", exactly as in the previous shot; no costume change, no added coat or layers, no extra people.")
     if ctx:
         desc += " ".join(ctx) + " "
     cont = (s.get("continuity_en") or "").strip()
+    if cont.lower().startswith("continuity:"):
+        cont = cont.split(":", 1)[1].strip()
     if cont:
         desc += "Continuity: " + cont.rstrip("。") + " "
     if spec:
@@ -1050,6 +1088,78 @@ def shot_refs(p, s, ep=None):
     return names
 
 
+def shot_ref_meta(p, s, ep=None):
+    """与 shot_refs 同序的参考图语义：[(kind, name)]，不含首帧。
+    给 Ref2VA 六段式的 subject_definitions 用——<Picture 2..n> 必须逐张说清是谁/是什么。"""
+    out, seen = [], set()
+    for who in (s.get("refs") or []):
+        for kind in ("人物", "场景", "道具"):
+            fp = A.resolve_file(p, kind, who, ep, s)
+            if not fp:
+                continue
+            if os.path.normcase(fp) in seen:
+                continue
+            seen.add(os.path.normcase(fp))
+            out.append((kind, who))
+            break
+    return out
+
+
+def h3_prompt_ref(s, p, metas):
+    """Ref2VA 全参考档的六段式：subject_definitions / summary / retention_analysis /
+    detailed_description / overall_soundscape / non_diegetic_music。
+    首帧是 <Picture 1>，metas 按 shot_refs 顺序对应 <Picture 2..n>。
+    I2VA 那份三段式在 ref2va 档缺了"第 2 张图是谁"，模型会把人参考图当装饰忽略。"""
+    base = h3_prompt(s, p)
+    body = base.split("integrated_multimodal_description: ", 1)[1]
+    desc, rest = body.split("\n\noverall_soundscape: ", 1)
+    amb, music = rest.split("\n\nnon_diegetic_music: ", 1)
+    subs, ret = [], []
+    for i, (kind, name) in enumerate(metas, start=2):
+        sid = len(subs) + 1
+        if kind == "人物":
+            subs.append("<Subject %d> is an on-screen character whose face, hair, build and wardrobe "
+                        "are fully taken from <Picture %d>." % (sid, i))
+            ret.append("<Subject %d> is fully preserved in identity and costume from the first to the last frame." % sid)
+        elif kind == "场景":
+            subs.append("<Subject %d> is the location set, its materials and its lighting, "
+                        "taken from <Picture %d>." % (sid, i))
+            ret.append("<Subject %d> is reused as the fixed set and light of the shot." % sid)
+        else:
+            subs.append("<Subject %d> is the key prop, with its shape, material and color "
+                        "taken from <Picture %d>." % (sid, i))
+            ret.append("<Subject %d> is fully preserved as a physical prop." % sid)
+    dur = max((s.get("len") or 124) / 24.0, 1.0)
+    summary = ("A live-action vertical shot of %.2f seconds keeps the framing, space and light of <Picture 1> "
+               "and places the referenced subjects in that same space, with the action continuing from "
+               "0.00 seconds to the end of the shot." % dur)
+    return (
+        "subject_definitions: " + " ".join(subs) + "\n\n"
+        "summary: " + summary + "\n\n"
+        "retention_analysis: " + " ".join(ret) + "\n\n"
+        "detailed_description: " + desc.strip() + "\n\n"
+        "overall_soundscape: " + amb.strip() + "\n\n"
+        "non_diegetic_music: " + music.strip()
+    )
+
+
+REF_PLAN = {"P02", "P03", "P06", "F02", "F03", "F06"}   # 走 ref2va 的编号
+
+
+def h3_for(p, s):
+    """视频提示词的统一入口：人工改写稿 > Ref2VA 六段式（多参考图档）> I2VA 三段式。"""
+    ov = (s.get("h3_prompt_override") or "").strip()
+    if ov:
+        return ov
+    plan = str(s.get("plan") or "")
+    pid = plan.split("/")[0].strip() if "/" in plan else ""
+    if pid in REF_PLAN:
+        metas = shot_ref_meta(p, s)
+        if metas:
+            return h3_prompt_ref(s, p, metas)
+    return h3_prompt(s, p)
+
+
 def shot_last(p, ep, s, ss):
     """首尾帧档的尾帧：优先用 尾帧_<镜名>.png；没有就取下一镜的首帧当落点。"""
     own = pfile(p, "镜头", "尾帧", "尾帧_%s.png" % s["name"])
@@ -1115,7 +1225,8 @@ def render_shot(p, ep, s, mode, retry=3, ss=None, recipe=None):
         return False, "ComfyUI 不在线"
     sd = s.get("seed") or seed_for(name)
     tag = f"_factory_{p}_{name}_{mode}" if rkey == mode else f"_factory_{p}_{name}_{mode}_{rkey}"
-    g = graph(name, s["len"], (s.get("h3_prompt_override") or "").strip() or h3_prompt(s, p), rkey, tag, refs=refs, last=last, seed=sd)
+    prompt = h3_for(p, s)
+    g = graph(name, s["len"], prompt, rkey, tag, refs=refs, last=last, seed=sd)
     probs = validate(g)          # 提交前拦一次：图有问题就别占 GPU，也别等到 400 才知道
     if probs:
         msg = "；".join(probs[:6])
@@ -1296,7 +1407,8 @@ def parse_line(line):
     out = []
     for i, m in enumerate(ms):
         end = ms[i + 1].start() if i + 1 < len(ms) else len(s)
-        txt = s[m.end():end].strip(" \u3000，,。·、")
+        # 只削空白，句末的「。！？」要留给 H3——规范要求台词原样保留标点
+        txt = s[m.end():end].strip(" \u3000")
         if txt:
             out.append((m.group(1), txt))
     return out or [("_default", s)]
@@ -2438,7 +2550,7 @@ def prompt_pair(p, ep, name):
         return {}
     _files, roles = frame_ref_files(p, s.get("refs") or [], ep, s)
     fp_auto = frame_prompt(s, roles, p)
-    hv_auto = h3_prompt(s, p)
+    hv_auto = h3_for(p, s)
     f_ov = (s.get("frame_prompt_override") or "").strip()
     v_ov = (s.get("h3_prompt_override") or "").strip()
     return {"frame": f_ov or fp_auto, "video": v_ov or hv_auto,
@@ -2593,12 +2705,14 @@ def _loc_text(head):
     return (m.group(1).strip(" 　·") if m else "")
 
 
-def _scene_of_head(head, scenes):
-    """分场标题里的地点 -> 资产库里最近似的场景名。"""
+def _scene_of_head(head, scenes, syn=None):
+    """分场标题里的地点 -> 项目自己的场景英文名。
+    syn 只给 project1 那种"门口=玄关"的现代剧同义词用；项目有自己的场景表时传空，
+    否则「贡院门口」会被同义词表认成「玄关」，古装镜就被写成现代别墅门厅。"""
     for nm in scenes:
         if nm in (head or ""):
             return nm
-    for k, v in SCENE_SYN.items():
+    for k, v in (syn or {}).items():
         if k in (head or "") and v in scenes:
             return v
     return ""
