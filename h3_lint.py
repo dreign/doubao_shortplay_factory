@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """临时：按 MiniMax H3 提示词规范审计 project2 全部 565 镜的 h3_prompt 输出。"""
-import json, os, re, sys, collections
+import json, os, re, sys, collections, shutil
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
@@ -15,6 +15,29 @@ ZH = re.compile(r"[\u4e00-\u9fa5]")
 D_BLOCK = re.compile(r"<d>\[Chinese\] (.*?)</d>", re.S)
 MODERN = re.compile(r"modern villa|elevator|office|meeting room|car |sedan|apartment|high-rise|"
                     r"shopping mall|hospital|wedding hall|coffee shop|cafe|hotel room", re.I)
+
+
+def speech_end(s):
+    """按 worker 的排版算法复算：0.50s 起、句间 0.18s、6 字/秒、单句封顶 5s。"""
+    pc = W.pace_cfg()
+    cps, maxl, gap = float(pc.get("cps", 5.0)), float(pc.get("max_line_sec", 5.0)), float(pc.get("gap_sec", 0.18))
+    lcps = float(pc.get("line_cps", 6.0))
+    segs = W.parse_line(s.get("line") or s.get("vo") or "")
+    cur, end = 0.50, 0.0
+    for _who, txt in segs:
+        for piece in W.split_speech(txt, maxl, cps):
+            speak = min(max(len(W.clean_line(piece)) / lcps, 0.30), maxl)
+            end = cur + speak
+            cur = end + gap
+    return round(end, 2)
+
+
+def fit_len(end):
+    """最小 17k+5 帧数，使 f/24 ≥ 台词念完 + 0.12s 余量。"""
+    for f in range(124, 500, 17):
+        if f / 24.0 >= end + 0.12:
+            return f
+    return None
 
 
 def audit_shot(s, p):
@@ -75,12 +98,12 @@ def audit_shot(s, p):
     nm = re.search(r"non_diegetic_music: (.*)$", pr, re.S)
     if not nm or not nm.group(1).strip():
         bad.append("non_diegetic_music 为空")
-    # 时间点不超镜长
+    # 时间点不超镜长：用台词排版算出的末句终点判定，不再只看末句起点
     dur = round((s.get("len") or 124) / 24.0, 2)
-    for t in re.findall(r"(?:At|Then at) ([\d.]+) seconds", pr):
-        if float(t) > dur - 0.1:
-            bad.append("台词起点 %.2fs 超镜长 %.2fs" % (float(t), dur))
-            break
+    if s.get("line") or s.get("vo"):
+        end = speech_end(s)
+        if end > dur - 0.12:
+            bad.append("台词念完 %.2fs 超镜长 %.2fs" % (end, dur))
     # 档位与提示词结构是否匹配：P02/P03 走 ref2va（多参考图），必须用六段式
     plan = str(s.get("plan") or "")
     if any(x in plan for x in ("P02", "P03", "P06", "F02", "F03", "F06")):
@@ -89,7 +112,39 @@ def audit_shot(s, p):
     return bad, pr
 
 
+def fix_len():
+    """把台词念不完的镜，len 抬到能容纳台词的最近 17k+5 网格档。"""
+    n = 0
+    for fn in sorted(os.listdir(D)):
+        if not re.match(r"^首帧表_E\d{2,3}\.json$", fn):
+            continue
+        fp = os.path.join(D, fn)
+        j = json.load(open(fp, encoding="utf-8"))
+        hit = []
+        for s in j["shots"]:
+            if not (s.get("line") or s.get("vo")):
+                continue
+            old = s.get("len") or 124
+            end = speech_end(s)
+            if end > old / 24.0 - 0.12:
+                f = fit_len(end)
+                if f and f != old:
+                    s["len"] = f
+                    hit.append("%s %d->%d" % (s["name"], old, f))
+        if hit:
+            if not os.path.exists(fp + ".bak_len"):
+                shutil.copy2(fp, fp + ".bak_len")
+            tmp = fp + ".tmp"
+            json.dump(j, open(tmp, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+            os.replace(tmp, fp)
+            n += len(hit)
+            print("%s 改 %d 镜：%s" % (fn, len(hit), ", ".join(hit)))
+    print("共改 %d 镜" % n)
+
+
 def main():
+    if "--fix-len" in sys.argv:
+        return fix_len()
     rows = []
     for fn in sorted(os.listdir(D)):
         m = re.match(r"^首帧表_(E\d{2,3})\.json$", fn)
@@ -100,18 +155,20 @@ def main():
         for s in j["shots"]:
             bad, _pr = audit_shot(s, P)
             if bad:
-                rows.append((ep, s["name"], bad))
+                dur = round((s.get("len") or 124) / 24.0, 2)
+                end = speech_end(s) if (s.get("line") or s.get("vo")) else None
+                rows.append((ep, s["name"], bad, dur, end, fit_len(end) if end else None))
     tot = sum(len(json.load(open(os.path.join(D, f), encoding="utf-8"))["shots"])
               for f in os.listdir(D) if re.match(r"^首帧表_E\d{2,3}\.json$", f))
     c = collections.Counter()
-    for _e, _n, bad in rows:
-        for b in bad:
+    for r in rows:
+        for b in r[2]:
             c[b.split("：")[0].split(" ")[0]] += 1
     print("总镜 %d，有问题 %d 镜" % (tot, len(rows)))
     for k, v in c.most_common(12):
         print("  %-28s %d" % (k, v))
     print("\n--- 前 25 条 ---")
-    for ep, nm, bad in rows[:25]:
+    for ep, nm, bad, _dur, _end, _fit in rows[:25]:
         print("%s %s :: %s" % (ep, nm, " / ".join(bad)))
     out = os.path.join(HERE, "projects", P, "状态", "H3提示词审计.md")
     nref = sum(1 for f in os.listdir(D) if re.match(r"^首帧表_E\d{2,3}\.json$", f)
@@ -132,9 +189,12 @@ def main():
          "H3 的镜头长度固定，台词从 0.50 s 起念；这些镜念完已超过镜长，尾句会被截。"
          "两条路：把 `len` 提到能容纳台词的下一档 17k+5 网格（192→209→226→243 帧，即 8.71/9.42/10.13 s），"
          "或删字压句。改镜长会拉长整集节奏，所以先列清单，不擅自改。", "",
-         "| 集 | 镜 | 问题 |", "|---|---|---|"]
-    for ep, nm, bad in rows:
-        L.append("| %s | %s | %s |" % (ep, nm, " / ".join(bad)))
+         "| 集 | 镜 | 现状 | 台词念完 | 建议镜长 |", "|---|---|---|---|---|"]
+    for ep, nm, bad, dur, end, fit in rows:
+        L.append("| %s | %s | %s | %s | %s |" % (
+            ep, nm, " / ".join(bad),
+            ("%.2fs" % end) if end else "-",
+            ("%d 帧 %.2fs" % (fit, fit / 24.0)) if fit else "-"))
     open(out, "w", encoding="utf-8").write("\n".join(L) + "\n")
     print("\n->", out)
 
