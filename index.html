@@ -2321,7 +2321,12 @@ function swRenderImport(r){
       '<tbody>'+rows+'</tbody></table></div></div>'+
     '<div class="qc-sec"><div class="qc-h">资产</div><div class="qc-row">'+
       ['人物','地点','道具'].map(k=>'<span class="tag">'+k+' +'+((ad[k]||[]).length)+'</span>').join('')+
-    '</div><div class="m">'+(r.assets&&r.assets.written?'已写入 项目设定/视觉设定.md 与 资产/资产索引.json':'未写盘')+'</div></div>';
+    '</div><div class="m">'+(r.assets&&r.assets.written?'已写入 项目设定/视觉设定.md 与 资产/资产索引.json':'未写盘')+'</div></div>'+
+    ((r.cleared&&r.cleared.length)
+      ? '<div class="qc-sec"><div class="qc-h">已清空旧稿</div><div class="m">共 '+r.cleared.length+' 项，旧稿位置：<b>'+
+        esc((r.archive||'').replace(/^.*[\\\/]/, ''))+'</b></div><div class="qc-row">'+
+        r.cleared.slice(0,40).map(x=>'<span class="tag">'+esc(x.ep)+' '+esc(x.how)+'</span>').join('')+
+        '</div></div>' : '');
 }
 
 async function swNovelSave(){
@@ -2390,7 +2395,8 @@ async function swNovelImport(){
     ? '按每集 '+min+' 分钟推算：'+eps+' 集'+(plan&&plan.source_eps?'（原稿自带集号，按原稿归并）':'')
     : '手动指定 '+eps+' 集';
   if(!confirm('将按 '+how+'拆分，并自动写入：世界锁定、每集剧本初稿、视觉设定条目、资产索引。\n'+
-              (ow?'已有剧本会被覆盖（先存历史版本）。':'已有剧本的集不会覆盖。')+'\n继续？')) return;
+              (ow?'⚠ 已勾「覆盖已有剧本」：现有剧本会先整体清空（旧稿移到 剧本/_旧稿_时间戳/），再写新稿；新剧本没有的集也会一并移走。'
+                 :'已有剧本的集不会覆盖。')+'\n继续？')) return;
   swStatus('正在拆集、生成剧本、抽资产…');
   try{
     const res=await fetch('/api/novel_to_script',{method:'POST',headers:{'Content-Type':'application/json'},
@@ -2403,7 +2409,9 @@ async function swNovelImport(){
     const ok=(r.reports||[]).filter(x=>x.written).length;
     swRenderImport(r);
     document.querySelectorAll('[data-swt]').forEach(c=>c.classList.toggle('on',c.dataset.swt==='parse'));
-    swStatus('已生成 '+r.episodes+' 集，新写入 '+ok+' 集；时代 '+r.lock.anchor_zh);
+    swStatus('已生成 '+r.episodes+' 集，新写入 '+ok+' 集'+
+             ((r.cleared&&r.cleared.length)?('，清空旧稿 '+r.cleared.length+' 项'):'')+
+             '；时代 '+r.lock.anchor_zh);
     toast('剧本已生成：'+r.episodes+' 集');
   }catch(e){ swStatus('导入失败：'+e.message); toast('导入失败'); }
 }

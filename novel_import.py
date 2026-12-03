@@ -694,8 +694,36 @@ def import_novel(p, text, fmt="txt", episodes=DEFAULT_EPS, ep_chars=0,
                         "scenes": sc, "shots": sh, "lines": dl, "est_sec": est,
                         "chapters": ep["chapters"], "md": md})
     assets = extract_assets(p, text, write=False)
+    cleared, archive = [], ""
     if write:
         root = pdir(p)
+        if overwrite:
+            # 覆盖模式：先把旧剧本清空（归档，不是硬删），再写新稿
+            sdir = os.path.join(root, "剧本")
+            keep = set(int(r["ep"][1:]) for r in reports)
+            stamp = time.strftime("%Y%m%d_%H%M%S")
+            if os.path.isdir(sdir):
+                for dn in sorted(os.listdir(sdir)):
+                    sub = os.path.join(sdir, dn)
+                    if not (os.path.isdir(sub) and dn.upper().startswith("EP")):
+                        continue
+                    try:
+                        no = int(dn[2:])
+                    except Exception:
+                        continue
+                    if no not in keep:
+                        archive = archive or os.path.join(sdir, "_旧稿_" + stamp)
+                        os.makedirs(archive, exist_ok=True)
+                        shutil.move(sub, os.path.join(archive, dn))
+                        cleared.append({"ep": "E%02d" % no, "how": "整集归档（新剧本没这一集）"})
+                        continue
+                    for fn in sorted(os.listdir(sub)):
+                        if not fn.lower().endswith(".md") or not fn.startswith("剧本"):
+                            continue
+                        archive = archive or os.path.join(sdir, "_旧稿_" + stamp)
+                        os.makedirs(os.path.join(archive, dn), exist_ok=True)
+                        shutil.move(os.path.join(sub, fn), os.path.join(archive, dn, fn))
+                        cleared.append({"ep": "E%02d" % no, "how": "旧稿移走 " + fn})
         for r in reports:
             d = os.path.join(root, "剧本", "EP%03d" % int(r["ep"][1:]))
             os.makedirs(d, exist_ok=True)
@@ -703,10 +731,6 @@ def import_novel(p, text, fmt="txt", episodes=DEFAULT_EPS, ep_chars=0,
             if os.path.exists(fp) and not overwrite:
                 r["skipped"] = "已有剧本，未覆盖"
                 continue
-            if os.path.exists(fp):
-                bd = os.path.join(d, "历史")
-                os.makedirs(bd, exist_ok=True)
-                shutil.copyfile(fp, os.path.join(bd, "剧本_%s.md" % time.strftime("%Y%m%d_%H%M%S")))
             with open(fp, "w", encoding="utf-8", newline="\n") as f:
                 f.write(r["md"])
             r["written"] = True
@@ -735,6 +759,7 @@ def import_novel(p, text, fmt="txt", episodes=DEFAULT_EPS, ep_chars=0,
     return {"ok": True, "episodes": len(reports), "reports": reports,
             "lock": lock, "lock_why": why, "lock_votes": votes,
             "assets": assets, "total_chars": len(cp(text)),
+            "cleared": cleared, "archive": archive,
             "fmt": fmt, "mode": lock["mode"]}
 
 
