@@ -1,0 +1,536 @@
+{
+ "ep": "E09",
+ "version": "v4",
+ "storyboard_done": false,
+ "storyboard_shots": 0,
+ "note": "部分分镜（0/18），其余按剧本镜头描述占位，待出分镜后覆盖",
+ "scene": "县衙外",
+ "shots": [
+  {
+   "name": "EP009_S01",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "外 · 县衙外 · 日",
+   "refs": [
+    "县衙门口"
+   ],
+   "frame": "9:16 vertical, wide shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 百姓挤在衙门口，踮脚往里看，议论声嗡嗡的。",
+   "motion": "缓拉远，带出空间关系",
+   "motion_en": "Slow pull-back.",
+   "line": "百姓甲：真放人了？  百姓乙：放了！一口气放了十个！  百姓丙：我听说，是个年轻的钦差，一眼就看出那纸条是假的。",
+   "vo": "",
+   "anchors": [
+    "百姓挤在衙门口",
+    "踮脚往里看",
+    "议论声嗡嗡的"
+   ],
+   "handoff": "开场：百姓挤在衙门口，踮脚往里看，议论声嗡嗡的。。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
+   "hook": "",
+   "looks": {},
+   "seed": 2026120901,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP009_S02",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "外 · 县衙外 · 日",
+   "refs": [
+    "赵文远",
+    "县衙门口"
+   ],
+   "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 赵文远被搀出来，阳光刺得他睁不开眼。他扑通跪下，磕头，磕得很响。",
+   "motion": "手持跟拍，轻微晃动",
+   "motion_en": "Follow shot. Handheld drift.",
+   "line": "赵文远：大人青天！大人是学生再生父母！  赵文远：学生这条命，是您从牢里捞出来的！",
+   "vo": "",
+   "anchors": [
+    "赵文远被搀出来",
+    "阳光刺得他睁不开眼",
+    "他扑通跪下"
+   ],
+   "handoff": "接 S01（全景：百姓挤在衙门口，踮脚往里看，议）；本镜：赵文远被搀出来，阳光刺得他睁不开眼。他扑通跪下，磕头。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Zhao Wenyuan).",
+   "hook": "",
+   "looks": {
+    "赵文远": "驿丞皂衣"
+   },
+   "seed": 2026120902,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP009_S03",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "外 · 县衙外 · 日",
+   "refs": [
+    "陈知白",
+    "县衙门口",
+    "赵文远"
+   ],
+   "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白弯腰扶他，手指碰到他额上的伤。",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
+   "line": "陈知白：起来。  陈知白：回去好好读书，明年再考。",
+   "vo": false,
+   "anchors": [
+    "陈知白弯腰扶他",
+    "手指碰到他额上的伤"
+   ],
+   "handoff": "接 S02（中景：赵文远被搀出来，阳光刺得他睁不）；本镜：陈知白弯腰扶他，手指碰到他额上的伤。。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
+   "hook": "",
+   "looks": {
+    "陈知白": "钦差蟒袍"
+   },
+   "seed": 2026120903,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP009_S04",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "外 · 县衙外 · 日",
+   "refs": [
+    "陈知白",
+    "赵文远",
+    "县衙门口"
+   ],
+   "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 赵文远抬头，满脸是泪。",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
+   "line": "赵文远：大人，学生这条命，往后就是您的。  陈知白：命是你自己的。  陈知白：本官只是把纸条翻了个面。",
+   "vo": "",
+   "anchors": [
+    "赵文远抬头",
+    "满脸是泪"
+   ],
+   "handoff": "接 S03（近景：陈知白弯腰扶他，手指碰到他额上）；本镜：赵文远抬头，满脸是泪。。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhao Wenyuan).",
+   "hook": "",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "赵文远": "驿丞皂衣"
+   },
+   "seed": 2026120904,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP009_S05",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "外 · 县衙外 · 日",
+   "refs": [
+    "赵文远",
+    "县衙门口"
+   ],
+   "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 赵文远愣住，随即重重磕了三个头，额头磕出红印。",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
+   "line": "赵文远：学生记住了。  赵文远：一张纸，能要人的命。  赵文远：一张纸，也能救人的命。",
+   "vo": "",
+   "anchors": [
+    "赵文远愣住",
+    "随即重重磕了三个头",
+    "额头磕出红印"
+   ],
+   "handoff": "接 S04（特写：赵文远抬头，满脸是泪。）；本镜：赵文远愣住，随即重重磕了三个头，额头磕出红印。。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Zhao Wenyuan).",
+   "hook": "",
+   "looks": {
+    "赵文远": "驿丞皂衣"
+   },
+   "seed": 2026120905,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP009_S06",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "外 · 县衙外 · 日",
+   "refs": [
+    "县衙门口"
+   ],
+   "frame": "9:16 vertical, wide shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 人群里有人喊了一嗓子。",
+   "motion": "缓拉远，带出空间关系",
+   "motion_en": "Slow pull-back.",
+   "line": "百姓甲：钦差大人是青天！  百姓乙：听说大人一眼就看出冤枉！  百姓丙：什么一眼？我听说是摸出来的！摸那纸条的墨！",
+   "vo": "",
+   "anchors": [
+    "人群里有人喊了一嗓子"
+   ],
+   "handoff": "接 S05（近景：赵文远愣住，随即重重磕了三个头）；本镜：人群里有人喊了一嗓子。。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
+   "hook": "",
+   "looks": {},
+   "seed": 2026120906,
+   "plan": "P04/F04",
+   "storyboard": false
+  },
+  {
+   "name": "EP009_S07",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "外 · 县衙外 · 日",
+   "refs": [
+    "陈知白",
+    "县衙门口"
+   ],
+   "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白转身上轿，帘子落下，遮住嘴角那点笑。",
+   "motion": "横移跟拍，保持人物在中轴",
+   "motion_en": "Lateral truck.",
+   "line": "",
+   "vo": "陈知白（心声）：摸出来的？  陈知白（心声）：我看了一眼。就这么一眼，在百姓嘴里，成了神通。  陈知白（心声）：也好。他们需要一个神。",
+   "anchors": [
+    "陈知白转身上轿",
+    "帘子落下",
+    "遮住嘴角那点笑"
+   ],
+   "handoff": "接 S06（全景：人群里有人喊了一嗓子。）；本镜：陈知白转身上轿，帘子落下，遮住嘴角那点笑。。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
+   "hook": "",
+   "looks": {
+    "陈知白": "钦差蟒袍"
+   },
+   "seed": 2026120907,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP009_S08",
+   "len": 192,
+   "sec": "SC002",
+   "loc": "内 · 客栈雅间 · 日",
+   "refs": [
+    "陈知白",
+    "周德海",
+    "清河客栈"
+   ],
+   "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 周德海跪在地上，不是行礼，是请罪。额头贴着地。",
+   "motion": "固定机位，稳定构图",
+   "motion_en": "Static camera, no movement.",
+   "line": "周德海：大人，下官有罪。  陈知白：说。  周德海：去年科举舞弊案……是上面的人让办的。下官只是奉命，抓几个替罪羊……",
+   "vo": "",
+   "anchors": [
+    "周德海跪在地上",
+    "不是行礼",
+    "是请罪"
+   ],
+   "handoff": "接 S07（近景：陈知白转身上轿，帘子落下，遮住）；本镜：周德海跪在地上，不是行礼，是请罪。额头贴着地。。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhou Dehai).",
+   "hook": "",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "周德海": "青袍县令"
+   },
+   "seed": 2026120908,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP009_S09",
+   "len": 192,
+   "sec": "SC002",
+   "loc": "内 · 客栈雅间 · 日",
+   "refs": [
+    "陈知白",
+    "周德海",
+    "清河客栈"
+   ],
+   "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白捏着茶盏的手，停了一下。",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
+   "line": "陈知白：上面的人？  周德海：京城来的大人。拿着兵部的令牌，住在这间客栈，住了半个月。  陈知白：他叫什么？  周德海：下官不知道。他只让下官叫他“中丞”。",
+   "vo": "",
+   "anchors": [
+    "陈知白捏着茶盏的手",
+    "停了一下"
+   ],
+   "handoff": "接 S08（中景：周德海跪在地上，不是行礼，是请）；本镜：陈知白捏着茶盏的手，停了一下。。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhou Dehai).",
+   "hook": "",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "周德海": "青袍县令"
+   },
+   "seed": 2026120909,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP009_S10",
+   "len": 192,
+   "sec": "SC002",
+   "loc": "内 · 客栈雅间 · 日",
+   "refs": [
+    "周德海",
+    "清河客栈",
+    "兵部铜牌"
+   ],
+   "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 周德海从怀里摸出一块铜牌，双手举过头顶。",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
+   "line": "周德海：这是他留下的。事成之后，凭牌领赏。",
+   "vo": "",
+   "anchors": [
+    "周德海从怀里摸出一块铜牌",
+    "双手举过头顶"
+   ],
+   "handoff": "接 S09（近景：陈知白捏着茶盏的手，停了一下。）；本镜：周德海从怀里摸出一块铜牌，双手举过头顶。。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Zhou Dehai).",
+   "hook": "",
+   "looks": {
+    "周德海": "青袍县令"
+   },
+   "seed": 2026120910,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP009_S11",
+   "len": 192,
+   "sec": "SC002",
+   "loc": "内 · 客栈雅间 · 日",
+   "refs": [
+    "陈知白",
+    "清河客栈",
+    "兵部铜牌"
+   ],
+   "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白接过。铜牌冰凉，边角磨得发亮。",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
+   "line": "",
+   "vo": "陈知白（心声）：兵部。  陈知白（心声）：我包袱里那块，也是兵部的。  陈知白（心声）：诬陷我的人，来自兵部。",
+   "anchors": [
+    "陈知白接过",
+    "铜牌冰凉",
+    "边角磨得发亮"
+   ],
+   "handoff": "接 S10（特写：周德海从怀里摸出一块铜牌，双手）；本镜：陈知白接过。铜牌冰凉，边角磨得发亮。。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
+   "hook": "",
+   "looks": {
+    "陈知白": "钦差蟒袍"
+   },
+   "seed": 2026120911,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP009_S12",
+   "len": 192,
+   "sec": "SC002",
+   "loc": "内 · 客栈雅间 · 日",
+   "refs": [
+    "陈知白",
+    "周德海",
+    "清河客栈",
+    "兵部铜牌"
+   ],
+   "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 铜牌背面刻着一行小字——“清河县令周德海，协办会试，听候调遣”。",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
+   "line": "陈知白：协办会试，听候调遣。  陈知白：会试是礼部的事。  陈知白：兵部的人，来协办会试？",
+   "vo": "",
+   "anchors": [
+    "铜牌背面刻着一行小字——",
+    "协办会试",
+    "听候调遣”"
+   ],
+   "handoff": "接 S11（近景：陈知白接过。铜牌冰凉，边角磨得）；本镜：铜牌背面刻着一行小字——“清河县令周德海，协办会试，。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhou Dehai).",
+   "hook": "",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "周德海": "青袍县令"
+   },
+   "seed": 2026120912,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP009_S13",
+   "len": 192,
+   "sec": "SC002",
+   "loc": "内 · 客栈雅间 · 日",
+   "refs": [
+    "陈知白",
+    "周德海",
+    "清河客栈"
+   ],
+   "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 周德海伏得更低，声音发抖。",
+   "motion": "固定机位，稳定构图",
+   "motion_en": "Static camera, no movement.",
+   "line": "周德海：下官也问过……那位大人说，这不是科举案。  陈知白：那是什么案？  周德海：他说，是找人。",
+   "vo": "",
+   "anchors": [
+    "周德海伏得更低",
+    "声音发抖"
+   ],
+   "handoff": "接 S12（特写：铜牌背面刻着一行小字——“清河）；本镜：周德海伏得更低，声音发抖。。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhou Dehai).",
+   "hook": "",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "周德海": "青袍县令"
+   },
+   "seed": 2026120913,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP009_S14",
+   "len": 192,
+   "sec": "SC002",
+   "loc": "内 · 客栈雅间 · 日",
+   "refs": [
+    "陈知白",
+    "周德海",
+    "清河客栈",
+    "兵部铜牌"
+   ],
+   "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白握紧铜牌，指节泛白。",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
+   "line": "陈知白：找什么人？  周德海：找一个……长得像先皇的人。",
+   "vo": "",
+   "anchors": [
+    "陈知白握紧铜牌",
+    "指节泛白"
+   ],
+   "handoff": "接 S13（中景：周德海伏得更低，声音发抖。）；本镜：陈知白握紧铜牌，指节泛白。。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhou Dehai).",
+   "hook": "",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "周德海": "青袍县令"
+   },
+   "seed": 2026120914,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP009_S15",
+   "len": 192,
+   "sec": "SC002",
+   "loc": "内 · 客栈雅间 · 日",
+   "refs": [
+    "陈知白",
+    "清河客栈"
+   ],
+   "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白的手，在半空停住。屋里静得能听见茶汤晃动。",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
+   "line": "",
+   "vo": "陈知白（心声）：长得像先皇。  陈知白（心声）：我也是寒门。  陈知白（心声）：所以我该死。",
+   "anchors": [
+    "陈知白的手",
+    "在半空停住",
+    "屋里静得能听见茶汤晃动"
+   ],
+   "handoff": "接 S14（特写：陈知白握紧铜牌，指节泛白。）；本镜：陈知白的手，在半空停住。屋里静得能听见茶汤晃动。。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
+   "hook": "",
+   "looks": {
+    "陈知白": "钦差蟒袍"
+   },
+   "seed": 2026120915,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP009_S16",
+   "len": 192,
+   "sec": "SC002",
+   "loc": "内 · 客栈雅间 · 日",
+   "refs": [
+    "陈知白",
+    "周德海",
+    "清河客栈"
+   ],
+   "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 他起身，走到窗边，背对周德海。",
+   "motion": "横移跟拍，保持人物在中轴",
+   "motion_en": "Lateral truck.",
+   "line": "陈知白：他们为什么要冤枉那些书生？  周德海：因为……那些书生，都是寒门。没背景，没靠山，死了也没人问。  周德海：查一遍，宁错杀，不漏一个。",
+   "vo": "",
+   "anchors": [
+    "他起身",
+    "走到窗边",
+    "背对周德海"
+   ],
+   "handoff": "接 S15（近景：陈知白的手，在半空停住。屋里静）；本镜：他起身，走到窗边，背对周德海。。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhou Dehai).",
+   "hook": "",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "周德海": "青袍县令"
+   },
+   "seed": 2026120916,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP009_S17",
+   "len": 192,
+   "sec": "SC002",
+   "loc": "内 · 客栈雅间 · 日",
+   "refs": [
+    "陈知白",
+    "周德海",
+    "清河客栈"
+   ],
+   "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白回头。",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
+   "line": "陈知白：周县令。  陈知白：你告诉本官这些，不怕本官办了你？  周德海：怕。  周德海：可下官更怕另一件事。",
+   "vo": "",
+   "anchors": [
+    "陈知白回头"
+   ],
+   "handoff": "接 S16（中景：他起身，走到窗边，背对周德海。）；本镜：陈知白回头。。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhou Dehai).",
+   "hook": "",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "周德海": "青袍县令"
+   },
+   "seed": 2026120917,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP009_S18",
+   "len": 192,
+   "sec": "SC002",
+   "loc": "内 · 客栈雅间 · 日",
+   "refs": [
+    "周德海",
+    "清河客栈"
+   ],
+   "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 他膝行两步，声音压到极低。",
+   "motion": "固定机位，稳定构图",
+   "motion_en": "Static camera, no movement.",
+   "line": "周德海：真正的钦差大人，三日后就到清河县。  周德海：他不是来找人的。  周德海：他是来收尸的。",
+   "vo": "",
+   "anchors": [
+    "他膝行两步",
+    "声音压到极低"
+   ],
+   "handoff": "接 S17（近景：陈知白回头。）；本镜：他膝行两步，声音压到极低。。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Zhou Dehai).",
+   "hook": "陈知白的手，僵在窗棂上。",
+   "looks": {
+    "周德海": "青袍县令"
+   },
+   "seed": 2026120918,
+   "plan": "P04/F04",
+   "storyboard": false
+  }
+ ]
+}

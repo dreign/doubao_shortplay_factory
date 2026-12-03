@@ -1,0 +1,537 @@
+{
+ "ep": "E04",
+ "version": "v4",
+ "storyboard_done": false,
+ "storyboard_shots": 0,
+ "note": "部分分镜（0/18），其余按剧本镜头描述占位，待出分镜后覆盖",
+ "scene": "清河县衙后堂",
+ "shots": [
+  {
+   "name": "EP004_S01",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "内 · 清河县衙后堂 · 日",
+   "refs": [
+    "周德海",
+    "县衙二堂",
+    "银票"
+   ],
+   "frame": "中景偏近，50mm，平视，浅景深。周德海坐在画面中央的案后，身子前倾，右手拇指蘸了一下舌尖，正捻开一叠银票的边角；桌上散着七八张已数过的票子，压着一只茶盏。背景是后堂的木格窗与匾额，虚化；午后冷白的天光从画面左侧的窗棂斜进来，照亮他的手背和纸面。",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
+   "line": "周德海：一千两，两千两，三千两……  周德海：这个月，比上个月多了八百两。  周德海：清河县不大，可地处要道。商贾来往，油水足。",
+   "vo": "",
+   "anchors": [
+    "50mm",
+    "平视",
+    "浅景深"
+   ],
+   "handoff": "开场：50mm。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Zhou Dehai).",
+   "hook": "",
+   "looks": {
+    "周德海": "青袍县令"
+   },
+   "seed": 2026120401,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP004_S02",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "内 · 清河县衙后堂 · 日",
+   "refs": [
+    "县衙二堂",
+    "银票",
+    "账册"
+   ],
+   "frame": "大特写，100mm 微距，俯拍。一叠银票压在翻烂的账册上，占满画面：银票边角崭新发脆，账册纸页起毛、红笔圈着一行行人名。桌面木纹与一盏烛台在画面右上角虚化，光从左上斜切，纸面纤维清晰。",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
+   "line": "周德海：张掌柜，二百两。李员外，三百两。  周德海：京城那边，还等着分。  周德海：这官当着，也不容易啊。",
+   "vo": "",
+   "anchors": [
+    "100mm 微距",
+    "俯拍",
+    "一叠银票压在翻烂的账册上"
+   ],
+   "handoff": "接 EP004_S01：中景偏近，50mm，平视，浅景深。周德海坐在画面中央；本镜起点：100mm 微距。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Zhou Dehai).",
+   "hook": "",
+   "looks": {
+    "周德海": "青袍县令"
+   },
+   "seed": 2026120402,
+   "plan": "P04/F04",
+   "storyboard": false
+  },
+  {
+   "name": "EP004_S03",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "内 · 清河县衙后堂 · 日",
+   "refs": [
+    "周德海",
+    "县衙二堂"
+   ],
+   "frame": "中景，35mm，略低机位，门口逆光，双人同框。后堂的门被从外撞开，师爷半个身子冲进画面左侧，帽子歪在后脑、一只鞋不见了、脸白得没有血色；画面右侧周德海从案后抬头，只有肩背轮廓。门外天光在他背后炸开，屋内烛火昏黄。",
+   "motion": "手持跟拍，轻微晃动",
+   "motion_en": "Follow shot. Handheld drift.",
+   "line": "师爷：大人！钦差——钦差到了！  周德海：你说什么？",
+   "vo": "",
+   "anchors": [
+    "35mm",
+    "略低机位",
+    "门口逆光"
+   ],
+   "handoff": "接 EP004_S02：大特写，100mm 微距，俯拍。一叠银票压在翻烂的账；本镜起点：35mm。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Zhou Dehai).",
+   "hook": "",
+   "looks": {
+    "周德海": "青袍县令"
+   },
+   "seed": 2026120403,
+   "plan": "P02/F02",
+   "storyboard": false
+  },
+  {
+   "name": "EP004_S04",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "内 · 清河县衙后堂 · 日",
+   "refs": [
+    "周德海",
+    "县衙二堂"
+   ],
+   "frame": "中近景，50mm，平视，手持轻晃，双人同框。周德海从案后弹起，右手一把攥住师爷的衣领，把师爷拽得踮起脚；两人占画面中间，周德海的椅子在身后翻倒。背景是后堂的屏风与散落的账册，虚化；烛光从画面右侧来，在两人脸上晃出硬阴影。",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
+   "line": "周德海：到哪了？到哪了！  师爷：已经进城了！骑着马，黑金蟒袍，正往县衙来！  周德海：黑金蟒袍？",
+   "vo": "",
+   "anchors": [
+    "50mm",
+    "平视",
+    "手持轻晃"
+   ],
+   "handoff": "接 EP004_S03：中景，35mm，略低机位，门口逆光，双人同框。后堂的；本镜起点：50mm。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Zhou Dehai).",
+   "hook": "",
+   "looks": {
+    "周德海": "青袍县令"
+   },
+   "seed": 2026120404,
+   "plan": "P02/F02",
+   "storyboard": false
+  },
+  {
+   "name": "EP004_S05",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "内 · 清河县衙后堂 · 日",
+   "refs": [
+    "周德海",
+    "县衙二堂"
+   ],
+   "frame": "特写，85mm，平视，浅景深。周德海的脸占画面中央偏右，脸色正一层层退下去：额头先白，嘴唇还留着血色；眼睛直直盯着画面左侧画外，下颌微微发抖。背景是虚化的门框与门外白光。",
+   "motion": "横移跟拍，保持人物在中轴",
+   "motion_en": "Lateral truck.",
+   "line": "",
+   "vo": "周德海（心声）：黑金蟒袍，是一品持节的大员。  周德海（心声）：这种大员，怎么会来清河县？  周德海（心声）：难道……是来办我的？",
+   "anchors": [
+    "85mm",
+    "平视",
+    "浅景深"
+   ],
+   "handoff": "接 EP004_S04：中近景，50mm，平视，手持轻晃，双人同框。周德海从；本镜起点：85mm。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Zhou Dehai).",
+   "hook": "",
+   "looks": {
+    "周德海": "青袍县令"
+   },
+   "seed": 2026120405,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP004_S06",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "内 · 清河县衙后堂 · 日",
+   "refs": [
+    "周德海",
+    "县衙二堂"
+   ],
+   "frame": "中景，50mm，平视。周德海站在画面中央，手忙脚乱把七品青袍往身上套，袍身绷在肚子上，腰带绕了两圈还没系上，露出一截中衣；他低着头，双手在腰侧拉扯。背景是后堂的衣架与铜镜，虚化；烛光偏暖，从画面右前方来。",
+   "motion": "固定机位，稳定构图",
+   "motion_en": "Static camera, no movement.",
+   "line": "周德海：更衣！开中门！快！  师爷：大人，迎钦差的仪程还没备……  周德海：备什么备！人都在门口了！",
+   "vo": "",
+   "anchors": [
+    "50mm",
+    "平视",
+    "周德海站在画面中央"
+   ],
+   "handoff": "接 EP004_S05：特写，85mm，平视，浅景深。周德海的脸占画面中央偏；本镜起点：50mm。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Zhou Dehai).",
+   "hook": "",
+   "looks": {
+    "周德海": "青袍县令"
+   },
+   "seed": 2026120406,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP004_S07",
+   "len": 192,
+   "sec": "SC002",
+   "loc": "外 · 县衙门口 · 日",
+   "refs": [
+    "陈知白",
+    "县衙门口"
+   ],
+   "frame": "全景，35mm，平视略低。县衙门口的青石台阶从画面下方向上延伸，两列衙役持水火棍分立左右、棍尾杵地；台阶前一个玄色金线蟒袍的背影背手而立，占画面中央下三分之一，像一杆插在阶前的枪。背景是朱红大门与灰瓦，晨雾未散，冷白天光从画面左后方来。",
+   "motion": "缓拉远，带出空间关系",
+   "motion_en": "Slow pull-back.",
+   "line": "",
+   "vo": "",
+   "anchors": [
+    "35mm",
+    "平视略低",
+    "县衙门口的青石台阶从画面下方向上延伸"
+   ],
+   "handoff": "接 EP004_S06：中景，50mm，平视。周德海站在画面中央，手忙脚乱把；本镜起点：35mm。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
+   "hook": "",
+   "looks": {},
+   "seed": 2026120407,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP004_S08",
+   "len": 192,
+   "sec": "SC002",
+   "loc": "外 · 县衙门口 · 日",
+   "refs": [
+    "周德海",
+    "县衙门口"
+   ],
+   "frame": "中景，35mm，略低机位。周德海从门里小跑出来，被门槛绊了一下，整个人向前扑倒在青石地上，膝盖先着地、额头随即触地，双手撑在身侧；官帽歪了，袍角压在腿下。背景是台阶与两列衙役的靴子，虚化；冷白天光从画面左上方来，地面有水光。",
+   "motion": "手持跟拍，轻微晃动",
+   "motion_en": "Follow shot. Handheld drift.",
+   "line": "周德海：下官清河县令周德海，叩见钦差大人！  周德海：大人一路辛苦！下官迎接来迟，死罪！死罪！",
+   "vo": "声音在抖，尾音发飘。",
+   "anchors": [
+    "35mm",
+    "略低机位",
+    "周德海从门里小跑出来"
+   ],
+   "handoff": "接 EP004_S07：全景，35mm，平视略低。县衙门口的青石台阶从画面下；本镜起点：35mm。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Zhou Dehai).",
+   "hook": "",
+   "looks": {
+    "周德海": "青袍县令"
+   },
+   "seed": 2026120408,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP004_S09",
+   "len": 192,
+   "sec": "SC002",
+   "loc": "外 · 县衙门口 · 日",
+   "refs": [
+    "陈知白",
+    "县衙门口"
+   ],
+   "frame": "中近景，50mm，侧后方视角。陈知白的侧背影占画面左侧，头微微偏向左，正看着墙根一片斑驳的青苔；右手背在身后，拇指扣着袖口。墙面占画面右侧大半，青苔与砖缝清晰；背景虚化处是衙役的轮廓。晨光从画面右上斜下，墙面一半亮一半阴。",
+   "motion": "横移跟拍，保持人物在中轴",
+   "motion_en": "Lateral truck.",
+   "line": "",
+   "vo": "陈知白（心声）：他在发抖。  陈知白（心声）：我爹当年，也是这样跪县太爷的。膝盖砸在地上，一声闷响。",
+   "anchors": [
+    "50mm",
+    "侧后方视角",
+    "陈知白的侧背影占画面左侧"
+   ],
+   "handoff": "接 EP004_S08：中景，35mm，略低机位。周德海从门里小跑出来，被门；本镜起点：50mm。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
+   "hook": "",
+   "looks": {
+    "陈知白": "钦差蟒袍"
+   },
+   "seed": 2026120409,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP004_S10",
+   "len": 192,
+   "sec": "SC002",
+   "loc": "外 · 县衙门口 · 日",
+   "refs": [
+    "陈知白",
+    "周德海",
+    "县衙门口"
+   ],
+   "frame": "中景，50mm，平视，双人同框。陈知白在画面左侧缓缓转身，蟒袍下摆扫过台阶，下巴微抬、居高临下；周德海在画面右侧跪伏，额头贴地，双手撑在身前。两人之间是三级青石台阶。背景是朱红大门，虚化；冷白天光从画面左上方压下来。",
+   "motion": "横移跟拍，保持人物在中轴",
+   "motion_en": "Lateral truck.",
+   "line": "陈知白：周县令。  周德海：下官在。  陈知白：本官问你，清河县去年税银，实收多少？",
+   "vo": "",
+   "anchors": [
+    "50mm",
+    "平视",
+    "双人同框"
+   ],
+   "handoff": "接 EP004_S09：中近景，50mm，侧后方视角。陈知白的侧背影占画面左；本镜起点：50mm。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhou Dehai).",
+   "hook": "",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "周德海": "青袍县令"
+   },
+   "seed": 2026120410,
+   "plan": "P02/F02",
+   "storyboard": false
+  },
+  {
+   "name": "EP004_S11",
+   "len": 192,
+   "sec": "SC002",
+   "loc": "外 · 县衙门口 · 日",
+   "refs": [
+    "周德海",
+    "县衙门口"
+   ],
+   "frame": "近景，85mm，背后略侧。周德海的后背占画面中央，跪姿，肩胛骨猛地绷紧，官袍后背被汗浸出一片深色；一滴汗从额角滑进领口。背景是虚化的台阶与衙役靴尖。冷光从画面右上方来，把他后颈的汗照得发亮。",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
+   "line": "周德海：回、回大人，去岁税银，实收……  陈知白：本官没让你回话。",
+   "vo": "周德海（心声）：他怎么知道？税银的事，他怎么会知道？",
+   "anchors": [
+    "85mm",
+    "背后略侧",
+    "周德海的后背占画面中央"
+   ],
+   "handoff": "接 EP004_S10：中景，50mm，平视，双人同框。陈知白在画面左侧缓缓；本镜起点：85mm。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhou Dehai).",
+   "hook": "",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "周德海": "青袍县令"
+   },
+   "seed": 2026120411,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP004_S12",
+   "len": 192,
+   "sec": "SC002",
+   "loc": "外 · 县衙门口 · 日",
+   "refs": [
+    "陈知白",
+    "县衙门口"
+   ],
+   "frame": "近景，85mm，平视，浅景深。陈知白俯下身，脸占画面右侧，眼睛盯着画面左下方的画外，嘴唇几乎不动；蟒袍的金线领口在画面下缘。背景是虚化的青石地与门框。冷白天光从画面左侧来，在他颧骨上压出一道硬边。",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
+   "line": "陈知白：本官让你，想好了再回话。  陈知白：想不清楚，就别开口。  陈知白：本官的耐心，比你的命短。",
+   "vo": "",
+   "anchors": [
+    "85mm",
+    "平视",
+    "浅景深"
+   ],
+   "handoff": "接 EP004_S11：近景，85mm，背后略侧。周德海的后背占画面中央，跪；本镜起点：85mm。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
+   "hook": "",
+   "looks": {
+    "陈知白": "钦差蟒袍"
+   },
+   "seed": 2026120412,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP004_S13",
+   "len": 192,
+   "sec": "SC002",
+   "loc": "外 · 县衙门口 · 日",
+   "refs": [
+    "周德海",
+    "县衙门口"
+   ],
+   "frame": "大特写，100mm，俯拍。周德海的额头抵在青砖上，占画面中央：额头一片汗湿，青砖吸水后颜色变深，鬓角的碎发贴在皮肤上；肩膀在画面下缘一抽一抽。背景是砖缝与一小片石阶，虚化。冷光从画面右侧掠过来。",
+   "motion": "固定机位，稳定构图",
+   "motion_en": "Static camera, no movement.",
+   "line": "",
+   "vo": "周德海（心声）：他什么都知道。  周德海（心声）：他连我贪了多少都知道。",
+   "anchors": [
+    "100mm",
+    "俯拍",
+    "周德海的额头抵在青砖上"
+   ],
+   "handoff": "接 EP004_S12：近景，85mm，平视，浅景深。陈知白俯下身，脸占画面；本镜起点：100mm。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Zhou Dehai).",
+   "hook": "",
+   "looks": {
+    "周德海": "青袍县令"
+   },
+   "seed": 2026120413,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP004_S14",
+   "len": 192,
+   "sec": "SC002",
+   "loc": "外 · 县衙门口 · 日",
+   "refs": [
+    "陈知白",
+    "县衙门口"
+   ],
+   "frame": "中近景，50mm，平视。陈知白直起身，站在画面中央偏左，左手抬到胸前拂了一下袖口，蟒袍袖面有暗纹；下巴略抬，眼睛不看画外。背景是朱红大门与两名衙役的虚影。冷白天光从画面左上方来，把他的侧脸切成明暗两半。",
+   "motion": "横移跟拍，保持人物在中轴",
+   "motion_en": "Lateral truck.",
+   "line": "陈知白：起来吧。  陈知白：跪着说话，本官听不清。",
+   "vo": "",
+   "anchors": [
+    "50mm",
+    "平视",
+    "陈知白直起身"
+   ],
+   "handoff": "接 EP004_S13：大特写，100mm，俯拍。周德海的额头抵在青砖上，占；本镜起点：50mm。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
+   "hook": "",
+   "looks": {
+    "陈知白": "钦差蟒袍"
+   },
+   "seed": 2026120414,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP004_S15",
+   "len": 192,
+   "sec": "SC002",
+   "loc": "外 · 县衙门口 · 日",
+   "refs": [
+    "周德海",
+    "县衙门口"
+   ],
+   "frame": "中景，50mm，平视。周德海从地上爬起来，膝盖还没直，腿在袍下发抖；脸上堆着笑，嘴角往上扯、眼睛却往下垂。他站在画面右侧，双手在身前搓着。背景是台阶与大门，虚化；冷光从画面左侧来，照出他额头的汗。",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
+   "line": "周德海：大人明鉴，下官一向清廉……  陈知白：清廉？  陈知白：那你后堂桌上，撒了一地的，是什么？",
+   "vo": "",
+   "anchors": [
+    "50mm",
+    "平视",
+    "周德海从地上爬起来"
+   ],
+   "handoff": "接 EP004_S14：中近景，50mm，平视。陈知白直起身，站在画面中央偏；本镜起点：50mm。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhou Dehai).",
+   "hook": "",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "周德海": "青袍县令"
+   },
+   "seed": 2026120415,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP004_S16",
+   "len": 192,
+   "sec": "SC002",
+   "loc": "外 · 县衙门口 · 日",
+   "refs": [
+    "周德海",
+    "县衙门口"
+   ],
+   "frame": "特写，85mm，平视，浅景深。周德海的脸占画面中央，血色彻底退光：嘴唇发白，眼睛睁大，瞳孔里映着一点画外的光；喉结上下动了一下。背景是虚化的朱红门与灰瓦。冷白天光从画面左侧来。",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
+   "line": "周德海：那、那是……账册……下官在核账……  陈知白：核账。  陈知白：核得好。本官正好也要核。",
+   "vo": "",
+   "anchors": [
+    "85mm",
+    "平视",
+    "浅景深"
+   ],
+   "handoff": "接 EP004_S15：中景，50mm，平视。周德海从地上爬起来，膝盖还没直；本镜起点：85mm。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhou Dehai).",
+   "hook": "",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "周德海": "青袍县令"
+   },
+   "seed": 2026120416,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP004_S17",
+   "len": 192,
+   "sec": "SC002",
+   "loc": "外 · 县衙门口 · 日",
+   "refs": [
+    "陈知白",
+    "县衙门口"
+   ],
+   "frame": "中景，35mm，平视，背影转侧。陈知白抬脚跨过门槛往门里走，走了两步在画面中央停下，蟒袍下摆还在晃；头微微侧向画面右侧的画外。背景是县衙的影壁与回廊，向纵深收进去；门内偏暗，天光从背后门口涌进来，在他肩线勾一道亮边。",
+   "motion": "横移跟拍，保持人物在中轴",
+   "motion_en": "Lateral truck.",
+   "line": "陈知白：带路。  陈知白：本官要看看县衙。  陈知白：从后堂看起。",
+   "vo": "",
+   "anchors": [
+    "35mm",
+    "平视",
+    "背影转侧"
+   ],
+   "handoff": "接 EP004_S16：特写，85mm，平视，浅景深。周德海的脸占画面中央，；本镜起点：35mm。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
+   "hook": "",
+   "looks": {
+    "陈知白": "钦差蟒袍"
+   },
+   "seed": 2026120417,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP004_S18",
+   "len": 192,
+   "sec": "SC002",
+   "loc": "外 · 县衙门口 · 日",
+   "refs": [
+    "周德海",
+    "县衙门口"
+   ],
+   "frame": "中近景，50mm，侧后方。周德海跟在陈知白身后半步，忽然抢上一步，身子前倾、脸上挤出笑，右手抬到胸前比了个请的手势。他占画面右侧，陈知白的背影在画面左侧边缘。背景是回廊的木柱，虚化；门内烛光偏暖。",
+   "motion": "手持跟拍，轻微晃动",
+   "motion_en": "Follow shot. Handheld drift.",
+   "line": "周德海：大人一路辛苦，下官备了些薄礼。  周德海：都是本地的土产，不成敬意。",
+   "vo": "陈知白没停步，也没回头。",
+   "anchors": [
+    "50mm",
+    "侧后方",
+    "周德海跟在陈知白身后半步"
+   ],
+   "handoff": "接 EP004_S17：中景，35mm，平视，背影转侧。陈知白抬脚跨过门槛往；本镜起点：50mm。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Zhou Dehai).",
+   "hook": "后堂的门推开，桌上的银票还没来得及收。",
+   "looks": {
+    "周德海": "青袍县令"
+   },
+   "seed": 2026120418,
+   "plan": "P01/F01",
+   "storyboard": false
+  }
+ ]
+}

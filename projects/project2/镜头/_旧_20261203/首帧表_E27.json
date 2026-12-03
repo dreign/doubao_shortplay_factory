@@ -1,0 +1,584 @@
+{
+ "ep": "E27",
+ "version": "v4",
+ "storyboard_done": false,
+ "storyboard_shots": 0,
+ "note": "部分分镜（0/20），其余按剧本镜头描述占位，待出分镜后覆盖",
+ "scene": "贡院",
+ "shots": [
+  {
+   "name": "EP027_S01",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "外 · 贡院 · 日",
+   "refs": [
+    "贡院门口",
+    "红榜"
+   ],
+   "frame": "9:16 vertical, wide shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 贡院的红墙还是那道红墙。墙下的红榜已经旧了，边角卷起，被风掀起又落下。",
+   "motion": "缓拉远，带出空间关系",
+   "motion_en": "Slow pull-back.",
+   "line": "",
+   "vo": "",
+   "anchors": [
+    "贡院的红墙还是那道红墙",
+    "墙下的红榜已经旧了",
+    "边角卷起"
+   ],
+   "handoff": "开场：贡院的红墙还是那道红墙。墙下的红榜已经旧了，边角卷起，被风掀。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
+   "hook": "",
+   "looks": {},
+   "seed": 2026122701,
+   "plan": "P04/F04",
+   "storyboard": false
+  },
+  {
+   "name": "EP027_S02",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "外 · 贡院 · 日",
+   "refs": [
+    "陈知白",
+    "贡院门口"
+   ],
+   "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白一个人走来，穿着素色常服，身后没有仪仗。",
+   "motion": "横移跟拍，保持人物在中轴",
+   "motion_en": "Lateral truck.",
+   "line": "",
+   "vo": "",
+   "anchors": [
+    "陈知白一个人走来",
+    "穿着素色常服",
+    "身后没有仪仗"
+   ],
+   "handoff": "接 S01（全景：贡院的红墙还是那道红墙。墙下的）；本镜：陈知白一个人走来，穿着素色常服，身后没有仪仗。。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
+   "hook": "",
+   "looks": {
+    "陈知白": "素色常服"
+   },
+   "seed": 2026122702,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP027_S03",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "外 · 贡院 · 日",
+   "refs": [
+    "贡院门口"
+   ],
+   "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 他站在榜前，抬头。第一行，他的名字还被那道黑墨划穿着。",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
+   "line": "",
+   "vo": "",
+   "anchors": [
+    "他站在榜前",
+    "抬头",
+    "第一行"
+   ],
+   "handoff": "接 S02（中景：陈知白一个人走来，穿着素色常服）；本镜：他站在榜前，抬头。第一行，他的名字还被那道黑墨划穿着。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
+   "hook": "",
+   "looks": {},
+   "seed": 2026122703,
+   "plan": "P04/F04",
+   "storyboard": false
+  },
+  {
+   "name": "EP027_S04",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "外 · 贡院 · 日",
+   "refs": [
+    "陈知白",
+    "贡院门口"
+   ],
+   "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 他伸出手，指尖轻轻摸过那道墨痕，摸得很慢。",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
+   "line": "陈知白：一个月。  陈知白：从死囚到皇帝，只用了一个月。  陈知白：可这一个月，比二十年都长。",
+   "vo": "陈知白（心声）：一个月前的今天，我在这里变成通缉犯。  陈知白（心声）：一个月后的今天，我要在这里，变成皇帝。",
+   "anchors": [
+    "他伸出手",
+    "指尖轻轻摸过那道墨痕",
+    "摸得很慢"
+   ],
+   "handoff": "接 S03（近景：他站在榜前，抬头。第一行，他的）；本镜：他伸出手，指尖轻轻摸过那道墨痕，摸得很慢。。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
+   "hook": "",
+   "looks": {
+    "陈知白": "素色常服"
+   },
+   "seed": 2026122704,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP027_S05",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "外 · 贡院 · 日",
+   "refs": [
+    "贡院门口"
+   ],
+   "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 身后有脚步声，很轻。",
+   "motion": "固定机位，稳定构图",
+   "motion_en": "Static camera, no movement.",
+   "line": "",
+   "vo": "",
+   "anchors": [
+    "身后有脚步声",
+    "很轻"
+   ],
+   "handoff": "接 S04（特写：他伸出手，指尖轻轻摸过那道墨痕）；本镜：身后有脚步声，很轻。。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
+   "hook": "",
+   "looks": {},
+   "seed": 2026122705,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP027_S06",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "外 · 贡院 · 日",
+   "refs": [
+    "陈知白",
+    "沈照夜",
+    "贡院门口"
+   ],
+   "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 沈照夜抱着一套衣服走来，衣料是玄色的，叠得整整齐齐。",
+   "motion": "横移跟拍，保持人物在中轴",
+   "motion_en": "Lateral truck.",
+   "line": "陈知白：这衣服，你洗过？  沈照夜：洗过。洗了三遍。  陈知白：洗不掉什么？  沈照夜：洗不掉土。  陈知白：什么？  沈照夜：你第一次见我的时候，穿的是这个。",
+   "vo": "",
+   "anchors": [
+    "沈照夜抱着一套衣服走来",
+    "衣料是玄色的",
+    "叠得整整齐齐"
+   ],
+   "handoff": "接 S05（中景：身后有脚步声，很轻。）；本镜：沈照夜抱着一套衣服走来，衣料是玄色的，叠得整整齐齐。。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
+   "hook": "",
+   "looks": {
+    "陈知白": "素色常服",
+    "沈照夜": "宫装"
+   },
+   "seed": 2026122706,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP027_S07",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "外 · 贡院 · 日",
+   "refs": [
+    "陈知白",
+    "沈照夜",
+    "贡院门口",
+    "钦差服（玄色蟒袍）"
+   ],
+   "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 衣服抖开——玄色缎面，金线蟒纹。那套钦差服，肘部的裂口被人补过，针脚很细。",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
+   "line": "陈知白：这裂口，是谁补的？  沈照夜：我。",
+   "vo": "",
+   "anchors": [
+    "衣服抖开——玄色缎面",
+    "金线蟒纹",
+    "那套钦差服"
+   ],
+   "handoff": "接 S06（近景：沈照夜抱着一套衣服走来，衣料是）；本镜：衣服抖开——玄色缎面，金线蟒纹。那套钦差服，肘部的裂。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
+   "hook": "",
+   "looks": {
+    "陈知白": "素色常服",
+    "沈照夜": "宫装"
+   },
+   "seed": 2026122707,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP027_S08",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "外 · 贡院 · 日",
+   "refs": [
+    "陈知白",
+    "沈照夜",
+    "贡院门口"
+   ],
+   "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白伸手接过，抱在怀里，很轻。",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
+   "line": "陈知白：这衣服，比我的命贵。  陈知白：留着吧。  沈照夜：为什么？  沈照夜：提醒你。",
+   "vo": "",
+   "anchors": [
+    "陈知白伸手接过",
+    "抱在怀里",
+    "很轻"
+   ],
+   "handoff": "接 S07（特写：衣服抖开——玄色缎面，金线蟒纹）；本镜：陈知白伸手接过，抱在怀里，很轻。。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
+   "hook": "",
+   "looks": {
+    "陈知白": "素色常服",
+    "沈照夜": "宫装"
+   },
+   "seed": 2026122708,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP027_S09",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "外 · 贡院 · 日",
+   "refs": [
+    "陈知白",
+    "沈照夜",
+    "贡院门口"
+   ],
+   "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 她看着榜上那道墨痕。",
+   "motion": "固定机位，稳定构图",
+   "motion_en": "Static camera, no movement.",
+   "line": "沈照夜：提醒你，是从哪里开始的。  陈知白：从骗子开始？  沈照夜：从乱葬岗开始。",
+   "vo": "",
+   "anchors": [
+    "她看着榜上那道墨痕"
+   ],
+   "handoff": "接 S08（近景：陈知白伸手接过，抱在怀里，很轻）；本镜：她看着榜上那道墨痕。。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
+   "hook": "",
+   "looks": {
+    "陈知白": "素色常服",
+    "沈照夜": "宫装"
+   },
+   "seed": 2026122709,
+   "plan": "P04/F04",
+   "storyboard": false
+  },
+  {
+   "name": "EP027_S10",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "外 · 贡院 · 日",
+   "refs": [
+    "陈知白",
+    "沈照夜",
+    "贡院门口"
+   ],
+   "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 她转头看他。",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
+   "line": "陈知白：那天我要是没跑呢？  沈照夜：那你就死在贡院门口了。  沈照夜：从那个敢穿死人衣服的穷秀才开始。",
+   "vo": "",
+   "anchors": [
+    "她转头看他"
+   ],
+   "handoff": "接 S09（中景：她看着榜上那道墨痕。）；本镜：她转头看他。。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
+   "hook": "",
+   "looks": {
+    "陈知白": "素色常服",
+    "沈照夜": "宫装"
+   },
+   "seed": 2026122710,
+   "plan": "P02/F02",
+   "storyboard": false
+  },
+  {
+   "name": "EP027_S11",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "外 · 贡院 · 日",
+   "refs": [
+    "陈知白",
+    "沈照夜",
+    "贡院门口"
+   ],
+   "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白笑了，低头看着怀里的衣服。",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
+   "line": "陈知白：这衣服……你从哪儿找回来的？  沈照夜：乱葬岗。  沈照夜：你埋它那天，我就在坡上。",
+   "vo": "",
+   "anchors": [
+    "陈知白笑了",
+    "低头看着怀里的衣服"
+   ],
+   "handoff": "接 S10（近景：她转头看他。）；本镜：陈知白笑了，低头看着怀里的衣服。。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
+   "hook": "",
+   "looks": {
+    "陈知白": "素色常服",
+    "沈照夜": "宫装"
+   },
+   "seed": 2026122711,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP027_S12",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "外 · 贡院 · 日",
+   "refs": [
+    "陈知白",
+    "沈照夜",
+    "贡院门口"
+   ],
+   "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白的手，停了一下。",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
+   "line": "陈知白：你看见了？  沈照夜：看见了。你盖土的时候，手在抖。  陈知白：那你怎么不说？  沈照夜：说了，你就不会穿它了。",
+   "vo": "",
+   "anchors": [
+    "陈知白的手",
+    "停了一下"
+   ],
+   "handoff": "接 S11（特写：陈知白笑了，低头看着怀里的衣服）；本镜：陈知白的手，停了一下。。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
+   "hook": "",
+   "looks": {
+    "陈知白": "素色常服",
+    "沈照夜": "宫装"
+   },
+   "seed": 2026122712,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP027_S13",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "外 · 贡院 · 日",
+   "refs": [
+    "陈知白",
+    "贡院门口"
+   ],
+   "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白沉默了一会儿，从怀里摸出一份折子。",
+   "motion": "固定机位，稳定构图",
+   "motion_en": "Static camera, no movement.",
+   "line": "陈知白：宗人府递上来的。  陈知白：三个老宫人，都说是服侍过先皇的。  陈知白：她们说，能认。",
+   "vo": "",
+   "anchors": [
+    "陈知白沉默了一会儿",
+    "从怀里摸出一份折子"
+   ],
+   "handoff": "接 S12（近景：陈知白的手，停了一下。）；本镜：陈知白沉默了一会儿，从怀里摸出一份折子。。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
+   "hook": "",
+   "looks": {
+    "陈知白": "素色常服"
+   },
+   "seed": 2026122713,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP027_S14",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "外 · 贡院 · 日",
+   "refs": [
+    "陈知白",
+    "沈照夜",
+    "贡院门口"
+   ],
+   "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 沈照夜看着那份折子。",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
+   "line": "沈照夜：你不看？  陈知白：不看。",
+   "vo": "",
+   "anchors": [
+    "沈照夜看着那份折子"
+   ],
+   "handoff": "接 S13（中景：陈知白沉默了一会儿，从怀里摸出）；本镜：沈照夜看着那份折子。。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
+   "hook": "",
+   "looks": {
+    "陈知白": "素色常服",
+    "沈照夜": "宫装"
+   },
+   "seed": 2026122714,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP027_S15",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "外 · 贡院 · 日",
+   "refs": [
+    "陈知白",
+    "贡院门口"
+   ],
+   "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 他把折子举到眼前，又放下。",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
+   "line": "陈知白：我要是真的，这一个月我骗的人，就都白骗了。  陈知白：我要是假的，这一个月我做的事，也都是真的。  陈知白：所以我是谁，不重要。",
+   "vo": "",
+   "anchors": [
+    "他把折子举到眼前",
+    "又放下"
+   ],
+   "handoff": "接 S14（近景：沈照夜看着那份折子。）；本镜：他把折子举到眼前，又放下。。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
+   "hook": "",
+   "looks": {
+    "陈知白": "素色常服"
+   },
+   "seed": 2026122715,
+   "plan": "P04/F04",
+   "storyboard": false
+  },
+  {
+   "name": "EP027_S16",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "外 · 贡院 · 日",
+   "refs": [
+    "陈知白",
+    "沈照夜",
+    "贡院门口"
+   ],
+   "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 沈照夜没有劝他。",
+   "motion": "固定机位，稳定构图",
+   "motion_en": "Static camera, no movement.",
+   "line": "沈照夜：那什么重要？  陈知白：明天我坐上那把椅子，第一道旨，写什么。",
+   "vo": "",
+   "anchors": [
+    "沈照夜没有劝他"
+   ],
+   "handoff": "接 S15（特写：他把折子举到眼前，又放下。）；本镜：沈照夜没有劝他。。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
+   "hook": "",
+   "looks": {
+    "陈知白": "素色常服",
+    "沈照夜": "宫装"
+   },
+   "seed": 2026122716,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP027_S17",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "外 · 贡院 · 日",
+   "refs": [
+    "陈知白",
+    "沈照夜",
+    "贡院门口"
+   ],
+   "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 他把折子塞回怀里，塞得很深。",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
+   "line": "陈知白：我娘这辈子，没看过我后背。  陈知白：她说，看了不吉利。  陈知白：沈照夜。  陈知白：你娘临死前，有没有说过，太子长什么样？  沈照夜：说过。  陈知白：说什么？  沈照夜：她说，太子左肩后面，有一块青记。",
+   "vo": "",
+   "anchors": [
+    "他把折子塞回怀里",
+    "塞得很深"
+   ],
+   "handoff": "接 S16（中景：沈照夜没有劝他。）；本镜：他把折子塞回怀里，塞得很深。。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
+   "hook": "",
+   "looks": {
+    "陈知白": "素色常服",
+    "沈照夜": "宫装"
+   },
+   "seed": 2026122717,
+   "plan": "P04/F04",
+   "storyboard": false
+  },
+  {
+   "name": "EP027_S18",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "外 · 贡院 · 日",
+   "refs": [
+    "贡院门口"
+   ],
+   "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白的呼吸，停了一拍。他没有动。",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
+   "line": "",
+   "vo": "",
+   "anchors": [
+    "陈知白的呼吸",
+    "停了一拍",
+    "他没有动"
+   ],
+   "handoff": "接 S17（近景：他把折子塞回怀里，塞得很深。）；本镜：陈知白的呼吸，停了一拍。他没有动。。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
+   "hook": "",
+   "looks": {},
+   "seed": 2026122718,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP027_S19",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "外 · 贡院 · 日",
+   "refs": [
+    "沈照夜",
+    "贡院门口"
+   ],
+   "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 沈照夜看着他的背影，声音很轻。",
+   "motion": "固定机位，稳定构图",
+   "motion_en": "Static camera, no movement.",
+   "line": "沈照夜：你不看。  沈照夜：我替你看？",
+   "vo": "",
+   "anchors": [
+    "沈照夜看着他的背影",
+    "声音很轻"
+   ],
+   "handoff": "接 S18（特写：陈知白的呼吸，停了一拍。他没有）；本镜：沈照夜看着他的背影，声音很轻。。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Shen Zhaoye).",
+   "hook": "",
+   "looks": {
+    "沈照夜": "宫装"
+   },
+   "seed": 2026122719,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP027_S20",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "外 · 贡院 · 日",
+   "refs": [
+    "陈知白",
+    "贡院门口"
+   ],
+   "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白转过身，背对着她。",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
+   "line": "陈知白：不用。  陈知白：我娘缝衣服的时候，从不看我的背。",
+   "vo": "",
+   "anchors": [
+    "陈知白转过身",
+    "背对着她"
+   ],
+   "handoff": "接 S19（中景：沈照夜看着他的背影，声音很轻。）；本镜：陈知白转过身，背对着她。。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
+   "hook": "夜里的贡院，只有一盏灯笼。红榜在风里轻轻掀起来。",
+   "looks": {
+    "陈知白": "素色常服"
+   },
+   "seed": 2026122720,
+   "plan": "P01/F01",
+   "storyboard": false
+  }
+ ]
+}

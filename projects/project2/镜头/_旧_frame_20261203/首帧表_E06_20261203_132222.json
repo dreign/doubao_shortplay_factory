@@ -1,0 +1,530 @@
+{
+ "ep": "E06",
+ "version": "v4",
+ "storyboard_done": false,
+ "storyboard_shots": 0,
+ "note": "部分分镜（0/18），其余按剧本镜头描述占位，待出分镜后覆盖",
+ "scene": "县衙东厢客房",
+ "shots": [
+  {
+   "name": "EP006_S01",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "内 · 县衙东厢客房 · 夜",
+   "refs": [
+    "陈知白",
+    "县衙东厢客房",
+    "半块玉"
+   ],
+   "frame": "中景，50mm，平视。陈知白坐在床沿，身子前倾，双手捧着半块白玉凑到烛光下，拇指摩挲着断口；玉上的龙纹缺了半边，断口泛白。床帐与木箱在画面右侧，虚化；一支蜡烛在画面左前方的矮几上，暖光只照亮他的脸和玉。",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
+   "line": "",
+   "vo": "陈知白（心声）：另外半枚在哪？  陈知白（心声）：那个穿蟒袍的人，为什么会死在乱葬岗？  陈知白（心声）：他是被谁杀的？杀他的人，知道我穿着他的衣服吗？",
+   "anchors": [
+    "50mm",
+    "平视",
+    "陈知白坐在床沿"
+   ],
+   "handoff": "开场：50mm。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
+   "hook": "",
+   "looks": {
+    "陈知白": "钦差蟒袍"
+   },
+   "seed": 2026120601,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP006_S02",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "内 · 县衙东厢客房 · 夜",
+   "refs": [
+    "县衙东厢客房"
+   ],
+   "frame": "全景，35mm，平视。客房的花格窗占画面中央，窗纸透出庭院的一点月色；窗外一道人影斜斜晃过，很快没入画面右侧的墙影里，只剩窗纸上一团模糊的暗影。室内没有点灯，冷蓝月光从窗格投在地上。",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
+   "line": "",
+   "vo": "他吹灭蜡烛，手摸向枕下的匕首。",
+   "anchors": [
+    "35mm",
+    "平视",
+    "客房的花格窗占画面中央"
+   ],
+   "handoff": "接 EP006_S01：中景，50mm，平视。陈知白坐在床沿，身子前倾，双手；本镜起点：35mm。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
+   "hook": "",
+   "looks": {},
+   "seed": 2026120602,
+   "plan": "P04/F04",
+   "storyboard": false
+  },
+  {
+   "name": "EP006_S03",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "内 · 县衙东厢客房 · 夜",
+   "refs": [
+    "沈照夜",
+    "县衙东厢客房"
+   ],
+   "frame": "中景，35mm，略低机位。房门被从外推开一条缝，月光顺着门缝在地上画出一道细长的银线；门缝外站着沈照夜，红衣只露出半边身子与一只手，脸在门影里。室内昏暗，冷白月光与室内的一点烛红交叠。",
+   "motion": "固定机位，稳定构图",
+   "motion_en": "Static camera, no movement.",
+   "line": "沈照夜：大人？  沈照夜：周县令怕您夜间口渴，让奴家送茶来。",
+   "vo": "没有回答。",
+   "anchors": [
+    "35mm",
+    "略低机位",
+    "房门被从外推开一条缝"
+   ],
+   "handoff": "接 EP006_S02：全景，35mm，平视。客房的花格窗占画面中央，窗纸透；本镜起点：35mm。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Shen Zhaoye).",
+   "hook": "",
+   "looks": {
+    "沈照夜": "素衣医女"
+   },
+   "seed": 2026120603,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP006_S04",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "内 · 县衙东厢客房 · 夜",
+   "refs": [
+    "县衙东厢客房"
+   ],
+   "frame": "特写，85mm，平视。门缝里伸进一只手，端着一只青瓷茶盏，停在半空；盏口的热气一丝丝散掉，指节因用力微微泛白。背景是门缝的暗与一线月光。冷白光从门外来，照得盏壁发亮。",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
+   "line": "陈知白：本官不渴。",
+   "vo": "",
+   "anchors": [
+    "85mm",
+    "平视",
+    "门缝里伸进一只手"
+   ],
+   "handoff": "接 EP006_S03：中景，35mm，略低机位。房门被从外推开一条缝，月光；本镜起点：85mm。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
+   "hook": "",
+   "looks": {
+    "陈知白": "钦差蟒袍"
+   },
+   "seed": 2026120604,
+   "plan": "P04/F04",
+   "storyboard": false
+  },
+  {
+   "name": "EP006_S05",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "内 · 县衙东厢客房 · 夜",
+   "refs": [
+    "县衙东厢客房"
+   ],
+   "frame": "大特写，100mm，平视。门外，一只女子的手，指尖在茶盏盏沿上轻轻一叩，指甲边缘有一圈淡淡的旧伤；红衣的袖口滑到手腕。背景是虚化的门框与月光。冷白光从画面左侧来。",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
+   "line": "沈照夜：大人，茶是热的。  陈知白：茶是热的，人是冷的。  陈知白：周德海让你来，不是送茶。",
+   "vo": "",
+   "anchors": [
+    "100mm",
+    "平视",
+    "门外"
+   ],
+   "handoff": "接 EP006_S04：特写，85mm，平视。门缝里伸进一只手，端着一只青瓷；本镜起点：100mm。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
+   "hook": "",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "沈照夜": "素衣医女"
+   },
+   "seed": 2026120605,
+   "plan": "P04/F04",
+   "storyboard": false
+  },
+  {
+   "name": "EP006_S06",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "内 · 县衙东厢客房 · 夜",
+   "refs": [
+    "县衙东厢客房"
+   ],
+   "frame": "中景，35mm，平视。客房内景：门关着，门缝下透进一线月光；矮几上的蜡烛烧到一半，烛泪堆在铜盘里已经凝住。画面里没有人。背景是床帐与木箱，暗部占大半。冷月光与暖烛光在画面里分成两块。",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
+   "line": "沈照夜：那大人说，他让我来做什么？  陈知白：看你。  陈知白：看我是不是真的。  陈知白：看我晚上睡觉，脱不脱那身衣服。",
+   "vo": "",
+   "anchors": [
+    "35mm",
+    "平视",
+    "客房内景：门关着"
+   ],
+   "handoff": "接 EP006_S05：大特写，100mm，平视。门外，一只女子的手，指尖在；本镜起点：35mm。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
+   "hook": "",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "沈照夜": "素衣医女"
+   },
+   "seed": 2026120606,
+   "plan": "P04/F04",
+   "storyboard": false
+  },
+  {
+   "name": "EP006_S07",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "内 · 县衙东厢客房 · 夜",
+   "refs": [
+    "县衙东厢客房"
+   ],
+   "frame": "近景，50mm，平视。门板占画面大半，门缝下一线月光；门板外侧有一片模糊的红色衣角停在那里，没有动。画面里没有人脸。冷白光从门缝渗进来。",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
+   "line": "沈照夜：大人聪明。  沈照夜：可聪明人，通常活不长。",
+   "vo": "",
+   "anchors": [
+    "50mm",
+    "平视",
+    "门板占画面大半"
+   ],
+   "handoff": "接 EP006_S06：中景，35mm，平视。客房内景：门关着，门缝下透进一；本镜起点：50mm。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Shen Zhaoye).",
+   "hook": "",
+   "looks": {
+    "沈照夜": "素衣医女"
+   },
+   "seed": 2026120607,
+   "plan": "P04/F04",
+   "storyboard": false
+  },
+  {
+   "name": "EP006_S08",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "内 · 县衙东厢客房 · 夜",
+   "refs": [
+    "陈知白",
+    "县衙东厢客房",
+    "匕首"
+   ],
+   "frame": "中景，50mm，平视。陈知白坐在床沿，右手把一柄短匕首往枕下推，推到一半停住，随即坐直身子，双手放在膝上；他的脸转向房门方向。背景是床帐与烛台，虚化；暖烛光从画面左侧来。",
+   "motion": "固定机位，稳定构图",
+   "motion_en": "Static camera, no movement.",
+   "line": "陈知白：回去告诉周德海。  陈知白：本官查的是科举舞弊案，不是他的贪墨案。  陈知白：让他别自作聪明。",
+   "vo": "",
+   "anchors": [
+    "50mm",
+    "平视",
+    "陈知白坐在床沿"
+   ],
+   "handoff": "接 EP006_S07：近景，50mm，平视。门板占画面大半，门缝下一线月光；本镜起点：50mm。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
+   "hook": "",
+   "looks": {
+    "陈知白": "钦差蟒袍"
+   },
+   "seed": 2026120608,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP006_S09",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "内 · 县衙东厢客房 · 夜",
+   "refs": [
+    "县衙东厢客房"
+   ],
+   "frame": "中景，35mm，平视。房门与门框占画面中央，门外一片安静，只有月光落在门槛上；门缝里没有影子，也没有声音。室内烛火轻晃。冷白与暖黄在门槛处交界。",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
+   "line": "沈照夜：大人查科举案。  沈照夜：可知道清河县大牢里，还关着十二个人？",
+   "vo": "",
+   "anchors": [
+    "35mm",
+    "平视",
+    "房门与门框占画面中央"
+   ],
+   "handoff": "接 EP006_S08：中景，50mm，平视。陈知白坐在床沿，右手把一柄短匕；本镜起点：35mm。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Shen Zhaoye).",
+   "hook": "",
+   "looks": {
+    "沈照夜": "素衣医女"
+   },
+   "seed": 2026120609,
+   "plan": "P04/F04",
+   "storyboard": false
+  },
+  {
+   "name": "EP006_S10",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "内 · 县衙东厢客房 · 夜",
+   "refs": [
+    "陈知白",
+    "县衙东厢客房"
+   ],
+   "frame": "特写，85mm，平视，低照度。黑暗里只有陈知白的脸被一点烛光照亮：眼睛在阴影里动了一下，瞳孔里映着门缝的一线光；其余全暗。背景几乎全黑。",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
+   "line": "陈知白：什么人？  沈照夜：去年会试，跟您一样的罪名。  沈照夜：夹带。",
+   "vo": "陈知白（心声）：十二个。",
+   "anchors": [
+    "85mm",
+    "平视",
+    "低照度"
+   ],
+   "handoff": "接 EP006_S09：中景，35mm，平视。房门与门框占画面中央，门外一片；本镜起点：85mm。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
+   "hook": "",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "沈照夜": "素衣医女"
+   },
+   "seed": 2026120610,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP006_S11",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "内 · 县衙东厢客房 · 夜",
+   "refs": [
+    "陈知白",
+    "县衙东厢客房"
+   ],
+   "frame": "中近景，50mm，平视。陈知白从床上坐起，上身抬起，右手攥住被角，被子被拽出一道褶；他侧头看向房门。背景是床帐与暗处，虚化；烛光从画面右下方来。",
+   "motion": "固定机位，稳定构图",
+   "motion_en": "Static camera, no movement.",
+   "line": "陈知白：他们的“证据”，是谁送进去的？  沈照夜：大人自己去问吧。",
+   "vo": "陈知白（心声）：一样的罪名。  陈知白（心声）：一样的纸条？",
+   "anchors": [
+    "50mm",
+    "平视",
+    "陈知白从床上坐起"
+   ],
+   "handoff": "接 EP006_S10：特写，85mm，平视，低照度。黑暗里只有陈知白的脸被；本镜起点：50mm。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
+   "hook": "",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "沈照夜": "素衣医女"
+   },
+   "seed": 2026120611,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP006_S12",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "内 · 县衙东厢客房 · 夜",
+   "refs": [
+    "县衙东厢客房"
+   ],
+   "frame": "中景，35mm，平视。门外的影子在门纸上晃了晃，拉长又缩短；门框与门纸占画面中央，月光把影子的边缘照得发灰。室内没有人入画。冷白光。",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
+   "line": "沈照夜：问得越早，活的人越多。  沈照夜：上个月，牢里死了两个。  陈知白：怎么死的？  沈照夜：说是病死的。  沈照夜：可牢头说，那两个人死的时候，嘴里塞着纸。",
+   "vo": "",
+   "anchors": [
+    "35mm",
+    "平视",
+    "门外的影子在门纸上晃了晃"
+   ],
+   "handoff": "接 EP006_S11：中近景，50mm，平视。陈知白从床上坐起，上身抬起，；本镜起点：35mm。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
+   "hook": "",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "沈照夜": "素衣医女"
+   },
+   "seed": 2026120612,
+   "plan": "P04/F04",
+   "storyboard": false
+  },
+  {
+   "name": "EP006_S13",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "内 · 县衙东厢客房 · 夜",
+   "refs": [
+    "陈知白",
+    "县衙东厢客房"
+   ],
+   "frame": "大特写，100mm，俯拍。陈知白的手在被子下慢慢攥紧，指节一节节凸起，手背的青筋浮出来；被面是粗布，褶皱清晰。背景是虚化的床帐。暖烛光从画面右侧来，手的边缘有一道亮线。",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
+   "line": "陈知白：纸。  陈知白：什么纸？",
+   "vo": "",
+   "anchors": [
+    "100mm",
+    "俯拍",
+    "陈知白的手在被子下慢慢攥紧"
+   ],
+   "handoff": "接 EP006_S12：中景，35mm，平视。门外的影子在门纸上晃了晃，拉长；本镜起点：100mm。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
+   "hook": "",
+   "looks": {
+    "陈知白": "钦差蟒袍"
+   },
+   "seed": 2026120613,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP006_S14",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "内 · 县衙东厢客房 · 夜",
+   "refs": [
+    "县衙东厢客房"
+   ],
+   "frame": "中景，35mm，平视。门外彻底安静，门纸上的人影停了；门槛上一线月光，室内烛火把门框照出暖边。画面里没有人脸。冷暖交界。",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
+   "line": "沈照夜：大人，牢里还关着一个疯婆子。  沈照夜：她不说话，只会唱曲儿。  沈照夜：唱的是《牡丹亭》。",
+   "vo": "",
+   "anchors": [
+    "35mm",
+    "平视",
+    "门外彻底安静"
+   ],
+   "handoff": "接 EP006_S13：大特写，100mm，俯拍。陈知白的手在被子下慢慢攥紧；本镜起点：35mm。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Shen Zhaoye).",
+   "hook": "",
+   "looks": {
+    "沈照夜": "素衣医女"
+   },
+   "seed": 2026120614,
+   "plan": "P04/F04",
+   "storyboard": false
+  },
+  {
+   "name": "EP006_S15",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "内 · 县衙东厢客房 · 夜",
+   "refs": [
+    "陈知白",
+    "县衙东厢客房"
+   ],
+   "frame": "近景，85mm，平视。陈知白的侧脸占画面中央，呼吸停了一拍：胸口不动，嘴唇微张，眼睛盯着房门方向；烛光在他瞳孔里缩成一点。背景是虚化的床帐。",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
+   "line": "陈知白：……你说什么？  沈照夜：大人若想知道，自己去听。",
+   "vo": "",
+   "anchors": [
+    "85mm",
+    "平视",
+    "陈知白的侧脸占画面中央"
+   ],
+   "handoff": "接 EP006_S14：中景，35mm，平视。门外彻底安静，门纸上的人影停了；本镜起点：85mm。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
+   "hook": "",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "沈照夜": "素衣医女"
+   },
+   "seed": 2026120615,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP006_S16",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "内 · 县衙东厢客房 · 夜",
+   "refs": [
+    "陈知白",
+    "县衙东厢客房"
+   ],
+   "frame": "中景，35mm，平视，背影。陈知白站在门后，一只手撑在门板上，没有开门；门缝下一线月光落在他的鞋尖。他的背影占画面中央，肩线绷着。室内昏暗，冷光从门缝来。",
+   "motion": "固定机位，稳定构图",
+   "motion_en": "Static camera, no movement.",
+   "line": "",
+   "vo": "",
+   "anchors": [
+    "35mm",
+    "平视",
+    "背影"
+   ],
+   "handoff": "接 EP006_S15：近景，85mm，平视。陈知白的侧脸占画面中央，呼吸停；本镜起点：35mm。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
+   "hook": "",
+   "looks": {
+    "陈知白": "钦差蟒袍"
+   },
+   "seed": 2026120616,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP006_S17",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "内 · 县衙东厢客房 · 夜",
+   "refs": [
+    "陈知白",
+    "县衙东厢客房"
+   ],
+   "frame": "中近景，50mm，平视。陈知白俯身重新点亮蜡烛，火苗窜起的一瞬照亮他的手：手指在抖，火折子的光晃了一下才稳住。他占画面中央偏右。背景是暗下的房间，虚化。",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
+   "line": "陈知白：嗯。",
+   "vo": "陈知白（心声）：我怎么知道周德海贪墨？  陈知白（心声）：我不知道。我瞎蒙的。  陈知白（心声）：可他信了。  陈知白（心声）：这身衣服、这半块玉、这张嘴——能撑多久？",
+   "anchors": [
+    "50mm",
+    "平视",
+    "陈知白俯身重新点亮蜡烛"
+   ],
+   "handoff": "接 EP006_S16：中景，35mm，平视，背影。陈知白站在门后，一只手撑；本镜起点：50mm。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
+   "hook": "",
+   "looks": {
+    "陈知白": "钦差蟒袍"
+   },
+   "seed": 2026120617,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP006_S18",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "内 · 县衙东厢客房 · 夜",
+   "refs": [
+    "陈知白",
+    "县衙东厢客房"
+   ],
+   "frame": "全景，35mm，平视。陈知白走到窗边，背对镜头站在画面中央偏左，一手扶窗棂；窗外月亮挂在树梢，庭院一片白，廊下空无一人。窗格把月光切成方块落在地面。冷蓝月光为主，室内一点残烛暖光。",
+   "motion": "横移跟拍，保持人物在中轴",
+   "motion_en": "Lateral truck.",
+   "line": "陈知白：那杯茶，我该喝的。",
+   "vo": "陈知白（心声）：十二个人。十二张纸条。  陈知白（心声）：如果我能翻一个案，这身衣服就不只是借来的。  陈知白（心声）：明天，去大牢。",
+   "anchors": [
+    "35mm",
+    "平视",
+    "陈知白走到窗边"
+   ],
+   "handoff": "接 EP006_S17：中近景，50mm，平视。陈知白俯身重新点亮蜡烛，火苗；本镜起点：35mm。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
+   "hook": "牢里，一个书生抬起头——“大人，您也是寒门吧？”",
+   "looks": {
+    "陈知白": "钦差蟒袍"
+   },
+   "seed": 2026120618,
+   "plan": "P01/F01",
+   "storyboard": false
+  }
+ ]
+}

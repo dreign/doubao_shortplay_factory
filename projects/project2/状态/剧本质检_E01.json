@@ -5,7 +5,7 @@
  "score": 53.0,
  "grade": "D",
  "structure": {
-  "scenes": 1,
+  "scenes": 2,
   "shots": 16,
   "est_sec": 128.0,
   "target_sec": 150.0,
@@ -158,47 +158,47 @@
   },
   {
    "kind": "shot",
-   "scene": "EP001-SC001",
+   "scene": "EP001-SC002",
    "shot": "S13",
    "desc": "俯拍：墙后是一片枯骨荒草。他脚下一空，直直摔进一个土坑，摔得半天没爬起来。",
    "sec": 8.0,
    "at": 96.0,
    "clock": 6,
    "time": "清晨",
-   "line": 66
+   "line": 68
   },
   {
    "kind": "shot",
-   "scene": "EP001-SC001",
+   "scene": "EP001-SC002",
    "shot": "S14",
    "desc": "近景：坑底横着一具尸首，脸朝下，一身泥。靴子只剩一只。陈知白的手撑在泥里，摸到一段冰凉的绸缎。",
    "sec": 8.0,
    "at": 104.0,
    "clock": 6,
    "time": "清晨",
-   "line": 75
+   "line": 77
   },
   {
    "kind": "shot",
-   "scene": "EP001-SC001",
+   "scene": "EP001-SC002",
    "shot": "S15",
    "desc": "近景：他拽住绸缎，抖开——玄色缎面，金线蟒纹，在灰天里泛着幽光。他愣住，手里的布忽然变得很重。",
    "sec": 8.0,
    "at": 112.0,
    "clock": 6,
    "time": "清晨",
-   "line": 80
+   "line": 82
   },
   {
    "kind": "shot",
-   "scene": "EP001-SC001",
+   "scene": "EP001-SC002",
    "shot": "S16",
    "desc": "特写：坑边滚着半块白玉，龙纹，断口整齐得像刀切。他把它攥进掌心，指节发白。",
    "sec": 8.0,
    "at": 120.0,
    "clock": 6,
    "time": "清晨",
-   "line": 88
+   "line": 90
   }
  ],
  "payoff": {
@@ -223,19 +223,19 @@
    },
    {
     "type": "危机/悬念",
-    "line": 84,
+    "line": 86,
     "text": "你穿着它，死在乱葬岗。",
     "weight": 5
    },
    {
     "type": "危机/悬念",
-    "line": 85,
+    "line": 87,
     "text": "那你是被人杀的，还是自己死的？",
     "weight": 5
    },
    {
     "type": "危机/悬念",
-    "line": 90,
+    "line": 92,
     "text": "你死在这儿，没人给你收尸。",
     "weight": 5
    }
@@ -290,7 +290,7 @@
     "lines": 27,
     "chars": 238,
     "first": 8,
-    "last": 96
+    "last": 98
    },
    {
     "name": "书生乙",
@@ -344,5 +344,5 @@
   "warn": 2,
   "info": 2
  },
- "line_count": 99
+ "line_count": 101
 }

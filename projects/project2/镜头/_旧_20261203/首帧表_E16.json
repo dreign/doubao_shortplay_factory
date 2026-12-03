@@ -1,0 +1,526 @@
+{
+ "ep": "E16",
+ "version": "v4",
+ "storyboard_done": false,
+ "storyboard_shots": 0,
+ "note": "部分分镜（0/18），其余按剧本镜头描述占位，待出分镜后覆盖",
+ "scene": "县衙门口",
+ "shots": [
+  {
+   "name": "EP016_S01",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "外 · 县衙门口 · 日",
+   "refs": [
+    "县衙门口"
+   ],
+   "frame": "9:16 vertical, wide shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 八抬大轿停在阶下。仪仗鲜明，旗帜上是兵部的标记，铜锣开道，甲士两侧列开。",
+   "motion": "缓拉远，带出空间关系",
+   "motion_en": "Slow pull-back.",
+   "line": "",
+   "vo": "",
+   "anchors": [
+    "八抬大轿停在阶下",
+    "仪仗鲜明",
+    "旗帜上是兵部的标记"
+   ],
+   "handoff": "开场：八抬大轿停在阶下。仪仗鲜明，旗帜上是兵部的标记，铜锣开道，甲。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
+   "hook": "",
+   "looks": {},
+   "seed": 2026121601,
+   "plan": "P04/F04",
+   "storyboard": false
+  },
+  {
+   "name": "EP016_S02",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "外 · 县衙门口 · 日",
+   "refs": [
+    "县衙门口"
+   ],
+   "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 随行的差官上前一步，高声唱名，嗓门把檐上的灰都震下来。",
+   "motion": "固定机位，稳定构图",
+   "motion_en": "Static camera, no movement.",
+   "line": "差官：兵部差遣、钦命查案李大人到——  差官：闲杂人等，跪迎！",
+   "vo": "",
+   "anchors": [
+    "随行的差官上前一步",
+    "高声唱名",
+    "嗓门把檐上的灰都震下来"
+   ],
+   "handoff": "接 S01（全景：八抬大轿停在阶下。仪仗鲜明，旗）；本镜：随行的差官上前一步，高声唱名，嗓门把檐上的灰都震下来。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
+   "hook": "",
+   "looks": {},
+   "seed": 2026121602,
+   "plan": "P04/F04",
+   "storyboard": false
+  },
+  {
+   "name": "EP016_S03",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "外 · 县衙门口 · 日",
+   "refs": [
+    "县衙门口"
+   ],
+   "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 街两边的百姓跪了一地。只有阶上那个人，站着。",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
+   "line": "百姓甲：他怎么不跪？  百姓乙：他穿着蟒袍呢……比这位还高一级……  百姓甲：可他没仪仗啊。",
+   "vo": "",
+   "anchors": [
+    "街两边的百姓跪了一地",
+    "只有阶上那个人",
+    "站着"
+   ],
+   "handoff": "接 S02（中景：随行的差官上前一步，高声唱名，）；本镜：街两边的百姓跪了一地。只有阶上那个人，站着。。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
+   "hook": "",
+   "looks": {},
+   "seed": 2026121603,
+   "plan": "P04/F04",
+   "storyboard": false
+  },
+  {
+   "name": "EP016_S04",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "外 · 县衙门口 · 日",
+   "refs": [
+    "李大人（李崇）",
+    "县衙门口"
+   ],
+   "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 轿帘掀开，一只皂靴踏下。李大人一身四品绯袍，缓步上阶，走得很稳。",
+   "motion": "横移跟拍，保持人物在中轴",
+   "motion_en": "Lateral truck.",
+   "line": "",
+   "vo": "",
+   "anchors": [
+    "轿帘掀开",
+    "一只皂靴踏下",
+    "李大人一身四品绯袍"
+   ],
+   "handoff": "接 S03（近景：街两边的百姓跪了一地。只有阶上）；本镜：轿帘掀开，一只皂靴踏下。李大人一身四品绯袍，缓步上阶。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Li Chong).",
+   "hook": "",
+   "looks": {
+    "李大人（李崇）": "绯袍"
+   },
+   "seed": 2026121604,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP016_S05",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "外 · 县衙门口 · 日",
+   "refs": [
+    "李大人（李崇）",
+    "县衙门口"
+   ],
+   "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 两人隔着九级台阶对视。风把两人的袍角都吹起来。",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
+   "line": "百姓丙：这两位，谁大啊？  百姓甲：看袍子，阶上那位大。  李大人：你是何人？",
+   "vo": "",
+   "anchors": [
+    "两人隔着九级台阶对视",
+    "风把两人的袍角都吹起来"
+   ],
+   "handoff": "接 S04（中景：轿帘掀开，一只皂靴踏下。李大人）；本镜：两人隔着九级台阶对视。风把两人的袍角都吹起来。。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Li Chong).",
+   "hook": "",
+   "looks": {
+    "李大人（李崇）": "绯袍"
+   },
+   "seed": 2026121605,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP016_S06",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "外 · 县衙门口 · 日",
+   "refs": [
+    "陈知白",
+    "县衙门口"
+   ],
+   "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白没有下行礼，也没有让路。",
+   "motion": "固定机位，稳定构图",
+   "motion_en": "Static camera, no movement.",
+   "line": "陈知白：本官奉先皇遗诏，巡查天下。",
+   "vo": "",
+   "anchors": [
+    "陈知白没有下行礼",
+    "也没有让路"
+   ],
+   "handoff": "接 S05（特写：两人隔着九级台阶对视。风把两人）；本镜：陈知白没有下行礼，也没有让路。。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
+   "hook": "",
+   "looks": {
+    "陈知白": "钦差蟒袍"
+   },
+   "seed": 2026121606,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP016_S07",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "外 · 县衙门口 · 日",
+   "refs": [
+    "陈知白",
+    "李大人（李崇）",
+    "县衙门口"
+   ],
+   "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 李大人笑了，笑得很有教养，像在笑一个不懂事的孩子。",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
+   "line": "陈知白：遗诏不在纸上。  陈知白：在人心上。  李大人：先皇？  李大人：先皇驾崩二十年，太后垂帘二十年——  李大人：哪来的遗诏？  李大人：你连官身都没有吧？  李大人：一个白身，凭什么巡查天下？",
+   "vo": "",
+   "anchors": [
+    "李大人笑了",
+    "笑得很有教养",
+    "像在笑一个不懂事的孩子"
+   ],
+   "handoff": "接 S06（中景：陈知白没有下行礼，也没有让路。）；本镜：李大人笑了，笑得很有教养，像在笑一个不懂事的孩子。。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Li Chong).",
+   "hook": "",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "李大人（李崇）": "绯袍"
+   },
+   "seed": 2026121607,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP016_S08",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "外 · 县衙门口 · 日",
+   "refs": [
+    "陈知白",
+    "县衙门口"
+   ],
+   "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白的手，缓缓探进袖中。",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
+   "line": "陈知白：先皇遗诏，不在纸上。  陈知白：在玉上。",
+   "vo": "陈知白（心声）：他一句话，就把我的路堵死了。  陈知白（心声）：除非，我拿出他不敢不认的东西。",
+   "anchors": [
+    "陈知白的手",
+    "缓缓探进袖中"
+   ],
+   "handoff": "接 S07（近景：李大人笑了，笑得很有教养，像在）；本镜：陈知白的手，缓缓探进袖中。。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
+   "hook": "",
+   "looks": {
+    "陈知白": "钦差蟒袍"
+   },
+   "seed": 2026121608,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP016_S09",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "外 · 县衙门口 · 日",
+   "refs": [
+    "县衙门口",
+    "半块玉"
+   ],
+   "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 掌心摊开，半块白玉，断口朝天。",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
+   "line": "",
+   "vo": "",
+   "anchors": [
+    "掌心摊开",
+    "半块白玉",
+    "断口朝天"
+   ],
+   "handoff": "接 S08（特写：陈知白的手，缓缓探进袖中。）；本镜：掌心摊开，半块白玉，断口朝天。。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
+   "hook": "",
+   "looks": {},
+   "seed": 2026121609,
+   "plan": "P04/F04",
+   "storyboard": false
+  },
+  {
+   "name": "EP016_S10",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "外 · 县衙门口 · 日",
+   "refs": [
+    "李大人（李崇）",
+    "县衙门口"
+   ],
+   "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 李大人的脚步，停了。停了足足三息。",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
+   "line": "",
+   "vo": "李大人（心声）：私玺。  李大人（心声）：太后找了二十年的东西……  李大人（心声）：怎么会在一个白身手里？",
+   "anchors": [
+    "李大人的脚步",
+    "停了",
+    "停了足足三息"
+   ],
+   "handoff": "接 S09（特写：掌心摊开，半块白玉，断口朝天。）；本镜：李大人的脚步，停了。停了足足三息。。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Li Chong).",
+   "hook": "",
+   "looks": {
+    "李大人（李崇）": "绯袍"
+   },
+   "seed": 2026121610,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP016_S11",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "外 · 县衙门口 · 日",
+   "refs": [
+    "陈知白",
+    "李大人（李崇）",
+    "县衙门口"
+   ],
+   "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 他很快镇定下来，拢了拢袖子。",
+   "motion": "固定机位，稳定构图",
+   "motion_en": "Static camera, no movement.",
+   "line": "李大人：半块玉，能说明什么？  李大人：本官这里，也有半块。  陈知白：那你那半块，敢不敢当街拿出来？",
+   "vo": "",
+   "anchors": [
+    "他很快镇定下来",
+    "拢了拢袖子"
+   ],
+   "handoff": "接 S10（近景：李大人的脚步，停了。停了足足三）；本镜：他很快镇定下来，拢了拢袖子。。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Li Chong).",
+   "hook": "",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "李大人（李崇）": "绯袍"
+   },
+   "seed": 2026121611,
+   "plan": "P04/F04",
+   "storyboard": false
+  },
+  {
+   "name": "EP016_S12",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "外 · 县衙门口 · 日",
+   "refs": [
+    "李大人（李崇）",
+    "县衙门口",
+    "半块玉"
+   ],
+   "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 他也从袖中摸出半块玉，举在胸前。同样的白玉，同样的断口。",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
+   "line": "李大人：你那半块，断口新得很。  李大人：玉是刚劈开的。",
+   "vo": "",
+   "anchors": [
+    "他也从袖中摸出半块玉",
+    "举在胸前",
+    "同样的白玉"
+   ],
+   "handoff": "接 S11（中景：他很快镇定下来，拢了拢袖子。）；本镜：他也从袖中摸出半块玉，举在胸前。同样的白玉，同样的断。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Li Chong).",
+   "hook": "",
+   "looks": {
+    "李大人（李崇）": "绯袍"
+   },
+   "seed": 2026121612,
+   "plan": "P04/F04",
+   "storyboard": false
+  },
+  {
+   "name": "EP016_S13",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "外 · 县衙门口 · 日",
+   "refs": [
+    "陈知白",
+    "县衙门口"
+   ],
+   "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白的瞳孔，缩了一下。",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
+   "line": "陈知白：李大人，太后把玉给你，是让你找，还是让你防？",
+   "vo": "陈知白（心声）：太后的那半块。  陈知白（心声）：她居然给了他。  陈知白（心声）：她信他到什么地步？",
+   "anchors": [
+    "陈知白的瞳孔",
+    "缩了一下"
+   ],
+   "handoff": "接 S12（特写：他也从袖中摸出半块玉，举在胸前）；本镜：陈知白的瞳孔，缩了一下。。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
+   "hook": "",
+   "looks": {
+    "陈知白": "钦差蟒袍"
+   },
+   "seed": 2026121613,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP016_S14",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "外 · 县衙门口 · 日",
+   "refs": [
+    "陈知白",
+    "李大人（李崇）",
+    "县衙门口"
+   ],
+   "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 李大人往前一步，声音压低。",
+   "motion": "固定机位，稳定构图",
+   "motion_en": "Static camera, no movement.",
+   "line": "陈知白：捡的。  李大人：本官奉太后懿旨，查办清河县伪钦差一案。  李大人：你手上那半块，是从哪儿来的？",
+   "vo": "",
+   "anchors": [
+    "李大人往前一步",
+    "声音压低"
+   ],
+   "handoff": "接 S13（近景：陈知白的瞳孔，缩了一下。）；本镜：李大人往前一步，声音压低。。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Li Chong).",
+   "hook": "",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "李大人（李崇）": "绯袍"
+   },
+   "seed": 2026121614,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP016_S15",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "外 · 县衙门口 · 日",
+   "refs": [
+    "陈知白",
+    "李大人（李崇）",
+    "县衙门口"
+   ],
+   "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白没答。他盯着对方手里那半块，忽然笑了。",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
+   "line": "陈知白：李大人。  李大人：嗯？  陈知白：太后让你来，是找玉，还是找人？",
+   "vo": "",
+   "anchors": [
+    "陈知白没答",
+    "他盯着对方手里那半块",
+    "忽然笑了"
+   ],
+   "handoff": "接 S14（中景：李大人往前一步，声音压低。）；本镜：陈知白没答。他盯着对方手里那半块，忽然笑了。。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Li Chong).",
+   "hook": "",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "李大人（李崇）": "绯袍"
+   },
+   "seed": 2026121615,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP016_S16",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "外 · 县衙门口 · 日",
+   "refs": [
+    "陈知白",
+    "李大人（李崇）",
+    "县衙门口"
+   ],
+   "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 李大人的眼皮，跳了一下。",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
+   "line": "李大人：自然是找玉。  陈知白：那找到人，怎么办？",
+   "vo": "",
+   "anchors": [
+    "李大人的眼皮",
+    "跳了一下"
+   ],
+   "handoff": "接 S15（近景：陈知白没答。他盯着对方手里那半）；本镜：李大人的眼皮，跳了一下。。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Li Chong).",
+   "hook": "",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "李大人（李崇）": "绯袍"
+   },
+   "seed": 2026121616,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP016_S17",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "外 · 县衙门口 · 日",
+   "refs": [
+    "陈知白",
+    "李大人（李崇）",
+    "县衙门口"
+   ],
+   "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 李大人不说话。他的手，慢慢移到腰侧。",
+   "motion": "固定机位，稳定构图",
+   "motion_en": "Static camera, no movement.",
+   "line": "陈知白：李大人，你手在抖。  李大人：本官没有。  陈知白：本官替你说。  陈知白：找到人，杀了。  陈知白：玉带回去，人头也带回去。  陈知白：太后赏你什么？一个侯？还是又一个十七年？",
+   "vo": "",
+   "anchors": [
+    "李大人不说话",
+    "他的手",
+    "慢慢移到腰侧"
+   ],
+   "handoff": "接 S16（特写：李大人的眼皮，跳了一下。）；本镜：李大人不说话。他的手，慢慢移到腰侧。。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Li Chong).",
+   "hook": "",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "李大人（李崇）": "绯袍"
+   },
+   "seed": 2026121617,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP016_S18",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "外 · 县衙门口 · 日",
+   "refs": [
+    "陈知白",
+    "县衙门口"
+   ],
+   "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 他举起自己那半块，往前一步。",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
+   "line": "陈知白：合不上，本官跟你走。  陈知白：合得上，你跟本官走。  陈知白：对不对？  陈知白：那就先看看，这两块合不合得上。",
+   "vo": "",
+   "anchors": [
+    "他举起自己那半块",
+    "往前一步"
+   ],
+   "handoff": "接 S17（中景：李大人不说话。他的手，慢慢移到）；本镜：他举起自己那半块，往前一步。。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
+   "hook": "李大人下意识后退了半步。",
+   "looks": {
+    "陈知白": "钦差蟒袍"
+   },
+   "seed": 2026121618,
+   "plan": "P04/F04",
+   "storyboard": false
+  }
+ ]
+}

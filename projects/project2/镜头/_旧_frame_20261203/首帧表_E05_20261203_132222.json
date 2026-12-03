@@ -1,0 +1,548 @@
+{
+ "ep": "E05",
+ "version": "v4",
+ "storyboard_done": false,
+ "storyboard_shots": 0,
+ "note": "部分分镜（0/18），其余按剧本镜头描述占位，待出分镜后覆盖",
+ "scene": "县衙后堂",
+ "shots": [
+  {
+   "name": "EP005_S01",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "内 · 县衙后堂 · 夜",
+   "refs": [
+    "周德海",
+    "县衙二堂"
+   ],
+   "frame": "中景，35mm，平视。红木圆桌占画面下半部，桌上摆着燕窝、鱼翅、整只熊掌和一坛花雕；周德海坐在画面右侧的下首，双手把酒杯端到比眼睛还高的位置，脸上堆笑。背景是后堂的烛台与屏风，虚化；十几支蜡烛把影子拉得很长，暖黄光从桌面往上打。",
+   "motion": "缓拉远，带出空间关系",
+   "motion_en": "Slow pull-back.",
+   "line": "周德海：大人，这是下官的一点心意。都是本地土产，不值钱，不值钱。",
+   "vo": "",
+   "anchors": [
+    "35mm",
+    "平视",
+    "红木圆桌占画面下半部"
+   ],
+   "handoff": "开场：35mm。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Zhou Dehai).",
+   "hook": "",
+   "looks": {
+    "周德海": "青袍县令"
+   },
+   "seed": 2026120501,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP005_S02",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "内 · 县衙后堂 · 夜",
+   "refs": [
+    "陈知白",
+    "周德海",
+    "县衙二堂"
+   ],
+   "frame": "中近景，50mm，平视，双人同框。陈知白坐在画面左侧的主位，蟒袍未解，低头扫了一眼满桌菜，筷子搁在筷架上没动；周德海在画面右侧举着杯，僵在半空。两人之间是一桌菜。背景烛火虚化成暖色光斑。",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
+   "line": "陈知白：土产？  陈知白：燕窝是土产？熊掌也是土产？  周德海：这……这是……  陈知白：周县令，你一年俸禄多少？",
+   "vo": "",
+   "anchors": [
+    "50mm",
+    "平视",
+    "双人同框"
+   ],
+   "handoff": "接 EP005_S01：中景，35mm，平视。红木圆桌占画面下半部，桌上摆着；本镜起点：50mm。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhou Dehai).",
+   "hook": "",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "周德海": "青袍县令"
+   },
+   "seed": 2026120502,
+   "plan": "P02/F02",
+   "storyboard": false
+  },
+  {
+   "name": "EP005_S03",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "内 · 县衙后堂 · 夜",
+   "refs": [
+    "周德海",
+    "县衙二堂"
+   ],
+   "frame": "特写，85mm，平视。周德海端着酒杯的手占画面中央：指节发白，杯里的酒晃出一圈细纹；袖口是七品青袍的暗纹。背景是他模糊的下巴与胸前的补子。烛光从画面右侧来，在杯沿上打出一点高光。",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
+   "line": "周德海：回大人，四十五两。  陈知白：这一桌，多少？  周德海：这……是下官自己贴的……  陈知白：自己贴的。  陈知白：那你贴完这一桌，还剩多少给百姓？",
+   "vo": "",
+   "anchors": [
+    "85mm",
+    "平视",
+    "周德海端着酒杯的手占画面中央：指节发白"
+   ],
+   "handoff": "接 EP005_S02：中近景，50mm，平视，双人同框。陈知白坐在画面左侧；本镜起点：85mm。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhou Dehai).",
+   "hook": "",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "周德海": "青袍县令"
+   },
+   "seed": 2026120503,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP005_S04",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "内 · 县衙后堂 · 夜",
+   "refs": [
+    "周德海",
+    "县衙二堂"
+   ],
+   "frame": "中近景，50mm，平视。周德海把杯子放回桌面，双手合在一起拍了两下，脸上重新堆起笑，眼睛眯成一条缝。他占画面中央偏右，身前是满桌残菜。背景是后堂的烛台，虚化；暖光从下方来，照得他脸上油亮。",
+   "motion": "固定机位，稳定构图",
+   "motion_en": "Static camera, no movement.",
+   "line": "周德海：大人，菜是死的，人是活的。  周德海：下官有个侄女，琴棋书画，略通一二，让她来给大人斟杯酒。",
+   "vo": "",
+   "anchors": [
+    "50mm",
+    "平视",
+    "周德海把杯子放回桌面"
+   ],
+   "handoff": "接 EP005_S03：特写，85mm，平视。周德海端着酒杯的手占画面中央：；本镜起点：50mm。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Zhou Dehai).",
+   "hook": "",
+   "looks": {
+    "周德海": "青袍县令"
+   },
+   "seed": 2026120504,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP005_S05",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "内 · 县衙后堂 · 夜",
+   "refs": [
+    "沈照夜",
+    "县衙二堂"
+   ],
+   "frame": "中景，35mm，平视，双人同框。后堂门口，两个女子一前一后走进画面：走在前面的红衣女子眉眼低垂、腰肢轻摆，占画面中央；后面一个素衣女子半身被门框挡住，在画面左侧边缘。背景是烛火通明的宴席，虚化；暖光从画面右侧扫过来，红衣的裙摆泛着光。",
+   "motion": "横移跟拍，保持人物在中轴",
+   "motion_en": "Lateral truck.",
+   "line": "周德海：这是下官的侄女，沈照夜。  周德海：照夜，见过钦差大人。",
+   "vo": "",
+   "anchors": [
+    "35mm",
+    "平视",
+    "双人同框"
+   ],
+   "handoff": "接 EP005_S04：中近景，50mm，平视。周德海把杯子放回桌面，双手合；本镜起点：35mm。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Zhou Dehai).",
+   "hook": "",
+   "looks": {
+    "周德海": "青袍县令"
+   },
+   "seed": 2026120505,
+   "plan": "P02/F02",
+   "storyboard": false
+  },
+  {
+   "name": "EP005_S06",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "内 · 县衙后堂 · 夜",
+   "refs": [
+    "陈知白",
+    "沈照夜",
+    "县衙二堂"
+   ],
+   "frame": "中近景，50mm，平视，双人同框。沈照夜在画面左侧福身下拜，红衣铺开；抬头的一瞬，目光直直撞向画面右侧的陈知白。陈知白坐着，只入画肩颈与半张脸，在画面右缘。背景是虚化的烛台。",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
+   "line": "",
+   "vo": "陈知白（心声）：太漂亮了。  陈知白（心声）：漂亮得不像县令的侄女。",
+   "anchors": [
+    "50mm",
+    "平视",
+    "双人同框"
+   ],
+   "handoff": "接 EP005_S05：中景，35mm，平视，双人同框。后堂门口，两个女子一；本镜起点：50mm。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
+   "hook": "",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "沈照夜": "素衣医女"
+   },
+   "seed": 2026120506,
+   "plan": "P02/F02",
+   "storyboard": false
+  },
+  {
+   "name": "EP005_S07",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "内 · 县衙后堂 · 夜",
+   "refs": [
+    "沈照夜",
+    "县衙二堂"
+   ],
+   "frame": "大特写，100mm，平视。沈照夜的眼睛占满画面：眼白干净，瞳仁很黑，睫毛在烛光里投下细影；眼神平静，像在打量一件货物。眼角一点红妆。背景全虚，只剩暖色光斑。",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
+   "line": "周德海：照夜，给大人斟酒。  周德海：这丫头从小在我身边长大，最是懂事。",
+   "vo": "",
+   "anchors": [
+    "100mm",
+    "平视",
+    "沈照夜的眼睛占满画面：眼白干净"
+   ],
+   "handoff": "接 EP005_S06：中近景，50mm，平视，双人同框。沈照夜在画面左侧福；本镜起点：100mm。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Zhou Dehai).",
+   "hook": "",
+   "looks": {
+    "周德海": "青袍县令"
+   },
+   "seed": 2026120507,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP005_S08",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "内 · 县衙后堂 · 夜",
+   "refs": [
+    "陈知白",
+    "县衙二堂"
+   ],
+   "frame": "近景，85mm，平视偏侧。陈知白的侧脸占画面右侧，鼻翼轻轻动了一下，喉结未动；画面左缘是沈照夜袖口的一角红衣，虚化。背景是宴席的暖色光斑。烛光从画面右前方来，勾出他的鼻梁。",
+   "motion": "横移跟拍，保持人物在中轴",
+   "motion_en": "Lateral truck.",
+   "line": "",
+   "vo": "陈知白（心声）：沉水香。  陈知白（心声）：这香，县令家烧不起。  陈知白（心声）：这香味……我在哪儿闻过？",
+   "anchors": [
+    "85mm",
+    "平视偏侧",
+    "陈知白的侧脸占画面右侧"
+   ],
+   "handoff": "接 EP005_S07：大特写，100mm，平视。沈照夜的眼睛占满画面：眼白；本镜起点：85mm。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
+   "hook": "",
+   "looks": {
+    "陈知白": "钦差蟒袍"
+   },
+   "seed": 2026120508,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP005_S09",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "内 · 县衙后堂 · 夜",
+   "refs": [
+    "陈知白",
+    "县衙二堂"
+   ],
+   "frame": "中近景，50mm，平视。陈知白坐在主位，右手端起酒杯举到鼻前，闻了一下，又放回桌面，杯底磕出一声轻响；他占画面中央，眼睛垂着。背景是满桌菜与烛台，虚化；暖光从桌面往上打，照着他的下颌。",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
+   "line": "陈知白：周县令。  周德海：下官在。  陈知白：本官不喝来路不明的酒。",
+   "vo": "周德海的笑僵在脸上，像被人当众掴了一掌。",
+   "anchors": [
+    "50mm",
+    "平视",
+    "陈知白坐在主位"
+   ],
+   "handoff": "接 EP005_S08：近景，85mm，平视偏侧。陈知白的侧脸占画面右侧，鼻；本镜起点：50mm。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhou Dehai).",
+   "hook": "",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "周德海": "青袍县令"
+   },
+   "seed": 2026120509,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP005_S10",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "内 · 县衙后堂 · 夜",
+   "refs": [
+    "陈知白",
+    "沈照夜",
+    "县衙二堂"
+   ],
+   "frame": "中景，50mm，平视，双人同框。陈知白在画面左侧转向右侧的沈照夜，右手食指在桌面上轻叩；沈照夜站在画面右侧，红衣垂手，微微低头。两人之间隔着半张圆桌。背景烛火虚化。",
+   "motion": "固定机位，稳定构图",
+   "motion_en": "Static camera, no movement.",
+   "line": "陈知白：你会什么？  沈照夜：回大人，奴家会唱曲儿。  陈知白：唱。  陈知白：唱你最喜欢的。",
+   "vo": "",
+   "anchors": [
+    "50mm",
+    "平视",
+    "双人同框"
+   ],
+   "handoff": "接 EP005_S09：中近景，50mm，平视。陈知白坐在主位，右手端起酒杯；本镜起点：50mm。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
+   "hook": "",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "沈照夜": "素衣医女"
+   },
+   "seed": 2026120510,
+   "plan": "P02/F02",
+   "storyboard": false
+  },
+  {
+   "name": "EP005_S11",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "内 · 县衙后堂 · 夜",
+   "refs": [
+    "沈照夜",
+    "县衙二堂"
+   ],
+   "frame": "近景，85mm，平视。沈照夜启唇，占画面中央偏左，脖颈微抬，眼睛看向画面右上方；烛光在她睫毛上跳，唇上一点红。背景是虚化的宴席与烛台。暖光从画面右侧来。",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
+   "line": "沈照夜：原来姹紫嫣红开遍，似这般都付与断井颓垣……  沈照夜：良辰美景奈何天，赏心乐事谁家院……",
+   "vo": "",
+   "anchors": [
+    "85mm",
+    "平视",
+    "沈照夜启唇"
+   ],
+   "handoff": "接 EP005_S10：中景，50mm，平视，双人同框。陈知白在画面左侧转向；本镜起点：85mm。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Shen Zhaoye).",
+   "hook": "",
+   "looks": {
+    "沈照夜": "素衣医女"
+   },
+   "seed": 2026120511,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP005_S12",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "内 · 县衙后堂 · 夜",
+   "refs": [
+    "陈知白",
+    "县衙二堂"
+   ],
+   "frame": "大特写，100mm，俯拍。陈知白的手指停在桌面上，占画面中央：指节半曲，指甲修得干净，指腹压着桌面的木纹；旁边是一只青瓷杯的底。背景虚化成暖色。烛光从画面左侧来。",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
+   "line": "",
+   "vo": "陈知白（心声）：《牡丹亭》。  陈知白（心声）：我娘生前，最爱唱这个。  陈知白（心声）：她一边缝补，一边哼。油灯昏黄，我在旁边读书，觉得那是世上最暖的地方。",
+   "anchors": [
+    "100mm",
+    "俯拍",
+    "陈知白的手指停在桌面上"
+   ],
+   "handoff": "接 EP005_S11：近景，85mm，平视。沈照夜启唇，占画面中央偏左，脖；本镜起点：100mm。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
+   "hook": "",
+   "looks": {
+    "陈知白": "钦差蟒袍"
+   },
+   "seed": 2026120512,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP005_S13",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "内 · 县衙后堂 · 夜",
+   "refs": [
+    "陈知白",
+    "县衙二堂"
+   ],
+   "frame": "近景，85mm，平视。陈知白低下头，把酒杯举到唇边，杯沿挡住半张脸，喉结动了一下；眼睛从杯沿上方看向画面左侧。背景是虚化的烛火。暖光从下方来，照着他的下颌与杯壁。",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
+   "line": "陈知白：唱得好。  陈知白：你娘教你的？",
+   "vo": "一曲终了，满堂寂静。烛芯爆了个灯花。",
+   "anchors": [
+    "85mm",
+    "平视",
+    "陈知白低下头"
+   ],
+   "handoff": "接 EP005_S12：大特写，100mm，俯拍。陈知白的手指停在桌面上，占；本镜起点：85mm。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
+   "hook": "",
+   "looks": {
+    "陈知白": "钦差蟒袍"
+   },
+   "seed": 2026120513,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP005_S14",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "内 · 县衙后堂 · 夜",
+   "refs": [
+    "沈照夜",
+    "县衙二堂"
+   ],
+   "frame": "特写，100mm，平视。沈照夜搭在膝上的手指占画面中央：指尖刚抬起半寸，又停住，指节微微收紧；红衣的袖口压在手背上。背景是虚化的裙摆与烛光。暖光从画面右侧来。",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
+   "line": "沈照夜：奴家……自己学的。  陈知白：自己学的。  陈知白：一个县令的侄女，自己学会《牡丹亭》。",
+   "vo": "陈知白（心声）：她慌了。  陈知白（心声）：只有一瞬。",
+   "anchors": [
+    "100mm",
+    "平视",
+    "沈照夜搭在膝上的手指占画面中央：指尖刚抬起半寸"
+   ],
+   "handoff": "接 EP005_S13：近景，85mm，平视。陈知白低下头，把酒杯举到唇边，；本镜起点：100mm。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
+   "hook": "",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "沈照夜": "素衣医女"
+   },
+   "seed": 2026120514,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP005_S15",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "内 · 县衙后堂 · 夜",
+   "refs": [
+    "陈知白",
+    "县衙二堂"
+   ],
+   "frame": "近景，85mm，平视，浅景深。陈知白抬眼，脸占画面中央，目光直视画外，下颌线绷紧；蟒袍领口的金线在画面下缘。背景是虚化的烛台与屏风。暖光从画面左侧来，眼睛里有两点烛火。",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
+   "line": "陈知白：周德海这种人，养不出你这样的眼睛。  陈知白：也养不出你这样的手。",
+   "vo": "",
+   "anchors": [
+    "85mm",
+    "平视",
+    "浅景深"
+   ],
+   "handoff": "接 EP005_S14：特写，100mm，平视。沈照夜搭在膝上的手指占画面中；本镜起点：85mm。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
+   "hook": "",
+   "looks": {
+    "陈知白": "钦差蟒袍"
+   },
+   "seed": 2026120515,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP005_S16",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "内 · 县衙后堂 · 夜",
+   "refs": [
+    "陈知白",
+    "沈照夜",
+    "周德海",
+    "县衙二堂"
+   ],
+   "frame": "中景，35mm，平视，三人同框。沈照夜在画面左侧垂下眼，长睫遮住眼神；周德海在画面右侧掏出手帕擦汗，帕子已经湿透；陈知白坐在中间偏后，端着杯子没喝。背景是满桌菜与烛台，虚化；暖光从桌面往上打。",
+   "motion": "固定机位，稳定构图",
+   "motion_en": "Static camera, no movement.",
+   "line": "沈照夜：大人慧眼。  周德海：大人，丫头不懂规矩，您别见怪！  陈知白：本官没见怪。  陈知白：本官只是好奇。",
+   "vo": "",
+   "anchors": [
+    "35mm",
+    "平视",
+    "三人同框"
+   ],
+   "handoff": "接 EP005_S15：近景，85mm，平视，浅景深。陈知白抬眼，脸占画面中；本镜起点：35mm。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye, Zhou Dehai).",
+   "hook": "",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "沈照夜": "素衣医女",
+    "周德海": "青袍县令"
+   },
+   "seed": 2026120516,
+   "plan": "P03/F03",
+   "storyboard": false
+  },
+  {
+   "name": "EP005_S17",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "内 · 县衙后堂 · 夜",
+   "refs": [
+    "陈知白",
+    "县衙二堂"
+   ],
+   "frame": "中景，50mm，平视。陈知白从主位起身，双手撑了一下桌沿，蟒袍下摆垂下来；他占画面中央偏左，脸转向画面右侧的画外。背景是宴席与烛台，虚化；暖光从下方来。",
+   "motion": "横移跟拍，保持人物在中轴",
+   "motion_en": "Lateral truck.",
+   "line": "陈知白：本官累了。客房在哪？  周德海：在东厢房！下官这就带大人去！  陈知白：不必。  陈知白：让沈姑娘带路。",
+   "vo": "",
+   "anchors": [
+    "50mm",
+    "平视",
+    "陈知白从主位起身"
+   ],
+   "handoff": "接 EP005_S16：中景，35mm，平视，三人同框。沈照夜在画面左侧垂下；本镜起点：50mm。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhou Dehai).",
+   "hook": "",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "周德海": "青袍县令"
+   },
+   "seed": 2026120517,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP005_S18",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "内 · 县衙后堂 · 夜",
+   "refs": [
+    "陈知白",
+    "沈照夜",
+    "县衙二堂"
+   ],
+   "frame": "近景，50mm，平视，双人同框。沈照夜在画面左侧抬眼，与画面右侧的陈知白对视；灯影在两人之间晃了一下，红衣与玄袍的边角相接。背景是虚化的门框与烛光。暖光从画面右后方来。",
+   "motion": "固定机位，稳定构图",
+   "motion_en": "Static camera, no movement.",
+   "line": "沈照夜：大人请。",
+   "vo": "陈知白（心声）：试探。  沈照夜（心声）：这是试探。",
+   "anchors": [
+    "50mm",
+    "平视",
+    "双人同框"
+   ],
+   "handoff": "接 EP005_S17：中景，50mm，平视。陈知白从主位起身，双手撑了一下；本镜起点：50mm。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
+   "hook": "她提灯走在前头，忽然问——“大人，您见过死人吗？”",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "沈照夜": "素衣医女"
+   },
+   "seed": 2026120518,
+   "plan": "P02/F02",
+   "storyboard": false
+  }
+ ]
+}

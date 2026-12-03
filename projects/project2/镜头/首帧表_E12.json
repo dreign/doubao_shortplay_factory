@@ -190,13 +190,14 @@
    "sec": "SC001",
    "loc": "外 · 县衙回廊 · 夜",
    "refs": [
-    "县衙回廊"
+    "县衙回廊",
+    "沈照夜"
    ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 她从袖中摸出一样东西，一张发黄的纸，边缘都毛了。",
    "motion": "固定机位，轻微呼吸感",
    "motion_en": "Static camera, no movement.",
    "line": "",
-   "vo": "",
+   "vo": false,
    "anchors": [
     "她从袖中摸出一样东西",
     "一张发黄的纸",
@@ -205,7 +206,6 @@
    "handoff": "接 S06（中景：廊外的风，把她的裙角吹起来。陈）；本镜：她从袖中摸出一样东西，一张发黄的纸，边缘都毛了。。",
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
    "hook": "",
-   "looks": {},
    "seed": 2026121207,
    "plan": "P04/F04",
    "storyboard": false
@@ -218,13 +218,14 @@
    "refs": [
     "县衙回廊",
     "半块玉",
-    "拓片"
+    "拓片",
+    "沈照夜"
    ],
    "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 纸上是一方印的拓片——龙纹盘绕，四字方正，笔画俱全。",
    "motion": "固定机位，极缓推近",
    "motion_en": "Static camera, no movement.",
    "line": "",
-   "vo": "",
+   "vo": false,
    "anchors": [
     "纸上是一方印的拓片——龙",
     "四字方正",
@@ -233,7 +234,6 @@
    "handoff": "接 S07（近景：她从袖中摸出一样东西，一张发黄）；本镜：纸上是一方印的拓片——龙纹盘绕，四字方正，笔画俱全。。",
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
    "hook": "",
-   "looks": {},
    "seed": 2026121208,
    "plan": "P04/F04",
    "storyboard": false

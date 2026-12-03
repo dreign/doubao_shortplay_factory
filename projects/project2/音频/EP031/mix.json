@@ -1,0 +1,154 @@
+{
+  "_note": "E31 预告片声音工程（设计稿）。at 为秒：shots 内相对本镜起点，music/hits 为全片绝对时间。gain 为相对对白 dB。文件路径待素材入库后核对；本文件先定结构与配额，改它重跑 audio_build 即可，不动视频。",
+  "ep": "E31",
+  "fps": 24,
+  "ref": "dialogue",
+  "loudness": { "integrated": -14.0, "true_peak": -1.0, "lra": 11.0, "note": "预告片档；正片仍用 -16 / -1.5 / 9" },
+  "music": [
+    { "at": 0.0,   "file": "BGM/e31_a_drone.wav", "gain": -18, "fade_in": 0.8, "fade_out": 1.2, "seg": "一·死 drone 铺底" },
+    { "at": 11.25, "file": "BGM/e31_b_pulse.wav", "gain": -18, "fade_in": 0.4, "fade_out": 0.5, "seg": "二·骗 低音脉冲建立节奏" },
+    { "at": 27.67, "file": "BGM/e31_c_build.wav", "gain": -17, "fade_in": 0.3, "fade_out": 0.4, "seg": "三·赌 riser 与连打" },
+    { "at": 41.04, "file": "BGM/e31_d_theme.wav", "gain": -17, "fade_in": 0.8, "fade_out": 1.5, "seg": "四·成 主题完整" }
+  ],
+  "hits": [
+    { "at": 11.20, "file": "SFX/braam_soft.wav",    "gain": -12, "note": "S03 开城落点，弱 braam" },
+    { "at": 24.60, "file": "SFX/impact_sub.wav",    "gain": -8,  "note": "S07 玉合咔嗒同步" },
+    { "at": 32.80, "file": "SFX/impact_heavy.wav",  "gain": -6,  "note": "S08 末句落点" },
+    { "at": 34.10, "file": "SFX/braam.wav",         "gain": -6,  "note": "S09 单膝砸地，全片最重" },
+    { "at": 55.20, "file": "SFX/impact_heavy.wav",  "gain": -8,  "note": "S14 字幕出现" },
+    { "at": 59.40, "file": "SFX/stinger_button.wav","gain": -10, "note": "尾巴 stinger（button ending）" }
+  ],
+  "silence": [
+    { "at": 23.20, "len": 0.40, "note": "S06 群声落 → 全静默" },
+    { "at": 41.00, "len": 0.50, "note": "S10 台词后只余血滴" },
+    { "at": 58.20, "len": 1.00, "note": "S14 末静默，等 stinger" }
+  ],
+  "shots": [
+    {
+      "name": "EP031_S01", "at": 0.0, "len": 3.042, "duck": false,
+      "amb": [{ "file": "SFX/amb_street_far.wav", "gain": -26, "loop": true }],
+      "sfx": [
+        { "file": "SFX/paper_brush_01.wav", "at": 0.35, "gain": -13 },
+        { "file": "SFX/paper_brush_02.wav", "at": 1.10, "gain": -11, "note": "扫过名字加重" },
+        { "file": "SFX/paper_flap.wav", "at": 2.60, "gain": -16 }
+      ]
+    },
+    {
+      "name": "EP031_S02", "at": 3.042, "len": 4.458, "duck": true,
+      "amb": [{ "file": "SFX/amb_waste_wind.wav", "gain": -26, "loop": true }],
+      "sfx": [
+        { "file": "SFX/cloth_tear.wav", "at": 0.20, "gain": -14 },
+        { "file": "SFX/mud_hand.wav", "at": 0.55, "gain": -16 },
+        { "file": "SFX/mat_rustle.wav", "at": 1.60, "gain": -18 },
+        { "file": "SFX/heartbeat.wav", "at": 2.40, "gain": -16, "note": "渐强到台词前 0.3s" },
+        { "file": "SFX/corpse_hand.wav", "at": 3.60, "gain": -18 }
+      ]
+    },
+    {
+      "name": "EP031_S03", "at": 7.5, "len": 3.75, "duck": true,
+      "amb": [{ "file": "SFX/amb_gate_hall.wav", "gain": -26, "loop": true }],
+      "sfx": [
+        { "file": "SFX/door_hinge.wav", "at": 0.30, "gain": -12 },
+        { "file": "SFX/armor_clink.wav", "at": 1.20, "gain": -16 },
+        { "file": "SFX/kneel_many.wav", "at": 2.40, "gain": -15 }
+      ]
+    },
+    {
+      "name": "EP031_S04", "at": 11.25, "len": 3.75, "duck": true,
+      "amb": [{ "file": "SFX/amb_hall_room.wav", "gain": -28, "loop": true }],
+      "sfx": [
+        { "file": "SFX/forehead_brick.wav", "at": 0.40, "gain": -12 },
+        { "file": "SFX/robe_spread.wav", "at": 0.80, "gain": -18 },
+        { "file": "SFX/tinnitus_4k.wav", "at": 2.20, "gain": -20, "note": "耳鸣 0.8s，骗术压迫感" }
+      ]
+    },
+    {
+      "name": "EP031_S05", "at": 15.0, "len": 4.458, "duck": true,
+      "amb": [],
+      "sfx": [
+        { "file": "SFX/paper_slap.wav", "at": 0.30, "gain": -8, "note": "拍在胸口，干、近" },
+        { "file": "SFX/finger_paper.wav", "at": 1.20, "gain": -18 },
+        { "file": "SFX/stinger_short.wav", "at": 4.10, "gain": -12, "note": "台词说完 0.3s 后，不盖字" }
+      ]
+    },
+    {
+      "name": "EP031_S06", "at": 19.458, "len": 3.75, "duck": true,
+      "amb": [{ "file": "SFX/amb_street_crowd.wav", "gain": -26, "loop": true }],
+      "sfx": [
+        { "file": "SFX/cloth_kneel.wav", "at": 0.60, "gain": -18 },
+        { "file": "SFX/incense_sway.wav", "at": 1.50, "gain": -20 }
+      ]
+    },
+    {
+      "name": "EP031_S07", "at": 23.208, "len": 4.458, "duck": false,
+      "amb": [{ "file": "SFX/amb_room_night.wav", "gain": -30, "loop": true }],
+      "sfx": [
+        { "file": "SFX/jade_click.wav", "at": 1.40, "gain": -6, "note": "全片最清的单个音效" },
+        { "file": "SFX/thumb_press.wav", "at": 2.00, "gain": -20 }
+      ]
+    },
+    {
+      "name": "EP031_S08", "at": 27.667, "len": 5.167, "duck": true,
+      "amb": [{ "file": "SFX/amb_ertang_night.wav", "gain": -26, "loop": true }],
+      "sfx": [
+        { "file": "SFX/sword_hum.wav", "at": 0.30, "gain": -14 },
+        { "file": "SFX/step_forward.wav", "at": 1.80, "gain": -16 },
+        { "file": "SFX/blood_drop.wav", "at": 3.20, "gain": -20 }
+      ]
+    },
+    {
+      "name": "EP031_S09", "at": 32.833, "len": 4.458, "duck": true,
+      "amb": [{ "file": "SFX/amb_street_wind.wav", "gain": -26, "loop": true }],
+      "sfx": [
+        { "file": "SFX/armor_clatter.wav", "at": 0.50, "gain": -10 },
+        { "file": "SFX/knee_slab.wav", "at": 1.30, "gain": -6, "note": "与 hits 的 braam 同帧" },
+        { "file": "SFX/cape_spread.wav", "at": 2.10, "gain": -18 }
+      ]
+    },
+    {
+      "name": "EP031_S10", "at": 37.292, "len": 3.75, "duck": true,
+      "amb": [{ "file": "SFX/amb_study_night.wav", "gain": -28, "loop": true }],
+      "sfx": [
+        { "file": "SFX/blood_drip.wav", "at": 1.20, "gain": -18 },
+        { "file": "SFX/blood_drip.wav", "at": 1.90, "gain": -19 },
+        { "file": "SFX/blood_drip.wav", "at": 2.70, "gain": -18 }
+      ]
+    },
+    {
+      "name": "EP031_S11", "at": 41.042, "len": 5.167, "duck": true,
+      "amb": [{ "file": "SFX/amb_dusk_wind.wav", "gain": -26, "loop": true }],
+      "sfx": [
+        { "file": "SFX/soil_drop.wav", "at": 1.40, "gain": -18 },
+        { "file": "SFX/cloth_move.wav", "at": 2.20, "gain": -20 },
+        { "file": "SFX/swell_shimmer.wav", "at": 1.60, "gain": -14, "note": "2.5s 上升 swelling，贴袍色渐变" }
+      ]
+    },
+    {
+      "name": "EP031_S12", "at": 46.208, "len": 4.458, "duck": false,
+      "amb": [{ "file": "SFX/amb_throne_reverb.wav", "gain": -26, "loop": true }],
+      "sfx": [
+        { "file": "SFX/bell_chime.wav", "at": 0.60, "gain": -8, "note": "钟磬，尾 3s，对齐上阶脚步" },
+        { "file": "SFX/robe_swish.wav", "at": 1.60, "gain": -18 },
+        { "file": "SFX/steps_stone.wav", "at": 0.60, "gain": -16, "note": "与钟磬同起点" }
+      ]
+    },
+    {
+      "name": "EP031_S13", "at": 50.667, "len": 4.458, "duck": true,
+      "amb": [{ "file": "SFX/amb_alley_wind.wav", "gain": -26, "loop": true }],
+      "sfx": [
+        { "file": "SFX/sleeve_move.wav", "at": 1.20, "gain": -20 },
+        { "file": "SFX/steps_light.wav", "at": 3.00, "gain": -22 }
+      ]
+    },
+    {
+      "name": "EP031_S14", "at": 55.125, "len": 5.167, "duck": false,
+      "amb": [{ "file": "SFX/amb_dusk_wind.wav", "gain": -26, "loop": true }],
+      "sfx": [
+        { "file": "SFX/soil_on_jade.wav", "at": 1.20, "gain": -16 },
+        { "file": "SFX/soil_on_jade.wav", "at": 1.90, "gain": -17 },
+        { "file": "SFX/soil_on_jade.wav", "at": 2.60, "gain": -16 },
+        { "file": "SFX/hand_away.wav", "at": 3.40, "gain": -20 }
+      ]
+    }
+  ]
+}

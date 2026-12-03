@@ -1,0 +1,291 @@
+{
+ "ep": "E31",
+ "version": "v1-trailer",
+ "shots": 14,
+ "seconds": 60.3,
+ "frame_ok": 14,
+ "problems": [],
+ "dup": [],
+ "lip": {
+  "need": 8,
+  "ok": 8,
+  "missing": []
+ },
+ "extras": {
+  "S11_全黄同机位": true,
+  "S01_榜面已合成": true
+ },
+ "rows": [
+  {
+   "shot": "EP031_S01",
+   "file": "首帧_EP031_S01.png",
+   "sec": 3,
+   "checks": {
+    "file": "ok",
+    "size": "ok",
+    "content": "ok"
+   },
+   "size": "768x1344",
+   "md5": "85c6b6ee41410d3f5e940485eb397bee",
+   "looks": [],
+   "refs_missing": [],
+   "lip": {
+    "need": false,
+    "has": false
+   }
+  },
+  {
+   "shot": "EP031_S02",
+   "file": "首帧_EP031_S02.png",
+   "sec": 4,
+   "checks": {
+    "file": "ok",
+    "size": "ok",
+    "content": "ok"
+   },
+   "size": "768x1344",
+   "md5": "74a30ef781da41cd8e91622848378378",
+   "looks": [
+    "陈知白:青衫书生→ok"
+   ],
+   "refs_missing": [],
+   "lip": {
+    "need": true,
+    "has": true
+   }
+  },
+  {
+   "shot": "EP031_S03",
+   "file": "首帧_EP031_S03.png",
+   "sec": 4,
+   "checks": {
+    "file": "ok",
+    "size": "ok",
+    "content": "ok"
+   },
+   "size": "768x1344",
+   "md5": "2788f67f64eaa2c6e5c1fc0406add1af",
+   "looks": [
+    "陈知白:钦差蟒袍→ok"
+   ],
+   "refs_missing": [],
+   "lip": {
+    "need": true,
+    "has": true
+   }
+  },
+  {
+   "shot": "EP031_S04",
+   "file": "首帧_EP031_S04.png",
+   "sec": 4,
+   "checks": {
+    "file": "ok",
+    "size": "ok",
+    "content": "ok"
+   },
+   "size": "768x1344",
+   "md5": "c7922c77be49a5b3f0b3299e332437f4",
+   "looks": [
+    "周德海:青袍县令→ok"
+   ],
+   "refs_missing": [],
+   "lip": {
+    "need": true,
+    "has": true
+   }
+  },
+  {
+   "shot": "EP031_S05",
+   "file": "首帧_EP031_S05.png",
+   "sec": 4,
+   "checks": {
+    "file": "ok",
+    "size": "ok",
+    "content": "ok"
+   },
+   "size": "768x1344",
+   "md5": "1e35821b96eada98220c66cb0c160640",
+   "looks": [],
+   "refs_missing": [],
+   "lip": {
+    "need": false,
+    "has": false
+   }
+  },
+  {
+   "shot": "EP031_S06",
+   "file": "首帧_EP031_S06.png",
+   "sec": 4,
+   "checks": {
+    "file": "ok",
+    "size": "ok",
+    "content": "ok"
+   },
+   "size": "768x1344",
+   "md5": "63825adbf8c75c0bce79031daeb2f790",
+   "looks": [],
+   "refs_missing": [],
+   "lip": {
+    "need": false,
+    "has": false
+   }
+  },
+  {
+   "shot": "EP031_S07",
+   "file": "首帧_EP031_S07.png",
+   "sec": 4,
+   "checks": {
+    "file": "ok",
+    "size": "ok",
+    "content": "ok"
+   },
+   "size": "768x1344",
+   "md5": "d11c63acc808f202a54da5c2015ce03b",
+   "looks": [],
+   "refs_missing": [],
+   "lip": {
+    "need": false,
+    "has": false
+   }
+  },
+  {
+   "shot": "EP031_S08",
+   "file": "首帧_EP031_S08.png",
+   "sec": 5,
+   "checks": {
+    "file": "ok",
+    "size": "ok",
+    "content": "ok"
+   },
+   "size": "768x1344",
+   "md5": "f45f9d530332999a71dc667e81f9fb08",
+   "looks": [
+    "陈知白:钦差蟒袍→ok"
+   ],
+   "refs_missing": [],
+   "lip": {
+    "need": true,
+    "has": true
+   }
+  },
+  {
+   "shot": "EP031_S09",
+   "file": "首帧_EP031_S09.png",
+   "sec": 4,
+   "checks": {
+    "file": "ok",
+    "size": "ok",
+    "content": "ok"
+   },
+   "size": "768x1344",
+   "md5": "9901bcb6c56fd8c75c625635a23522cc",
+   "looks": [
+    "摄政王:甲胄→ok"
+   ],
+   "refs_missing": [],
+   "lip": {
+    "need": true,
+    "has": true
+   }
+  },
+  {
+   "shot": "EP031_S10",
+   "file": "首帧_EP031_S10.png",
+   "sec": 4,
+   "checks": {
+    "file": "ok",
+    "size": "ok",
+    "content": "ok"
+   },
+   "size": "768x1344",
+   "md5": "b14757767d01410437fcbe2394e08452",
+   "looks": [
+    "沈照夜:暗卫窄袖→ok"
+   ],
+   "refs_missing": [],
+   "lip": {
+    "need": true,
+    "has": true
+   }
+  },
+  {
+   "shot": "EP031_S11",
+   "file": "首帧_EP031_S11.png",
+   "sec": 5,
+   "checks": {
+    "file": "ok",
+    "size": "ok",
+    "content": "ok"
+   },
+   "size": "768x1344",
+   "md5": "5583fb734a5d3a9f7361d7f0e80b6062",
+   "looks": [
+    "陈知白:钦差蟒袍→ok"
+   ],
+   "refs_missing": [],
+   "lip": {
+    "need": true,
+    "has": true
+   }
+  },
+  {
+   "shot": "EP031_S12",
+   "file": "首帧_EP031_S12.png",
+   "sec": 4,
+   "checks": {
+    "file": "ok",
+    "size": "ok",
+    "content": "ok"
+   },
+   "size": "768x1344",
+   "md5": "3ef8efe3cf5af9d40c0415a24064306b",
+   "looks": [
+    "陈知白:明黄龙袍→ok"
+   ],
+   "refs_missing": [],
+   "lip": {
+    "need": false,
+    "has": false
+   }
+  },
+  {
+   "shot": "EP031_S13",
+   "file": "首帧_EP031_S13.png",
+   "sec": 4,
+   "checks": {
+    "file": "ok",
+    "size": "ok",
+    "content": "ok"
+   },
+   "size": "768x1344",
+   "md5": "c434d212d2f98e1a5bf92b63250665d9",
+   "looks": [
+    "陈知白:明黄龙袍→ok",
+    "沈照夜:宫装→ok"
+   ],
+   "refs_missing": [],
+   "lip": {
+    "need": true,
+    "has": true
+   }
+  },
+  {
+   "shot": "EP031_S14",
+   "file": "首帧_EP031_S14.png",
+   "sec": 5,
+   "checks": {
+    "file": "ok",
+    "size": "ok",
+    "content": "ok"
+   },
+   "size": "768x1344",
+   "md5": "86136f677ab1e5a177edfbb599696317",
+   "looks": [],
+   "refs_missing": [],
+   "lip": {
+    "need": false,
+    "has": false
+   }
+  }
+ ]
+}

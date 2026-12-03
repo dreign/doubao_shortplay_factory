@@ -1,0 +1,554 @@
+{
+ "ep": "E10",
+ "version": "v4",
+ "storyboard_done": false,
+ "storyboard_shots": 0,
+ "note": "部分分镜（0/19），其余按剧本镜头描述占位，待出分镜后覆盖",
+ "scene": "梦境",
+ "shots": [
+  {
+   "name": "EP010_S01",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "内 · 梦境 · 贡院 · 日",
+   "refs": [
+    "梦境·贡院",
+    "红榜"
+   ],
+   "frame": "9:16 vertical, wide shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 红榜贴出来，人群欢呼。阳光亮得晃眼，纸上的墨还是湿的。",
+   "motion": "缓拉远，带出空间关系",
+   "motion_en": "Slow pull-back.",
+   "line": "",
+   "vo": "",
+   "anchors": [
+    "红榜贴出来",
+    "人群欢呼",
+    "阳光亮得晃眼"
+   ],
+   "handoff": "开场：红榜贴出来，人群欢呼。阳光亮得晃眼，纸上的墨还是湿的。。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
+   "hook": "",
+   "looks": {},
+   "seed": 2026121001,
+   "plan": "P04/F04",
+   "storyboard": false
+  },
+  {
+   "name": "EP010_S02",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "内 · 梦境 · 贡院 · 日",
+   "refs": [
+    "陈知白",
+    "梦境·贡院"
+   ],
+   "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 榜上第一行——会元，陈知白。",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
+   "line": "",
+   "vo": "",
+   "anchors": [
+    "榜上第一行——会元",
+    "陈知白"
+   ],
+   "handoff": "接 S01（全景：红榜贴出来，人群欢呼。阳光亮得）；本镜：榜上第一行——会元，陈知白。。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
+   "hook": "",
+   "looks": {
+    "陈知白": "钦差蟒袍"
+   },
+   "seed": 2026121002,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP010_S03",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "内 · 梦境 · 贡院 · 日",
+   "refs": [
+    "陈父",
+    "梦境·贡院",
+    "酒坛"
+   ],
+   "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 人群外，一个瘦削的老头踮着脚往里看，笑得满脸褶子，手里提着一只旧酒坛。",
+   "motion": "固定机位，稳定构图",
+   "motion_en": "Static camera, no movement.",
+   "line": "陈父：知白！好样的！  陈父：爹就知道，你能行！咱家祖坟冒青烟了！  陈父：你娘要是活着，得哭成什么样！",
+   "vo": "",
+   "anchors": [
+    "人群外",
+    "一个瘦削的老头踮着脚往里",
+    "笑得满脸褶子"
+   ],
+   "handoff": "接 S02（特写：榜上第一行——会元，陈知白。）；本镜：人群外，一个瘦削的老头踮着脚往里看，笑得满脸褶子，手。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen's father).",
+   "hook": "",
+   "looks": {
+    "陈父": "粗布短褐"
+   },
+   "seed": 2026121003,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP010_S04",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "内 · 梦境 · 贡院 · 日",
+   "refs": [
+    "陈知白",
+    "陈父",
+    "梦境·贡院"
+   ],
+   "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白挤过去，笑着伸手。",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
+   "line": "陈知白：爹，我扶您。  陈知白：这坛酒，您可别一个人喝光。  陈父：喝光！今天必须喝光！  陈父：我把酒温上了，从早上温到现在。  陈知白：爹，往后我不考了。  陈知白：我养您。  陈父：说什么胡话？你才刚中。",
+   "vo": "",
+   "anchors": [
+    "陈知白挤过去",
+    "笑着伸手"
+   ],
+   "handoff": "接 S03（中景：人群外，一个瘦削的老头踮着脚往）；本镜：陈知白挤过去，笑着伸手。。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Chen's father).",
+   "hook": "",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "陈父": "粗布短褐"
+   },
+   "seed": 2026121004,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP010_S05",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "内 · 梦境 · 贡院 · 日",
+   "refs": [
+    "梦境·贡院"
+   ],
+   "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 手还没碰到，画面骤变。笑声没了，只剩铁甲摩擦的声音。",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
+   "line": "",
+   "vo": "",
+   "anchors": [
+    "手还没碰到",
+    "画面骤变",
+    "笑声没了"
+   ],
+   "handoff": "接 S04（近景：陈知白挤过去，笑着伸手。）；本镜：手还没碰到，画面骤变。笑声没了，只剩铁甲摩擦的声音。。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
+   "hook": "",
+   "looks": {},
+   "seed": 2026121005,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP010_S06",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "内 · 梦境 · 贡院 · 日",
+   "refs": [
+    "陈知白",
+    "梦境·贡院"
+   ],
+   "frame": "9:16 vertical, wide shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 禁军冲进贡院，玄甲黑马，刀枪林立。人群四散。",
+   "motion": "手持跟拍，轻微晃动",
+   "motion_en": "Follow shot. Handheld drift.",
+   "line": "禁军甲：陈知白夹带舞弊，着即拿下！  陈知白：我没有！你们干什么！  陈知白：我三场都考完了！我连考场都没出过！",
+   "vo": "",
+   "anchors": [
+    "禁军冲进贡院",
+    "玄甲黑马",
+    "刀枪林立"
+   ],
+   "handoff": "接 S05（特写：手还没碰到，画面骤变。笑声没了）；本镜：禁军冲进贡院，玄甲黑马，刀枪林立。人群四散。。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
+   "hook": "",
+   "looks": {
+    "陈知白": "钦差蟒袍"
+   },
+   "seed": 2026121006,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP010_S07",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "内 · 梦境 · 贡院 · 日",
+   "refs": [
+    "梦境·贡院",
+    "夹带纸条"
+   ],
+   "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 一只戴护腕的手，从他怀里抽出一张纸条。",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
+   "line": "",
+   "vo": "",
+   "anchors": [
+    "一只戴护腕的手",
+    "从他怀里抽出一张纸条"
+   ],
+   "handoff": "接 S06（全景：禁军冲进贡院，玄甲黑马，刀枪林）；本镜：一只戴护腕的手，从他怀里抽出一张纸条。。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
+   "hook": "",
+   "looks": {},
+   "seed": 2026121007,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP010_S08",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "内 · 梦境 · 贡院 · 日",
+   "refs": [
+    "陈知白",
+    "梦境·贡院",
+    "夹带纸条"
+   ],
+   "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 纸条在阳光下展开。字迹歪扭，墨色发乌。",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
+   "line": "",
+   "vo": "陈知白（心声）：这张纸条……我从来没见过。  陈知白（心声）：它是怎么进我怀里的？",
+   "anchors": [
+    "纸条在阳光下展开",
+    "字迹歪扭",
+    "墨色发乌"
+   ],
+   "handoff": "接 S07（特写：一只戴护腕的手，从他怀里抽出一）；本镜：纸条在阳光下展开。字迹歪扭，墨色发乌。。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
+   "hook": "",
+   "looks": {
+    "陈知白": "钦差蟒袍"
+   },
+   "seed": 2026121008,
+   "plan": "P04/F04",
+   "storyboard": false
+  },
+  {
+   "name": "EP010_S09",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "内 · 梦境 · 贡院 · 日",
+   "refs": [
+    "陈知白",
+    "梦境·贡院",
+    "旧布鞋"
+   ],
+   "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 他回头找父亲。人群散了，只剩下地上一只掉落的布鞋。",
+   "motion": "固定机位，稳定构图",
+   "motion_en": "Static camera, no movement.",
+   "line": "陈知白：爹，您别走。  陈知白：您等等我。  陈知白：爹！  陈知白：爹——！",
+   "vo": "没有人应。",
+   "anchors": [
+    "他回头找父亲",
+    "人群散了",
+    "只剩下地上一只掉落的布鞋"
+   ],
+   "handoff": "接 S08（近景：纸条在阳光下展开。字迹歪扭，墨）；本镜：他回头找父亲。人群散了，只剩下地上一只掉落的布鞋。。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
+   "hook": "",
+   "looks": {
+    "陈知白": "钦差蟒袍"
+   },
+   "seed": 2026121009,
+   "plan": "P04/F04",
+   "storyboard": false
+  },
+  {
+   "name": "EP010_S10",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "内 · 梦境 · 贡院 · 日",
+   "refs": [
+    "梦境·贡院",
+    "旧布鞋"
+   ],
+   "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 那只布鞋，被马蹄踏进泥里。",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
+   "line": "",
+   "vo": "",
+   "anchors": [
+    "那只布鞋",
+    "被马蹄踏进泥里"
+   ],
+   "handoff": "接 S09（中景：他回头找父亲。人群散了，只剩下）；本镜：那只布鞋，被马蹄踏进泥里。。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
+   "hook": "",
+   "looks": {},
+   "seed": 2026121010,
+   "plan": "P04/F04",
+   "storyboard": false
+  },
+  {
+   "name": "EP010_S11",
+   "len": 192,
+   "sec": "SC002",
+   "loc": "内 · 县衙客房 · 夜",
+   "refs": [
+    "陈知白",
+    "县衙东厢客房"
+   ],
+   "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白猛地睁眼，胸口起伏，冷汗浸透中衣。",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
+   "line": "陈知白：不是梦。  陈知白：那张纸，是真的。",
+   "vo": "",
+   "anchors": [
+    "陈知白猛地睁眼",
+    "胸口起伏",
+    "冷汗浸透中衣"
+   ],
+   "handoff": "接 S10（特写：那只布鞋，被马蹄踏进泥里。）；本镜：陈知白猛地睁眼，胸口起伏，冷汗浸透中衣。。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
+   "hook": "",
+   "looks": {
+    "陈知白": "钦差蟒袍"
+   },
+   "seed": 2026121011,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP010_S12",
+   "len": 192,
+   "sec": "SC002",
+   "loc": "内 · 县衙客房 · 夜",
+   "refs": [
+    "陈知白",
+    "县衙东厢客房"
+   ],
+   "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 窗外一弯残月。屋里静得能听见自己的心跳。",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
+   "line": "陈知白：一样的梦，我做了三年。",
+   "vo": "陈知白（心声）：一样的纸条。  陈知白（心声）：一样的诬陷。  陈知白（心声）：赵文远就是我。我就是赵文远。",
+   "anchors": [
+    "窗外一弯残月",
+    "屋里静得能听见自己的心跳"
+   ],
+   "handoff": "接 S11（近景：陈知白猛地睁眼，胸口起伏，冷汗）；本镜：窗外一弯残月。屋里静得能听见自己的心跳。。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
+   "hook": "",
+   "looks": {
+    "陈知白": "钦差蟒袍"
+   },
+   "seed": 2026121012,
+   "plan": "P04/F04",
+   "storyboard": false
+  },
+  {
+   "name": "EP010_S13",
+   "len": 192,
+   "sec": "SC002",
+   "loc": "内 · 县衙客房 · 夜",
+   "refs": [
+    "陈知白",
+    "县衙东厢客房"
+   ],
+   "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 他坐起来，双手撑在膝上，肩膀在抖。",
+   "motion": "固定机位，稳定构图",
+   "motion_en": "Static camera, no movement.",
+   "line": "",
+   "vo": "陈知白（心声）：如果那天我没捡到那身衣服，我现在应该还在逃。  陈知白（心声）：或者，已经成了乱葬岗上的一具。",
+   "anchors": [
+    "他坐起来",
+    "双手撑在膝上",
+    "肩膀在抖"
+   ],
+   "handoff": "接 S12（特写：窗外一弯残月。屋里静得能听见自）；本镜：他坐起来，双手撑在膝上，肩膀在抖。。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
+   "hook": "",
+   "looks": {
+    "陈知白": "钦差蟒袍"
+   },
+   "seed": 2026121013,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP010_S14",
+   "len": 192,
+   "sec": "SC002",
+   "loc": "内 · 县衙客房 · 夜",
+   "refs": [
+    "陈知白",
+    "县衙东厢客房",
+    "半块玉"
+   ],
+   "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 他伸手摸向胸口，那半块玉贴着皮肉，温润。",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
+   "line": "陈知白：为什么是我？  陈知白：为什么偏偏生在寒门？",
+   "vo": "陈知白（心声）：为什么是我？  陈知白（心声）：为什么偏偏是寒门？",
+   "anchors": [
+    "他伸手摸向胸口",
+    "那半块玉贴着皮肉",
+    "温润"
+   ],
+   "handoff": "接 S13（中景：他坐起来，双手撑在膝上，肩膀在）；本镜：他伸手摸向胸口，那半块玉贴着皮肉，温润。。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
+   "hook": "",
+   "looks": {
+    "陈知白": "钦差蟒袍"
+   },
+   "seed": 2026121014,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP010_S15",
+   "len": 192,
+   "sec": "SC002",
+   "loc": "内 · 县衙客房 · 夜",
+   "refs": [
+    "县衙东厢客房"
+   ],
+   "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 门外，传来极轻的脚步声，停了一下，又停了一下。",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
+   "line": "",
+   "vo": "",
+   "anchors": [
+    "门外",
+    "传来极轻的脚步声",
+    "停了一下"
+   ],
+   "handoff": "接 S14（特写：他伸手摸向胸口，那半块玉贴着皮）；本镜：门外，传来极轻的脚步声，停了一下，又停了一下。。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
+   "hook": "",
+   "looks": {},
+   "seed": 2026121015,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP010_S16",
+   "len": 192,
+   "sec": "SC002",
+   "loc": "内 · 县衙客房 · 夜",
+   "refs": [
+    "陈知白",
+    "沈照夜",
+    "县衙东厢客房"
+   ],
+   "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 他披衣起身，推开门。廊下，沈照夜站在月光里，手里没有茶。",
+   "motion": "横移跟拍，保持人物在中轴",
+   "motion_en": "Lateral truck.",
+   "line": "陈知白：你站了多久？  沈照夜：大人。  陈知白：你在这儿站了多久？  沈照夜：不久。够听完您喊一声“爹”。",
+   "vo": "",
+   "anchors": [
+    "他披衣起身",
+    "推开门",
+    "廊下"
+   ],
+   "handoff": "接 S15（近景：门外，传来极轻的脚步声，停了一）；本镜：他披衣起身，推开门。廊下，沈照夜站在月光里，手里没有。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
+   "hook": "",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "沈照夜": "素衣医女"
+   },
+   "seed": 2026121016,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP010_S17",
+   "len": 192,
+   "sec": "SC002",
+   "loc": "内 · 县衙客房 · 夜",
+   "refs": [
+    "陈知白",
+    "沈照夜",
+    "县衙东厢客房"
+   ],
+   "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白的脸，在月光下白了一下。",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
+   "line": "陈知白：你都听见了。  沈照夜：大人，令尊……  陈知白：死了。  陈知白：通缉令贴出来的第三天。",
+   "vo": "",
+   "anchors": [
+    "陈知白的脸",
+    "在月光下白了一下"
+   ],
+   "handoff": "接 S16（中景：他披衣起身，推开门。廊下，沈照）；本镜：陈知白的脸，在月光下白了一下。。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
+   "hook": "",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "沈照夜": "素衣医女"
+   },
+   "seed": 2026121017,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP010_S18",
+   "len": 192,
+   "sec": "SC002",
+   "loc": "内 · 县衙客房 · 夜",
+   "refs": [
+    "陈知白",
+    "县衙东厢客房"
+   ],
+   "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 他靠着门框，声音很平，平得不像在说自己的事。",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
+   "line": "陈知白：我不敢回去。  陈知白：我怕看见的，是一座空坟。  陈知白：官府说是失足落水。  陈知白：我爹不会水，一辈子没下过河。  陈知白：可他偏偏，死在了河边。",
+   "vo": "",
+   "anchors": [
+    "他靠着门框",
+    "声音很平",
+    "平得不像在说自己的事"
+   ],
+   "handoff": "接 S17（特写：陈知白的脸，在月光下白了一下。）；本镜：他靠着门框，声音很平，平得不像在说自己的事。。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
+   "hook": "",
+   "looks": {
+    "陈知白": "钦差蟒袍"
+   },
+   "seed": 2026121018,
+   "plan": "P04/F04",
+   "storyboard": false
+  },
+  {
+   "name": "EP010_S19",
+   "len": 192,
+   "sec": "SC002",
+   "loc": "内 · 县衙客房 · 夜",
+   "refs": [
+    "陈知白",
+    "沈照夜",
+    "县衙东厢客房"
+   ],
+   "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 沈照夜看着他，很久没有说话。",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
+   "line": "沈照夜：大人，您哭吧。  陈知白：哭什么？  沈照夜：哭您爹。这儿没有别人。  沈照夜：大人信吗？  陈知白：不信。  陈知白：可我那时候在逃。我连回去收尸，都不敢。  沈照夜：所以你现在，穿上了这身衣服。  陈知白：对。  陈知白：穿上它，我才敢回去。",
+   "vo": "",
+   "anchors": [
+    "沈照夜看着他",
+    "很久没有说话"
+   ],
+   "handoff": "接 S18（近景：他靠着门框，声音很平，平得不像）；本镜：沈照夜看着他，很久没有说话。。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Shen Zhaoye).",
+   "hook": "沈照夜轻声说——“周县令在书房等您。他说，有要事相告。”",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "沈照夜": "素衣医女"
+   },
+   "seed": 2026121019,
+   "plan": "P01/F01",
+   "storyboard": false
+  }
+ ]
+}

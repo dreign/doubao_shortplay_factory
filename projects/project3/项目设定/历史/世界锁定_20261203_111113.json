@@ -1,0 +1,13 @@
+{
+  "mode": "period",
+  "lock_level": "lite",
+  "era": "架空古代中国",
+  "era_en": "a fictional pre-modern Chinese era",
+  "anchor_zh": "架空古代中国，纯中式",
+  "anchor_en": "a fictional pre-modern Chinese era, Han Chinese only",
+  "anchor_note": "只有 anchor_zh 这一句逐镜拼进首帧提示词；ban_zh 只用于剧本标红。",
+  "must_zh": [],
+  "ban_zh": [],
+  "tone": "低饱和、自然光与烛火照明、电影级写实、轻颗粒胶片质感",
+  "wardrobe_zh": {}
+}

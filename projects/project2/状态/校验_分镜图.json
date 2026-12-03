@@ -1,0 +1,2164 @@
+{
+ "created": null,
+ "eps": [
+  {
+   "ep": "E01",
+   "table": "首帧表_E01.json",
+   "shots": 16,
+   "ok": 16,
+   "bad": 0,
+   "missing": [],
+   "issues": [],
+   "dups": [],
+   "seconds": 128.0
+  },
+  {
+   "ep": "E02",
+   "table": "首帧表_E02.json",
+   "shots": 18,
+   "ok": 18,
+   "bad": 0,
+   "missing": [],
+   "issues": [],
+   "dups": [
+    {
+     "a": "EP002_S07",
+     "b": "EP002_S12",
+     "distance": 8,
+     "level": "similar"
+    }
+   ],
+   "seconds": 144.0
+  },
+  {
+   "ep": "E03",
+   "table": "首帧表_E03.json",
+   "shots": 18,
+   "ok": 18,
+   "bad": 0,
+   "missing": [],
+   "issues": [],
+   "dups": [],
+   "seconds": 144.0
+  },
+  {
+   "ep": "E04",
+   "table": "首帧表_E04.json",
+   "shots": 18,
+   "ok": 18,
+   "bad": 0,
+   "missing": [],
+   "issues": [],
+   "dups": [
+    {
+     "a": "EP004_S03",
+     "b": "EP004_S18",
+     "distance": 7,
+     "level": "similar"
+    },
+    {
+     "a": "EP004_S10",
+     "b": "EP004_S11",
+     "distance": 3,
+     "level": "near"
+    },
+    {
+     "a": "EP004_S10",
+     "b": "EP004_S14",
+     "distance": 7,
+     "level": "similar"
+    },
+    {
+     "a": "EP004_S10",
+     "b": "EP004_S16",
+     "distance": 7,
+     "level": "similar"
+    },
+    {
+     "a": "EP004_S11",
+     "b": "EP004_S14",
+     "distance": 4,
+     "level": "near"
+    },
+    {
+     "a": "EP004_S11",
+     "b": "EP004_S16",
+     "distance": 8,
+     "level": "similar"
+    }
+   ],
+   "seconds": 144.0
+  },
+  {
+   "ep": "E05",
+   "table": "首帧表_E05.json",
+   "shots": 18,
+   "ok": 18,
+   "bad": 0,
+   "missing": [],
+   "issues": [],
+   "dups": [
+    {
+     "a": "EP005_S02",
+     "b": "EP005_S15",
+     "distance": 8,
+     "level": "similar"
+    },
+    {
+     "a": "EP005_S04",
+     "b": "EP005_S07",
+     "distance": 4,
+     "level": "near"
+    },
+    {
+     "a": "EP005_S07",
+     "b": "EP005_S11",
+     "distance": 8,
+     "level": "similar"
+    },
+    {
+     "a": "EP005_S08",
+     "b": "EP005_S13",
+     "distance": 7,
+     "level": "similar"
+    },
+    {
+     "a": "EP005_S08",
+     "b": "EP005_S15",
+     "distance": 8,
+     "level": "similar"
+    },
+    {
+     "a": "EP005_S08",
+     "b": "EP005_S17",
+     "distance": 7,
+     "level": "similar"
+    },
+    {
+     "a": "EP005_S09",
+     "b": "EP005_S12",
+     "distance": 6,
+     "level": "similar"
+    },
+    {
+     "a": "EP005_S13",
+     "b": "EP005_S15",
+     "distance": 1,
+     "level": "near"
+    },
+    {
+     "a": "EP005_S13",
+     "b": "EP005_S17",
+     "distance": 4,
+     "level": "near"
+    },
+    {
+     "a": "EP005_S15",
+     "b": "EP005_S17",
+     "distance": 5,
+     "level": "similar"
+    }
+   ],
+   "seconds": 144.0
+  },
+  {
+   "ep": "E06",
+   "table": "首帧表_E06.json",
+   "shots": 18,
+   "ok": 18,
+   "bad": 0,
+   "missing": [],
+   "issues": [],
+   "dups": [
+    {
+     "a": "EP006_S05",
+     "b": "EP006_S12",
+     "distance": 7,
+     "level": "similar"
+    },
+    {
+     "a": "EP006_S05",
+     "b": "EP006_S13",
+     "distance": 6,
+     "level": "similar"
+    },
+    {
+     "a": "EP006_S06",
+     "b": "EP006_S12",
+     "distance": 8,
+     "level": "similar"
+    },
+    {
+     "a": "EP006_S06",
+     "b": "EP006_S13",
+     "distance": 7,
+     "level": "similar"
+    },
+    {
+     "a": "EP006_S07",
+     "b": "EP006_S09",
+     "distance": 3,
+     "level": "near"
+    },
+    {
+     "a": "EP006_S07",
+     "b": "EP006_S14",
+     "distance": 3,
+     "level": "near"
+    },
+    {
+     "a": "EP006_S09",
+     "b": "EP006_S14",
+     "distance": 0,
+     "level": "near"
+    },
+    {
+     "a": "EP006_S10",
+     "b": "EP006_S15",
+     "distance": 8,
+     "level": "similar"
+    },
+    {
+     "a": "EP006_S12",
+     "b": "EP006_S13",
+     "distance": 7,
+     "level": "similar"
+    },
+    {
+     "a": "EP006_S13",
+     "b": "EP006_S15",
+     "distance": 8,
+     "level": "similar"
+    }
+   ],
+   "seconds": 144.0
+  },
+  {
+   "ep": "E07",
+   "table": "首帧表_E07.json",
+   "shots": 18,
+   "ok": 18,
+   "bad": 0,
+   "missing": [],
+   "issues": [],
+   "dups": [],
+   "seconds": 144.0
+  },
+  {
+   "ep": "E08",
+   "table": "首帧表_E08.json",
+   "shots": 18,
+   "ok": 18,
+   "bad": 0,
+   "missing": [],
+   "issues": [],
+   "dups": [],
+   "seconds": 144.0
+  },
+  {
+   "ep": "E09",
+   "table": "首帧表_E09.json",
+   "shots": 18,
+   "ok": 18,
+   "bad": 0,
+   "missing": [],
+   "issues": [],
+   "dups": [],
+   "seconds": 144.0
+  },
+  {
+   "ep": "E10",
+   "table": "首帧表_E10.json",
+   "shots": 19,
+   "ok": 19,
+   "bad": 0,
+   "missing": [],
+   "issues": [],
+   "dups": [],
+   "seconds": 152.0
+  },
+  {
+   "ep": "E11",
+   "table": "首帧表_E11.json",
+   "shots": 18,
+   "ok": 18,
+   "bad": 0,
+   "missing": [],
+   "issues": [],
+   "dups": [
+    {
+     "a": "EP011_S05",
+     "b": "EP011_S08",
+     "distance": 6,
+     "level": "similar"
+    },
+    {
+     "a": "EP011_S05",
+     "b": "EP011_S11",
+     "distance": 7,
+     "level": "similar"
+    },
+    {
+     "a": "EP011_S05",
+     "b": "EP011_S16",
+     "distance": 8,
+     "level": "similar"
+    },
+    {
+     "a": "EP011_S06",
+     "b": "EP011_S07",
+     "distance": 4,
+     "level": "near"
+    },
+    {
+     "a": "EP011_S06",
+     "b": "EP011_S08",
+     "distance": 4,
+     "level": "near"
+    },
+    {
+     "a": "EP011_S06",
+     "b": "EP011_S14",
+     "distance": 1,
+     "level": "near"
+    },
+    {
+     "a": "EP011_S06",
+     "b": "EP011_S17",
+     "distance": 8,
+     "level": "similar"
+    },
+    {
+     "a": "EP011_S07",
+     "b": "EP011_S08",
+     "distance": 6,
+     "level": "similar"
+    },
+    {
+     "a": "EP011_S07",
+     "b": "EP011_S14",
+     "distance": 5,
+     "level": "similar"
+    },
+    {
+     "a": "EP011_S07",
+     "b": "EP011_S16",
+     "distance": 8,
+     "level": "similar"
+    },
+    {
+     "a": "EP011_S08",
+     "b": "EP011_S11",
+     "distance": 5,
+     "level": "similar"
+    },
+    {
+     "a": "EP011_S08",
+     "b": "EP011_S14",
+     "distance": 5,
+     "level": "similar"
+    },
+    {
+     "a": "EP011_S08",
+     "b": "EP011_S16",
+     "distance": 6,
+     "level": "similar"
+    },
+    {
+     "a": "EP011_S08",
+     "b": "EP011_S17",
+     "distance": 6,
+     "level": "similar"
+    },
+    {
+     "a": "EP011_S09",
+     "b": "EP011_S13",
+     "distance": 5,
+     "level": "similar"
+    },
+    {
+     "a": "EP011_S09",
+     "b": "EP011_S17",
+     "distance": 7,
+     "level": "similar"
+    },
+    {
+     "a": "EP011_S10",
+     "b": "EP011_S15",
+     "distance": 2,
+     "level": "near"
+    },
+    {
+     "a": "EP011_S11",
+     "b": "EP011_S16",
+     "distance": 7,
+     "level": "similar"
+    },
+    {
+     "a": "EP011_S11",
+     "b": "EP011_S17",
+     "distance": 5,
+     "level": "similar"
+    },
+    {
+     "a": "EP011_S12",
+     "b": "EP011_S17",
+     "distance": 8,
+     "level": "similar"
+    },
+    {
+     "a": "EP011_S13",
+     "b": "EP011_S17",
+     "distance": 6,
+     "level": "similar"
+    }
+   ],
+   "seconds": 144.0
+  },
+  {
+   "ep": "E12",
+   "table": "首帧表_E12.json",
+   "shots": 20,
+   "ok": 20,
+   "bad": 0,
+   "missing": [],
+   "issues": [],
+   "dups": [
+    {
+     "a": "EP012_S05",
+     "b": "EP012_S18",
+     "distance": 6,
+     "level": "similar"
+    },
+    {
+     "a": "EP012_S05",
+     "b": "EP012_S20",
+     "distance": 6,
+     "level": "similar"
+    },
+    {
+     "a": "EP012_S06",
+     "b": "EP012_S18",
+     "distance": 6,
+     "level": "similar"
+    },
+    {
+     "a": "EP012_S06",
+     "b": "EP012_S20",
+     "distance": 6,
+     "level": "similar"
+    },
+    {
+     "a": "EP012_S07",
+     "b": "EP012_S08",
+     "distance": 8,
+     "level": "similar"
+    },
+    {
+     "a": "EP012_S07",
+     "b": "EP012_S17",
+     "distance": 7,
+     "level": "similar"
+    },
+    {
+     "a": "EP012_S08",
+     "b": "EP012_S14",
+     "distance": 6,
+     "level": "similar"
+    },
+    {
+     "a": "EP012_S08",
+     "b": "EP012_S16",
+     "distance": 8,
+     "level": "similar"
+    },
+    {
+     "a": "EP012_S08",
+     "b": "EP012_S17",
+     "distance": 5,
+     "level": "similar"
+    },
+    {
+     "a": "EP012_S09",
+     "b": "EP012_S15",
+     "distance": 6,
+     "level": "similar"
+    },
+    {
+     "a": "EP012_S18",
+     "b": "EP012_S19",
+     "distance": 7,
+     "level": "similar"
+    },
+    {
+     "a": "EP012_S18",
+     "b": "EP012_S20",
+     "distance": 0,
+     "level": "near"
+    },
+    {
+     "a": "EP012_S19",
+     "b": "EP012_S20",
+     "distance": 7,
+     "level": "similar"
+    }
+   ],
+   "seconds": 160.0
+  },
+  {
+   "ep": "E13",
+   "table": "首帧表_E13.json",
+   "shots": 18,
+   "ok": 18,
+   "bad": 0,
+   "missing": [],
+   "issues": [],
+   "dups": [
+    {
+     "a": "EP013_S02",
+     "b": "EP013_S04",
+     "distance": 7,
+     "level": "similar"
+    },
+    {
+     "a": "EP013_S02",
+     "b": "EP013_S09",
+     "distance": 7,
+     "level": "similar"
+    },
+    {
+     "a": "EP013_S04",
+     "b": "EP013_S09",
+     "distance": 6,
+     "level": "similar"
+    },
+    {
+     "a": "EP013_S06",
+     "b": "EP013_S07",
+     "distance": 4,
+     "level": "near"
+    },
+    {
+     "a": "EP013_S06",
+     "b": "EP013_S10",
+     "distance": 3,
+     "level": "near"
+    },
+    {
+     "a": "EP013_S06",
+     "b": "EP013_S11",
+     "distance": 2,
+     "level": "near"
+    },
+    {
+     "a": "EP013_S07",
+     "b": "EP013_S10",
+     "distance": 1,
+     "level": "near"
+    },
+    {
+     "a": "EP013_S07",
+     "b": "EP013_S11",
+     "distance": 2,
+     "level": "near"
+    },
+    {
+     "a": "EP013_S07",
+     "b": "EP013_S13",
+     "distance": 7,
+     "level": "similar"
+    },
+    {
+     "a": "EP013_S10",
+     "b": "EP013_S11",
+     "distance": 1,
+     "level": "near"
+    },
+    {
+     "a": "EP013_S10",
+     "b": "EP013_S13",
+     "distance": 6,
+     "level": "similar"
+    },
+    {
+     "a": "EP013_S11",
+     "b": "EP013_S13",
+     "distance": 7,
+     "level": "similar"
+    }
+   ],
+   "seconds": 144.0
+  },
+  {
+   "ep": "E14",
+   "table": "首帧表_E14.json",
+   "shots": 18,
+   "ok": 18,
+   "bad": 0,
+   "missing": [],
+   "issues": [],
+   "dups": [
+    {
+     "a": "EP014_S07",
+     "b": "EP014_S16",
+     "distance": 4,
+     "level": "near"
+    }
+   ],
+   "seconds": 144.0
+  },
+  {
+   "ep": "E15",
+   "table": "首帧表_E15.json",
+   "shots": 18,
+   "ok": 18,
+   "bad": 0,
+   "missing": [],
+   "issues": [],
+   "dups": [
+    {
+     "a": "EP015_S01",
+     "b": "EP015_S13",
+     "distance": 8,
+     "level": "similar"
+    },
+    {
+     "a": "EP015_S05",
+     "b": "EP015_S10",
+     "distance": 8,
+     "level": "similar"
+    },
+    {
+     "a": "EP015_S05",
+     "b": "EP015_S18",
+     "distance": 7,
+     "level": "similar"
+    },
+    {
+     "a": "EP015_S06",
+     "b": "EP015_S11",
+     "distance": 7,
+     "level": "similar"
+    },
+    {
+     "a": "EP015_S07",
+     "b": "EP015_S10",
+     "distance": 5,
+     "level": "similar"
+    },
+    {
+     "a": "EP015_S07",
+     "b": "EP015_S18",
+     "distance": 6,
+     "level": "similar"
+    },
+    {
+     "a": "EP015_S10",
+     "b": "EP015_S16",
+     "distance": 6,
+     "level": "similar"
+    },
+    {
+     "a": "EP015_S10",
+     "b": "EP015_S18",
+     "distance": 3,
+     "level": "near"
+    },
+    {
+     "a": "EP015_S16",
+     "b": "EP015_S18",
+     "distance": 7,
+     "level": "similar"
+    }
+   ],
+   "seconds": 144.0
+  },
+  {
+   "ep": "E16",
+   "table": "首帧表_E16.json",
+   "shots": 18,
+   "ok": 18,
+   "bad": 0,
+   "missing": [],
+   "issues": [],
+   "dups": [
+    {
+     "a": "EP016_S12",
+     "b": "EP016_S17",
+     "distance": 6,
+     "level": "similar"
+    },
+    {
+     "a": "EP016_S13",
+     "b": "EP016_S18",
+     "distance": 4,
+     "level": "near"
+    },
+    {
+     "a": "EP016_S14",
+     "b": "EP016_S17",
+     "distance": 7,
+     "level": "similar"
+    }
+   ],
+   "seconds": 144.0
+  },
+  {
+   "ep": "E17",
+   "table": "首帧表_E17.json",
+   "shots": 20,
+   "ok": 20,
+   "bad": 0,
+   "missing": [],
+   "issues": [],
+   "dups": [
+    {
+     "a": "EP017_S08",
+     "b": "EP017_S10",
+     "distance": 7,
+     "level": "similar"
+    },
+    {
+     "a": "EP017_S08",
+     "b": "EP017_S15",
+     "distance": 2,
+     "level": "near"
+    },
+    {
+     "a": "EP017_S08",
+     "b": "EP017_S19",
+     "distance": 1,
+     "level": "near"
+    },
+    {
+     "a": "EP017_S10",
+     "b": "EP017_S15",
+     "distance": 7,
+     "level": "similar"
+    },
+    {
+     "a": "EP017_S10",
+     "b": "EP017_S19",
+     "distance": 6,
+     "level": "similar"
+    },
+    {
+     "a": "EP017_S15",
+     "b": "EP017_S19",
+     "distance": 3,
+     "level": "near"
+    }
+   ],
+   "seconds": 160.0
+  },
+  {
+   "ep": "E18",
+   "table": "首帧表_E18.json",
+   "shots": 20,
+   "ok": 20,
+   "bad": 0,
+   "missing": [],
+   "issues": [],
+   "dups": [
+    {
+     "a": "EP018_S01",
+     "b": "EP018_S03",
+     "distance": 8,
+     "level": "similar"
+    },
+    {
+     "a": "EP018_S01",
+     "b": "EP018_S11",
+     "distance": 6,
+     "level": "similar"
+    },
+    {
+     "a": "EP018_S01",
+     "b": "EP018_S17",
+     "distance": 4,
+     "level": "near"
+    },
+    {
+     "a": "EP018_S01",
+     "b": "EP018_S18",
+     "distance": 8,
+     "level": "similar"
+    },
+    {
+     "a": "EP018_S03",
+     "b": "EP018_S11",
+     "distance": 8,
+     "level": "similar"
+    },
+    {
+     "a": "EP018_S03",
+     "b": "EP018_S14",
+     "distance": 5,
+     "level": "similar"
+    },
+    {
+     "a": "EP018_S03",
+     "b": "EP018_S17",
+     "distance": 6,
+     "level": "similar"
+    },
+    {
+     "a": "EP018_S03",
+     "b": "EP018_S19",
+     "distance": 8,
+     "level": "similar"
+    },
+    {
+     "a": "EP018_S04",
+     "b": "EP018_S06",
+     "distance": 5,
+     "level": "similar"
+    },
+    {
+     "a": "EP018_S04",
+     "b": "EP018_S07",
+     "distance": 4,
+     "level": "near"
+    },
+    {
+     "a": "EP018_S04",
+     "b": "EP018_S09",
+     "distance": 1,
+     "level": "near"
+    },
+    {
+     "a": "EP018_S04",
+     "b": "EP018_S12",
+     "distance": 4,
+     "level": "near"
+    },
+    {
+     "a": "EP018_S04",
+     "b": "EP018_S13",
+     "distance": 3,
+     "level": "near"
+    },
+    {
+     "a": "EP018_S04",
+     "b": "EP018_S15",
+     "distance": 1,
+     "level": "near"
+    },
+    {
+     "a": "EP018_S04",
+     "b": "EP018_S18",
+     "distance": 5,
+     "level": "similar"
+    },
+    {
+     "a": "EP018_S06",
+     "b": "EP018_S07",
+     "distance": 1,
+     "level": "near"
+    },
+    {
+     "a": "EP018_S06",
+     "b": "EP018_S09",
+     "distance": 4,
+     "level": "near"
+    },
+    {
+     "a": "EP018_S06",
+     "b": "EP018_S10",
+     "distance": 6,
+     "level": "similar"
+    },
+    {
+     "a": "EP018_S06",
+     "b": "EP018_S12",
+     "distance": 1,
+     "level": "near"
+    },
+    {
+     "a": "EP018_S06",
+     "b": "EP018_S13",
+     "distance": 2,
+     "level": "near"
+    },
+    {
+     "a": "EP018_S06",
+     "b": "EP018_S15",
+     "distance": 4,
+     "level": "near"
+    },
+    {
+     "a": "EP018_S06",
+     "b": "EP018_S18",
+     "distance": 4,
+     "level": "near"
+    },
+    {
+     "a": "EP018_S06",
+     "b": "EP018_S20",
+     "distance": 4,
+     "level": "near"
+    },
+    {
+     "a": "EP018_S07",
+     "b": "EP018_S09",
+     "distance": 3,
+     "level": "near"
+    },
+    {
+     "a": "EP018_S07",
+     "b": "EP018_S10",
+     "distance": 7,
+     "level": "similar"
+    },
+    {
+     "a": "EP018_S07",
+     "b": "EP018_S12",
+     "distance": 2,
+     "level": "near"
+    },
+    {
+     "a": "EP018_S07",
+     "b": "EP018_S13",
+     "distance": 1,
+     "level": "near"
+    },
+    {
+     "a": "EP018_S07",
+     "b": "EP018_S15",
+     "distance": 3,
+     "level": "near"
+    },
+    {
+     "a": "EP018_S07",
+     "b": "EP018_S18",
+     "distance": 3,
+     "level": "near"
+    },
+    {
+     "a": "EP018_S07",
+     "b": "EP018_S20",
+     "distance": 5,
+     "level": "similar"
+    },
+    {
+     "a": "EP018_S09",
+     "b": "EP018_S10",
+     "distance": 8,
+     "level": "similar"
+    },
+    {
+     "a": "EP018_S09",
+     "b": "EP018_S12",
+     "distance": 5,
+     "level": "similar"
+    },
+    {
+     "a": "EP018_S09",
+     "b": "EP018_S13",
+     "distance": 4,
+     "level": "near"
+    },
+    {
+     "a": "EP018_S09",
+     "b": "EP018_S15",
+     "distance": 2,
+     "level": "near"
+    },
+    {
+     "a": "EP018_S09",
+     "b": "EP018_S18",
+     "distance": 6,
+     "level": "similar"
+    },
+    {
+     "a": "EP018_S09",
+     "b": "EP018_S20",
+     "distance": 8,
+     "level": "similar"
+    },
+    {
+     "a": "EP018_S10",
+     "b": "EP018_S12",
+     "distance": 7,
+     "level": "similar"
+    },
+    {
+     "a": "EP018_S10",
+     "b": "EP018_S13",
+     "distance": 8,
+     "level": "similar"
+    },
+    {
+     "a": "EP018_S10",
+     "b": "EP018_S15",
+     "distance": 8,
+     "level": "similar"
+    },
+    {
+     "a": "EP018_S10",
+     "b": "EP018_S20",
+     "distance": 6,
+     "level": "similar"
+    },
+    {
+     "a": "EP018_S11",
+     "b": "EP018_S14",
+     "distance": 7,
+     "level": "similar"
+    },
+    {
+     "a": "EP018_S11",
+     "b": "EP018_S17",
+     "distance": 4,
+     "level": "near"
+    },
+    {
+     "a": "EP018_S11",
+     "b": "EP018_S19",
+     "distance": 6,
+     "level": "similar"
+    },
+    {
+     "a": "EP018_S12",
+     "b": "EP018_S13",
+     "distance": 1,
+     "level": "near"
+    },
+    {
+     "a": "EP018_S12",
+     "b": "EP018_S15",
+     "distance": 3,
+     "level": "near"
+    },
+    {
+     "a": "EP018_S12",
+     "b": "EP018_S18",
+     "distance": 3,
+     "level": "near"
+    },
+    {
+     "a": "EP018_S12",
+     "b": "EP018_S20",
+     "distance": 5,
+     "level": "similar"
+    },
+    {
+     "a": "EP018_S13",
+     "b": "EP018_S15",
+     "distance": 2,
+     "level": "near"
+    },
+    {
+     "a": "EP018_S13",
+     "b": "EP018_S18",
+     "distance": 2,
+     "level": "near"
+    },
+    {
+     "a": "EP018_S13",
+     "b": "EP018_S20",
+     "distance": 6,
+     "level": "similar"
+    },
+    {
+     "a": "EP018_S14",
+     "b": "EP018_S17",
+     "distance": 7,
+     "level": "similar"
+    },
+    {
+     "a": "EP018_S14",
+     "b": "EP018_S19",
+     "distance": 5,
+     "level": "similar"
+    },
+    {
+     "a": "EP018_S15",
+     "b": "EP018_S18",
+     "distance": 4,
+     "level": "near"
+    },
+    {
+     "a": "EP018_S15",
+     "b": "EP018_S20",
+     "distance": 8,
+     "level": "similar"
+    },
+    {
+     "a": "EP018_S17",
+     "b": "EP018_S19",
+     "distance": 6,
+     "level": "similar"
+    },
+    {
+     "a": "EP018_S18",
+     "b": "EP018_S20",
+     "distance": 6,
+     "level": "similar"
+    }
+   ],
+   "seconds": 160.0
+  },
+  {
+   "ep": "E19",
+   "table": "首帧表_E19.json",
+   "shots": 18,
+   "ok": 18,
+   "bad": 0,
+   "missing": [],
+   "issues": [],
+   "dups": [
+    {
+     "a": "EP019_S04",
+     "b": "EP019_S05",
+     "distance": 3,
+     "level": "near"
+    },
+    {
+     "a": "EP019_S04",
+     "b": "EP019_S16",
+     "distance": 8,
+     "level": "similar"
+    },
+    {
+     "a": "EP019_S05",
+     "b": "EP019_S12",
+     "distance": 8,
+     "level": "similar"
+    },
+    {
+     "a": "EP019_S05",
+     "b": "EP019_S16",
+     "distance": 7,
+     "level": "similar"
+    },
+    {
+     "a": "EP019_S10",
+     "b": "EP019_S11",
+     "distance": 8,
+     "level": "similar"
+    },
+    {
+     "a": "EP019_S10",
+     "b": "EP019_S15",
+     "distance": 7,
+     "level": "similar"
+    },
+    {
+     "a": "EP019_S11",
+     "b": "EP019_S13",
+     "distance": 6,
+     "level": "similar"
+    },
+    {
+     "a": "EP019_S11",
+     "b": "EP019_S15",
+     "distance": 1,
+     "level": "near"
+    },
+    {
+     "a": "EP019_S13",
+     "b": "EP019_S15",
+     "distance": 7,
+     "level": "similar"
+    }
+   ],
+   "seconds": 144.0
+  },
+  {
+   "ep": "E20",
+   "table": "首帧表_E20.json",
+   "shots": 20,
+   "ok": 20,
+   "bad": 0,
+   "missing": [],
+   "issues": [],
+   "dups": [
+    {
+     "a": "EP020_S05",
+     "b": "EP020_S14",
+     "distance": 2,
+     "level": "near"
+    },
+    {
+     "a": "EP020_S06",
+     "b": "EP020_S07",
+     "distance": 6,
+     "level": "similar"
+    },
+    {
+     "a": "EP020_S06",
+     "b": "EP020_S11",
+     "distance": 8,
+     "level": "similar"
+    },
+    {
+     "a": "EP020_S07",
+     "b": "EP020_S11",
+     "distance": 6,
+     "level": "similar"
+    },
+    {
+     "a": "EP020_S07",
+     "b": "EP020_S13",
+     "distance": 5,
+     "level": "similar"
+    },
+    {
+     "a": "EP020_S08",
+     "b": "EP020_S11",
+     "distance": 5,
+     "level": "similar"
+    },
+    {
+     "a": "EP020_S08",
+     "b": "EP020_S13",
+     "distance": 6,
+     "level": "similar"
+    },
+    {
+     "a": "EP020_S09",
+     "b": "EP020_S12",
+     "distance": 6,
+     "level": "similar"
+    },
+    {
+     "a": "EP020_S10",
+     "b": "EP020_S15",
+     "distance": 8,
+     "level": "similar"
+    },
+    {
+     "a": "EP020_S10",
+     "b": "EP020_S17",
+     "distance": 7,
+     "level": "similar"
+    },
+    {
+     "a": "EP020_S11",
+     "b": "EP020_S13",
+     "distance": 1,
+     "level": "near"
+    }
+   ],
+   "seconds": 160.0
+  },
+  {
+   "ep": "E21",
+   "table": "首帧表_E21.json",
+   "shots": 18,
+   "ok": 18,
+   "bad": 0,
+   "missing": [],
+   "issues": [],
+   "dups": [
+    {
+     "a": "EP021_S10",
+     "b": "EP021_S13",
+     "distance": 6,
+     "level": "similar"
+    },
+    {
+     "a": "EP021_S10",
+     "b": "EP021_S16",
+     "distance": 8,
+     "level": "similar"
+    },
+    {
+     "a": "EP021_S10",
+     "b": "EP021_S18",
+     "distance": 6,
+     "level": "similar"
+    },
+    {
+     "a": "EP021_S13",
+     "b": "EP021_S16",
+     "distance": 4,
+     "level": "near"
+    },
+    {
+     "a": "EP021_S13",
+     "b": "EP021_S17",
+     "distance": 8,
+     "level": "similar"
+    },
+    {
+     "a": "EP021_S13",
+     "b": "EP021_S18",
+     "distance": 4,
+     "level": "near"
+    },
+    {
+     "a": "EP021_S16",
+     "b": "EP021_S18",
+     "distance": 8,
+     "level": "similar"
+    }
+   ],
+   "seconds": 144.0
+  },
+  {
+   "ep": "E22",
+   "table": "首帧表_E22.json",
+   "shots": 20,
+   "ok": 20,
+   "bad": 0,
+   "missing": [],
+   "issues": [],
+   "dups": [
+    {
+     "a": "EP022_S01",
+     "b": "EP022_S02",
+     "distance": 7,
+     "level": "similar"
+    },
+    {
+     "a": "EP022_S04",
+     "b": "EP022_S12",
+     "distance": 7,
+     "level": "similar"
+    },
+    {
+     "a": "EP022_S04",
+     "b": "EP022_S14",
+     "distance": 8,
+     "level": "similar"
+    },
+    {
+     "a": "EP022_S07",
+     "b": "EP022_S08",
+     "distance": 8,
+     "level": "similar"
+    },
+    {
+     "a": "EP022_S09",
+     "b": "EP022_S10",
+     "distance": 5,
+     "level": "similar"
+    },
+    {
+     "a": "EP022_S09",
+     "b": "EP022_S13",
+     "distance": 3,
+     "level": "near"
+    },
+    {
+     "a": "EP022_S10",
+     "b": "EP022_S13",
+     "distance": 6,
+     "level": "similar"
+    },
+    {
+     "a": "EP022_S12",
+     "b": "EP022_S14",
+     "distance": 3,
+     "level": "near"
+    },
+    {
+     "a": "EP022_S16",
+     "b": "EP022_S17",
+     "distance": 8,
+     "level": "similar"
+    }
+   ],
+   "seconds": 160.0
+  },
+  {
+   "ep": "E23",
+   "table": "首帧表_E23.json",
+   "shots": 21,
+   "ok": 21,
+   "bad": 0,
+   "missing": [],
+   "issues": [],
+   "dups": [
+    {
+     "a": "EP023_S03",
+     "b": "EP023_S05",
+     "distance": 7,
+     "level": "similar"
+    },
+    {
+     "a": "EP023_S03",
+     "b": "EP023_S06",
+     "distance": 6,
+     "level": "similar"
+    },
+    {
+     "a": "EP023_S03",
+     "b": "EP023_S08",
+     "distance": 4,
+     "level": "near"
+    },
+    {
+     "a": "EP023_S03",
+     "b": "EP023_S09",
+     "distance": 8,
+     "level": "similar"
+    },
+    {
+     "a": "EP023_S03",
+     "b": "EP023_S17",
+     "distance": 6,
+     "level": "similar"
+    },
+    {
+     "a": "EP023_S05",
+     "b": "EP023_S06",
+     "distance": 7,
+     "level": "similar"
+    },
+    {
+     "a": "EP023_S05",
+     "b": "EP023_S08",
+     "distance": 7,
+     "level": "similar"
+    },
+    {
+     "a": "EP023_S05",
+     "b": "EP023_S17",
+     "distance": 7,
+     "level": "similar"
+    },
+    {
+     "a": "EP023_S05",
+     "b": "EP023_S18",
+     "distance": 8,
+     "level": "similar"
+    },
+    {
+     "a": "EP023_S06",
+     "b": "EP023_S08",
+     "distance": 2,
+     "level": "near"
+    },
+    {
+     "a": "EP023_S06",
+     "b": "EP023_S10",
+     "distance": 6,
+     "level": "similar"
+    },
+    {
+     "a": "EP023_S06",
+     "b": "EP023_S12",
+     "distance": 6,
+     "level": "similar"
+    },
+    {
+     "a": "EP023_S06",
+     "b": "EP023_S15",
+     "distance": 8,
+     "level": "similar"
+    },
+    {
+     "a": "EP023_S06",
+     "b": "EP023_S16",
+     "distance": 7,
+     "level": "similar"
+    },
+    {
+     "a": "EP023_S06",
+     "b": "EP023_S17",
+     "distance": 6,
+     "level": "similar"
+    },
+    {
+     "a": "EP023_S08",
+     "b": "EP023_S09",
+     "distance": 8,
+     "level": "similar"
+    },
+    {
+     "a": "EP023_S08",
+     "b": "EP023_S10",
+     "distance": 8,
+     "level": "similar"
+    },
+    {
+     "a": "EP023_S08",
+     "b": "EP023_S12",
+     "distance": 8,
+     "level": "similar"
+    },
+    {
+     "a": "EP023_S08",
+     "b": "EP023_S15",
+     "distance": 8,
+     "level": "similar"
+    },
+    {
+     "a": "EP023_S08",
+     "b": "EP023_S17",
+     "distance": 6,
+     "level": "similar"
+    },
+    {
+     "a": "EP023_S09",
+     "b": "EP023_S10",
+     "distance": 8,
+     "level": "similar"
+    },
+    {
+     "a": "EP023_S09",
+     "b": "EP023_S15",
+     "distance": 8,
+     "level": "similar"
+    },
+    {
+     "a": "EP023_S09",
+     "b": "EP023_S17",
+     "distance": 8,
+     "level": "similar"
+    },
+    {
+     "a": "EP023_S10",
+     "b": "EP023_S12",
+     "distance": 4,
+     "level": "near"
+    },
+    {
+     "a": "EP023_S10",
+     "b": "EP023_S14",
+     "distance": 7,
+     "level": "similar"
+    },
+    {
+     "a": "EP023_S10",
+     "b": "EP023_S15",
+     "distance": 6,
+     "level": "similar"
+    },
+    {
+     "a": "EP023_S10",
+     "b": "EP023_S16",
+     "distance": 5,
+     "level": "similar"
+    },
+    {
+     "a": "EP023_S10",
+     "b": "EP023_S17",
+     "distance": 6,
+     "level": "similar"
+    },
+    {
+     "a": "EP023_S12",
+     "b": "EP023_S14",
+     "distance": 3,
+     "level": "near"
+    },
+    {
+     "a": "EP023_S12",
+     "b": "EP023_S16",
+     "distance": 1,
+     "level": "near"
+    },
+    {
+     "a": "EP023_S12",
+     "b": "EP023_S17",
+     "distance": 8,
+     "level": "similar"
+    },
+    {
+     "a": "EP023_S14",
+     "b": "EP023_S16",
+     "distance": 4,
+     "level": "near"
+    },
+    {
+     "a": "EP023_S15",
+     "b": "EP023_S17",
+     "distance": 8,
+     "level": "similar"
+    }
+   ],
+   "seconds": 168.0
+  },
+  {
+   "ep": "E24",
+   "table": "首帧表_E24.json",
+   "shots": 18,
+   "ok": 18,
+   "bad": 0,
+   "missing": [],
+   "issues": [],
+   "dups": [
+    {
+     "a": "EP024_S06",
+     "b": "EP024_S11",
+     "distance": 4,
+     "level": "near"
+    },
+    {
+     "a": "EP024_S06",
+     "b": "EP024_S18",
+     "distance": 7,
+     "level": "similar"
+    },
+    {
+     "a": "EP024_S11",
+     "b": "EP024_S12",
+     "distance": 7,
+     "level": "similar"
+    },
+    {
+     "a": "EP024_S12",
+     "b": "EP024_S17",
+     "distance": 7,
+     "level": "similar"
+    },
+    {
+     "a": "EP024_S14",
+     "b": "EP024_S17",
+     "distance": 4,
+     "level": "near"
+    }
+   ],
+   "seconds": 144.0
+  },
+  {
+   "ep": "E25",
+   "table": "首帧表_E25.json",
+   "shots": 20,
+   "ok": 20,
+   "bad": 0,
+   "missing": [],
+   "issues": [],
+   "dups": [
+    {
+     "a": "EP025_S04",
+     "b": "EP025_S09",
+     "distance": 7,
+     "level": "similar"
+    },
+    {
+     "a": "EP025_S04",
+     "b": "EP025_S14",
+     "distance": 4,
+     "level": "near"
+    },
+    {
+     "a": "EP025_S04",
+     "b": "EP025_S18",
+     "distance": 6,
+     "level": "similar"
+    },
+    {
+     "a": "EP025_S06",
+     "b": "EP025_S19",
+     "distance": 6,
+     "level": "similar"
+    },
+    {
+     "a": "EP025_S08",
+     "b": "EP025_S12",
+     "distance": 6,
+     "level": "similar"
+    },
+    {
+     "a": "EP025_S08",
+     "b": "EP025_S13",
+     "distance": 5,
+     "level": "similar"
+    },
+    {
+     "a": "EP025_S08",
+     "b": "EP025_S17",
+     "distance": 4,
+     "level": "near"
+    },
+    {
+     "a": "EP025_S08",
+     "b": "EP025_S19",
+     "distance": 4,
+     "level": "near"
+    },
+    {
+     "a": "EP025_S12",
+     "b": "EP025_S13",
+     "distance": 5,
+     "level": "similar"
+    },
+    {
+     "a": "EP025_S12",
+     "b": "EP025_S17",
+     "distance": 8,
+     "level": "similar"
+    },
+    {
+     "a": "EP025_S12",
+     "b": "EP025_S19",
+     "distance": 4,
+     "level": "near"
+    },
+    {
+     "a": "EP025_S13",
+     "b": "EP025_S17",
+     "distance": 5,
+     "level": "similar"
+    },
+    {
+     "a": "EP025_S13",
+     "b": "EP025_S19",
+     "distance": 5,
+     "level": "similar"
+    },
+    {
+     "a": "EP025_S14",
+     "b": "EP025_S18",
+     "distance": 6,
+     "level": "similar"
+    },
+    {
+     "a": "EP025_S17",
+     "b": "EP025_S19",
+     "distance": 6,
+     "level": "similar"
+    }
+   ],
+   "seconds": 160.0
+  },
+  {
+   "ep": "E26",
+   "table": "首帧表_E26.json",
+   "shots": 18,
+   "ok": 18,
+   "bad": 0,
+   "missing": [],
+   "issues": [],
+   "dups": [
+    {
+     "a": "EP026_S04",
+     "b": "EP026_S05",
+     "distance": 8,
+     "level": "similar"
+    },
+    {
+     "a": "EP026_S04",
+     "b": "EP026_S10",
+     "distance": 4,
+     "level": "near"
+    },
+    {
+     "a": "EP026_S04",
+     "b": "EP026_S14",
+     "distance": 3,
+     "level": "near"
+    },
+    {
+     "a": "EP026_S04",
+     "b": "EP026_S18",
+     "distance": 8,
+     "level": "similar"
+    },
+    {
+     "a": "EP026_S05",
+     "b": "EP026_S10",
+     "distance": 8,
+     "level": "similar"
+    },
+    {
+     "a": "EP026_S10",
+     "b": "EP026_S14",
+     "distance": 1,
+     "level": "near"
+    },
+    {
+     "a": "EP026_S10",
+     "b": "EP026_S18",
+     "distance": 6,
+     "level": "similar"
+    },
+    {
+     "a": "EP026_S11",
+     "b": "EP026_S12",
+     "distance": 3,
+     "level": "near"
+    },
+    {
+     "a": "EP026_S14",
+     "b": "EP026_S18",
+     "distance": 5,
+     "level": "similar"
+    },
+    {
+     "a": "EP026_S16",
+     "b": "EP026_S17",
+     "distance": 7,
+     "level": "similar"
+    }
+   ],
+   "seconds": 144.0
+  },
+  {
+   "ep": "E27",
+   "table": "首帧表_E27.json",
+   "shots": 20,
+   "ok": 20,
+   "bad": 0,
+   "missing": [],
+   "issues": [],
+   "dups": [
+    {
+     "a": "EP027_S03",
+     "b": "EP027_S18",
+     "distance": 5,
+     "level": "similar"
+    },
+    {
+     "a": "EP027_S04",
+     "b": "EP027_S12",
+     "distance": 8,
+     "level": "similar"
+    },
+    {
+     "a": "EP027_S04",
+     "b": "EP027_S13",
+     "distance": 5,
+     "level": "similar"
+    },
+    {
+     "a": "EP027_S06",
+     "b": "EP027_S10",
+     "distance": 8,
+     "level": "similar"
+    },
+    {
+     "a": "EP027_S09",
+     "b": "EP027_S10",
+     "distance": 5,
+     "level": "similar"
+    },
+    {
+     "a": "EP027_S10",
+     "b": "EP027_S14",
+     "distance": 8,
+     "level": "similar"
+    },
+    {
+     "a": "EP027_S12",
+     "b": "EP027_S13",
+     "distance": 7,
+     "level": "similar"
+    },
+    {
+     "a": "EP027_S12",
+     "b": "EP027_S16",
+     "distance": 3,
+     "level": "near"
+    },
+    {
+     "a": "EP027_S12",
+     "b": "EP027_S17",
+     "distance": 5,
+     "level": "similar"
+    },
+    {
+     "a": "EP027_S13",
+     "b": "EP027_S16",
+     "distance": 8,
+     "level": "similar"
+    },
+    {
+     "a": "EP027_S13",
+     "b": "EP027_S17",
+     "distance": 8,
+     "level": "similar"
+    },
+    {
+     "a": "EP027_S15",
+     "b": "EP027_S20",
+     "distance": 2,
+     "level": "near"
+    },
+    {
+     "a": "EP027_S16",
+     "b": "EP027_S17",
+     "distance": 4,
+     "level": "near"
+    }
+   ],
+   "seconds": 160.0
+  },
+  {
+   "ep": "E28",
+   "table": "首帧表_E28.json",
+   "shots": 22,
+   "ok": 22,
+   "bad": 0,
+   "missing": [],
+   "issues": [],
+   "dups": [
+    {
+     "a": "EP028_S01",
+     "b": "EP028_S14",
+     "distance": 5,
+     "level": "similar"
+    },
+    {
+     "a": "EP028_S03",
+     "b": "EP028_S04",
+     "distance": 6,
+     "level": "similar"
+    },
+    {
+     "a": "EP028_S07",
+     "b": "EP028_S08",
+     "distance": 0,
+     "level": "near"
+    },
+    {
+     "a": "EP028_S07",
+     "b": "EP028_S13",
+     "distance": 8,
+     "level": "similar"
+    },
+    {
+     "a": "EP028_S07",
+     "b": "EP028_S18",
+     "distance": 8,
+     "level": "similar"
+    },
+    {
+     "a": "EP028_S08",
+     "b": "EP028_S13",
+     "distance": 8,
+     "level": "similar"
+    },
+    {
+     "a": "EP028_S08",
+     "b": "EP028_S18",
+     "distance": 8,
+     "level": "similar"
+    },
+    {
+     "a": "EP028_S11",
+     "b": "EP028_S12",
+     "distance": 5,
+     "level": "similar"
+    },
+    {
+     "a": "EP028_S13",
+     "b": "EP028_S18",
+     "distance": 2,
+     "level": "near"
+    },
+    {
+     "a": "EP028_S13",
+     "b": "EP028_S22",
+     "distance": 4,
+     "level": "near"
+    },
+    {
+     "a": "EP028_S18",
+     "b": "EP028_S22",
+     "distance": 2,
+     "level": "near"
+    }
+   ],
+   "seconds": 176.0
+  },
+  {
+   "ep": "E29",
+   "table": "首帧表_E29.json",
+   "shots": 19,
+   "ok": 19,
+   "bad": 0,
+   "missing": [],
+   "issues": [],
+   "dups": [
+    {
+     "a": "EP029_S16",
+     "b": "EP029_S19",
+     "distance": 4,
+     "level": "near"
+    },
+    {
+     "a": "EP029_S17",
+     "b": "EP029_S19",
+     "distance": 8,
+     "level": "similar"
+    }
+   ],
+   "seconds": 152.0
+  },
+  {
+   "ep": "E30",
+   "table": "首帧表_E30.json",
+   "shots": 22,
+   "ok": 22,
+   "bad": 0,
+   "missing": [],
+   "issues": [],
+   "dups": [
+    {
+     "a": "EP030_S03",
+     "b": "EP030_S07",
+     "distance": 7,
+     "level": "similar"
+    },
+    {
+     "a": "EP030_S03",
+     "b": "EP030_S11",
+     "distance": 6,
+     "level": "similar"
+    },
+    {
+     "a": "EP030_S03",
+     "b": "EP030_S12",
+     "distance": 5,
+     "level": "similar"
+    },
+    {
+     "a": "EP030_S07",
+     "b": "EP030_S11",
+     "distance": 7,
+     "level": "similar"
+    },
+    {
+     "a": "EP030_S07",
+     "b": "EP030_S12",
+     "distance": 4,
+     "level": "near"
+    },
+    {
+     "a": "EP030_S10",
+     "b": "EP030_S11",
+     "distance": 6,
+     "level": "similar"
+    },
+    {
+     "a": "EP030_S11",
+     "b": "EP030_S12",
+     "distance": 5,
+     "level": "similar"
+    }
+   ],
+   "seconds": 176.0
+  },
+  {
+   "ep": "E31",
+   "table": "首帧表_E31.json",
+   "shots": 14,
+   "ok": 14,
+   "bad": 0,
+   "missing": [],
+   "issues": [],
+   "dups": [],
+   "seconds": 60.3
+  }
+ ],
+ "summary": {
+  "episodes": 31,
+  "shots": 579,
+  "ok": 579,
+  "problem_shots": 0,
+  "problems": [],
+  "sizes": [
+   {
+    "w": 768,
+    "h": 1344,
+    "count": 579
+   }
+  ],
+  "orphan_files": [],
+  "eps_with_issues": [],
+  "eps_with_dups": [
+   {
+    "ep": "E02",
+    "count": 1
+   },
+   {
+    "ep": "E04",
+    "count": 6
+   },
+   {
+    "ep": "E05",
+    "count": 10
+   },
+   {
+    "ep": "E06",
+    "count": 10
+   },
+   {
+    "ep": "E11",
+    "count": 21
+   },
+   {
+    "ep": "E12",
+    "count": 13
+   },
+   {
+    "ep": "E13",
+    "count": 12
+   },
+   {
+    "ep": "E14",
+    "count": 1
+   },
+   {
+    "ep": "E15",
+    "count": 9
+   },
+   {
+    "ep": "E16",
+    "count": 3
+   },
+   {
+    "ep": "E17",
+    "count": 6
+   },
+   {
+    "ep": "E18",
+    "count": 56
+   },
+   {
+    "ep": "E19",
+    "count": 9
+   },
+   {
+    "ep": "E20",
+    "count": 11
+   },
+   {
+    "ep": "E21",
+    "count": 7
+   },
+   {
+    "ep": "E22",
+    "count": 9
+   },
+   {
+    "ep": "E23",
+    "count": 33
+   },
+   {
+    "ep": "E24",
+    "count": 5
+   },
+   {
+    "ep": "E25",
+    "count": 15
+   },
+   {
+    "ep": "E26",
+    "count": 10
+   },
+   {
+    "ep": "E27",
+    "count": 13
+   },
+   {
+    "ep": "E28",
+    "count": 11
+   },
+   {
+    "ep": "E29",
+    "count": 2
+   },
+   {
+    "ep": "E30",
+    "count": 7
+   }
+  ]
+ }
+}

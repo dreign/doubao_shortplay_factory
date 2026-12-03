@@ -948,6 +948,59 @@ def dur(path):
     return int(m.group(1)) * 3600 + int(m.group(2)) * 60 + float(m.group(3)) if m else 0
 
 
+def _trailer_ep(p, ep):
+    fp = os.path.join(pdir(p), "镜头", "首帧表_%s.json" % ep)
+    if not os.path.exists(fp):
+        return False
+    try:
+        d = json.load(open(fp, encoding="utf-8"))
+    except Exception:
+        return False
+    return "预告" in (d.get("note") or "") or "trailer" in str(d.get("version") or "")
+
+
+def _stitch_meta(out, base):
+    """拼合产物旁边的 json（集级 E01_正式.json、全剧 全剧_预览.json）；没有就返回 {}。"""
+    try:
+        return json.load(open(os.path.join(out, base + ".json"), encoding="utf-8"))
+    except Exception:
+        return {}
+
+
+def stitch_state(p):
+    """拼合面板：每集预览/成片是否就绪、全剧整片是否已有。"""
+    out = os.path.join(pdir(p), "产出", "成片")
+    rows = []
+    for e in episode_ids(p):
+        pv = os.path.join(out, "%s_预览.mp4" % e)
+        fn = os.path.join(out, "%s_正式.mp4" % e)
+        has_p = os.path.exists(pv) and os.path.getsize(pv) > 10000
+        has_f = os.path.exists(fn) and os.path.getsize(fn) > 10000
+        rows.append({"ep": e, "trailer": _trailer_ep(p, e),
+                     "preview": has_p, "final": has_f,
+                     "preview_sec": round(dur(pv), 1) if has_p else 0,
+                     "final_sec": round(dur(fn), 1) if has_f else 0,
+                     "preview_meta": _stitch_meta(out, "%s_预览" % e) if has_p else {},
+                     "final_meta": _stitch_meta(out, "%s_正式" % e) if has_f else {}})
+    main = [r for r in rows if not r["trailer"]]
+    ap, af = os.path.join(out, "全剧_预览.mp4"), os.path.join(out, "全剧_正式.mp4")
+    return {"ok": True, "eps": rows, "main_total": len(main),
+            "preview_ready": sum(1 for r in main if r["preview"]),
+            "final_ready": sum(1 for r in main if r["final"]),
+            "missing_preview": [r["ep"] for r in main if not r["preview"]],
+            "missing_final": [r["ep"] for r in main if not r["final"]],
+            "film_preview": media_url(p, os.path.join("产出", "成片", "全剧_预览.mp4")) if os.path.exists(ap) else "",
+            "film_final": media_url(p, os.path.join("产出", "成片", "全剧_正式.mp4")) if os.path.exists(af) else "",
+            "film_preview_sec": round(dur(ap), 1) if os.path.exists(ap) else 0,
+            "film_final_sec": round(dur(af), 1) if os.path.exists(af) else 0,
+            "film_preview_meta": _stitch_meta(out, "全剧_预览"),
+            "film_final_meta": _stitch_meta(out, "全剧_正式")}
+
+
+STITCH_LOCK = threading.Lock()
+STITCH_BUSY = {}
+
+
 class H(BaseHTTPRequestHandler):
     def log_message(self, *a):
         pass
@@ -1069,6 +1122,13 @@ class H(BaseHTTPRequestHandler):
                 rj = running_job(pp or None)
                 return self.send_json({"jobs": rows[:60], "running": job_public(rj) if rj else None,
                                        "queued": len(queued_jobs(pp or None))})
+        if u.path == "/api/stitch":
+            pp = q.get("p", [""])[0]
+            if not pp:
+                return self.send_json({"ok": False, "error": "缺少项目"}, 400)
+            d = stitch_state(pp)
+            d["busy"] = {k: v for k, v in STITCH_BUSY.items() if v}
+            return self.send_json(d)
         if u.path == "/api/qc":
             ep = q.get("ep", ["E01"])[0]
             fp = os.path.join(pdir(p), "产出", "质检", f"{ep}.json")
@@ -1125,7 +1185,116 @@ class H(BaseHTTPRequestHandler):
                              "version": "", "versions": 0, "sha1": "", "has_image": False,
                              "used": len(rdx.get(nm, []))})
                 sidx[nm] = len(rows) - 1
+            # 群演卡也要在资产库里可见：没有定妆图，但能看、能改、能看到用了多少镜
+            import refcheck as R
+            gcards = (R.gc_load(p).get("cards") or {})
+            if gcards:
+                gused = {}
+                for _e, _s in R.all_shots(p):
+                    blob = ((_s.get("frame") or "") + (_s.get("motion") or "") + "、"
+                            + "、".join(str(x) for x in (_s.get("refs") or [])))
+                    for _nm, _c in gcards.items():
+                        keys = [_nm] + [str(a) for a in (_c.get("aliases") or [])]
+                        if any(k and k in blob for k in keys):
+                            gused[_nm] = gused.get(_nm, 0) + 1
+                for _nm, _c in gcards.items():
+                    rows.append({"kind": "群演", "name": _nm, "url": "", "version": "文字卡",
+                                 "versions": 0, "sha1": "", "has_image": False, "is_card": True,
+                                 "used": gused.get(_nm, 0),
+                                 "desc": " / ".join(x for x in (_c.get("look"), _c.get("note"),
+                                                                ("%s 人" % _c["count"]) if _c.get("count") else "")
+                                                    if x),
+                                 "card": _c})
             return self.send_json({"assets": rows, "index": sidx})
+        if u.path == "/api/refs_audit":
+            # 分镜资产解析校验：全剧或单集跑一遍，产出「解析不到的名字 + 出现镜数」
+            import refcheck as R
+            if not p:
+                return self.send_json({"error": "缺少 p"}, 400)
+            ep = norm_ep(q.get("ep", [""])[0]) if q.get("ep", [""])[0] else ""
+            eps = [ep] if ep else None
+            try:
+                rep = R.audit(p, eps=eps, write=not ep)   # 单集只看不落盘，免得冲掉全剧报告
+            except Exception as e:
+                return self.send_json({"error": "校验失败：" + str(e)}, 500)
+            rep["md"] = R.audit_md(rep)
+            rep["md_url"] = media_url(p, os.path.join("状态", "refs校验.md")) if os.path.exists(
+                os.path.join(pdir(p), "状态", "refs校验.md")) else ""
+            return self.send_json(rep)
+        if u.path == "/api/groupcast":
+            # 群演卡列表 + 每张卡实际被多少镜用到
+            import refcheck as R
+            if not p:
+                return self.send_json({"error": "缺少 p"}, 400)
+            d = R.gc_load(p)
+            used = {}
+            for ep_, s in R.all_shots(p):
+                blob = (s.get("frame") or "") + (s.get("motion") or "") + "、" + "、".join(
+                    str(x) for x in (s.get("refs") or []))
+                for nm, c in (d.get("cards") or {}).items():
+                    keys = [nm] + [str(a) for a in (c.get("aliases") or [])]
+                    if any(k and k in blob for k in keys):
+                        used[nm] = used.get(nm, 0) + 1
+            rows = []
+            for nm, c in (d.get("cards") or {}).items():
+                rows.append(dict(c, name=nm, used=used.get(nm, 0)))
+            rows.sort(key=lambda r: -r["used"])
+            return self.send_json({"cards": rows})
+        if u.path == "/api/stages":
+            # 阶段表：一段一套造型 + 覆盖检查（哪个角色哪一段没造型）
+            import assets as A
+            import refcheck as R
+            if not p:
+                return self.send_json({"error": "缺少 p"}, 400)
+            st = A.load_stages(p)
+            idx = A.load_index(p)
+            people = dict(idx.get("人物") or {})
+            looks = {}
+            for who, e in people.items():
+                ls = [l.get("id") for l in (e.get("looks") or [])
+                      if l.get("file") != e.get("default")]
+                if ls:
+                    looks[who] = ls
+            eps_all = ["E%02d" % i for i in range(1, 41)]
+            rows = R.all_shots(p)
+            warn = []
+            for s in st.get("stages") or []:
+                seg = [x for x in eps_all if A.ep_hit(s.get("eps"), x)]
+                need = {}
+                for ep, shot in rows:
+                    if ep not in seg:
+                        continue
+                    for who in shot.get("refs") or []:
+                        who = str(who).strip()
+                        if who in people:
+                            need[who] = need.get(who, 0) + 1
+                cast = st.get("cast") or {}
+                for who, n in sorted(need.items(), key=lambda x: -x[1]):
+                    if (cast.get(who) or {}).get(s.get("id")):
+                        continue
+                    e = people.get(who) or {}
+                    # 只有「比整段更窄」的 eps 才真的能盖住某一集，和 pick_look 一个口径；
+                    # 宽区间（如沈照夜暗卫 E01-E26 横跨全剧）不算兜住，否则会漏报
+                    seg_n = A._span(s.get("eps"))
+                    covered = any(l.get("eps") and A._span(l["eps"]) < seg_n
+                                  and any(A.ep_hit(l["eps"], x) for x in seg)
+                                  for l in (e.get("looks") or []))
+                    if s.get("mixed") and not covered:
+                        continue      # 预告/混剪段本来就该逐镜指定，不算缺口
+                    warn.append({"stage": s.get("id"), "stage_name": s.get("name"), "who": who,
+                                 "shots": n, "covered_by_eps": covered,
+                                 "why": "这段没指定造型" + ("（有 eps 例外兜着）" if covered
+                                                            else "，会退回默认图")})
+            return self.send_json({"stages": st, "looks": looks, "warn": warn,
+                                   "people": list(people)})
+        if u.path == "/api/preflight":
+            # 生成前校验（只读）：单集或单镜，前端点「出图」前先问一遍
+            import refcheck as R
+            if not p:
+                return self.send_json({"error": "缺少 p"}, 400)
+            ep = norm_ep(q.get("ep", [""])[0]) if q.get("ep", [""])[0] else ""
+            shot = q.get("shot", [""])[0] or None
+            return self.send_json(R.preflight(p, ep or None, only=[shot] if shot else None))
         if u.path == "/api/comfy":
             if not p:
                 return self.send_json({"error": "缺少 p"}, 400)
@@ -1572,7 +1741,8 @@ class H(BaseHTTPRequestHandler):
                 return self.send_json({"error": "没有这个镜头"}, 404)
             s0 = d["shots"][idx]
             allowed = {"refs", "frame", "motion", "motion_en", "line", "len", "vo", "sound", "music",
-                       "looks", "plan", "frame_prompt_override", "h3_prompt_override"}
+                       "looks", "plan", "frame_prompt_override", "h3_prompt_override", "cast"}
+            ref_warn = []
             bad = [k for k in patch if k not in allowed]
             if bad:
                 return self.send_json({"error": "不支持改这些字段：" + ", ".join(bad)}, 400)
@@ -1595,12 +1765,11 @@ class H(BaseHTTPRequestHandler):
                     if v < 5 or v > 192 or v % 17 != 5:
                         return self.send_json({"error": "len 必须落在 17k+5 且 5–192，例如 124/141/158/175/192"}, 400)
                 if k == "refs":
+                    # 保存不拦（编辑分镜时先写名字后建资产是常态），只回报哪些解析不到；
+                    # 真正的拦截在生成前 preflight。群演卡命中的名字不算错。
                     v = [str(x).strip() for x in (v or []) if str(x).strip()]
-                    miss = [x for x in v if not any(
-                        glob.glob(os.path.join(pdir(p), "资产", sub, x + "*.png"))
-                        for sub in ("人物", "场景", "道具"))]
-                    if miss:
-                        return self.send_json({"error": "这些资产在 资产/ 里找不到：" + "、".join(miss)}, 400)
+                    import refcheck as R
+                    ref_warn = [x for x in v if R.resolve_ref(p, x, ep, s0)[0] in (None, "look_missing")]
                 if k == "vo":
                     v = bool(v)
                 if k == "looks":
@@ -1619,11 +1788,21 @@ class H(BaseHTTPRequestHandler):
             if not os.path.exists(bak):
                 shutil.copyfile(fp, bak)
             json.dump(d, open(fp, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-            return self.send_json({"ok": True, "shot": s0, "backup": os.path.basename(bak)})
+            return self.send_json({"ok": True, "shot": s0, "backup": os.path.basename(bak),
+                                   "refs_warn": ref_warn})
         if u.path == "/api/frame":
             p, ep, shot = body.get("p"), body.get("ep"), body.get("shot")
             if not (p and ep and shot):
                 return self.send_json({"error": "缺少 p / ep / shot"}, 400)
+            # lint 前移：refs 解析不到就不许排图，否则出了也是错的
+            import refcheck as R
+            m = re.match(r"^EP0*(\d+)$", str(ep), re.I)
+            epn = "E%02d" % int(m.group(1)) if m else str(ep)
+            pf = R.preflight(p, epn, only=[shot])
+            if not pf["ok"] and not body.get("force"):
+                return self.send_json({"ok": False, "preflight": pf,
+                                       "error": "这一镜有 %d 处资产解析不了，先修再出图"
+                                                % len(pf["blocks"])}, 409)
             rec, err = frame_submit(p, ep, shot, body.get("prompt"), body.get("seed") or 0,
                                     bool(body.get("auto")))
             if err:
@@ -1670,6 +1849,41 @@ class H(BaseHTTPRequestHandler):
                                    "backup": os.path.relpath(bak, pdir(p)) if bak else "",
                                    "prefix": lock_prefix(p),
                                    "lock": lock_of(p)})
+        if u.path == "/api/stages":
+            import assets as A
+            p = body.get("p")
+            if not p:
+                return self.send_json({"ok": False, "error": "缺少 p"}, 400)
+            st = A.load_stages(p)
+            if isinstance(body.get("cast"), dict):
+                clean = {}
+                for who, m in body["cast"].items():
+                    who = str(who or "").strip()
+                    if not who or not isinstance(m, dict):
+                        continue
+                    mm = {str(k): str(v).strip() for k, v in m.items() if str(v or "").strip()}
+                    if mm:
+                        clean[who] = mm
+                st["cast"] = clean
+            if isinstance(body.get("stages"), list) and body["stages"]:
+                st["stages"] = body["stages"]
+            A.save_stages(p, st)
+            return self.send_json({"ok": True, "stages": st})
+        if u.path == "/api/groupcast":
+            import refcheck as R
+            p = body.get("p")
+            if not p:
+                return self.send_json({"ok": False, "error": "缺少 p"}, 400)
+            if body.get("del"):
+                R.gc_delete(p, body.get("name"))
+                return self.send_json({"ok": True, "deleted": body.get("name")})
+            try:
+                c = R.gc_upsert(p, body.get("name"), look=body.get("look"), face=body.get("face"),
+                                note=body.get("note"), count=body.get("count"),
+                                eps=body.get("eps"), aliases=body.get("aliases"))
+            except Exception as e:
+                return self.send_json({"ok": False, "error": str(e)}, 400)
+            return self.send_json({"ok": True, "card": dict(c, name=body.get("name"))})
         if u.path == "/api/assets":
             import asset_gen as AG
             p = body.get("p")
@@ -1862,6 +2076,59 @@ class H(BaseHTTPRequestHandler):
             if err:
                 return self.send_json({"ok": False, "error": err}, 400)
             return self.send_json({"ok": True, "count": n, "moved_to": dest})
+        # ---- 拼合：分集 / 全剧。纯 ffmpeg，不走 GPU 队列，独立线程跑 ----
+        if op in ("stitch_preview", "stitch_final"):
+            if not p:
+                return self.send_json({"error": "缺少项目"}, 400)
+            tier_cn = "预览" if op == "stitch_preview" else "正式"
+            scope = "ALL" if (ep in (None, "", "ALL")) else ep
+            key = "%s|%s" % (p, tier_cn)
+            with STITCH_LOCK:
+                if STITCH_BUSY.get(key):
+                    return self.send_json({"ok": False, "error": "%s拼合已经在跑，等它结束再点" % tier_cn}, 409)
+                if scope == "ALL":
+                    st = stitch_state(p)
+                    miss = st["missing_preview"] if tier_cn == "预览" else st["missing_final"]
+                    if miss and not force:
+                        return self.send_json({"ok": False, "missing": miss,
+                                               "error": "还有 %d 集没有%s成片，先把这些集拼出来：%s"
+                                                        % (len(miss), tier_cn, "、".join(miss[:8]))}, 400)
+                else:
+                    src = os.path.join(pdir(p), "产出", "预览" if tier_cn == "预览" else "正式", scope)
+                    if not os.path.isdir(src) or not glob.glob(os.path.join(src, "*.mp4")):
+                        return self.send_json({"ok": False,
+                                               "error": "%s 还没有%s逐镜视频，先出片再拼" % (scope, tier_cn)}, 400)
+                STITCH_BUSY[key] = scope
+            cmd = worker_cmd(p, op, scope, None, force)
+
+            def _go(cmd=cmd, key=key):
+                try:
+                    subprocess.run(cmd, cwd=HERE,
+                                   creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0))
+                except Exception:
+                    pass
+                finally:
+                    with STITCH_LOCK:
+                        STITCH_BUSY.pop(key, None)
+
+            threading.Thread(target=_go, daemon=True).start()
+            return self.send_json({"ok": True, "async": True, "scope": scope, "tier": tier_cn})
+        # ---- lint 前移：要跑首帧的作业，先把 refs 解析一遍再排队 ----
+        FRAME_OPS = {"preview", "final", "episode", "episode_final", "frames_all", "render_all",
+                     "direct_preview", "direct_final", "direct_all_preview", "direct_all_final"}
+        if op in FRAME_OPS and p and not force:
+            import refcheck as R
+            m = re.match(r"^EP0*(\d+)$", str(ep or ""), re.I)
+            epn = ("E%02d" % int(m.group(1))) if m else (None if str(ep or "").upper() in ("", "ALL") else ep)
+            pf = R.preflight(p, epn, only=[shot] if shot else None)
+            if not pf["ok"]:
+                bad = pf["blocks"]
+                return self.send_json({"ok": False, "preflight": pf,
+                                       "error": "%d 处资产解析不了（%d 镜），先修再排：%s"
+                                                % (len(bad), len({(b["ep"], b["shot"]) for b in bad}),
+                                                   "；".join("%s/%s %s" % (b["ep"], b["shot"], b["name"])
+                                                            for b in bad[:5]))
+                                                + ("…可勾“强制”跳过" if len(bad) > 5 else "；也可勾“强制”跳过")}, 409)
         with JLOCK:
             if op == "stop":
                 n = 0

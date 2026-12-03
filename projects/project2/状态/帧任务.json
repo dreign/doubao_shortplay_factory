@@ -1,0 +1,470 @@
+[
+ {
+  "id": "1202232357-1",
+  "p": "project2",
+  "ep": "E01",
+  "shot": "EP001_S01",
+  "state": "failed",
+  "prompt": "9:16 vertical extreme close-up, 85mm lens at chest height, slightly low angle, shallow depth of field. Foreground fills with a dense blurred crowd of grey and brown commoner robes, only their legs and hems legible. Through a narrow gap between two bodies, a bare right hand pushes in from frame right, fingertips pinching a small square folded paper of yellowed bamboo stock, the paper still half an inch from a faded indigo cotton robe front. The robe is washed-out indigo, sleeve edge frayed, white inner collar just visible. The hand is thin with long clean fingers and a faint callus on the thumb side. Behind the wrist, a cuff of darker cloth shows a barely legible pressed floral pattern. Cold grey-green pre-dawn light rakes in from frame left, pooling on the wet flagstone ground where faint standing water reflects the sky. Realistic cinematic keyframe, fine film grain, muted desaturated palette, no face, no text, no watermark.",
+  "refs": [
+   "陈知白",
+   "夹带纸条",
+   "贡院门口"
+  ],
+  "files": [
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project2\\资产\\人物\\陈知白_青衫书生.png"
+  ],
+  "roles": [
+   "陈知白（人物）"
+  ],
+  "seed": 491288639,
+  "auto": false,
+  "at": "2026-12-02 23:23:57",
+  "last": "已提交 ComfyUI，prompt_id=21a962ad-297f-4b6d-9bfe-fbf3d92e8fc2",
+  "started": "2026-12-02 23:23:57",
+  "note": "进程已退出，超时残留，自动关闭"
+ },
+ {
+  "id": "1203115139-2",
+  "p": "project2",
+  "ep": "E30",
+  "shot": "EP030_S10",
+  "state": "done",
+  "prompt": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 远处传来马蹄声，是侍卫找来了。",
+  "refs": [
+   "陈知白",
+   "沈照夜",
+   "城外乱坟（陈父坟）"
+  ],
+  "files": [
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project2\\资产\\人物\\陈知白_青衫书生.png",
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project2\\资产\\人物\\沈照夜_素衣医女.png"
+  ],
+  "roles": [
+   "陈知白（人物）",
+   "沈照夜（人物）"
+  ],
+  "seed": 141412489,
+  "auto": false,
+  "at": "2026-12-03 11:51:39",
+  "last": "已提交 ComfyUI，prompt_id=24f09842-6ad5-4773-9c2b-275228df862a",
+  "started": "2026-12-03 11:51:39",
+  "sec": 21.3,
+  "finished": "2026-12-03 11:52:00",
+  "file": "镜头/首帧/候选/首帧_EP030_S10_20261203_115139.png",
+  "url": "/media?p=project2&f=%E9%95%9C%E5%A4%B4/%E9%A6%96%E5%B8%A7/%E5%80%99%E9%80%89/%E9%A6%96%E5%B8%A7_EP030_S10_20261203_115139.png",
+  "bytes": 1557907
+ },
+ {
+  "id": "1203194013-3",
+  "p": "project2",
+  "ep": "E01",
+  "shot": "EP001_S05",
+  "state": "done",
+  "prompt": "9:16 vertical close-up, 50mm lens at eye level, slight high angle looking down at a notice board. A red paper list pasted on a wooden lattice fence fills the frame, its top line of black brush characters struck through by one thick wet ink bar running from left edge to right edge, the ink still glossy. Below the list, the blurred backs of two scholars' heads and shoulders occupy the lower third, one of them reaching a hand up toward the bar. Vermilion wall and grey tiles behind. Cold morning light from frame left, the wet ink catching a thin specular line. Realistic cinematic keyframe, fine grain, muted reds, no legible characters, no watermark.",
+  "refs": [
+   "贡院门口",
+   "红榜"
+  ],
+  "files": [
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project2\\资产\\场景\\贡院门口.png",
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project2\\资产\\道具\\红榜.png"
+  ],
+  "roles": [
+   "贡院门口（场景）",
+   "红榜（道具）"
+  ],
+  "seed": 268867722,
+  "auto": false,
+  "at": "2026-12-03 19:40:13",
+  "last": "已提交 ComfyUI，prompt_id=d31eea97-33d8-4e22-8098-aef8850a8282",
+  "started": "2026-12-03 19:40:14",
+  "sec": 24.2,
+  "finished": "2026-12-03 19:40:38",
+  "file": "镜头/首帧/候选/首帧_EP001_S05_20261203_194014.png",
+  "url": "/media?p=project2&f=%E9%95%9C%E5%A4%B4/%E9%A6%96%E5%B8%A7/%E5%80%99%E9%80%89/%E9%A6%96%E5%B8%A7_EP001_S05_20261203_194014.png",
+  "bytes": 1541920
+ },
+ {
+  "id": "1203194542-4",
+  "p": "project2",
+  "ep": "E31",
+  "shot": "EP031_S01",
+  "state": "done",
+  "prompt": "特写，135mm 长焦，平视正对。砖墙上帖一张红色榜单占满画面，大字标题：科考榜单，榜单排列很多姓名，最上一行墨字写得最大：会元，陈知白；陈知白三个字用毛笔划了一道横线。",
+  "refs": [
+   "贡院门口",
+   "红榜"
+  ],
+  "files": [
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project2\\资产\\场景\\贡院门口.png",
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project2\\资产\\道具\\红榜.png"
+  ],
+  "roles": [
+   "贡院门口（场景）",
+   "红榜（道具）"
+  ],
+  "seed": 110623292,
+  "auto": false,
+  "at": "2026-12-03 19:45:42",
+  "last": "已提交 ComfyUI，prompt_id=5140ff96-1453-4811-b0e6-50d57eb86c4d",
+  "started": "2026-12-03 19:45:42",
+  "sec": 27.2,
+  "finished": "2026-12-03 19:46:09",
+  "file": "镜头/首帧/候选/首帧_EP031_S01_20261203_194542.png",
+  "url": "/media?p=project2&f=%E9%95%9C%E5%A4%B4/%E9%A6%96%E5%B8%A7/%E5%80%99%E9%80%89/%E9%A6%96%E5%B8%A7_EP031_S01_20261203_194542.png",
+  "bytes": 2029626
+ },
+ {
+  "id": "1203204502-5",
+  "p": "project2",
+  "ep": "E31",
+  "shot": "EP031_S08",
+  "state": "done",
+  "prompt": "近景，100mm 长焦，平视，浅景深。画框只收陈知白胸口以上，下缘切在衣襟的盘扣处。他下巴微抬、脖颈拉直，喉结正中的凹处挨着一柄剑的剑尖、皮肤陷下去一个小坑、坑边渗出一颗鲜红的血珠、将落未落；剑身从画面右上方斜插进来、反着一线冷光；他眼睛平视前方、嘴角带一点笑、肩膀反而往前倾。画面右缘只露出一截绯色官袖与握剑的腕子，不出现第二张脸。背景是二堂的屏风与烛影，虚化。烛光从左下方向上打，脸一半沉在暗里。",
+  "refs": [
+   "陈知白",
+   "长剑",
+   "县衙二堂"
+  ],
+  "files": [
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project2\\资产\\人物\\陈知白_青衫书生.png",
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project2\\资产\\场景\\县衙二堂.png",
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project2\\资产\\道具\\长剑.png"
+  ],
+  "roles": [
+   "陈知白（人物）",
+   "县衙二堂（场景）",
+   "长剑（道具）"
+  ],
+  "seed": 657550578,
+  "auto": false,
+  "at": "2026-12-03 20:45:02",
+  "last": "已提交 ComfyUI，prompt_id=97920e2e-97fe-41b8-b99b-e071884b39b7",
+  "started": "2026-12-03 20:45:02",
+  "sec": 37.7,
+  "finished": "2026-12-03 20:47:55",
+  "file": "镜头/首帧/候选/首帧_EP031_S08_20261203_204502.png",
+  "url": "/media?p=project2&f=%E9%95%9C%E5%A4%B4/%E9%A6%96%E5%B8%A7/%E5%80%99%E9%80%89/%E9%A6%96%E5%B8%A7_EP031_S08_20261203_204502.png",
+  "bytes": 1293942
+ },
+ {
+  "id": "1203204854-6",
+  "p": "project2",
+  "ep": "E31",
+  "shot": "EP031_S04",
+  "state": "done",
+  "prompt": "中近景，85mm，平视略俯。周德海伏在画面中央的地砖上，额头抵着砖缝，青袍下摆铺开一大片、背脊弓成一道弧；乌纱帽歪在右手边，帽翅翘着。背景是公案的一条腿与朱漆栏杆，虚化。堂内天光从左侧高窗斜落，照在他后颈与那片青袍上，其余压在暗里。",
+  "refs": [
+   "周德海",
+   "县衙前堂"
+  ],
+  "files": [
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project2\\资产\\人物\\周德海_青袍县令.png",
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project2\\资产\\场景\\县衙前堂.png"
+  ],
+  "roles": [
+   "周德海（人物）",
+   "县衙前堂（场景）"
+  ],
+  "seed": 206360411,
+  "auto": false,
+  "at": "2026-12-03 20:48:54",
+  "last": "已提交 ComfyUI，prompt_id=713caade-100e-4a3b-adb0-fb0ed7e32d93",
+  "started": "2026-12-03 20:48:54",
+  "sec": 27.4,
+  "finished": "2026-12-03 20:53:17",
+  "file": "镜头/首帧/候选/首帧_EP031_S04_20261203_204854.png",
+  "url": "/media?p=project2&f=%E9%95%9C%E5%A4%B4/%E9%A6%96%E5%B8%A7/%E5%80%99%E9%80%89/%E9%A6%96%E5%B8%A7_EP031_S04_20261203_204854.png",
+  "bytes": 1331710
+ },
+ {
+  "id": "1203210618-7",
+  "p": "project2",
+  "ep": "E31",
+  "shot": "EP031_S04",
+  "state": "done",
+  "prompt": "中近景，85mm，平视略俯。周德海伏在画面中央的地砖上，额头抵着砖缝，青袍下摆铺开一大片、背脊弓成一道弧；乌纱帽歪在右手边，帽翅翘着。背景是公案的一条腿与朱漆栏杆，虚化。堂内天光从左侧高窗斜落，照在他后颈与那片青袍上，其余压在暗里。",
+  "refs": [
+   "周德海",
+   "县衙前堂"
+  ],
+  "files": [
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project2\\资产\\人物\\周德海_青袍县令.png",
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project2\\资产\\场景\\县衙前堂.png"
+  ],
+  "roles": [
+   "周德海（人物）",
+   "县衙前堂（场景）"
+  ],
+  "seed": 102594363,
+  "auto": false,
+  "at": "2026-12-03 21:06:18",
+  "last": "已提交 ComfyUI，prompt_id=12befb90-4ad0-46f5-9a76-05a289dc328d",
+  "started": "2026-12-03 21:06:18",
+  "sec": 12.3,
+  "finished": "2026-12-03 21:06:30",
+  "file": "镜头/首帧/候选/首帧_EP031_S04_20261203_210618.png",
+  "url": "/media?p=project2&f=%E9%95%9C%E5%A4%B4/%E9%A6%96%E5%B8%A7/%E5%80%99%E9%80%89/%E9%A6%96%E5%B8%A7_EP031_S04_20261203_210618.png",
+  "bytes": 1308884
+ },
+ {
+  "id": "1203210632-8",
+  "p": "project2",
+  "ep": "E31",
+  "shot": "EP031_S08",
+  "state": "done",
+  "prompt": "近景，100mm 长焦，平视，浅景深。画框只收陈知白胸口以上，下缘切在衣襟的盘扣处。他下巴微抬、脖颈拉直，喉结正中的凹处挨着一柄剑的剑尖、皮肤陷下去一个小坑、坑边渗出一颗鲜红的血珠、将落未落；剑身从画面右上方斜插进来、反着一线冷光；他眼睛平视前方、嘴角带一点笑、肩膀反而往前倾。画面右缘只露出一截绯色官袖与握剑的腕子，不出现第二张脸。背景是二堂的屏风与烛影，虚化。烛光从左下方向上打，脸一半沉在暗里。",
+  "refs": [
+   "陈知白",
+   "长剑",
+   "县衙二堂"
+  ],
+  "files": [
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project2\\资产\\人物\\陈知白_青衫书生.png",
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project2\\资产\\场景\\县衙二堂.png",
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project2\\资产\\道具\\长剑.png"
+  ],
+  "roles": [
+   "陈知白（人物）",
+   "县衙二堂（场景）",
+   "长剑（道具）"
+  ],
+  "seed": 374798234,
+  "auto": false,
+  "at": "2026-12-03 21:06:32",
+  "last": "已提交 ComfyUI，prompt_id=a425c0c0-503d-41a2-8cf2-3a7391a71d9b",
+  "started": "2026-12-03 21:06:32",
+  "sec": 30.3,
+  "finished": "2026-12-03 21:07:03",
+  "file": "镜头/首帧/候选/首帧_EP031_S08_20261203_210632.png",
+  "url": "/media?p=project2&f=%E9%95%9C%E5%A4%B4/%E9%A6%96%E5%B8%A7/%E5%80%99%E9%80%89/%E9%A6%96%E5%B8%A7_EP031_S08_20261203_210632.png",
+  "bytes": 1387930
+ },
+ {
+  "id": "1203210750-9",
+  "p": "project2",
+  "ep": "E31",
+  "shot": "EP031_S08",
+  "state": "done",
+  "prompt": "近景，100mm 长焦，平视，浅景深。画框只收陈知白胸口以上，下缘切在衣襟的盘扣处。他下巴微抬、脖颈拉直，喉结正中的凹处挨着一柄剑的剑尖、皮肤陷下去一个小坑、坑边渗出一颗鲜红的血珠、将落未落；剑身从画面右上方斜插进来、反着一线冷光；他眼睛平视前方、嘴角带一点笑、肩膀反而往前倾。画面右缘只露出一截绯色官袖与握剑的腕子，不出现第二张脸。背景是二堂的屏风与烛影，虚化。烛光从左下方向上打，脸一半沉在暗里。",
+  "refs": [
+   "陈知白",
+   "长剑",
+   "县衙二堂"
+  ],
+  "files": [
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project2\\资产\\人物\\陈知白_青衫书生.png",
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project2\\资产\\场景\\县衙二堂.png",
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project2\\资产\\道具\\长剑.png"
+  ],
+  "roles": [
+   "陈知白（人物）",
+   "县衙二堂（场景）",
+   "长剑（道具）"
+  ],
+  "seed": 279823422,
+  "auto": false,
+  "at": "2026-12-03 21:07:50",
+  "last": "已提交 ComfyUI，prompt_id=72cc4e8a-9d69-4f94-b424-62e5f608fbef",
+  "started": "2026-12-03 21:07:50",
+  "sec": 15.9,
+  "finished": "2026-12-03 21:08:06",
+  "file": "镜头/首帧/候选/首帧_EP031_S08_20261203_210750.png",
+  "url": "/media?p=project2&f=%E9%95%9C%E5%A4%B4/%E9%A6%96%E5%B8%A7/%E5%80%99%E9%80%89/%E9%A6%96%E5%B8%A7_EP031_S08_20261203_210750.png",
+  "bytes": 1390552
+ },
+ {
+  "id": "1203210938-10",
+  "p": "project2",
+  "ep": "E31",
+  "shot": "EP031_S08",
+  "state": "done",
+  "prompt": "近景，100mm 长焦，平视，浅景深。画框只收陈知白胸口以上，下缘切在衣襟的盘扣处。他下巴微抬、脖颈拉直，喉结正中的凹处挨着一柄剑的剑尖、皮肤陷下去一个小坑、坑边渗出一颗鲜红的血珠、将落未落；剑身从画面右上方斜插进来、反着一线冷光；他眼睛平视前方、嘴角带一点笑、肩膀反而往前倾。画面右缘只露出一截绯色官袖与握剑的腕子，不出现第二张脸。背景是二堂的屏风与烛影，虚化。烛光从左下方向上打，脸一半沉在暗里。",
+  "refs": [
+   "陈知白",
+   "长剑",
+   "县衙二堂"
+  ],
+  "files": [
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project2\\资产\\人物\\陈知白_青衫书生.png",
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project2\\资产\\场景\\县衙二堂.png",
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project2\\资产\\道具\\长剑.png"
+  ],
+  "roles": [
+   "陈知白（人物）",
+   "县衙二堂（场景）",
+   "长剑（道具）"
+  ],
+  "seed": 771698934,
+  "auto": false,
+  "at": "2026-12-03 21:09:38",
+  "last": "已提交 ComfyUI，prompt_id=1b48ca99-f13f-4bf8-b328-a10067ad2d3f",
+  "started": "2026-12-03 21:09:38",
+  "sec": 17.1,
+  "finished": "2026-12-03 21:09:55",
+  "file": "镜头/首帧/候选/首帧_EP031_S08_20261203_210938.png",
+  "url": "/media?p=project2&f=%E9%95%9C%E5%A4%B4/%E9%A6%96%E5%B8%A7/%E5%80%99%E9%80%89/%E9%A6%96%E5%B8%A7_EP031_S08_20261203_210938.png",
+  "bytes": 1374922
+ },
+ {
+  "id": "1203211201-11",
+  "p": "project2",
+  "ep": "E31",
+  "shot": "EP031_S11",
+  "state": "done",
+  "prompt": "中景，50mm，平视，浅景深。陈知白跪在画面中央偏左的新土前，背对镜头略侧，脊背挺直、双手按在膝上；头上不戴乌纱帽、不戴展角帽，头发束在顶、用一支素银簪绾住；他身上那件袍子从肩到胸口已经是明黄、胸前与两肩绣着清晰的金线五爪龙纹、龙鳞有立体绣线的高光，腰以下还是深青的蟒纹，两种颜色在腰线处硬接、接缝看得清。背景是翻起的黄土与一块歪斜的木牌，虚化。夕阳从正前方低角度压过来，人和土坡的轮廓都烧着橙红。",
+  "refs": [
+   "陈知白",
+   "乱葬岗土坑",
+   "钦差服（玄色蟒袍）",
+   "明黄龙袍"
+  ],
+  "files": [
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project2\\资产\\人物\\陈知白_青衫书生.png",
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project2\\资产\\场景\\乱葬岗土坑.png"
+  ],
+  "roles": [
+   "陈知白（人物）",
+   "乱葬岗土坑（场景）"
+  ],
+  "seed": 489464187,
+  "auto": false,
+  "at": "2026-12-03 21:12:01",
+  "last": "已提交 ComfyUI，prompt_id=92f7ab94-7b46-4464-bd78-39d37f35378f",
+  "started": "2026-12-03 21:12:01",
+  "sec": 21.3,
+  "finished": "2026-12-03 21:12:22",
+  "file": "镜头/首帧/候选/首帧_EP031_S11_20261203_211201.png",
+  "url": "/media?p=project2&f=%E9%95%9C%E5%A4%B4/%E9%A6%96%E5%B8%A7/%E5%80%99%E9%80%89/%E9%A6%96%E5%B8%A7_EP031_S11_20261203_211201.png",
+  "bytes": 1526829
+ },
+ {
+  "id": "1203211254-12",
+  "p": "project2",
+  "ep": "E31",
+  "shot": "EP031_S11",
+  "state": "done",
+  "prompt": "近景，100mm 长焦，平视，浅景深。画框只收陈知白胸口以上，下缘切在衣襟的盘扣处。他下巴微抬、脖颈拉直，喉结正中的凹处挨着一柄剑的剑尖、皮肤陷下去一个小坑、坑边渗出一颗鲜红的血珠、将落未落；剑身从画面右上方斜插进来、反着一线冷光；他眼睛平视前方、嘴角带一点笑、肩膀反而往前倾。画面右缘只露出一截绯色官袖与握剑的腕子，不出现第二张脸。背景是二堂的屏风与烛影，虚化。烛光从左下方向上打，脸一半沉在暗里。",
+  "refs": [
+   "陈知白",
+   "乱葬岗土坑",
+   "钦差服（玄色蟒袍）",
+   "明黄龙袍"
+  ],
+  "files": [
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project2\\资产\\人物\\陈知白_青衫书生.png",
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project2\\资产\\场景\\乱葬岗土坑.png"
+  ],
+  "roles": [
+   "陈知白（人物）",
+   "乱葬岗土坑（场景）"
+  ],
+  "seed": 851881976,
+  "auto": false,
+  "at": "2026-12-03 21:12:54",
+  "last": "已提交 ComfyUI，prompt_id=aab3cf78-1d38-4e95-a18f-57744c3e85c3",
+  "started": "2026-12-03 21:12:54",
+  "sec": 21.3,
+  "finished": "2026-12-03 21:13:15",
+  "file": "镜头/首帧/候选/首帧_EP031_S11_20261203_211254.png",
+  "url": "/media?p=project2&f=%E9%95%9C%E5%A4%B4/%E9%A6%96%E5%B8%A7/%E5%80%99%E9%80%89/%E9%A6%96%E5%B8%A7_EP031_S11_20261203_211254.png",
+  "bytes": 1307228
+ },
+ {
+  "id": "1203211836-13",
+  "p": "project2",
+  "ep": "E31",
+  "shot": "EP031_S08",
+  "state": "done",
+  "prompt": "近景，100mm 长焦，平视，浅景深。画框只收陈知白胸口以上，下缘切在衣襟的盘扣处。他下巴微抬、脖颈拉直，喉结正中的凹处挨着一柄剑的剑尖、皮肤陷下去一个小坑、坑边渗出一颗鲜红的血珠、将落未落；剑身从画面右上方斜插进来、反着一线冷光；他眼睛平视前方、嘴角带一点笑、肩膀反而往前倾。画面右缘只露出一截绯色官袖与握剑的腕子，不出现第二张脸。背景是二堂的屏风与烛影，虚化。烛光从左下方向上打，脸一半沉在暗里。",
+  "refs": [
+   "陈知白",
+   "长剑",
+   "县衙二堂"
+  ],
+  "files": [
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project2\\资产\\人物\\陈知白_青衫书生.png",
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project2\\资产\\场景\\县衙二堂.png",
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project2\\资产\\道具\\长剑.png"
+  ],
+  "roles": [
+   "陈知白（人物）",
+   "县衙二堂（场景）",
+   "长剑（道具）"
+  ],
+  "seed": 155499280,
+  "auto": false,
+  "at": "2026-12-03 21:18:36",
+  "last": "已提交 ComfyUI，prompt_id=d14b77d8-afd7-4ec9-802e-9a079142f57c",
+  "started": "2026-12-03 21:18:36",
+  "sec": 30.4,
+  "finished": "2026-12-03 21:19:06",
+  "file": "镜头/首帧/候选/首帧_EP031_S08_20261203_211836.png",
+  "url": "/media?p=project2&f=%E9%95%9C%E5%A4%B4/%E9%A6%96%E5%B8%A7/%E5%80%99%E9%80%89/%E9%A6%96%E5%B8%A7_EP031_S08_20261203_211836.png",
+  "bytes": 1414875
+ },
+ {
+  "id": "1203211956-14",
+  "p": "project2",
+  "ep": "E31",
+  "shot": "EP031_S11",
+  "state": "done",
+  "prompt": "中景，50mm，平视，浅景深。陈知白跪在画面中央偏左的新土前，背对镜头略侧，脊背挺直、双手按在膝上；头上不戴乌纱帽、不戴展角帽，头发束在顶、用一支素银簪绾住；他身上那件袍子从肩到胸口已经是明黄、胸前与两肩绣着清晰的金线五爪龙纹、龙鳞有立体绣线的高光，腰以下还是深青的蟒纹，两种颜色在腰线处硬接、接缝看得清。背景是翻起的黄土与一块歪斜的木牌，虚化。夕阳从正前方低角度压过来，人和土坡的轮廓都烧着橙红。",
+  "refs": [
+   "陈知白",
+   "乱葬岗土坑",
+   "钦差服（玄色蟒袍）",
+   "明黄龙袍"
+  ],
+  "files": [
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project2\\资产\\人物\\陈知白_青衫书生.png",
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project2\\资产\\场景\\乱葬岗土坑.png"
+  ],
+  "roles": [
+   "陈知白（人物）",
+   "乱葬岗土坑（场景）"
+  ],
+  "seed": 296459968,
+  "auto": false,
+  "at": "2026-12-03 21:19:56",
+  "last": "已提交 ComfyUI，prompt_id=20b185d0-8f9f-4e74-8a20-e47b724ba634",
+  "started": "2026-12-03 21:19:56",
+  "sec": 32.0,
+  "finished": "2026-12-03 21:22:03",
+  "file": "镜头/首帧/候选/首帧_EP031_S11_20261203_211956.png",
+  "url": "/media?p=project2&f=%E9%95%9C%E5%A4%B4/%E9%A6%96%E5%B8%A7/%E5%80%99%E9%80%89/%E9%A6%96%E5%B8%A7_EP031_S11_20261203_211956.png",
+  "bytes": 1516014
+ },
+ {
+  "id": "1203213412-15",
+  "p": "project2",
+  "ep": "E01",
+  "shot": "EP001_S03",
+  "state": "done",
+  "prompt": "9:16 vertical medium shot, 35mm lens at chest height with a slight low angle, deep perspective. A vermilion palace wall two stories high fills the upper frame, grey tile coping along its top. On wet flagstones below, a herald in dark official robe stands at frame center-left, both hands gripping the upper edge of a yellow silk scroll that is only one foot unrolled, the rest still furled around a wooden rod. Behind him two rows of black-armored guards stand at attention, spears vertical, their line receding into morning mist. In the near foreground, the blurred shoulder and black-cap silhouette of a scholar stands with his back to camera on frame right, out of focus. Cold dawn light rakes from frame left, the wall warm-toned, the men's faces cool. Realistic cinematic keyframe, fine grain, muted palette, no legible text, no watermark.",
+  "refs": [
+   "陈知白",
+   "贡院门口",
+   "圣旨（黄绫）"
+  ],
+  "files": [
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project2\\资产\\人物\\陈知白_青衫书生.png",
+   "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-26\\new-chat-2\\豆包短剧工厂\\projects\\project2\\资产\\场景\\贡院门口.png"
+  ],
+  "roles": [
+   "陈知白（人物）",
+   "贡院门口（场景）"
+  ],
+  "seed": 887384196,
+  "auto": false,
+  "at": "2026-12-03 21:34:12",
+  "last": "已提交 ComfyUI，prompt_id=004b806a-b313-4bdb-829d-f8911f50b817",
+  "started": "2026-12-03 21:34:12",
+  "sec": 27.2,
+  "finished": "2026-12-03 21:34:39",
+  "file": "镜头/首帧/候选/首帧_EP001_S03_20261203_213412.png",
+  "url": "/media?p=project2&f=%E9%95%9C%E5%A4%B4/%E9%A6%96%E5%B8%A7/%E5%80%99%E9%80%89/%E9%A6%96%E5%B8%A7_EP001_S03_20261203_213412.png",
+  "bytes": 1452726
+ }
+]

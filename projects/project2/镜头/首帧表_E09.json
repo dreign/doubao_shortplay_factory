@@ -14,22 +14,21 @@
    "refs": [
     "县衙门口"
    ],
-   "frame": "9:16 vertical, wide shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 百姓挤在衙门口，踮脚往里看，议论声嗡嗡的。",
+   "frame": "大全景，24mm，平视。县衙朱红大门前挤着三四十个百姓，肩挨着肩踮脚往里看，几个孩子被架在肩上，人群后缘排到街对面的铺面。门两侧衙役持棍站定。正午冷白日光从右上方压下，人脸一半亮一半暗，扬起的光尘浮在半空。",
    "motion": "缓拉远，带出空间关系",
    "motion_en": "Slow pull-back.",
    "line": "百姓甲：真放人了？  百姓乙：放了！一口气放了十个！  百姓丙：我听说，是个年轻的钦差，一眼就看出那纸条是假的。",
    "vo": "",
    "anchors": [
-    "百姓挤在衙门口",
-    "踮脚往里看",
-    "议论声嗡嗡的"
+    "县衙朱红大门前挤着三四十个百姓，肩挨着肩踮脚往里看，几个孩…",
+    "门两侧衙役持棍站定"
    ],
-   "handoff": "开场：百姓挤在衙门口，踮脚往里看，议论声嗡嗡的。。",
+   "handoff": "开场：县衙朱红大门前挤着三四十个百姓，肩挨着肩踮脚往里看，几个孩…。",
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
    "hook": "",
    "looks": {},
    "seed": 2026120901,
-   "plan": "P01/F01",
+   "plan": "P04/F04",
    "storyboard": false
   },
   {
@@ -41,17 +40,16 @@
     "赵文远",
     "县衙门口"
    ],
-   "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 赵文远被搀出来，阳光刺得他睁不开眼。他扑通跪下，磕头，磕得很响。",
+   "frame": "中景，35mm，略低机位，逆光。赵文远在画面中央偏右，刚被两个衙役从门里搀出来，青灰囚衣皱得不成样，眯着眼抬手挡光；身子已经往前扑跪下去，双手撑在青石上，额头抵地。背景是朱红大门和围观百姓的腿，虚化。正午强光从右上方来，在他背上炸开一片白。",
    "motion": "手持跟拍，轻微晃动",
    "motion_en": "Follow shot. Handheld drift.",
    "line": "赵文远：大人青天！大人是学生再生父母！  赵文远：学生这条命，是您从牢里捞出来的！",
    "vo": "",
    "anchors": [
-    "赵文远被搀出来",
-    "阳光刺得他睁不开眼",
-    "他扑通跪下"
+    "赵文远在画面中央偏右，刚被两个衙役从门里搀出来，青灰囚衣皱…",
+    "背景是朱红大门和围观百姓的腿，虚化"
    ],
-   "handoff": "接 S01（全景：百姓挤在衙门口，踮脚往里看，议）；本镜：赵文远被搀出来，阳光刺得他睁不开眼。他扑通跪下，磕头。",
+   "handoff": "接 EP009_S01（同一场景、同一束光，陈设位置延续）；本镜起点：赵文远在画面中央偏右，刚被两个衙役从门里搀出来，青灰囚衣皱…。",
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Zhao Wenyuan).",
    "hook": "",
    "looks": {
@@ -68,25 +66,26 @@
    "loc": "外 · 县衙外 · 日",
    "refs": [
     "陈知白",
+    "赵文远",
     "县衙门口"
    ],
-   "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白弯腰扶他，手指碰到他额上的伤。",
+   "frame": "中近景，50mm，平视，双人同框。陈知白在画面左侧，深青蟒袍，弯腰俯身，一只手正伸向赵文远的额角，指尖快要碰到那块磕红的地方；赵文远在画面右侧，跪着抬头，脸仰起来。背景是衙门口台阶与人群，虚化。正午冷白日光从右上方来，落在两人之间。",
    "motion": "固定机位，轻微呼吸感",
    "motion_en": "Static camera, no movement.",
    "line": "陈知白：起来。  陈知白：回去好好读书，明年再考。",
-   "vo": "",
+   "vo": false,
    "anchors": [
-    "陈知白弯腰扶他",
-    "手指碰到他额上的伤"
+    "陈知白在画面左侧，深青蟒袍，弯腰俯身，一只手正伸向赵文远的…",
+    "背景是衙门口台阶与人群，虚化"
    ],
-   "handoff": "接 S02（中景：赵文远被搀出来，阳光刺得他睁不）；本镜：陈知白弯腰扶他，手指碰到他额上的伤。。",
+   "handoff": "接 EP009_S02（同一场景、同一束光，陈设位置延续）；本镜起点：陈知白在画面左侧，深青蟒袍，弯腰俯身，一只手正伸向赵文远的…。",
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
    "looks": {
     "陈知白": "钦差蟒袍"
    },
    "seed": 2026120903,
-   "plan": "P01/F01",
+   "plan": "P02/F02",
    "storyboard": false
   },
   {
@@ -95,20 +94,19 @@
    "sec": "SC001",
    "loc": "外 · 县衙外 · 日",
    "refs": [
-    "陈知白",
     "赵文远",
     "县衙门口"
    ],
-   "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 赵文远抬头，满脸是泪。",
+   "frame": "近景，85mm，平视略仰。赵文远的脸占画面中央，跪姿抬头，眼睛里全是泪，泪顺着鼻梁往嘴角淌，额头正中一片磕破的红；嘴唇抖着张开。背景是虚化的衙门口人群与门框。强光从右上方压下来，泪痕闪着亮。",
    "motion": "固定机位，极缓推近",
    "motion_en": "Static camera, no movement.",
    "line": "赵文远：大人，学生这条命，往后就是您的。  陈知白：命是你自己的。  陈知白：本官只是把纸条翻了个面。",
    "vo": "",
    "anchors": [
-    "赵文远抬头",
-    "满脸是泪"
+    "赵文远的脸占画面中央，跪姿抬头，眼睛里全是泪，泪顺着鼻梁往…",
+    "背景是虚化的衙门口人群与门框"
    ],
-   "handoff": "接 S03（近景：陈知白弯腰扶他，手指碰到他额上）；本镜：赵文远抬头，满脸是泪。。",
+   "handoff": "接 EP009_S03（同一场景、同一束光，陈设位置延续）；本镜起点：赵文远的脸占画面中央，跪姿抬头，眼睛里全是泪，泪顺着鼻梁往…。",
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhao Wenyuan).",
    "hook": "",
    "looks": {
@@ -128,17 +126,16 @@
     "赵文远",
     "县衙门口"
    ],
-   "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 赵文远愣住，随即重重磕了三个头，额头磕出红印。",
+   "frame": "中景，35mm，略低机位。赵文远跪在画面中央，上身一次一次往下伏，额头磕在青石地面上，双手撑在两侧，囚衣后背绷出脊骨的形状；额前地面已有一小片灰印。背景是衙门口台阶与围观者的靴子，虚化。正午白光从右上方来，他的影子压在脚下。",
    "motion": "固定机位，轻微呼吸感",
    "motion_en": "Static camera, no movement.",
    "line": "赵文远：学生记住了。  赵文远：一张纸，能要人的命。  赵文远：一张纸，也能救人的命。",
    "vo": "",
    "anchors": [
-    "赵文远愣住",
-    "随即重重磕了三个头",
-    "额头磕出红印"
+    "赵文远跪在画面中央，上身一次一次往下伏，额头磕在青石地面上…",
+    "背景是衙门口台阶与围观者的靴子，虚化"
    ],
-   "handoff": "接 S04（特写：赵文远抬头，满脸是泪。）；本镜：赵文远愣住，随即重重磕了三个头，额头磕出红印。。",
+   "handoff": "接 EP009_S04（同一场景、同一束光，陈设位置延续）；本镜起点：赵文远跪在画面中央，上身一次一次往下伏，额头磕在青石地面上…。",
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Zhao Wenyuan).",
    "hook": "",
    "looks": {
@@ -156,15 +153,16 @@
    "refs": [
     "县衙门口"
    ],
-   "frame": "9:16 vertical, wide shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 人群里有人喊了一嗓子。",
+   "frame": "中景，35mm，平视，人群。画面里挤着七八张脸，都朝左上方看：一个挑担的汉子张大嘴在喊，右边老妇捂着嘴笑，一个孩子从大人腋下探出头。背景是衙门口的石狮与朱门，虚化。正午日光从右上方照下来，人脸油亮，笑纹很深。",
    "motion": "缓拉远，带出空间关系",
    "motion_en": "Slow pull-back.",
    "line": "百姓甲：钦差大人是青天！  百姓乙：听说大人一眼就看出冤枉！  百姓丙：什么一眼？我听说是摸出来的！摸那纸条的墨！",
    "vo": "",
    "anchors": [
-    "人群里有人喊了一嗓子"
+    "画面里挤着七八张脸，都朝左上方看：一个挑担的汉子张大嘴在喊…",
+    "背景是衙门口的石狮与朱门，虚化"
    ],
-   "handoff": "接 S05（近景：赵文远愣住，随即重重磕了三个头）；本镜：人群里有人喊了一嗓子。。",
+   "handoff": "接 EP009_S05（同一场景、同一束光，陈设位置延续）；本镜起点：画面里挤着七八张脸，都朝左上方看：一个挑担的汉子张大嘴在喊…。",
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
    "hook": "",
    "looks": {},
@@ -181,17 +179,16 @@
     "陈知白",
     "县衙门口"
    ],
-   "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白转身上轿，帘子落下，遮住嘴角那点笑。",
+   "frame": "中景，40mm，平视略低。一顶青帷小轿停在画面右侧，轿帘半掀；陈知白半个身子已经进轿，回身把帘子拢下来，帘角遮到嘴角，只露一双眼睛，眼里有一点散开的笑意。背景是衙门口台阶与人群，虚化。正午光从右上方来，帘布透出暖白。画面前景有一道虚化的门框横过画面下缘，挡住他腰以下。",
    "motion": "横移跟拍，保持人物在中轴",
    "motion_en": "Lateral truck.",
    "line": "",
    "vo": "陈知白（心声）：摸出来的？  陈知白（心声）：我看了一眼。就这么一眼，在百姓嘴里，成了神通。  陈知白（心声）：也好。他们需要一个神。",
    "anchors": [
-    "陈知白转身上轿",
-    "帘子落下",
-    "遮住嘴角那点笑"
+    "一顶青帷小轿停在画面右侧，轿帘半掀；陈知白半个身子已经进轿…",
+    "背景是衙门口台阶与人群，虚化"
    ],
-   "handoff": "接 S06（全景：人群里有人喊了一嗓子。）；本镜：陈知白转身上轿，帘子落下，遮住嘴角那点笑。。",
+   "handoff": "接 EP009_S06（同一场景、同一束光，陈设位置延续）；本镜起点：一顶青帷小轿停在画面右侧，轿帘半掀；陈知白半个身子已经进轿…。",
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
    "looks": {
@@ -207,21 +204,19 @@
    "sec": "SC002",
    "loc": "内 · 客栈雅间 · 日",
    "refs": [
-    "陈知白",
     "周德海",
     "清河客栈"
    ],
-   "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 周德海跪在地上，不是行礼，是请罪。额头贴着地。",
+   "frame": "中景，35mm，略低机位。周德海跪在画面中央，深绿官袍铺在地上，上身伏下去，额头贴住客栈的木地板，双手交叠按在额前，帽翅垂着。背景是雅间的木格窗与一张方桌，虚化。午后暖白日光从右侧窗棂斜进来，在地板上切出方块，落在他背上。",
    "motion": "固定机位，稳定构图",
    "motion_en": "Static camera, no movement.",
    "line": "周德海：大人，下官有罪。  陈知白：说。  周德海：去年科举舞弊案……是上面的人让办的。下官只是奉命，抓几个替罪羊……",
    "vo": "",
    "anchors": [
-    "周德海跪在地上",
-    "不是行礼",
-    "是请罪"
+    "周德海跪在画面中央，深绿官袍铺在地上，上身伏下去，额头贴住…",
+    "背景是雅间的木格窗与一张方桌，虚化"
    ],
-   "handoff": "接 S07（近景：陈知白转身上轿，帘子落下，遮住）；本镜：周德海跪在地上，不是行礼，是请罪。额头贴着地。。",
+   "handoff": "接 EP009_S07（同一场景、同一束光，陈设位置延续）；本镜起点：周德海跪在画面中央，深绿官袍铺在地上，上身伏下去，额头贴住…。",
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhou Dehai).",
    "hook": "",
    "looks": {
@@ -239,19 +234,18 @@
    "loc": "内 · 客栈雅间 · 日",
    "refs": [
     "陈知白",
-    "周德海",
     "清河客栈"
    ],
-   "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白捏着茶盏的手，停了一下。",
+   "frame": "中近景，85mm，平视，前景茶盏。陈知白在画面中央偏右，坐在桌后，右手捏着茶盏的沿，手停在半空不动，茶水在盏里晃出一圈纹；眼睛抬着，看向画面左外，脸入画上半部。背景是雅间木壁与窗影，虚化。午后暖光从右侧窗来，茶汤透出琥珀色。画面前景有一道虚化的方桌的桌沿横过画面下缘，挡住他腰以下。",
    "motion": "固定机位，轻微呼吸感",
    "motion_en": "Static camera, no movement.",
    "line": "陈知白：上面的人？  周德海：京城来的大人。拿着兵部的令牌，住在这间客栈，住了半个月。  陈知白：他叫什么？  周德海：下官不知道。他只让下官叫他“中丞”。",
    "vo": "",
    "anchors": [
-    "陈知白捏着茶盏的手",
-    "停了一下"
+    "陈知白在画面中央偏右，坐在桌后，右手捏着茶盏的沿，手停在半…",
+    "背景是雅间木壁与窗影，虚化"
    ],
-   "handoff": "接 S08（中景：周德海跪在地上，不是行礼，是请）；本镜：陈知白捏着茶盏的手，停了一下。。",
+   "handoff": "接 EP009_S08（同一场景、同一束光，陈设位置延续）；本镜起点：陈知白在画面中央偏右，坐在桌后，右手捏着茶盏的沿，手停在半…。",
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhou Dehai).",
    "hook": "",
    "looks": {
@@ -272,16 +266,16 @@
     "清河客栈",
     "兵部铜牌"
    ],
-   "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 周德海从怀里摸出一块铜牌，双手举过头顶。",
+   "frame": "中景，40mm，平视略低。周德海跪在画面中央偏左，双手把一块铜牌举过头顶，牌面朝上，铜边磨得发亮；他低着头，脸埋在阴影里。背景是雅间的方桌与窗棂，虚化。午后暖白光从右侧斜落，铜牌边缘反出一道硬高光。",
    "motion": "固定机位，极缓推近",
    "motion_en": "Static camera, no movement.",
    "line": "周德海：这是他留下的。事成之后，凭牌领赏。",
    "vo": "",
    "anchors": [
-    "周德海从怀里摸出一块铜牌",
-    "双手举过头顶"
+    "周德海跪在画面中央偏左，双手把一块铜牌举过头顶，牌面朝上，…",
+    "背景是雅间的方桌与窗棂，虚化"
    ],
-   "handoff": "接 S09（近景：陈知白捏着茶盏的手，停了一下。）；本镜：周德海从怀里摸出一块铜牌，双手举过头顶。。",
+   "handoff": "接 EP009_S09（同一场景、同一束光，陈设位置延续）；本镜起点：周德海跪在画面中央偏左，双手把一块铜牌举过头顶，牌面朝上，…。",
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Zhou Dehai).",
    "hook": "",
    "looks": {
@@ -297,28 +291,26 @@
    "sec": "SC002",
    "loc": "内 · 客栈雅间 · 日",
    "refs": [
-    "陈知白",
     "清河客栈",
     "兵部铜牌"
    ],
-   "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白接过。铜牌冰凉，边角磨得发亮。",
+   "frame": "特写，100mm，俯拍，浅景深。一只手的五指扣住铜牌边缘，把它从另一双举着的手里接过来；铜牌厚重，边角磨圆发亮，牌面覆着一层暗绿的锈。画面里只有手与铜牌，无面孔。背景是虚化的深青袍袖与木地板。暖白光从右上斜切，铜面反光压在指节上。",
    "motion": "固定机位，轻微呼吸感",
    "motion_en": "Static camera, no movement.",
    "line": "",
    "vo": "陈知白（心声）：兵部。  陈知白（心声）：我包袱里那块，也是兵部的。  陈知白（心声）：诬陷我的人，来自兵部。",
    "anchors": [
-    "陈知白接过",
-    "铜牌冰凉",
-    "边角磨得发亮"
+    "一只手的五指扣住铜牌边缘，把它从另一双举着的手里接过来；铜…",
+    "画面里只有手与铜牌，无面孔"
    ],
-   "handoff": "接 S10（特写：周德海从怀里摸出一块铜牌，双手）；本镜：陈知白接过。铜牌冰凉，边角磨得发亮。。",
+   "handoff": "接 EP009_S10（同一场景、同一束光，陈设位置延续）；本镜起点：一只手的五指扣住铜牌边缘，把它从另一双举着的手里接过来；铜…。",
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
    "looks": {
     "陈知白": "钦差蟒袍"
    },
    "seed": 2026120911,
-   "plan": "P01/F01",
+   "plan": "P04/F04",
    "storyboard": false
   },
   {
@@ -327,22 +319,19 @@
    "sec": "SC002",
    "loc": "内 · 客栈雅间 · 日",
    "refs": [
-    "陈知白",
-    "周德海",
     "清河客栈",
     "兵部铜牌"
    ],
-   "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 铜牌背面刻着一行小字——“清河县令周德海，协办会试，听候调遣”。",
+   "frame": "大特写，100mm 微距，俯拍，侧光。铜牌背面占满画面，上面刻着一行小字，笔画浅而硬，凹槽里积着黑锈；铜面有细密划痕，边缘一圈磨得发亮。背景是失焦的掌心与袍袖。暖白硬光从左上斜掠，把刻字的每道凹槽都压出阴影。",
    "motion": "固定机位，极缓推近",
    "motion_en": "Static camera, no movement.",
    "line": "陈知白：协办会试，听候调遣。  陈知白：会试是礼部的事。  陈知白：兵部的人，来协办会试？",
    "vo": "",
    "anchors": [
-    "铜牌背面刻着一行小字——",
-    "协办会试",
-    "听候调遣”"
+    "铜牌背面占满画面，上面刻着一行小字，笔画浅而硬，凹槽里积着…",
+    "背景是失焦的掌心与袍袖"
    ],
-   "handoff": "接 S11（近景：陈知白接过。铜牌冰凉，边角磨得）；本镜：铜牌背面刻着一行小字——“清河县令周德海，协办会试，。",
+   "handoff": "接 EP009_S11（同一场景、同一束光，陈设位置延续）；本镜起点：铜牌背面占满画面，上面刻着一行小字，笔画浅而硬，凹槽里积着…。",
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhou Dehai).",
    "hook": "",
    "looks": {
@@ -350,7 +339,7 @@
     "周德海": "青袍县令"
    },
    "seed": 2026120912,
-   "plan": "P01/F01",
+   "plan": "P04/F04",
    "storyboard": false
   },
   {
@@ -359,20 +348,19 @@
    "sec": "SC002",
    "loc": "内 · 客栈雅间 · 日",
    "refs": [
-    "陈知白",
     "周德海",
     "清河客栈"
    ],
-   "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 周德海伏得更低，声音发抖。",
+   "frame": "近景，85mm，略高于视线俯拍。周德海伏在画面下方，额头几乎贴地，只露后颈与半张侧脸，脖颈上的皮松着，嘴唇在动；一只手撑在身侧，指节发白。背景是雅间地板与桌腿，虚化。暖白光从右侧来，照着他后颈一层汗。",
    "motion": "固定机位，稳定构图",
    "motion_en": "Static camera, no movement.",
    "line": "周德海：下官也问过……那位大人说，这不是科举案。  陈知白：那是什么案？  周德海：他说，是找人。",
    "vo": "",
    "anchors": [
-    "周德海伏得更低",
-    "声音发抖"
+    "周德海伏在画面下方，额头几乎贴地，只露后颈与半张侧脸，脖颈…",
+    "背景是雅间地板与桌腿，虚化"
    ],
-   "handoff": "接 S12（特写：铜牌背面刻着一行小字——“清河）；本镜：周德海伏得更低，声音发抖。。",
+   "handoff": "接 EP009_S12（同一场景、同一束光，陈设位置延续）；本镜起点：周德海伏在画面下方，额头几乎贴地，只露后颈与半张侧脸，脖颈…。",
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhou Dehai).",
    "hook": "",
    "looks": {
@@ -390,20 +378,19 @@
    "loc": "内 · 客栈雅间 · 日",
    "refs": [
     "陈知白",
-    "周德海",
     "清河客栈",
     "兵部铜牌"
    ],
-   "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白握紧铜牌，指节泛白。",
+   "frame": "近景，85mm，平视偏侧，浅景深。陈知白的下颌与鼻尖入画在画面上缘，视线向下；画面主体是他握着铜牌的手，五指收紧，指节泛白，铜牌被攥得只剩一角露在外面。背景是虚化的窗影。暖白光从右侧来，手背上的青筋被压出硬影。画框下缘切在他的腰带处，腰以下全部在画外，画面里只有胸口到头顶。",
    "motion": "固定机位，极缓推近",
    "motion_en": "Static camera, no movement.",
    "line": "陈知白：找什么人？  周德海：找一个……长得像先皇的人。",
    "vo": "",
    "anchors": [
-    "陈知白握紧铜牌",
-    "指节泛白"
+    "陈知白的下颌与鼻尖入画在画面上缘，视线向下；画面主体是他握…",
+    "背景是虚化的窗影"
    ],
-   "handoff": "接 S13（中景：周德海伏得更低，声音发抖。）；本镜：陈知白握紧铜牌，指节泛白。。",
+   "handoff": "接 EP009_S13（同一场景、同一束光，陈设位置延续）；本镜起点：陈知白的下颌与鼻尖入画在画面上缘，视线向下；画面主体是他握…。",
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhou Dehai).",
    "hook": "",
    "looks": {
@@ -421,19 +408,19 @@
    "loc": "内 · 客栈雅间 · 日",
    "refs": [
     "陈知白",
-    "清河客栈"
+    "清河客栈",
+    "兵部铜牌"
    ],
-   "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白的手，在半空停住。屋里静得能听见茶汤晃动。",
+   "frame": "中景，50mm，平视。陈知白站在窗边，侧身对镜头，一只手举着铜牌停在半空，手背朝外，肩线僵着；脸在画面右上，眼睛没看牌，落在窗外。背景是雅间的窗棂与半扇木壁，其余虚化。午后暖光从窗外透进来，把他半边身子镀亮，另半边沉暗。画面前景有一道虚化的方桌的桌沿横过画面下缘，挡住他腰以下。",
    "motion": "固定机位，轻微呼吸感",
    "motion_en": "Static camera, no movement.",
    "line": "",
    "vo": "陈知白（心声）：长得像先皇。  陈知白（心声）：我也是寒门。  陈知白（心声）：所以我该死。",
    "anchors": [
-    "陈知白的手",
-    "在半空停住",
-    "屋里静得能听见茶汤晃动"
+    "陈知白站在窗边，侧身对镜头，一只手举着铜牌停在半空，手背朝…",
+    "背景是雅间的窗棂与半扇木壁，其余虚化"
    ],
-   "handoff": "接 S14（特写：陈知白握紧铜牌，指节泛白。）；本镜：陈知白的手，在半空停住。屋里静得能听见茶汤晃动。。",
+   "handoff": "接 EP009_S14（同一场景、同一束光，陈设位置延续）；本镜起点：陈知白站在窗边，侧身对镜头，一只手举着铜牌停在半空，手背朝…。",
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
    "looks": {
@@ -450,20 +437,18 @@
    "loc": "内 · 客栈雅间 · 日",
    "refs": [
     "陈知白",
-    "周德海",
     "清河客栈"
    ],
-   "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 他起身，走到窗边，背对周德海。",
+   "frame": "中景，35mm，平视，背影。陈知白站在画面中央偏左的窗前，背对镜头，一手扶窗棂，一手垂在身侧，肩背绷得很直；窗外是客栈的院子和一角灰瓦。室内方桌与茶盏在画面右下虚化。午后日光从窗外逆射进来，把他的轮廓勾成一道亮边。画面前景有一道虚化的方桌的桌沿横过画面下缘，挡住他腰以下。",
    "motion": "横移跟拍，保持人物在中轴",
    "motion_en": "Lateral truck.",
    "line": "陈知白：他们为什么要冤枉那些书生？  周德海：因为……那些书生，都是寒门。没背景，没靠山，死了也没人问。  周德海：查一遍，宁错杀，不漏一个。",
    "vo": "",
    "anchors": [
-    "他起身",
-    "走到窗边",
-    "背对周德海"
+    "陈知白站在画面中央偏左的窗前，背对镜头，一手扶窗棂，一手垂…",
+    "室内方桌与茶盏在画面右下虚化"
    ],
-   "handoff": "接 S15（近景：陈知白的手，在半空停住。屋里静）；本镜：他起身，走到窗边，背对周德海。。",
+   "handoff": "接 EP009_S15（同一场景、同一束光，陈设位置延续）；本镜起点：陈知白站在画面中央偏左的窗前，背对镜头，一手扶窗棂，一手垂…。",
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhou Dehai).",
    "hook": "",
    "looks": {
@@ -481,18 +466,18 @@
    "loc": "内 · 客栈雅间 · 日",
    "refs": [
     "陈知白",
-    "周德海",
     "清河客栈"
    ],
-   "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白回头。",
+   "frame": "近景，85mm，平视，侧后转正。陈知白在画面中央，头从窗边转回来，侧脸转成正脸一半，眼睛直直看向画面右外，下颌绷紧。背景是虚化的窗棂与室内暗处。逆光从背后窗来，脸上一半是窗光的亮，一半是室内的暗。画框下缘切在他的腰带处，腰以下全部在画外，画面里只有胸口到头顶。",
    "motion": "固定机位，轻微呼吸感",
    "motion_en": "Static camera, no movement.",
    "line": "陈知白：周县令。  陈知白：你告诉本官这些，不怕本官办了你？  周德海：怕。  周德海：可下官更怕另一件事。",
    "vo": "",
    "anchors": [
-    "陈知白回头"
+    "陈知白在画面中央，头从窗边转回来，侧脸转成正脸一半，眼睛直…",
+    "背景是虚化的窗棂与室内暗处"
    ],
-   "handoff": "接 S16（中景：他起身，走到窗边，背对周德海。）；本镜：陈知白回头。。",
+   "handoff": "接 EP009_S16（同一场景、同一束光，陈设位置延续）；本镜起点：陈知白在画面中央，头从窗边转回来，侧脸转成正脸一半，眼睛直…。",
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhou Dehai).",
    "hook": "",
    "looks": {
@@ -512,23 +497,23 @@
     "周德海",
     "清河客栈"
    ],
-   "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 他膝行两步，声音压到极低。",
+   "frame": "中景偏近，50mm，略低机位。周德海膝行到画面前景，双膝跪地，上身向前探，一只手撑在地上，另一只手半举，脸朝画面上方，嘴唇压得极低在说话。背景是雅间的方桌与窗，虚化。暖白光从右侧来，照亮他半张脸和撑地的手背。",
    "motion": "固定机位，稳定构图",
    "motion_en": "Static camera, no movement.",
    "line": "周德海：真正的钦差大人，三日后就到清河县。  周德海：他不是来找人的。  周德海：他是来收尸的。",
    "vo": "",
    "anchors": [
-    "他膝行两步",
-    "声音压到极低"
+    "周德海膝行到画面前景，双膝跪地，上身向前探，一只手撑在地上…",
+    "背景是雅间的方桌与窗，虚化"
    ],
-   "handoff": "接 S17（近景：陈知白回头。）；本镜：他膝行两步，声音压到极低。。",
+   "handoff": "接 EP009_S17（同一场景、同一束光，陈设位置延续）；本镜起点：周德海膝行到画面前景，双膝跪地，上身向前探，一只手撑在地上…。",
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Zhou Dehai).",
    "hook": "陈知白的手，僵在窗棂上。",
    "looks": {
     "周德海": "青袍县令"
    },
    "seed": 2026120918,
-   "plan": "P04/F04",
+   "plan": "P01/F01",
    "storyboard": false
   }
  ]

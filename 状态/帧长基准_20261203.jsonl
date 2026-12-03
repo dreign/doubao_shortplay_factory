@@ -1,0 +1,11 @@
+{"recipe": "preview", "len": 124, "tag": "warmup", "note": "预热，不计入", "status": "success", "sec": 47.1, "min": 0.79, "sec_per_frame": 0.38, "file_ok": true, "bytes": 1129759, "at": "12:02:00"}
+{"recipe": "preview", "len": 107, "tag": "pv107", "note": "", "status": "success", "sec": 33.3, "min": 0.55, "sec_per_frame": 0.311, "file_ok": true, "bytes": 1011180, "at": "12:02:33"}
+{"recipe": "preview", "len": 124, "tag": "pv124", "note": "", "status": "success", "sec": 33.4, "min": 0.56, "sec_per_frame": 0.269, "file_ok": true, "bytes": 1129758, "at": "12:03:06"}
+{"recipe": "preview", "len": 141, "tag": "pv141", "note": "", "status": "success", "sec": 36.3, "min": 0.6, "sec_per_frame": 0.257, "file_ok": true, "bytes": 1334974, "at": "12:03:42"}
+{"recipe": "preview", "len": 158, "tag": "pv158", "note": "", "status": "success", "sec": 39.1, "min": 0.65, "sec_per_frame": 0.247, "file_ok": true, "bytes": 1365401, "at": "12:04:22"}
+{"recipe": "preview", "len": 175, "tag": "pv175", "note": "", "status": "success", "sec": 42.1, "min": 0.7, "sec_per_frame": 0.241, "file_ok": true, "bytes": 1447760, "at": "12:05:04"}
+{"recipe": "preview", "len": 192, "tag": "pv192", "note": "", "status": "success", "sec": 45.3, "min": 0.76, "sec_per_frame": 0.236, "file_ok": true, "bytes": 1765425, "at": "12:05:49"}
+{"recipe": "preview", "len": 124, "tag": "pv124b", "note": "124 复测", "status": "success", "sec": 33.2, "min": 0.55, "sec_per_frame": 0.268, "file_ok": true, "bytes": 1129759, "at": "12:06:22"}
+{"recipe": "multi", "len": 124, "tag": "mv124", "note": "", "status": "success", "sec": 163.2, "min": 2.72, "sec_per_frame": 1.316, "file_ok": true, "bytes": 1907246, "at": "12:09:06"}
+{"recipe": "preview", "len": 107, "tag": "pv107b", "at": "12:13:44", "status": "success", "sec": 40.9, "min": 0.68, "sec_per_frame": 0.382, "bytes": 1011181}
+{"recipe": "r2v_preview", "len": 124, "tag": "rp124", "at": "12:14:25", "status": "success", "sec": 108.5, "min": 1.81, "sec_per_frame": 0.875, "bytes": 1441675}

@@ -297,13 +297,14 @@
    "sec": "SC001",
    "loc": "内 · 周德海书房 · 夜",
    "refs": [
-    "县衙书房"
+    "县衙书房",
+    "陈知白"
    ],
    "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白的手，缓缓探向怀里。",
    "motion": "固定机位，轻微呼吸感",
    "motion_en": "Static camera, no movement.",
    "line": "",
-   "vo": "",
+   "vo": false,
    "anchors": [
     "陈知白的手",
     "缓缓探向怀里"
@@ -311,7 +312,6 @@
    "handoff": "接 S10（特写：周德海摇头。）；本镜：陈知白的手，缓缓探向怀里。。",
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
    "hook": "",
-   "looks": {},
    "seed": 2026121111,
    "plan": "P01/F01",
    "storyboard": false

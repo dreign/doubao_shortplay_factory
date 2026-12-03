@@ -1,0 +1,77 @@
+{
+ "_note": "人物/场景/道具造型索引；looks 的 eps 支持 *、E03、E03-E05",
+ "人物": {
+  "陈知白": {
+   "default": "",
+   "looks": []
+  },
+  "沈照夜": {
+   "default": "",
+   "looks": []
+  },
+  "周德海": {
+   "default": "",
+   "looks": []
+  },
+  "李大人": {
+   "default": "",
+   "looks": []
+  }
+ },
+ "场景": {
+  "清河": {
+   "default": "",
+   "looks": []
+  },
+  "县衙客房": {
+   "default": "",
+   "looks": []
+  },
+  "县衙大堂": {
+   "default": "",
+   "looks": []
+  },
+  "贡院": {
+   "default": "",
+   "looks": []
+  },
+  "清河县衙": {
+   "default": "",
+   "looks": []
+  },
+  "后堂": {
+   "default": "",
+   "looks": []
+  },
+  "大牢": {
+   "default": "",
+   "looks": []
+  },
+  "京城": {
+   "default": "",
+   "looks": []
+  }
+ },
+ "道具": {
+  "令牌": {
+   "default": "",
+   "looks": []
+  },
+  "画像": {
+   "default": "",
+   "looks": []
+  },
+  "银子": {
+   "default": "",
+   "looks": []
+  },
+  "匕首": {
+   "default": "",
+   "looks": []
+  },
+  "缰绳": {
+   "default": "",
+   "looks": []
+  }
+ }
+}

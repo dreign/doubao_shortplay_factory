@@ -1,0 +1,537 @@
+{
+ "ep": "E07",
+ "version": "v4",
+ "storyboard_done": false,
+ "storyboard_shots": 0,
+ "note": "部分分镜（0/18），其余按剧本镜头描述占位，待出分镜后覆盖",
+ "scene": "县衙大牢",
+ "shots": [
+  {
+   "name": "EP007_S01",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "内 · 县衙大牢 · 日",
+   "refs": [
+    "县衙大牢"
+   ],
+   "frame": "9:16 vertical, wide shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 石阶一级级往下，霉味混着屎尿的恶臭涌上来，熏得人眼睛发酸。",
+   "motion": "缓拉远，带出空间关系",
+   "motion_en": "Slow pull-back.",
+   "line": "",
+   "vo": "",
+   "anchors": [
+    "石阶一级级往下",
+    "霉味混着屎尿的恶臭涌上来",
+    "熏得人眼睛发酸"
+   ],
+   "handoff": "开场：石阶一级级往下，霉味混着屎尿的恶臭涌上来，熏得人眼睛发酸。。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
+   "hook": "",
+   "looks": {},
+   "seed": 2026120701,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP007_S02",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "内 · 县衙大牢 · 日",
+   "refs": [
+    "陈知白",
+    "周德海",
+    "县衙大牢"
+   ],
+   "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白抬袖掩鼻。周德海跟在后面，点头哈腰，鞋底在湿地上打滑。",
+   "motion": "固定机位，稳定构图",
+   "motion_en": "Static camera, no movement.",
+   "line": "周德海：大人，您慢些，这地方脏，别污了您的靴子……  陈知白：闭嘴。  周德海：是、是。这些人都是证据确凿的，您看这案子……",
+   "vo": "",
+   "anchors": [
+    "陈知白抬袖掩鼻",
+    "周德海跟在后面",
+    "点头哈腰"
+   ],
+   "handoff": "接 S01（全景：石阶一级级往下，霉味混着屎尿的）；本镜：陈知白抬袖掩鼻。周德海跟在后面，点头哈腰，鞋底在湿地。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhou Dehai).",
+   "hook": "",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "周德海": "青袍县令"
+   },
+   "seed": 2026120702,
+   "plan": "P02/F02",
+   "storyboard": false
+  },
+  {
+   "name": "EP007_S03",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "内 · 县衙大牢 · 日",
+   "refs": [
+    "陈知白",
+    "县衙大牢"
+   ],
+   "frame": "9:16 vertical, medium shot, tracking shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 牢道两侧，一只只枯手从栅栏里伸出来，抓向他的袍角。",
+   "motion": "固定机位，稳定构图",
+   "motion_en": "Static camera, no movement.",
+   "line": "陈知白：都抬起头。  陈知白：本官看你们的脸。  老书生：大人……冤枉……学生冤枉……  年轻书生：大人！学生没有夹带！学生连小抄长什么样都没见过！",
+   "vo": "",
+   "anchors": [
+    "牢道两侧",
+    "一只只枯手从栅栏里伸出来",
+    "抓向他的袍角"
+   ],
+   "handoff": "接 S02（中景：陈知白抬袖掩鼻。周德海跟在后面）；本镜：牢道两侧，一只只枯手从栅栏里伸出来，抓向他的袍角。。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
+   "hook": "",
+   "looks": {
+    "陈知白": "钦差蟒袍"
+   },
+   "seed": 2026120703,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP007_S04",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "内 · 县衙大牢 · 日",
+   "refs": [
+    "县衙大牢"
+   ],
+   "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 一只黑指甲的手，死死攥住他的袍角，指甲缝里全是泥。",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
+   "line": "",
+   "vo": "",
+   "anchors": [
+    "一只黑指甲的手",
+    "死死攥住他的袍角",
+    "指甲缝里全是泥"
+   ],
+   "handoff": "接 S03（跟拍：牢道两侧，一只只枯手从栅栏里伸）；本镜：一只黑指甲的手，死死攥住他的袍角，指甲缝里全是泥。。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
+   "hook": "",
+   "looks": {},
+   "seed": 2026120704,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP007_S05",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "内 · 县衙大牢 · 日",
+   "refs": [
+    "陈知白",
+    "县衙大牢"
+   ],
+   "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白停住，低头。那只手在抖，抖得像风里的枯枝。",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
+   "line": "",
+   "vo": "陈知白（心声）：这双手，跟我的一样。  陈知白（心声）：握过笔，磨出了茧。",
+   "anchors": [
+    "陈知白停住",
+    "低头",
+    "那只手在抖"
+   ],
+   "handoff": "接 S04（特写：一只黑指甲的手，死死攥住他的袍）；本镜：陈知白停住，低头。那只手在抖，抖得像风里的枯枝。。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
+   "hook": "",
+   "looks": {
+    "陈知白": "钦差蟒袍"
+   },
+   "seed": 2026120705,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP007_S06",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "内 · 县衙大牢 · 日",
+   "refs": [
+    "陈知白",
+    "县衙大牢"
+   ],
+   "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 他一根一根掰开那些手指，往前走。那只手垂下去，没有再伸。",
+   "motion": "横移跟拍，保持人物在中轴",
+   "motion_en": "Lateral truck.",
+   "line": "陈知白：松手。  陈知白：本官不是来杀你的。",
+   "vo": "",
+   "anchors": [
+    "他一根一根掰开那些手指",
+    "往前走",
+    "那只手垂下去"
+   ],
+   "handoff": "接 S05（近景：陈知白停住，低头。那只手在抖，）；本镜：他一根一根掰开那些手指，往前走。那只手垂下去，没有再。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
+   "hook": "",
+   "looks": {
+    "陈知白": "钦差蟒袍"
+   },
+   "seed": 2026120706,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP007_S07",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "内 · 县衙大牢 · 日",
+   "refs": [
+    "陈知白",
+    "赵文远",
+    "县衙大牢"
+   ],
+   "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 牢房深处，一个书生从草堆上站起，抱拳行礼——右手在前。",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
+   "line": "陈知白：你叫什么？  赵文远：回大人，学生赵文远。  陈知白：怎么进来的？  赵文远：放榜那日，学生在客栈睡觉。醒来，就在牢里了。",
+   "vo": "",
+   "anchors": [
+    "牢房深处",
+    "一个书生从草堆上站起",
+    "抱拳行礼——右手在前"
+   ],
+   "handoff": "接 S06（中景：他一根一根掰开那些手指，往前走）；本镜：牢房深处，一个书生从草堆上站起，抱拳行礼——右手在前。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhao Wenyuan).",
+   "hook": "",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "赵文远": "驿丞皂衣"
+   },
+   "seed": 2026120707,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP007_S08",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "内 · 县衙大牢 · 日",
+   "refs": [
+    "陈知白",
+    "县衙大牢"
+   ],
+   "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 赵文远的手指关节肿大变形，指腹一层硬茧。",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
+   "line": "",
+   "vo": "陈知白（心声）：握笔的手。  陈知白（心声）：这双手写了多少年，才写成这样。",
+   "anchors": [
+    "赵文远的手指关节肿大变形",
+    "指腹一层硬茧"
+   ],
+   "handoff": "接 S07（近景：牢房深处，一个书生从草堆上站起）；本镜：赵文远的手指关节肿大变形，指腹一层硬茧。。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
+   "hook": "",
+   "looks": {
+    "陈知白": "钦差蟒袍"
+   },
+   "seed": 2026120708,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP007_S09",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "内 · 县衙大牢 · 日",
+   "refs": [
+    "陈知白",
+    "周德海",
+    "县衙大牢"
+   ],
+   "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 周德海凑上来，压低声音。",
+   "motion": "固定机位，稳定构图",
+   "motion_en": "Static camera, no movement.",
+   "line": "周德海：大人，这牢里脏，证据也不干净……  陈知白：证据干不干净，你说了不算。  周德海：大人，此人夹带小抄，人赃并获，证据确凿……  陈知白：证据呢？  周德海：在、在证物房收着……  陈知白：带本官去。",
+   "vo": "",
+   "anchors": [
+    "周德海凑上来",
+    "压低声音"
+   ],
+   "handoff": "接 S08（特写：赵文远的手指关节肿大变形，指腹）；本镜：周德海凑上来，压低声音。。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhou Dehai).",
+   "hook": "",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "周德海": "青袍县令"
+   },
+   "seed": 2026120709,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP007_S10",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "内 · 县衙大牢 · 日",
+   "refs": [
+    "陈知白",
+    "赵文远",
+    "县衙大牢"
+   ],
+   "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白转身。身后，赵文远忽然开口。",
+   "motion": "横移跟拍，保持人物在中轴",
+   "motion_en": "Lateral truck.",
+   "line": "赵文远：大人。  陈知白：嗯？  赵文远：您也是寒门吧？",
+   "vo": "",
+   "anchors": [
+    "陈知白转身",
+    "身后",
+    "赵文远忽然开口"
+   ],
+   "handoff": "接 S09（中景：周德海凑上来，压低声音。）；本镜：陈知白转身。身后，赵文远忽然开口。。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhao Wenyuan).",
+   "hook": "",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "赵文远": "驿丞皂衣"
+   },
+   "seed": 2026120710,
+   "plan": "P02/F02",
+   "storyboard": false
+  },
+  {
+   "name": "EP007_S11",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "内 · 县衙大牢 · 日",
+   "refs": [
+    "陈知白",
+    "赵文远",
+    "县衙大牢"
+   ],
+   "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白的肩，几不可察地绷紧了一下。",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
+   "line": "赵文远：您的手。您的手上，有冻疮。  赵文远：寒门读书人，冬天都生这个。手伸出来，一眼就看得见。",
+   "vo": "陈知白（心声）：他怎么知道？",
+   "anchors": [
+    "陈知白的肩",
+    "几不可察地绷紧了一下"
+   ],
+   "handoff": "接 S10（近景：陈知白转身。身后，赵文远忽然开）；本镜：陈知白的肩，几不可察地绷紧了一下。。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhao Wenyuan).",
+   "hook": "",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "赵文远": "驿丞皂衣"
+   },
+   "seed": 2026120711,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP007_S12",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "内 · 县衙大牢 · 日",
+   "refs": [
+    "陈知白",
+    "县衙大牢"
+   ],
+   "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白垂在身侧的手，指节红肿，裂着口子。",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
+   "line": "",
+   "vo": "陈知白（心声）：三年寒窑，手冻坏了。  陈知白（心声）：他认得。",
+   "anchors": [
+    "陈知白垂在身侧的手",
+    "指节红肿",
+    "裂着口子"
+   ],
+   "handoff": "接 S11（特写：陈知白的肩，几不可察地绷紧了一）；本镜：陈知白垂在身侧的手，指节红肿，裂着口子。。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
+   "hook": "",
+   "looks": {
+    "陈知白": "钦差蟒袍"
+   },
+   "seed": 2026120712,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP007_S13",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "内 · 县衙大牢 · 日",
+   "refs": [
+    "陈知白",
+    "赵文远",
+    "县衙大牢"
+   ],
+   "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白没有回头，声音很平。",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
+   "line": "陈知白：读书人的手，都这样。  赵文远：是。都这样。  赵文远：可穿蟒袍的手，不这样。",
+   "vo": "",
+   "anchors": [
+    "陈知白没有回头",
+    "声音很平"
+   ],
+   "handoff": "接 S12（特写：陈知白垂在身侧的手，指节红肿，）；本镜：陈知白没有回头，声音很平。。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhao Wenyuan).",
+   "hook": "",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "赵文远": "驿丞皂衣"
+   },
+   "seed": 2026120713,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP007_S14",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "内 · 县衙大牢 · 日",
+   "refs": [
+    "陈知白",
+    "周德海",
+    "赵文远",
+    "县衙大牢"
+   ],
+   "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 牢里静了一瞬。周德海在一旁讪笑，笑得很难看。",
+   "motion": "固定机位，稳定构图",
+   "motion_en": "Static camera, no movement.",
+   "line": "赵文远：大人，学生有一句话。  陈知白：说。  赵文远：您要是查不下去，就别查了。活着出去，比什么都强。  周德海：大人，寒门子弟，就是不懂规矩，说话没个分寸……  陈知白：规矩？  陈知白：你倒是懂规矩。",
+   "vo": "",
+   "anchors": [
+    "牢里静了一瞬",
+    "周德海在一旁讪笑",
+    "笑得很难看"
+   ],
+   "handoff": "接 S13（近景：陈知白没有回头，声音很平。）；本镜：牢里静了一瞬。周德海在一旁讪笑，笑得很难看。。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhou Dehai, Zhao Wenyuan).",
+   "hook": "",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "周德海": "青袍县令",
+    "赵文远": "驿丞皂衣"
+   },
+   "seed": 2026120714,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP007_S15",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "内 · 县衙大牢 · 日",
+   "refs": [
+    "陈知白",
+    "周德海",
+    "县衙大牢"
+   ],
+   "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白侧过脸，看他一眼。",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
+   "line": "陈知白：本官也是寒门。  周德海：大、大人说笑……  陈知白：本官从不说笑。",
+   "vo": "周德海的笑，僵在脸上。",
+   "anchors": [
+    "陈知白侧过脸",
+    "看他一眼"
+   ],
+   "handoff": "接 S14（中景：牢里静了一瞬。周德海在一旁讪笑）；本镜：陈知白侧过脸，看他一眼。。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhou Dehai).",
+   "hook": "",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "周德海": "青袍县令"
+   },
+   "seed": 2026120715,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP007_S16",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "内 · 县衙大牢 · 日",
+   "refs": [
+    "县衙大牢",
+    "周德海"
+   ],
+   "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 周德海的额头，冒出一层油汗。",
+   "motion": "固定机位，极缓推近",
+   "motion_en": "Static camera, no movement.",
+   "line": "",
+   "vo": "",
+   "anchors": [
+    "周德海的额头",
+    "冒出一层油汗"
+   ],
+   "handoff": "接 S15（近景：陈知白侧过脸，看他一眼。）；本镜：周德海的额头，冒出一层油汗。。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
+   "hook": "",
+   "looks": {},
+   "seed": 2026120716,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP007_S17",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "内 · 县衙大牢 · 日",
+   "refs": [
+    "陈母",
+    "县衙大牢"
+   ],
+   "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 牢道尽头，忽然传来一阵很轻的哼唱。一个披头散发的婆子蹲在角落里，抱着膝盖，一遍一遍地哼。",
+   "motion": "固定机位，稳定构图",
+   "motion_en": "Static camera, no movement.",
+   "line": "疯婆子：原来姹紫嫣红开遍……似这般都付与断井颓垣……",
+   "vo": "",
+   "anchors": [
+    "牢道尽头",
+    "忽然传来一阵很轻的哼唱",
+    "一个披头散发的婆子蹲在角"
+   ],
+   "handoff": "接 S16（特写：周德海的额头，冒出一层油汗。）；本镜：牢道尽头，忽然传来一阵很轻的哼唱。一个披头散发的婆子。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen's mother).",
+   "hook": "",
+   "looks": {
+    "陈母": "囚服"
+   },
+   "seed": 2026120717,
+   "plan": "P04/F04",
+   "storyboard": false
+  },
+  {
+   "name": "EP007_S18",
+   "len": 192,
+   "sec": "SC001",
+   "loc": "内 · 县衙大牢 · 日",
+   "refs": [
+    "陈知白",
+    "周德海",
+    "县衙大牢"
+   ],
+   "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白的脚步，停了。",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, no movement.",
+   "line": "陈知白：她是谁？  周德海：一个疯子。关了好些年了，问什么都不说，就会唱这个。  陈知白：关了多少年？",
+   "vo": "",
+   "anchors": [
+    "陈知白的脚步",
+    "停了"
+   ],
+   "handoff": "接 S17（中景：牢道尽头，忽然传来一阵很轻的哼）；本镜：陈知白的脚步，停了。。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhou Dehai).",
+   "hook": "周德海含糊地笑了笑，没有回答。",
+   "looks": {
+    "陈知白": "钦差蟒袍",
+    "周德海": "青袍县令"
+   },
+   "seed": 2026120718,
+   "plan": "P01/F01",
+   "storyboard": false
+  }
+ ]
+}

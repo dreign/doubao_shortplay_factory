@@ -305,7 +305,8 @@
 .btn.danger:disabled{opacity:.6;cursor:default}
 
   .vwrap{resize:both;overflow:hidden;border:1px solid var(--line);border-radius:10px;background:#000;
-         width:270px;height:480px;min-width:150px;min-height:260px;max-width:100%;margin:0 auto;position:relative}
+         width:420px;height:746px;min-width:150px;min-height:260px;max-width:100%;
+         max-height:calc(100vh - 200px);margin:0 auto;position:relative}
   .vwrap video{width:100%;height:100%;object-fit:contain;display:block;background:#000}
   .vbar{display:flex;gap:8px;align-items:center;margin-top:10px;justify-content:center;flex-wrap:wrap}
   .lockbox{display:flex;flex-direction:column;gap:10px;max-height:62vh;overflow:auto;padding-right:4px}
@@ -320,6 +321,9 @@
   .vbar button{font-size:12px;padding:3px 10px;background:#0f151c;border:1px solid var(--line);border-radius:999px;color:var(--dim);cursor:pointer}
   .vbar button.on{color:var(--text);border-color:#4f8dff;background:#1b2a44}
   .vbar .muted{font-size:11.5px}
+  .vbar a.vdl{font-size:12px;padding:3px 10px;background:#0f151c;border:1px solid var(--line);
+              border-radius:999px;color:var(--dim);text-decoration:none;white-space:nowrap}
+  .vbar a.vdl:hover{color:var(--text);border-color:#4f8dff;background:#1b2a44}
 
   .pace{font-size:11.5px;color:var(--dim);border:1px solid var(--line);border-radius:999px;padding:2px 10px;cursor:pointer;white-space:nowrap}
   .pace.slow{color:#ffa07d;border-color:rgba(255,122,90,.45)}
@@ -345,7 +349,10 @@
     border-radius:6px;padding:2px 8px;white-space:nowrap}
   .allbar .ab-counts .k b{color:#7fd6a0;font-weight:600}
   .allbar .ab-counts .k i{color:#ffa07d;font-style:normal}
-  .allbar .ab-btns{display:flex;gap:8px;flex-shrink:0}
+  .allbar .ab-btns{display:flex;gap:8px;flex-shrink:0;flex-wrap:wrap;justify-content:flex-end;max-width:560px}
+  .allbar .ab-film{margin-top:7px;font-size:11.5px;color:var(--dim);display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+  .allbar .ab-film a{color:#7fd6a0;text-decoration:none;border-bottom:1px dashed #2f5a42}
+  .allbar .ab-film .miss{color:#ffa07d}
   /* ComfyUI 队列 */
   .cq{font-size:11.5px;line-height:1.75;max-height:230px;overflow:auto}
   .cq .r{display:flex;gap:6px;align-items:center;border-bottom:1px dashed #1c2530;padding:3px 0}
@@ -450,11 +457,14 @@
       <div class="ab-main">
         <div class="ab-t"><b>全剧一键</b><span class="muted" id="allMsg">—</span></div>
         <div class="ab-counts" id="allCounts"></div>
+        <div class="ab-film" id="allFilm"></div>
       </div>
       <div class="ab-btns">
         <button class="btn" id="allFrames">生成全剧首帧</button>
         <button class="btn" id="allPrev">一键直出全剧预览</button>
         <button class="btn r" id="allFin">一键直出全剧正式</button>
+        <button class="btn" id="allStitchP" title="先查每一集的预览成片，全都在才拼成一整片">一键预览拼合</button>
+        <button class="btn r" id="allStitchF" title="先查每一集的正式成片，全都在才拼成一整片">一键成片拼合</button>
       </div>
     </div>
 
@@ -699,6 +709,7 @@ async function loadAll(){
   OV = ov;
   try{ JOB = await j('/api/jobs?p='+encodeURIComponent(P)); }catch(e){ JOB = null; }
   if(myP !== P) return;
+  loadStitch();
   const pr = OV.project || {};
   document.getElementById('pTitle').textContent = pr.title || P;
   const meta = document.getElementById('pMeta'); meta.innerHTML='';
@@ -1127,12 +1138,23 @@ async function loadEp(ep){
     const miss = (DATA && DATA.shots || []).filter(s=>!s.first);
     if(!miss.length){ toast('本集首帧已齐'); return; }
     if(!confirm('本集还有 '+miss.length+' 镜没有首帧，批量用 Qwen2.1 出图并自动采用？\n串行出图，约 '+miss.length+' 分钟')) return;
+    // lint 前移：整集先校验一次，有问题一次问清，别在循环里逐镜弹
+    let force = false;
+    try{
+      const pf = await j('/api/preflight?p='+encodeURIComponent(P)+'&ep='+encodeURIComponent(EP));
+      if(pf && pf.ok === false){
+        const bad=(pf.blocks||[]).slice(0,6).map(b=>'· '+b.shot+' → '+b.name).join('\n');
+        const more=(pf.blocks||[]).length>6?('\n…共 '+pf.blocks.length+' 处'):'';
+        if(!confirm('这一集有资产解析不了，出图会错：\n\n'+bad+more+'\n\n仍要全部强行出图吗？')) return;
+        force = true;
+      }
+    }catch(e){}
     bf.disabled = true; let queued=0;
     for(const s of miss){
       bf.textContent = '提交 '+(queued+1)+'/'+miss.length+'…';
       try{
         const r = await fetch('/api/frame',{method:'POST',headers:{'Content-Type':'application/json'},
-          body: JSON.stringify({p:P, ep:EP, shot:s.name, auto:true})});
+          body: JSON.stringify({p:P, ep:EP, shot:s.name, auto:true, force:force})});
         const d = await r.json();
         if(r.ok && d.ok) queued++;
       }catch(e){}
@@ -1162,9 +1184,27 @@ async function loadEp(ep){
     }
     acts.appendChild(b);
   });
+  [['拼预览','stitch_preview'],['拼成片','stitch_final']].forEach(([t,op])=>{
+    const b = el('button','btn',t);
+    b.title = (op==='stitch_preview'?'把本集已出的预览逐镜视频':'把本集已出的正式逐镜视频')
+      +'拼成一集（不重出片，重拼会覆盖同名成片），好了点“看片”';
+    b.onclick = ()=>stitchAct(op, EP);
+    acts.appendChild(b);
+  });
   if(d.film){
     const b = el('button','btn','看片'); b.onclick=()=>videoModal('EP'+ep.slice(1)+' 成片', d.film);
     acts.appendChild(b);
+  }
+  /* 本集已拼了什么、多长：读拼合时落下的 E01_预览.json / E01_正式.json */
+  const si = ((STITCH && STITCH.eps) || []).find(x => x.ep === ep);
+  if(si && (si.preview || si.final)){
+    const bits = [];
+    if(si.preview) bits.push('预览 ' + (si.preview_meta && si.preview_meta.seconds ? si.preview_meta.seconds.toFixed(1) : si.preview_sec) + 's');
+    if(si.final)   bits.push('成片 ' + (si.final_meta && si.final_meta.seconds ? si.final_meta.seconds.toFixed(1) : si.final_sec) + 's');
+    const tag = el('span','sub','已拼 · ' + bits.join(' · '));
+    tag.style.marginLeft = '8px';
+    tag.title = '拼合记录：' + (si.final_meta && si.final_meta.created ? si.final_meta.created : (si.preview_meta && si.preview_meta.created ? si.preview_meta.created : ''));
+    acts.appendChild(tag);
   }
   renderEpList(); renderStepper(); renderShots();
 }
@@ -1681,10 +1721,18 @@ function openShotEditor(s0){
       const btn = document.getElementById('eGen');
       btn.disabled = true; genMsg.textContent='提交中…';
       try{
-        const r = await fetch('/api/frame', {method:'POST', headers:{'Content-Type':'application/json'},
+        const mk=(fc)=>fetch('/api/frame', {method:'POST', headers:{'Content-Type':'application/json'},
           body: JSON.stringify({p:P, ep:ep, shot:s.name, prompt:document.getElementById('eFrame').value,
-                                seed: Math.floor(Math.random()*1e9)})});
-        const d = await r.json();
+                                seed: Math.floor(Math.random()*1e9), force:fc})});
+        let r = await mk(false);
+        let d = await r.json();
+        if(r.status===409 && d.preflight){
+          const bad=(d.preflight.blocks||[]).map(b=>'· '+b.shot+' → '+b.name+'：'+b.why).join('\n');
+          if(!confirm('这一镜的资产解析不了，出了大概率是错的：\n\n'+bad+'\n\n仍要强行出图吗？')){
+            genMsg.textContent='已拦下：先去资产库补，或改 refs 写法'; btn.disabled=false; return;
+          }
+          r = await mk(true); d = await r.json();
+        }
         if(!r.ok || !d.ok){ genMsg.textContent = d.error || '提交失败'; btn.disabled=false; return; }
         showTask(d.task); pollFrames();
       }catch(e){ genMsg.textContent='提交失败'; }
@@ -1700,7 +1748,7 @@ function openShotEditor(s0){
 /* ---------- 运行 / 作业 / 日志 ---------- */
 let JOB = null;
 const ST_TXT = {queued:'排队', running:'跑', done:'完成', failed:'失败', cancelled:'取消'};
-function opName(op){ return {preview:'预览', final:'正式', hero:'精修', multi:'多角色', link:'衔接', vo:'配音', qc:'质检', pack:'交付', burn:'烧字幕', fit:'台词校准', episode:'整集预览', episode_final:'整集正式', direct_preview:'一键直出预览', direct_final:'一键直出正式', frames_all:'全剧首帧', direct_all_preview:'全剧直出预览', direct_all_final:'全剧直出正式', clear_preview:'清空预览', clear_final:'清空正式', stamp:'盖指纹', stop:'停止'}[op] || op; }
+function opName(op){ return {preview:'预览', final:'正式', hero:'精修', multi:'多角色', link:'衔接', vo:'配音', qc:'质检', pack:'交付', burn:'烧字幕', fit:'台词校准', episode:'整集预览', episode_final:'整集正式', direct_preview:'一键直出预览', direct_final:'一键直出正式', frames_all:'全剧首帧', direct_all_preview:'全剧直出预览', direct_all_final:'全剧直出正式', stitch_preview:'预览拼合', stitch_final:'成片拼合', clear_preview:'清空预览', clear_final:'清空正式', stamp:'盖指纹', stop:'停止'}[op] || op; }
 function jobLabel(j){ return opName(j.op) + (j.ep?(' '+(j.ep==='ALL'?'全剧':j.ep)):'') + (j.shot?(' S'+j.shot.split('_S')[1]):''); }
 
 function renderRun(){
@@ -1995,24 +2043,34 @@ async function openSysInfo(){
   }
 }
 /* ---------- 可缩放播放窗口 ---------- */
-const VPRESET = {s:{w:216,h:384,l:'小'}, m:{w:270,h:480,l:'中'}, L:{w:360,h:640,l:'大'}};
+const VPRESET = {s:{w:250,h:444,l:'小'}, m:{w:340,h:604,l:'中'}, L:{w:420,h:746,l:'大'}};
 function videoModal(title, url, poster){
+  const fn = String(title || '视频').replace(/[\\/:*?"<>|\s]+/g, '_') + '.mp4';
   openModal(title,
-    '<div class="vwrap" id="vWrap"><video src="'+url+'"'+(poster?' poster="'+poster+'"':'')+' controls autoplay playsinline preload="metadata"></video></div>'+
+    '<div class="vwrap" id="vWrap"><video id="vPlayer" src="'+url+'"'+(poster?' poster="'+poster+'"':'')+' controls autoplay playsinline preload="metadata"></video></div>'+
     '<div class="vbar"><span class="t">画面大小</span>'+
       Object.keys(VPRESET).map(k=>'<button data-vp="'+k+'">'+VPRESET[k].l+'</button>').join('')+
+      '<button id="vFull" title="铺满整屏播放，Esc 退出">全屏</button>'+
+      '<a class="vdl" href="'+url+'" download="'+fn+'" title="存到本地：'+fn+'">下载</a>'+
       '<span class="muted">拖右下角可自由缩放</span></div>');
-  mBox().style.maxWidth = '460px';
+  mBox().style.maxWidth = '620px';
   const w = document.getElementById('vWrap');
-  document.querySelectorAll('[data-vp]').forEach(b=>{
-    if(b.dataset.vp==='m') b.classList.add('on');
-    b.onclick=()=>{
-      const p = VPRESET[b.dataset.vp];
-      w.style.width = p.w+'px'; w.style.height = p.h+'px';
-      document.querySelectorAll('[data-vp]').forEach(x=>x.classList.remove('on'));
-      b.classList.add('on');
-    };
-  });
+  const setVp = k => {
+    const p = VPRESET[k];
+    if(!p) return;
+    w.style.width = p.w+'px'; w.style.height = p.h+'px';
+    document.querySelectorAll('[data-vp]').forEach(x=>x.classList.remove('on'));
+    const b = document.querySelector('[data-vp="'+k+'"]'); if(b) b.classList.add('on');
+  };
+  document.querySelectorAll('[data-vp]').forEach(b=>{ b.onclick = ()=> setVp(b.dataset.vp); });
+  setVp('L');   /* 默认大画面 */
+  const fv = document.getElementById('vFull');
+  if(fv) fv.onclick = ()=>{
+    const v = document.getElementById('vPlayer');
+    if(!v) return;
+    if(document.fullscreenElement) document.exitFullscreen();
+    else if(v.requestFullscreen) v.requestFullscreen().catch(()=>toast('浏览器不允许全屏'));
+  };
 }
 
 
@@ -2036,7 +2094,7 @@ function playEpisodePreview(){
   if(!shots.length){ toast('本集还没有预览片，先渲预览档'); return; }
   PLAY = {shots: shots, i: 0};
   openModal('连播预览 · EP'+String(EP).slice(1),
-    '<div class="vwrap" id="vWrap" style="width:360px;height:640px">'+
+    '<div class="vwrap" id="vWrap" style="width:420px;height:746px">'+
       '<video id="plv" controls autoplay playsinline preload="auto"></video></div>'+
     '<div class="vbar">'+
       '<button id="plPrev">上一镜</button><button id="plNext">下一镜</button>'+
@@ -2044,7 +2102,7 @@ function playEpisodePreview(){
       '<button id="plAll" title="从头再放一遍">重播</button></div>'+
     '<div class="muted" style="font-size:11px;margin-top:6px;text-align:center">'+
       '本集预览已出 '+shots.length+' 镜 · 约 '+fmtDur(epSec(shots))+' · 播完一镜自动接下一镜</div>');
-  mBox().style.maxWidth = '520px';
+  mBox().style.maxWidth = '620px';
   document.getElementById('plPrev').onclick = ()=>{ const v=document.getElementById('plv'); if(v) v.pause(); plGo(PLAY.i-1); };
   document.getElementById('plNext').onclick = ()=>{ const v=document.getElementById('plv'); if(v) v.pause(); plGo(PLAY.i+1); };
   document.getElementById('plAll').onclick = ()=>{ const v=document.getElementById('plv'); if(v) v.pause(); plGo(0); };
@@ -2769,7 +2827,7 @@ function openAssetsPage(){
     const list=r.assets||[];
     const wrap=document.getElementById('aWrap'); wrap.innerHTML='';
     if(!list.length){ wrap.appendChild(el('div','muted','这个项目还没有资产')); return; }
-    const miss=list.filter(a=>a.has_image===false).length;
+    const miss=list.filter(a=>a.has_image===false&&a.kind!=='群演').length;
     const bar=el('div','');
     bar.style.cssText='display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:0 0 12px';
     const tip=el('span','muted','共 '+list.length+' 项 · 缺图 '+miss+' 张'); tip.id='aTip';
@@ -2778,16 +2836,49 @@ function openAssetsPage(){
     b1.disabled=!miss;
     const b2=el('button','btn','重出全部（'+list.length+'）');
     b2.onclick=()=>{ if(confirm('全部 '+list.length+' 张重出一遍？会排队串行跑，约 1 分钟/张。')) askGenAll(true); };
-    bar.append(tip,b1,b2); wrap.appendChild(bar);
+    const b3=el('button','btn','校验 refs');
+    b3.title='扫全剧首帧表的 refs，列出解析不到的名字和出现镜数';
+    b3.onclick=()=>refsAudit();
+    const b4=el('button','btn','＋ 群演卡');
+    b4.title='建一张群演文字卡（服饰/面部/人数），出图时会自动写进提示词';
+    b4.onclick=()=>gcEditor('');
+    const b5=el('button','btn','阶段表');
+    b5.title='一段一套造型：改这里不用逐集翻 eps';
+    b5.onclick=()=>openStages();
+    bar.append(tip,b1,b2,b3,b4,b5); wrap.appendChild(bar);
     let n=0;
-    ['人物','造型','场景','道具'].forEach(kind=>{
+    ['人物','造型','场景','道具','群演'].forEach(kind=>{
       const items=list.filter(a=>a.kind===kind);
       if(!items.length) return; n+=items.length;
-      const done=items.filter(a=>a.has_image!==false).length;
-      const g=el('div','agroup'); g.appendChild(el('h3','',kind+' · '+done+'/'+items.length));
+      const g=el('div','agroup');
+      if(kind==='群演'){
+        g.appendChild(el('h3','','群演 · '+items.length+' 张卡（文字约束，不出图）'));
+      }else{
+        const done=items.filter(a=>a.has_image!==false).length;
+        g.appendChild(el('h3','',kind+' · '+done+'/'+items.length));
+      }
       const grid=el('div','agrid');
       items.forEach(a=>{
         const c=el('div','acard');
+        if(a.kind==='群演'){
+          // 群演是文字卡，不出定妆图：直接显示服饰/人数摘要，点开改
+          const ph=el('div','',a.desc||'（还没写服饰描述，点开补上）');
+          ph.style.cssText='min-height:96px;max-height:130px;overflow:hidden;font-size:12px;'+
+            'line-height:1.55;color:#bbb;background:#161616;border:1px dashed #3a3a3a;border-radius:6px;padding:8px';
+          c.appendChild(ph);
+          c.appendChild(el('div','nm',a.name));
+          const mt=el('div','mt');
+          mt.appendChild(el('span','','文字卡'));
+          mt.appendChild(el('span','',(a.used||0)+' 镜'));
+          const eb=el('button','btn','编辑');
+          eb.style.cssText='margin-left:auto;padding:2px 7px;font-size:11px';
+          eb.onclick=(ev)=>{ ev.stopPropagation(); gcEditor(a.name); };
+          mt.appendChild(eb);
+          c.appendChild(mt);
+          c.onclick=()=>gcEditor(a.name);
+          grid.appendChild(c);
+          return;
+        }
         if(a.has_image!==false && a.url){
           const im=document.createElement('img'); im.src=a.url; im.alt=a.name; c.appendChild(im);
         }else{
@@ -2815,6 +2906,204 @@ function openAssetsPage(){
     probeAssets();
   }).catch(e=>{ const w=document.getElementById('aWrap'); if(w) w.textContent='读取失败'; });
 }
+/* ---------- 阶段表：一段一套造型 ---------- */
+function openStages(){
+  openModal('阶段表 · 造型锁定','<div id="stWrap"><div class="muted">载入…</div></div>');
+  j('/api/stages?p='+encodeURIComponent(P)).then(d=>{
+    const w=document.getElementById('stWrap'); if(!w) return;
+    if(!d || d.error){ w.textContent=(d&&d.error)||'读取失败'; return; }
+    w.innerHTML='';
+    const st=d.stages||{}, stages=st.stages||[], cast=st.cast||{};
+    if(!stages.length){ w.appendChild(el('div','muted','这个项目还没有阶段表')); return; }
+    const tip=el('div','muted','每个角色每段只穿一套。单集换装（E28 龙袍、E19 下狱、E22 逃命）不用改这里，走资产的 eps 例外或镜头 looks。');
+    tip.style.cssText='font-size:11px;line-height:1.6;margin:0 0 10px'; w.appendChild(tip);
+    const head=el('div',''); head.style.cssText='display:flex;gap:8px;flex-wrap:wrap;margin:0 0 12px';
+    stages.forEach(s=>{
+      const c=el('div','');
+      c.style.cssText='flex:1;min-width:118px;background:#161616;border:1px solid #2e2e2e;border-radius:6px;padding:8px';
+      c.innerHTML='<div style="color:#fff;font-size:12px;font-weight:600">'+s.id+' · '+s.name+'</div>'
+        +'<div style="color:#8ab4f8;font-size:11px;margin-top:2px">'+s.eps+'</div>'
+        +'<div style="color:#777;font-size:11px;margin-top:3px;line-height:1.45">'+(s.cue||'')+'</div>';
+      head.appendChild(c);
+    });
+    w.appendChild(head);
+    const box=el('div',''); box.style.cssText='overflow:auto;max-height:52vh';
+    const t=document.createElement('table');
+    t.style.cssText='width:100%;border-collapse:collapse;font-size:12px';
+    const tr0=document.createElement('tr');
+    ['角色'].concat(stages.map(s=>s.id)).forEach((c,i)=>{
+      const th=document.createElement('th'); th.textContent=c;
+      th.style.cssText='text-align:left;padding:5px 6px;border-bottom:1px solid #3a3a3a;color:#888;font-weight:500;'
+        +(i===0?'position:sticky;left:0;background:#101010;z-index:1':'');
+      tr0.appendChild(th);
+    });
+    t.appendChild(tr0);
+    const sels={};
+    (d.people||[]).forEach(who=>{
+      const opts=d.looks[who]||[];
+      const m=cast[who]||{};
+      // 完全没有造型可选的角色不出行，免得表格被十几个人名撑满
+      if(!opts.length && !Object.keys(m).length) return;
+      const tr=document.createElement('tr');
+      const td0=document.createElement('td'); td0.textContent=who;
+      td0.style.cssText='padding:4px 6px;color:#fff;border-bottom:1px solid #222;white-space:nowrap;'
+        +'position:sticky;left:0;background:#101010';
+      tr.appendChild(td0);
+      stages.forEach(s=>{
+        const td=document.createElement('td'); td.style.cssText='padding:4px 6px;border-bottom:1px solid #222';
+        const sel=document.createElement('select');
+        sel.style.cssText='background:#111;color:#ddd;border:1px solid #333;border-radius:4px;'
+          +'padding:3px;font-size:11px;width:100%;min-width:78px';
+        const o0=document.createElement('option'); o0.value=''; o0.textContent='—';
+        sel.appendChild(o0);
+        opts.forEach(v=>{ const o=document.createElement('option'); o.value=v; o.textContent=v; sel.appendChild(o); });
+        sel.value=(m[s.id]||'');
+        td.appendChild(sel); tr.appendChild(td);
+        sels[who+'|'+s.id]=sel;
+      });
+      t.appendChild(tr);
+    });
+    box.appendChild(t); w.appendChild(box);
+    const warn=(d.warn||[]).filter(x=>!x.covered_by_eps);
+    if(warn.length){
+      const wh=el('div','');
+      wh.style.cssText='margin:12px 0 0;font-size:12px;color:#ffb74d;line-height:1.75';
+      wh.innerHTML='<b>这段还没指定造型（会退回默认图）</b><br>'
+        +warn.slice(0,16).map(x=>'· '+x.stage+' '+x.who+'（'+x.shots+' 镜）').join('<br>')
+        +(warn.length>16?('<br>…共 '+warn.length+' 条'):'');
+      w.appendChild(wh);
+    }
+    const bar=el('div',''); bar.style.cssText='display:flex;gap:8px;margin-top:12px;align-items:center';
+    const save=el('button','btn','保存阶段表');
+    save.onclick=()=>{
+      const nc={};
+      (d.people||[]).forEach(who=>{
+        const m={};
+        stages.forEach(s=>{ const v=(sels[who+'|'+s.id]||{}).value; if(v) m[s.id]=v; });
+        if(Object.keys(m).length) nc[who]=m;
+      });
+      sayJSON('/api/stages',{p:P,cast:nc}).then(r=>{
+        if(r&&r.ok){ toast('阶段表已保存'); openStages(); }
+        else alert((r&&r.error)||'保存失败');
+      }).catch(()=>alert('保存失败'));
+    };
+    bar.append(save); w.appendChild(bar);
+  }).catch(()=>{ const w=document.getElementById('stWrap'); if(w) w.textContent='读取失败'; });
+}
+
+/* ---------- 分镜资产校验（refs lint）与群演卡 ---------- */
+function refsAudit(){
+  openModal('分镜资产校验','<div id="raWrap"><div class="muted">扫描全剧首帧表…</div></div>');
+  j('/api/refs_audit?p='+encodeURIComponent(P)).then(d=>{
+    const w=document.getElementById('raWrap'); if(!w) return;
+    if(!d || d.error){ w.textContent=(d&&d.error)||'扫描失败'; return; }
+    w.innerHTML='';
+    const head=el('div','');
+    head.style.cssText='font-size:13px;line-height:1.9;margin:0 0 12px;color:#ccc';
+    head.innerHTML='共 <b style="color:#fff">'+(d.shots||0)+'</b> 镜 / '+(d.refs||0)+' 条 refs / '
+      +(d.unique||0)+' 个唯一名<br>解析不到 <b style="color:#ff8a65">'+(d.unresolved||[]).length+'</b> 个名字'
+      +' · 造型名对不上 '+(d.missing_look||[]).length
+      +' · 人物裸奔镜 <b style="color:#ff8a65">'+((d.bare_shots||[]).length)+'</b>'
+      +' · 正文群演未建卡 '+((d.crowd_uncovered||[]).length);
+    w.appendChild(head);
+    const tbl=(title,cols,rows,note)=>{
+      if(!rows||!rows.length) return;
+      w.appendChild(el('h4','',title));
+      if(note){ const nt=el('div','muted',note); nt.style.cssText='font-size:11px;margin:-2px 0 6px'; w.appendChild(nt); }
+      const t=document.createElement('table');
+      t.style.cssText='width:100%;border-collapse:collapse;font-size:12px;margin:0 0 16px';
+      const tr0=document.createElement('tr');
+      cols.forEach(c=>{const th=document.createElement('th');th.textContent=c;
+        th.style.cssText='text-align:left;padding:5px 6px;border-bottom:1px solid #3a3a3a;color:#888;font-weight:500;white-space:nowrap';tr0.appendChild(th);});
+      t.appendChild(tr0);
+      rows.forEach(r=>{const tr=document.createElement('tr');
+        r.forEach((v,i)=>{const td=document.createElement('td');td.textContent=(v===0||v)?v:'';
+          td.style.cssText='padding:5px 6px;border-bottom:1px solid #222;vertical-align:top;color:'+(i===0?'#fff':'#bbb');tr.appendChild(td);});
+        t.appendChild(tr);});
+      w.appendChild(t);
+    };
+    tbl('① 解析不到的名字（refs 写了但没有这张资产）',['名字','类型','镜数','集','处理建议'],
+      (d.unresolved||[]).map(r=>[r.name,r.kind,r.shots.length,(r.eps||[]).slice(0,8).join('、'),r.suggest||'']));
+    tbl('② 造型名对不上（角色在、这一套没有，会退回默认服装）',['名字','镜数','集'],
+      (d.missing_look||[]).map(r=>[r.name,r.shots.length,(r.eps||[]).slice(0,8).join('、')]));
+    tbl('③ 人物裸奔镜（有人物却拿不到参考图）',['集','镜','为什么算问题','refs'],
+      (d.bare_shots||[]).map(r=>[r.ep,r.shot,r.why||'',(r.refs||[]).join('、')]),
+      '已排除 '+((d.bare_waived||0))+' 个物件特写、'+((d.bare_empty||[]).length)+' 个无人物大景（空镜开场等）');
+    tbl('④ 正文群演未建卡（refs 不写它们，只能靠文字碰运气）',['群演词','镜数','集'],
+      (d.crowd_uncovered||[]).map(r=>[r.word,r.shots,(r.eps||[]).slice(0,8).join('、')]));
+    tbl('⑤ 自动认领（refs 只写了造型名，按全库唯一认到角色）',['原名','认领为','镜数','集'],
+      (d.inferred||[]).map(r=>[r.name,r.to,r.shots,(r.eps||[]).slice(0,8).join('、')]),
+      '不算错误，但建议改写成「角色·造型」，免得以后有第二个人穿同一套时认错');
+    if(d.ok) w.appendChild(el('div','muted','全部 refs 都能解析，可以放心生成。'));
+    const bar=el('div',''); bar.style.cssText='display:flex;gap:8px;flex-wrap:wrap;margin-top:6px';
+    const b1=el('button','btn','打开报告 md');
+    b1.onclick=()=>{ const blob=new Blob([d.md||''],{type:'text/markdown;charset=utf-8'});
+      window.open(URL.createObjectURL(blob),'_blank'); };
+    const b3=el('button','btn','下载 md');
+    b3.onclick=()=>{ const blob=new Blob([d.md||''],{type:'text/markdown;charset=utf-8'});
+      const a=document.createElement('a'); a.href=URL.createObjectURL(blob);
+      a.download=(P||'project')+'_refs校验.md'; a.click(); };
+    const b2=el('button','btn','一键建缺失的群演卡');
+    b2.onclick=()=>{ const miss=(d.crowd_uncovered||[]);
+      if(!miss.length){ toast('没有未建卡的群演'); return; }
+      if(!confirm('把 '+miss.length+' 个群演词各建一张空卡（之后可在资产库里补服饰）？')) return;
+      let i=0; const go=()=>{ if(i>=miss.length){ toast('已建 '+miss.length+' 张，去资产库补描述'); openAssetsPage(); return; }
+        const w0=miss[i++];
+        sayJSON('/api/groupcast',{p:P,name:w0.word,look:'',face:'面部虚化或背身，不给清晰正脸',
+          count:6,note:'',eps:(w0.eps||[]).join('、')}).then(go).catch(go); };
+      go(); };
+    bar.append(b1,b3,b2); w.appendChild(bar);
+  }).catch(()=>{ const w=document.getElementById('raWrap'); if(w) w.textContent='扫描失败'; });
+}
+
+function gcEditor(name){
+  openModal(name?('群演卡 · '+name):'新建群演卡','<div id="gcWrap"><div class="muted">载入…</div></div>');
+  j('/api/groupcast?p='+encodeURIComponent(P)).then(d=>{
+    const card=((d&&d.cards)||[]).find(c=>c.name===name)||{};
+    const w=document.getElementById('gcWrap'); if(!w) return; w.innerHTML='';
+    const tip=el('div','muted','群演卡不进参考图，出图时编译成一句文字约束。名字要和分镜正文里的写法一致。');
+    tip.style.cssText='font-size:11px;line-height:1.6;margin:0 0 10px'; w.appendChild(tip);
+    const f=(label,val,area)=>{
+      const row=el('div',''); row.style.cssText='margin:0 0 8px';
+      const lb=el('div','muted',label); lb.style.cssText='font-size:12px;margin-bottom:3px';
+      let inp;
+      if(area){ inp=document.createElement('textarea'); inp.style.height='58px'; }
+      else{ inp=document.createElement('input'); inp.type='text'; }
+      inp.value=val||'';
+      inp.style.cssText='width:100%;box-sizing:border-box;background:#111;border:1px solid #333;color:#eee;'+
+        'border-radius:5px;padding:6px;font-size:12px;resize:vertical';
+      row.append(lb,inp); w.appendChild(row); return inp;
+    };
+    const fName=f('名字',name||'');
+    const fLook=f('服饰（形制、颜色、帽子、鞋、佩物）',card.look,1);
+    const fFace=f('面部处理（不特写/背身/虚化/做旧）',card.face,1);
+    const fNote=f('补充（身份、器物、站位、动作）',card.note,1);
+    const fCount=f('默认人数',card.count||'');
+    const fAlias=f('别名（分镜里其它写法，逗号分隔）',(card.aliases||[]).join('、'));
+    const fEps=f('出现集（可空，例如 E09、E15）',(card.eps||[]).join('、'));
+    const bar=el('div',''); bar.style.cssText='display:flex;gap:8px;margin-top:10px;flex-wrap:wrap';
+    const save=el('button','btn','保存');
+    save.onclick=()=>{
+      const nm=fName.value.trim();
+      if(!nm){ alert('名字不能为空'); return; }
+      sayJSON('/api/groupcast',{p:P,name:nm,look:fLook.value,face:fFace.value,note:fNote.value,
+        count:fCount.value,aliases:fAlias.value,eps:fEps.value}).then(r=>{
+        if(r&&r.ok){ toast('已保存'); openAssetsPage(); }
+        else alert((r&&r.error)||'保存失败');
+      }).catch(()=>alert('保存失败'));
+    };
+    bar.appendChild(save);
+    if(name){
+      const del=el('button','btn','删除');
+      del.onclick=()=>{ if(!confirm('删掉群演卡「'+name+'」？分镜里再出现这个名字会在生成前被拦。')) return;
+        sayJSON('/api/groupcast',{p:P,name:name,del:1}).then(()=>{ toast('已删除'); openAssetsPage(); });
+      };
+      bar.appendChild(del);
+    }
+    w.appendChild(bar);
+  }).catch(()=>{ const w=document.getElementById('gcWrap'); if(w) w.textContent='读取失败'; });
+}
+
 /* 进页面只探一次：确实有资产作业在跑才开轮询，避免空转反复重建资产库 */
 async function probeAssets(){
   if(ASSET_TIMER) return;
@@ -3070,6 +3359,101 @@ async function actAll(op){
 document.getElementById('allFrames').onclick=()=>actAll('frames_all');
 document.getElementById('allPrev').onclick=()=>actAll('direct_all_preview');
 document.getElementById('allFin').onclick=()=>actAll('direct_all_final');
+
+/* ---------- 拼合：分集 / 全剧 ---------- */
+let STITCH = null, stitchT0 = 0;
+
+async function stitchAct(op, ep){
+  if(!P) return toast('还没选项目');
+  if(!ep) return toast('先选一集');
+  const tier = op === 'stitch_preview' ? '预览' : '正式';
+  const who = ep === 'ALL' ? '全剧' : ('EP' + String(ep).slice(1));
+  try{
+    const r = await fetch('/api/action', {method:'POST', headers:{'Content-Type':'application/json'},
+      body: JSON.stringify({p:P, op, ep})});
+    const d = await r.json();
+    if(!d.ok){
+      if(d.missing && d.missing.length){
+        toast(tier+'还差 '+d.missing.length+' 集，没法拼整片');
+        return modalMissing(tier, d.missing);
+      }
+      return toast(d.error || '提交失败');
+    }
+    toast(tier+'拼合已开始：'+who+' · 不占 GPU 队列，十几秒到几分钟');
+    [3000, 9000, 20000, 40000].forEach(ms => setTimeout(()=>loadStitch(true), ms));
+  }catch(e){ toast('提交失败'); }
+}
+
+function modalMissing(tier, missing){
+  const box = document.getElementById('allFilm');
+  if(box) box.insertAdjacentHTML('beforeend',
+    '<span class="miss" style="margin-left:8px">缺'+tier+'：'+missing.join('、')+'</span>');
+  toast('缺 '+missing.length+' 集'+tier+'成片：'+missing.slice(0,6).join('、')+(missing.length>6?'…':''));
+}
+
+function fmtMin(sec){ return sec ? (sec / 60).toFixed(1) + ' 分钟' : '—'; }
+function fmtSize(n){ return n ? (n/1048576).toFixed(1) + ' MB' : ''; }
+
+/* 全剧情报：优先读拼合时落下的 json（全剧_预览/全剧_正式），没有记录才退回现场算的时长 */
+function filmMeta(meta, fallbackSec){
+  meta = meta || {};
+  const p = [];
+  const sec = meta.seconds || fallbackSec || 0;
+  if(sec) p.push(fmtMin(sec));
+  const n = meta.ep_count || (meta.episodes ? meta.episodes.length : 0);
+  if(n) p.push(n + ' 集');
+  if(meta.size) p.push(fmtSize(meta.size));
+  if(meta.created) p.push(meta.created.slice(5,16) + ' 生成');
+  return p.join(' · ');
+}
+
+function renderStitch(s){
+  const box = document.getElementById('allFilm');
+  if(!box) return;
+  const sep = '<span style="opacity:.3">|</span>';
+  const out = [];
+  const ready = n => n >= s.main_total;
+  out.push('<span class="' + (ready(s.preview_ready) ? '' : 'miss') + '">预览整片 '+s.preview_ready+'/'+s.main_total+' 集</span>');
+  out.push('<span class="' + (ready(s.final_ready) ? '' : 'miss') + '">成片 '+s.final_ready+'/'+s.main_total+' 集</span>');
+  if(s.film_preview){
+    out.push('<span>全剧预览 '+filmMeta(s.film_preview_meta, s.film_preview_sec)+'</span>');
+    out.push('<a href="#" data-play="'+s.film_preview+'" data-title="全剧 预览整片">看整片</a>');
+    out.push('<a href="'+s.film_preview+'" download="全剧_预览.mp4">下载</a>');
+  }
+  if(s.film_final){
+    out.push('<span>全剧成片 '+filmMeta(s.film_final_meta, s.film_final_sec)+'</span>');
+    out.push('<a href="#" data-play="'+s.film_final+'" data-title="全剧 正式整片">看整片</a>');
+    out.push('<a href="'+s.film_final+'" download="全剧_正式.mp4">下载</a>');
+  }
+  if(!s.film_preview && !s.film_final) out.push('<span>整片还没拼</span>');
+  if(s.busy && Object.keys(s.busy).length)
+    out.push('<span style="color:#ffd479">拼合中：'+Object.values(s.busy).join('、')+'</span>');
+  if(s.missing_preview && s.missing_preview.length && s.missing_preview.length <= 6)
+    out.push('<span class="miss">缺预览 '+s.missing_preview.join('、')+'</span>');
+  if(s.missing_final && s.missing_final.length && s.missing_final.length <= 6)
+    out.push('<span class="miss">缺成片 '+s.missing_final.join('、')+'</span>');
+  box.innerHTML = out.join(sep);
+  box.querySelectorAll('a[data-play]').forEach(a=>{
+    a.onclick = e => { e.preventDefault(); videoModal(a.dataset.title || '整片', a.dataset.play); };
+  });
+}
+
+async function loadStitch(force){
+  if(!P) return;
+  if(!force && Date.now() - stitchT0 < 15000) return;
+  stitchT0 = Date.now();
+  try{
+    const s = await j('/api/stitch?p=' + encodeURIComponent(P));
+    if(s && s.ok){
+      STITCH = s; renderStitch(s);
+      // 拼合状态会带来「本集已拼」的时长，重新拉一次当前集让那行跟着更新
+      if(EP) loadEp(EP);
+    }
+  }catch(e){}
+}
+
+document.getElementById('allStitchP').onclick = () => stitchAct('stitch_preview', 'ALL');
+document.getElementById('allStitchF').onclick = () => stitchAct('stitch_final', 'ALL');
 
 document.getElementById('stop').onclick=()=>act('stop');
 document.getElementById('refresh').onclick=()=>loadAll();

@@ -71,7 +71,6 @@
    "sec": "SC001",
    "loc": "外 · 贡院门口 · 清晨",
    "refs": [
-    "陈知白",
     "贡院门口",
     "圣旨（黄绫）"
    ],
@@ -79,7 +78,7 @@
    "motion": "横移，跟着差官展开黄绫的手从左向右扫过队列",
    "motion_en": "Lateral truck.",
    "line": "差官：今科会元陈知白，夹带舞弊，革去功名，着即通缉！窝藏者同罪！",
-   "vo": "",
+   "vo": false,
    "anchors": [
     "差官双手握着黄绫卷轴上缘",
     "绫只展开一尺",
@@ -130,13 +129,14 @@
    "sec": "SC001",
    "loc": "外 · 贡院门口 · 清晨",
    "refs": [
-    "贡院门口"
+    "贡院门口",
+    "红榜"
    ],
    "frame": "9:16 vertical close-up, 50mm lens at eye level, slight high angle looking down at a notice board. A red paper list pasted on a wooden lattice fence fills the frame, its top line of black brush characters struck through by one thick wet ink bar running from left edge to right edge, the ink still glossy. Below the list, the blurred backs of two scholars' heads and shoulders occupy the lower third, one of them reaching a hand up toward the bar. Vermilion wall and grey tiles behind. Cold morning light from frame left, the wet ink catching a thin specular line. Realistic cinematic keyframe, fine grain, muted reds, no legible characters, no watermark.",
    "motion": "固定，前景两个书生的后脑与肩占下半幅",
    "motion_en": "Static camera, no movement.",
    "line": "书生甲：划了？真划了？  书生乙：别看了，快走。  书生甲：昨天我还说，要请他喝一杯……  书生乙：昨天他是会元，今天他是死囚。你还喝吗？",
-   "vo": "",
+   "vo": false,
    "anchors": [
     "红榜贴在木栅上",
     "榜首三个字已被一道浓墨黑杠划",
@@ -145,7 +145,6 @@
    "handoff": "接 S04：脸仍朝着差官方向，眼珠却已斜到画右，下颌绷起一道线；本镜起点：红榜贴在木栅上，榜首三个字已被一道浓墨黑杠划穿，墨还没干透，反一点光。",
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
    "hook": "",
-   "looks": {},
    "seed": 2026120105,
    "plan": "P01/F01",
    "storyboard": true
@@ -217,7 +216,7 @@
    "motion": "固定，画像在画中被风掀起一角",
    "motion_en": "Static camera, no movement.",
    "line": "",
-   "vo": "陈知白（心声）：我额上，没有疤。  陈知白（心声）：画得像鬼。可他们要的不是像。  陈知白（心声）：他们要的是一个人头，好交差。",
+   "vo": true,
    "anchors": [
     "画像正面",
     "墨绘的一张狰狞面孔",
@@ -226,7 +225,6 @@
    "handoff": "接 S07：马队冲到画右出画，只留下翻飞的雾与人影；本镜起点：画像正面，墨绘的一张狰狞面孔，额上一道粗疤，眼睛画成铜铃。",
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
    "hook": "",
-   "looks": {},
    "seed": 2026120108,
    "plan": "P01/F01",
    "storyboard": true

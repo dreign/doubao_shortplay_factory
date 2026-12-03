@@ -1,0 +1,723 @@
+{
+ "ep": "EP002",
+ "version": 1,
+ "storyboard_done": false,
+ "storyboard_shots": [],
+ "note": "长剧集：26 镜 / 3224 帧 / 134.3 s；四幕（压抑/植入/反转/带货）。首帧 26/26 已出，S10/S11/S13/S17 重出过；S20–S26 为现代商品棚，带 no_era 跳过时代锚。",
+ "scene": "古宅正厅",
+ "shots": [
+  {
+   "name": "EP002_S01",
+   "len": 90,
+   "sec": "SC001",
+   "loc": "内 · 古宅正厅 · 日",
+   "refs": [
+    "主母",
+    "晚晴",
+    "古宅正厅"
+   ],
+   "frame": "全景，24mm，平视，机位在门槛内半步、略高于地面。古宅正厅三开间全貌：发暗的楠木圆柱、黑底金字匾、翘头条案与青铜香炉。主母坐在画面右侧的太师椅上，脊背笔直、一手压在扶手；晚晴跪在画面中央的青砖地上，双膝并拢、双手交叠在膝前，肩线塌着，身形在画面里只占三分之一高。槅扇门外是雨帘与湿透的石阶，天光从门口斜铺进来，只照亮门槛到厅心的一条窄带，其余沉在暗里。画面里只有这两个人。",
+   "motion": "固定机位，极轻微呼吸感",
+   "motion_en": "Static camera, faint handheld breathing.",
+   "line": "（雨声、檐滴声）",
+   "vo": false,
+   "anchors": [
+    "正厅三开间全景：楠木圆柱与黑底金字匾、翘头条案",
+    "主母坐右侧太师椅，晚晴跪中央青砖地，门口雨帘"
+   ],
+   "handoff": "开场：正厅全景，主母坐在画面右侧的太师椅上，晚晴跪在画面中央的青砖地上。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
+   "hook": "",
+   "looks": {},
+   "seed": 20261204001,
+   "plan": "P02/F02",
+   "storyboard": false
+  },
+  {
+   "name": "EP002_S02",
+   "len": 73,
+   "sec": "SC001",
+   "loc": "内 · 古宅正厅 · 日",
+   "refs": [
+    "古宅正厅"
+   ],
+   "frame": "极近特写，85mm，俯拍 30°，浅景深。一只青瓷茶盏砸在青砖地上碎成三片，碎片滑开半步，茶汤泼成一片深色水痕、茶梗浮在上面；画面右缘只入画一只绣鞋的鞋尖。不出现人脸、不出现身体。冷灰的雨天光线压在地面上，碎瓷边缘有一道细高光。",
+   "motion": "固定机位，碎片落定后静止",
+   "motion_en": "Static shot, debris settles then still.",
+   "line": "（茶盏碎裂声）",
+   "vo": false,
+   "anchors": [
+    "青瓷茶盏碎成三片散在青砖上，茶汤泼成深色水痕",
+    "画面右缘只入画一只绣鞋鞋尖"
+   ],
+   "handoff": "接 S01（同一片青砖地、同一束门口天光）；本镜是茶盏落地的极近特写，人物不入画。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
+   "hook": "",
+   "looks": {},
+   "seed": 20261204002,
+   "plan": "P04/F04",
+   "storyboard": false
+  },
+  {
+   "name": "EP002_S03",
+   "len": 124,
+   "sec": "SC001",
+   "loc": "内 · 古宅正厅 · 日",
+   "refs": [
+    "主母",
+    "古宅正厅"
+   ],
+   "frame": "中近景，85mm，平视略仰，浅景深。主母坐姿半身占画面中央：对襟褙子的暗金领缘清楚，高髻上的金钗在暗光里有一点亮；眉心一道竖纹，眼皮不抬、下巴微抬，右手停在扶手边、指尖绷着。画框下缘切在胸口以下，看不见手肘；前景右下角有一片虚化的椅背雕花做遮挡。",
+   "motion": "极缓慢推近",
+   "motion_en": "Very slow push-in.",
+   "line": "主母：家中传家玉珮失窃，人证皆指向你。",
+   "vo": false,
+   "anchors": [
+    "主母坐姿半身居中，下巴微抬、眉心一道竖纹",
+    "前景右下角一片虚化椅背雕花遮挡"
+   ],
+   "handoff": "接 S02 的碎裂声；本镜切回主母坐姿半身，同一束冷灰天光从她左侧来。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
+   "hook": "",
+   "looks": {
+    "主母": "深褐缂丝褙子"
+   },
+   "seed": 20261204003,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP002_S04",
+   "len": 158,
+   "sec": "SC001",
+   "loc": "内 · 古宅正厅 · 日",
+   "refs": [
+    "晚晴",
+    "古宅正厅"
+   ],
+   "frame": "中景偏近，50mm，平视略低，机位贴地。晚晴跪地的上半身：抬头直视前方，眼眶泛红但还没落泪，双手撑在膝前的青砖上、指节压得发白。画框下缘切在腰线，裙摆铺在砖上；背景是厅内暗掉的柱影与条案，虚化。光从画面左侧的门口进来，只打在她半边脸上。",
+   "motion": "固定机位，随她抬头轻微上仰",
+   "motion_en": "Static camera with a slight tilt-up as she raises her head.",
+   "line": "晚晴（声音发颤，一字一字）：主母明鉴！晚晴不曾偷盗，此冤我不认！求您细细查访！",
+   "vo": false,
+   "anchors": [
+    "晚晴跪地抬头，双手撑在膝前青砖上、指节发白",
+    "画框下缘切在腰线，裙摆铺在砖上"
+   ],
+   "handoff": "接 S03（同一场景、同一束光，时间连续）；本镜机位降到贴地，看晚晴跪地的上半身。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
+   "hook": "",
+   "looks": {
+    "晚晴": "粗布素衣"
+   },
+   "seed": 20261204004,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP002_S05",
+   "len": 124,
+   "sec": "SC001",
+   "loc": "内 · 古宅正厅 · 日",
+   "refs": [
+    "晚晴",
+    "古宅正厅"
+   ],
+   "frame": "近景，85mm，侧逆光，浅景深。只拍晚晴的侧背：肩胛在薄布下绷起又塌下，一只手撑地、另一只手攥住膝前的裙布、攥出皱褶。人物背对镜头，脸完全不入画，画框上缘切在颈后、下缘切在腰线；右侧背景是虚化的门槛与雨帘亮边。",
+   "motion": "固定机位，随呼吸微微起伏",
+   "motion_en": "Static camera, slight breathing movement.",
+   "line": "（她压抑的抽气声）",
+   "vo": false,
+   "anchors": [
+    "晚晴背对镜头的侧背，肩胛绷起又塌下",
+    "画框上缘切在颈后、下缘切在腰线，脸不入画"
+   ],
+   "handoff": "接 S04（她刚喊完冤，气还没顺）；本镜转到她背后偏侧，看不见脸。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
+   "hook": "",
+   "looks": {
+    "晚晴": "粗布素衣"
+   },
+   "seed": 20261204005,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP002_S06",
+   "len": 141,
+   "sec": "SC001",
+   "loc": "内 · 古宅正厅 · 日",
+   "refs": [
+    "主母",
+    "古宅正厅"
+   ],
+   "frame": "中近景，85mm，平视，浅景深。主母抬手一挥、脸别向画面左侧，眼睛闭上、嘴角下压，袖口在动作里甩出一道弧；画框左缘切在肩后，右侧留出条案与香炉的虚化暗部。只拍这一位，画面里没有第二个人。",
+   "motion": "固定机位，捕捉挥手动作",
+   "motion_en": "Static camera catching the dismissive wave.",
+   "line": "主母：不必多言！祸起于你，今日便逐出府门，再不许踏入宅院半步！",
+   "vo": false,
+   "anchors": [
+    "主母抬手一挥、脸别向画面左侧，眼睛闭上",
+    "画框左缘切在肩后，右侧是条案与香炉的虚化暗部"
+   ],
+   "handoff": "接 S05（同一场景、同一场雨声）；本镜切到主母的挥手，机位比她坐姿略低。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
+   "hook": "",
+   "looks": {
+    "主母": "深褐缂丝褙子"
+   },
+   "seed": 20261204006,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP002_S07",
+   "len": 141,
+   "sec": "SC001",
+   "loc": "内 · 古宅正厅 · 日",
+   "refs": [
+    "晚晴",
+    "古宅正厅"
+   ],
+   "frame": "近景，85mm，平视略俯，浅景深。晚晴的脸占画面中央：泪水从下眼睑成串滚落，鼻尖发红，嘴唇抖着；她抬起粗布衣袖横着抹过脸颊，袖口的粗纹在颧骨上蹭出一道红痕。画框下缘切在锁骨，背景是虚化的青砖地与她自己的膝头。",
+   "motion": "极缓慢推近",
+   "motion_en": "Very slow push-in.",
+   "line": "（压抑的哭声，气声多、声音少）",
+   "vo": false,
+   "anchors": [
+    "晚晴抬袖横抹脸颊，袖口粗纹在颧骨蹭出红痕",
+    "画框下缘切在锁骨，背景是虚化的青砖与膝头"
+   ],
+   "handoff": "接 S06（她刚被宣布逐出府门）；本镜回到晚晴的脸，哭出来。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
+   "hook": "",
+   "looks": {
+    "晚晴": "粗布素衣"
+   },
+   "seed": 20261204007,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP002_S08",
+   "len": 124,
+   "sec": "SC001",
+   "loc": "内 · 古宅正厅 · 日",
+   "refs": [
+    "晚晴",
+    "古宅正厅"
+   ],
+   "frame": "中近景，85mm，平视，浅景深。晚晴垂着头，一缕发丝散下贴在颊边；右手探进衣襟内侧，手臂在布下抬起一个弧度、肩线因此斜过去；左手还撑在膝上、指节沾了砖灰。画框下缘切在腰线，画面左侧是虚化的槅扇棂格。",
+   "motion": "固定机位，轻微手持",
+   "motion_en": "Static camera, slight handheld.",
+   "line": "（布料摩擦的轻响）",
+   "vo": false,
+   "anchors": [
+    "晚晴垂头，右手探进衣襟内侧、肩线斜过去",
+    "画框下缘切在腰线，左侧是虚化的槅扇棂格"
+   ],
+   "handoff": "接 S07（哭到一半，她开始找东西擦脸）；同一机位高度，人略低一点。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
+   "hook": "",
+   "looks": {
+    "晚晴": "粗布素衣"
+   },
+   "seed": 20261204008,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP002_S09",
+   "len": 158,
+   "sec": "SC001",
+   "loc": "内 · 古宅正厅 · 日",
+   "refs": [
+    "单卷",
+    "古宅正厅"
+   ],
+   "frame": "特写，100mm，俯拍 40°，浅景深。一只手从怀里抽出一卷白色卷纸：纸卷完整、纯白，纸面无印刷无商标，拇指与食指捏住外层纸边正往下撕。纸卷占画面右侧三分之二，左侧是灰青布衣的虚化边缘。画面里没有面孔。柔白的天光落在纸卷的弧面上。",
+   "motion": "缓慢横移，跟着纸卷出怀",
+   "motion_en": "Slow lateral move following the roll coming out.",
+   "line": "晚晴（哽咽低语）：粗布拭面，刺得面颊生疼……幸得此物相伴。",
+   "vo": false,
+   "anchors": [
+    "一只手从怀里抽出一卷纯白卷纸，指捏外层纸边",
+    "纸卷占画面右侧三分之二，左侧是灰青布衣虚化"
+   ],
+   "handoff": "接 S08（她的手刚从衣襟里出来）；本镜只拍手与纸卷，人物面部不入画。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
+   "hook": "",
+   "looks": {},
+   "seed": 20261204009,
+   "plan": "P04/F04",
+   "storyboard": false
+  },
+  {
+   "name": "EP002_S10",
+   "len": 141,
+   "sec": "SC002",
+   "loc": "内 · 古宅正厅 · 日",
+   "refs": [
+    "单卷"
+   ],
+   "frame": "超微距，100mm，侧光，浅景深。整幅画面被纸面占满：一只手的两根手指捏住纸幅边缘向两侧轻拉，纸被拉出一道浅弧却不断；侧光把纸的横截面照成一排清清楚楚的五道层线，纤维纹理根根可见。纸幅横贯整个画面，手指只在左右两端各露出一小截。画面里没有面孔、没有身体、没有房间、没有任何家具，背景是一片灰白的虚化。",
+   "motion": "极缓慢横移，跟拉伸方向",
+   "motion_en": "Very slow lateral drift with the pull.",
+   "line": "晚晴（呢喃）：木浆为料，绵软温润，拭泪不伤肤，湿了也不易烂。",
+   "vo": false,
+   "anchors": [
+    "指尖捏纸向两侧轻拉，纸面拉出浅弧却不断",
+    "侧光照出五层叠压的层线与纤维纹理"
+   ],
+   "handoff": "接 S09（同一卷纸、同一双手）；镜头推得更近，只留纸面与指尖。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
+   "hook": "",
+   "looks": {},
+   "seed": 20261204010,
+   "plan": "P04/F04",
+   "storyboard": false
+  },
+  {
+   "name": "EP002_S11",
+   "len": 158,
+   "sec": "SC002",
+   "loc": "内 · 古宅正厅 · 日",
+   "refs": [
+    "晚晴",
+    "单卷",
+    "古宅正厅"
+   ],
+   "frame": "极近特写，100mm，平视，浅景深。画面里只有她自己的半张脸和她自己的一只手：她用自己的右手把一张对折的纸按在眼角下方，纸面吸住泪水、边缘没有起毛、没有掉絮，指腹压着纸背、指甲修得短平。画框上缘切在眉线以下、下缘切在鼻翼，右侧只留一小片鬓角。画面里只有这一个人，没有第二个人、没有别人的手或手臂伸进画框；看不见肩与衣服，背景是虚化的深色。",
+   "motion": "固定机位，极轻微推近",
+   "motion_en": "Static camera, very slight push-in.",
+   "line": "（一声长长的抽气，然后静下来）",
+   "vo": false,
+   "anchors": [
+    "一张对折的纸按在眼角，边缘无起毛无掉絮",
+    "右上角只入画一小片鬓角与耳后碎发，无完整面孔"
+   ],
+   "handoff": "接 S10（纸已抽出、已对折）；本镜把纸按到眼角，仍不露整张脸。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
+   "hook": "",
+   "looks": {
+    "晚晴": "粗布素衣"
+   },
+   "seed": 20261204011,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP002_S12",
+   "len": 124,
+   "sec": "SC002",
+   "loc": "内 · 古宅正厅 · 日",
+   "refs": [
+    "晚晴",
+    "古宅正厅"
+   ],
+   "frame": "近景，85mm，平视略仰，浅景深。晚晴的半张脸：纸还贴在颊侧，眼睛半睁、睫毛上挂着水光，呼吸慢下来。画框下缘切在锁骨，背景是厅内暗掉的梁与匾，虚化。光只落在她靠近门口的那半边脸上。",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, slight breathing.",
+   "line": "（雨声渐渐变远）",
+   "vo": false,
+   "anchors": [
+    "晚晴半张脸，纸还贴在颊侧，睫毛挂水光",
+    "画框下缘切在锁骨，背景是暗掉的梁与匾"
+   ],
+   "handoff": "接 S11（她的手还举在脸侧）；本镜退到近景，露出半张脸。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
+   "hook": "",
+   "looks": {
+    "晚晴": "粗布素衣"
+   },
+   "seed": 20261204012,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP002_S13",
+   "len": 90,
+   "sec": "SC003",
+   "loc": "内 · 古宅正厅 · 日",
+   "refs": [
+    "老爷",
+    "古宅正厅"
+   ],
+   "frame": "全景，24mm，平视，机位在厅心偏侧。槅扇门大敞，门外是雨帘与湿透的石阶；老爷逆光站在门槛上，身形高大、深色长袍的下摆带起水珠，正迈步跨进厅来。他身后是被雨映亮的天光，整张脸只剩一道边缘的亮。厅内的条案、圈椅与匾额沉在暗处，只有轮廓。画面里只有他一个人，绝不出现第二个人物、不出现人影。",
+   "motion": "固定机位，等他跨过门槛",
+   "motion_en": "Static camera as he crosses the threshold.",
+   "line": "（急促的脚步声踩在湿砖上）",
+   "vo": false,
+   "anchors": [
+    "槅扇门大敞，老爷逆光站在门槛上正迈步跨进厅",
+    "厅内条案、圈椅、匾额沉在暗处，只有轮廓"
+   ],
+   "handoff": "接 S12（雨声变远，脚步从厅外逼近）；本镜拉开到全景，只拍老爷进门这一下，厅内的人不给他做陪衬。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
+   "hook": "",
+   "looks": {
+    "老爷": "墨绿直裰"
+   },
+   "seed": 20261204013,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP002_S14",
+   "len": 141,
+   "sec": "SC003",
+   "loc": "内 · 古宅正厅 · 日",
+   "refs": [
+    "老爷",
+    "古宅正厅"
+   ],
+   "frame": "中景，50mm，平视略仰。老爷刚进厅站定：右手把一卷状纸举到胸前，左臂向外一展做出拦阻的手势。身后是敞开的槅扇门与雨帘。画框下缘切在膝上，人物占画面中央偏左，右侧留出门框。",
+   "motion": "极缓慢推近",
+   "motion_en": "Very slow push-in.",
+   "line": "老爷（高声）：且慢！万万不可赶她走！",
+   "vo": false,
+   "anchors": [
+    "老爷站定在厅中偏左，右手举状纸到胸前",
+    "左臂外展拦阻，身后是槅扇门与雨帘"
+   ],
+   "handoff": "接 S13（他刚跨进门）；本镜推到他站定的中景。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
+   "hook": "",
+   "looks": {
+    "老爷": "墨绿直裰"
+   },
+   "seed": 20261204014,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP002_S15",
+   "len": 107,
+   "sec": "SC003",
+   "loc": "内 · 古宅正厅 · 日",
+   "refs": [
+    "主母",
+    "古宅正厅"
+   ],
+   "frame": "中近景，85mm，平视，浅景深。主母半身：抬到一半的手停在半空，眼睛睁大，眉心那道竖纹松开，嘴唇动了一下没出声。画框下缘切在胸口，槅扇的天光落在她肩后形成一道亮边；画面里只有她一个人。",
+   "motion": "固定机位，静止",
+   "motion_en": "Static shot.",
+   "line": "老爷（画外）：偷盗玉珮的下人已经抓获，当堂招供，是他蓄意栽赃晚晴！",
+   "vo": false,
+   "anchors": [
+    "主母抬手停在半空，眼睛睁大、眉心竖纹松开",
+    "画框下缘切在胸口，槅扇天光在肩后留亮边"
+   ],
+   "handoff": "接 S14（老爷的话还在继续）；本镜切到主母的反应，画面里只有她。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
+   "hook": "",
+   "looks": {
+    "主母": "深褐缂丝褙子"
+   },
+   "seed": 20261204015,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP002_S16",
+   "len": 158,
+   "sec": "SC003",
+   "loc": "内 · 古宅正厅 · 日",
+   "refs": [
+    "主母",
+    "晚晴",
+    "古宅正厅"
+   ],
+   "frame": "中景，35mm，平视略俯。主母起身两步跨到厅心、弯腰伸手去扶晚晴的胳膊；晚晴还跪着、抬头看她，一手撑地、另一手护着那卷纸。两人之间隔着半步，门口的光铺过来照亮两人的下半身与砖地水痕。竖幅全景里两人都完整入画。",
+   "motion": "轻微横移跟随主母上前",
+   "motion_en": "Slight lateral move following her approach.",
+   "line": "主母：是我心急失察，错怪了你，让你受这般委屈，哭到这般模样。",
+   "vo": false,
+   "anchors": [
+    "主母弯腰伸手扶晚晴的胳膊，晚晴仍跪着抬头",
+    "两人隔着半步，门口光照亮下半身与砖地水痕"
+   ],
+   "handoff": "接 S15（她愣住之后立刻起身）；本镜机位退到 35mm 中景，两人同框。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
+   "hook": "",
+   "looks": {
+    "主母": "深褐缂丝褙子",
+    "晚晴": "粗布素衣"
+   },
+   "seed": 20261204016,
+   "plan": "P02/F02",
+   "storyboard": false
+  },
+  {
+   "name": "EP002_S17",
+   "len": 141,
+   "sec": "SC003",
+   "loc": "内 · 古宅正厅 · 日",
+   "refs": [
+    "晚晴",
+    "古宅正厅"
+   ],
+   "frame": "近景，85mm，平视略低，浅景深。晚晴抬眼看向画面右前方：泪痕还挂在颊上、眼下两道淡红，眼白清亮，嘴角慢慢提起一个很轻的释然浅笑。画框上缘刚过发顶、下缘切在胸口正中，看不见腰、看不见手、看不见裙摆；背景是主母深褐褙子的虚化一角，只在画面右缘露出。",
+   "motion": "极缓慢推近",
+   "motion_en": "Very slow push-in.",
+   "line": "晚晴：清者自清，如今真相大白，委屈便也算不得什么了。",
+   "vo": false,
+   "anchors": [
+    "晚晴抬眼，泪痕挂颊、眼下两道淡红、轻浅笑",
+    "画框下缘切在胸口，右缘露出主母深褐褙子虚化一角"
+   ],
+   "handoff": "接 S16（她被人扶着，慢慢抬起头）；本镜近景给她的笑。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
+   "hook": "",
+   "looks": {
+    "晚晴": "粗布素衣"
+   },
+   "seed": 20261204017,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP002_S18",
+   "len": 107,
+   "sec": "SC003",
+   "loc": "内 · 古宅正厅 · 日",
+   "refs": [
+    "单卷"
+   ],
+   "frame": "特写，100mm，俯拍 35°，浅景深。晚晴的手：那卷纸被攥得微微变形，纸幅有一角揉皱、沾了一点湿，指节压着纸面；手腕上的旧银细镯滑到掌根。画面里没有面孔，背景是深灰布裙的虚化。",
+   "motion": "固定机位，静止",
+   "motion_en": "Static shot.",
+   "line": "（纸被轻轻捏紧的声音）",
+   "vo": false,
+   "anchors": [
+    "那卷纸被攥得微微变形，一角揉皱、沾了一点湿",
+    "手腕旧银细镯滑到掌根，背景深灰布裙虚化"
+   ],
+   "handoff": "接 S17（她笑着，手还在身侧）；本镜俯拍她手里的纸。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
+   "hook": "",
+   "looks": {},
+   "seed": 20261204018,
+   "plan": "P04/F04",
+   "storyboard": false
+  },
+  {
+   "name": "EP002_S19",
+   "len": 124,
+   "sec": "SC003",
+   "loc": "内 · 古宅正厅 · 日",
+   "refs": [
+    "主母",
+    "晚晴",
+    "古宅正厅"
+   ],
+   "frame": "中近景，85mm，平视。主母半蹲在晚晴身侧，一只手扶在她肩上、另一只手替她把散下的那缕发丝别到耳后；主母低着头，眉心皱起、眼睛湿了。画框下缘切在两人膝上，背景是青砖地与条案的暗影。雨已经停了，厅里的光比之前亮了半档。",
+   "motion": "固定机位，轻微手持",
+   "motion_en": "Static camera, slight handheld.",
+   "line": "（雨声停了，厅里安静下来）",
+   "vo": false,
+   "anchors": [
+    "主母半蹲在晚晴身侧，一手扶肩、一手别发丝",
+    "主母低头，眉心皱起、眼睛湿；画框下缘切在两人膝上"
+   ],
+   "handoff": "接 S18（同一段时间，纸被她攥在手里）；本镜回到两人，光比之前亮半档。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
+   "hook": "",
+   "looks": {
+    "主母": "深褐缂丝褙子",
+    "晚晴": "粗布素衣"
+   },
+   "seed": 20261204019,
+   "plan": "P02/F02",
+   "storyboard": false
+  },
+  {
+   "name": "EP002_S20",
+   "len": 73,
+   "sec": "SC004",
+   "loc": "内 · 明亮展示台 · 日",
+   "refs": [
+    "明亮展示台"
+   ],
+   "frame": "空镜，35mm，平视。明亮展示台：浅灰白无缝背景，哑光浅灰台面，顶部柔光箱的光均匀铺满，台面上什么都没有，只有一道极淡的投影。这是现代商品静物摄影棚，画面里没有任何古建筑、古家具、古装人物与任何文字。整体高调明亮，不是暗调。",
+   "motion": "固定机位，静止",
+   "motion_en": "Static shot.",
+   "line": "（转场音效，明亮上行的配乐）",
+   "vo": false,
+   "anchors": [
+    "明亮展示台空镜：浅灰白无缝背景、哑光浅灰台面",
+    "顶部柔光箱铺满，台面只有一道极淡投影"
+   ],
+   "handoff": "转场：古宅的暗调全部抽走，切到干净的高调白棚。本镜台面上什么都没有。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
+   "hook": "",
+   "looks": {},
+   "seed": 20261204020,
+   "plan": "P04/F04",
+   "storyboard": false,
+   "no_era": true
+  },
+  {
+   "name": "EP002_S21",
+   "len": 141,
+   "sec": "SC004",
+   "loc": "内 · 明亮展示台 · 日",
+   "refs": [
+    "大包装",
+    "明亮展示台"
+   ],
+   "frame": "全景，50mm，平视，产品居中。十八卷整提包装稳稳立在画面正中，蓝白配色、顶部手提孔朝上，包装正面完整入镜、四条边都在画面内；柔光从左上来，包装侧面有一道干净的明暗过渡。纯白背景、无杂物、无人物。现代商品棚拍，整体明亮高调。",
+   "motion": "极缓慢推近",
+   "motion_en": "Very slow push-in.",
+   "line": "旁白（清亮有力）：纸友真真五层木浆卷纸，柔软亲肤，湿水强韧不掉絮！",
+   "vo": true,
+   "anchors": [
+    "十八卷整提包装立在画面正中，手提孔朝上、四边完整",
+    "纯白背景无杂物无人物，柔光从左上来"
+   ],
+   "handoff": "接 S20（同一张台面）；本镜产品入画，落在画面正中。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
+   "hook": "",
+   "looks": {},
+   "seed": 20261204021,
+   "plan": "P04/F04",
+   "storyboard": false,
+   "no_era": true
+  },
+  {
+   "name": "EP002_S22",
+   "len": 124,
+   "sec": "SC004",
+   "loc": "内 · 明亮展示台 · 日",
+   "refs": [
+    "大包装",
+    "明亮展示台"
+   ],
+   "frame": "中近景，85mm，平视，浅景深。包装正面：白底青蓝字样清晰可读，外覆半透明膜、膜面有细微柔光反射，右下角有极轻的压皱。背景全白，画面里没有人物、没有古风元素。高调商业静物。",
+   "motion": "缓慢横移，扫过包装正面",
+   "motion_en": "Slow lateral move across the pack face.",
+   "line": "旁白：整整18大卷，量大实惠，居家常备！",
+   "vo": true,
+   "anchors": [
+    "包装正面白底青蓝字样清晰，外覆半透明膜",
+    "膜面有细微柔光反射，右下角极轻压皱"
+   ],
+   "handoff": "接 S21（产品居中）；本镜推近包装正面。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
+   "hook": "",
+   "looks": {},
+   "seed": 20261204022,
+   "plan": "P04/F04",
+   "storyboard": false,
+   "no_era": true
+  },
+  {
+   "name": "EP002_S23",
+   "len": 107,
+   "sec": "SC004",
+   "loc": "内 · 明亮展示台 · 日",
+   "refs": [
+    "大包装",
+    "明亮展示台"
+   ],
+   "frame": "中景，50mm，侧 45° 俯拍，浅景深。包装侧面：透过半透明膜能看见内部整齐码放的两排白色卷纸，卷与卷贴合紧密、层纹清楚；浅灰台面上投下柔和影子。背景全白，无人物。",
+   "motion": "轻微横移绕到侧面",
+   "motion_en": "Slight lateral move around to the side.",
+   "line": "（配乐推到最亮）",
+   "vo": true,
+   "anchors": [
+    "包装侧面透膜可见内部两排白色卷纸整齐码放",
+    "卷与卷贴合紧密、层纹清楚，台面投下柔和影子"
+   ],
+   "handoff": "接 S22（同一件包装）；本镜绕到侧面 45°。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
+   "hook": "",
+   "looks": {},
+   "seed": 20261204023,
+   "plan": "P04/F04",
+   "storyboard": false,
+   "no_era": true
+  },
+  {
+   "name": "EP002_S24",
+   "len": 124,
+   "sec": "SC004",
+   "loc": "内 · 明亮展示台 · 日",
+   "refs": [
+    "大包装",
+    "明亮展示台"
+   ],
+   "frame": "特写，100mm，平视，浅景深。一只手捏住包装开口处的一段纸向外抽出，纸幅被拉长成一道轻微张力弧线，纸面干净、不掉絮。画面里只出现这一只手、没有面孔；背景是包装的虚化白面。",
+   "motion": "极缓慢横移跟拉伸",
+   "motion_en": "Very slow lateral drift with the pull.",
+   "line": "旁白：五层加厚，一抽到底不断！",
+   "vo": true,
+   "anchors": [
+    "一只手捏住开口处的纸向外抽出，纸幅拉出张力弧线",
+    "纸面干净不掉絮，画面只出现一只手、无面孔"
+   ],
+   "handoff": "接 S23（侧面看完）；本镜切到特写，演示抽纸。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
+   "hook": "",
+   "looks": {},
+   "seed": 20261204024,
+   "plan": "P04/F04",
+   "storyboard": false,
+   "no_era": true
+  },
+  {
+   "name": "EP002_S25",
+   "len": 90,
+   "sec": "SC004",
+   "loc": "内 · 明亮展示台 · 日",
+   "refs": [
+    "大包装",
+    "明亮展示台"
+   ],
+   "frame": "微距，100mm，俯拍 45°，浅景深。一段纸被手掌压向浅灰台面，纸面随压力轻微起伏、随即回弹，纤维纹理与层叠压痕清晰，柔光在纸面上铺开没有硬边的亮。画面里没有面孔。",
+   "motion": "固定机位，静止",
+   "motion_en": "Static shot.",
+   "line": "（纸面回弹的细响）",
+   "vo": true,
+   "anchors": [
+    "一段纸被手掌压向浅灰台面，随即回弹",
+    "纤维纹理与层叠压痕清晰，柔光无硬边"
+   ],
+   "handoff": "接 S24（同一段纸、同一只手）；本镜压到台面做微距。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
+   "hook": "",
+   "looks": {},
+   "seed": 20261204025,
+   "plan": "P04/F04",
+   "storyboard": false,
+   "no_era": true
+  },
+  {
+   "name": "EP002_S26",
+   "len": 141,
+   "sec": "SC004",
+   "loc": "内 · 明亮展示台 · 日",
+   "refs": [
+    "大包装",
+    "明亮展示台"
+   ],
+   "frame": "定格，50mm，平视。十八卷整提包装回到画面正中、比 S21 略近，包装正面与手提孔完整，画面下方留出一条干净的浅灰带作字幕位。静止构图，纯白背景，无人物。整体明亮高调。",
+   "motion": "固定机位，静止两秒",
+   "motion_en": "Static shot, held for two seconds.",
+   "line": "旁白（收尾，响亮）：纸友真真——家家都该备一提！",
+   "vo": true,
+   "anchors": [
+    "十八卷整提包装回到画面正中、比 S21 略近",
+    "包装正面与手提孔完整，下方留干净浅灰带作字幕位"
+   ],
+   "handoff": "接 S25（演示结束）；本镜回到正面定格，等字幕压上。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
+   "hook": "",
+   "looks": {},
+   "seed": 20261204026,
+   "plan": "P04/F04",
+   "storyboard": false,
+   "no_era": true
+  }
+ ]
+}

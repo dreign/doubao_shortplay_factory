@@ -1,0 +1,756 @@
+{
+ "threshold": 0.95,
+ "eps": [
+  {
+   "ep": "E01",
+   "shots": 16,
+   "pairs": 0,
+   "clusters": [],
+   "worst": 1
+  },
+  {
+   "ep": "E02",
+   "shots": 18,
+   "pairs": 0,
+   "clusters": [],
+   "worst": 1
+  },
+  {
+   "ep": "E03",
+   "shots": 18,
+   "pairs": 0,
+   "clusters": [],
+   "worst": 1
+  },
+  {
+   "ep": "E04",
+   "shots": 18,
+   "pairs": 1,
+   "clusters": [
+    {
+     "shots": [
+      "EP004_S10",
+      "EP004_S11"
+     ],
+     "size": 2
+    }
+   ],
+   "worst": 2
+  },
+  {
+   "ep": "E05",
+   "shots": 18,
+   "pairs": 2,
+   "clusters": [
+    {
+     "shots": [
+      "EP005_S04",
+      "EP005_S07"
+     ],
+     "size": 2
+    },
+    {
+     "shots": [
+      "EP005_S15",
+      "EP005_S17"
+     ],
+     "size": 2
+    }
+   ],
+   "worst": 2
+  },
+  {
+   "ep": "E06",
+   "shots": 18,
+   "pairs": 3,
+   "clusters": [
+    {
+     "shots": [
+      "EP006_S07",
+      "EP006_S09",
+      "EP006_S14"
+     ],
+     "size": 3
+    }
+   ],
+   "worst": 3
+  },
+  {
+   "ep": "E07",
+   "shots": 18,
+   "pairs": 0,
+   "clusters": [],
+   "worst": 1
+  },
+  {
+   "ep": "E08",
+   "shots": 18,
+   "pairs": 0,
+   "clusters": [],
+   "worst": 1
+  },
+  {
+   "ep": "E09",
+   "shots": 18,
+   "pairs": 0,
+   "clusters": [],
+   "worst": 1
+  },
+  {
+   "ep": "E10",
+   "shots": 19,
+   "pairs": 0,
+   "clusters": [],
+   "worst": 1
+  },
+  {
+   "ep": "E11",
+   "shots": 18,
+   "pairs": 3,
+   "clusters": [
+    {
+     "shots": [
+      "EP011_S06",
+      "EP011_S07",
+      "EP011_S14"
+     ],
+     "size": 3
+    },
+    {
+     "shots": [
+      "EP011_S11",
+      "EP011_S17"
+     ],
+     "size": 2
+    }
+   ],
+   "worst": 3
+  },
+  {
+   "ep": "E12",
+   "shots": 20,
+   "pairs": 9,
+   "clusters": [
+    {
+     "shots": [
+      "EP012_S05",
+      "EP012_S06",
+      "EP012_S18",
+      "EP012_S19",
+      "EP012_S20"
+     ],
+     "size": 5
+    },
+    {
+     "shots": [
+      "EP012_S08",
+      "EP012_S14",
+      "EP012_S16"
+     ],
+     "size": 3
+    }
+   ],
+   "worst": 5
+  },
+  {
+   "ep": "E13",
+   "shots": 18,
+   "pairs": 6,
+   "clusters": [
+    {
+     "shots": [
+      "EP013_S02",
+      "EP013_S04",
+      "EP013_S09"
+     ],
+     "size": 3
+    },
+    {
+     "shots": [
+      "EP013_S07",
+      "EP013_S10",
+      "EP013_S11"
+     ],
+     "size": 3
+    },
+    {
+     "shots": [
+      "EP013_S06",
+      "EP013_S16"
+     ],
+     "size": 2
+    }
+   ],
+   "worst": 3
+  },
+  {
+   "ep": "E14",
+   "shots": 18,
+   "pairs": 1,
+   "clusters": [
+    {
+     "shots": [
+      "EP014_S07",
+      "EP014_S16"
+     ],
+     "size": 2
+    }
+   ],
+   "worst": 2
+  },
+  {
+   "ep": "E15",
+   "shots": 18,
+   "pairs": 1,
+   "clusters": [
+    {
+     "shots": [
+      "EP015_S07",
+      "EP015_S10"
+     ],
+     "size": 2
+    }
+   ],
+   "worst": 2
+  },
+  {
+   "ep": "E16",
+   "shots": 18,
+   "pairs": 1,
+   "clusters": [
+    {
+     "shots": [
+      "EP016_S14",
+      "EP016_S17"
+     ],
+     "size": 2
+    }
+   ],
+   "worst": 2
+  },
+  {
+   "ep": "E17",
+   "shots": 20,
+   "pairs": 0,
+   "clusters": [],
+   "worst": 1
+  },
+  {
+   "ep": "E18",
+   "shots": 20,
+   "pairs": 22,
+   "clusters": [
+    {
+     "shots": [
+      "EP018_S04",
+      "EP018_S06",
+      "EP018_S07",
+      "EP018_S09",
+      "EP018_S12",
+      "EP018_S13",
+      "EP018_S15",
+      "EP018_S18"
+     ],
+     "size": 8
+    },
+    {
+     "shots": [
+      "EP018_S10",
+      "EP018_S20"
+     ],
+     "size": 2
+    }
+   ],
+   "worst": 8
+  },
+  {
+   "ep": "E19",
+   "shots": 18,
+   "pairs": 2,
+   "clusters": [
+    {
+     "shots": [
+      "EP019_S11",
+      "EP019_S13",
+      "EP019_S15"
+     ],
+     "size": 3
+    }
+   ],
+   "worst": 3
+  },
+  {
+   "ep": "E20",
+   "shots": 20,
+   "pairs": 11,
+   "clusters": [
+    {
+     "shots": [
+      "EP020_S06",
+      "EP020_S07",
+      "EP020_S08",
+      "EP020_S11",
+      "EP020_S13",
+      "EP020_S16"
+     ],
+     "size": 6
+    },
+    {
+     "shots": [
+      "EP020_S15",
+      "EP020_S17"
+     ],
+     "size": 2
+    }
+   ],
+   "worst": 6
+  },
+  {
+   "ep": "E21",
+   "shots": 18,
+   "pairs": 0,
+   "clusters": [],
+   "worst": 1
+  },
+  {
+   "ep": "E22",
+   "shots": 20,
+   "pairs": 3,
+   "clusters": [
+    {
+     "shots": [
+      "EP022_S01",
+      "EP022_S02"
+     ],
+     "size": 2
+    },
+    {
+     "shots": [
+      "EP022_S10",
+      "EP022_S11"
+     ],
+     "size": 2
+    },
+    {
+     "shots": [
+      "EP022_S12",
+      "EP022_S14"
+     ],
+     "size": 2
+    }
+   ],
+   "worst": 2
+  },
+  {
+   "ep": "E23",
+   "shots": 21,
+   "pairs": 13,
+   "clusters": [
+    {
+     "shots": [
+      "EP023_S03",
+      "EP023_S06",
+      "EP023_S08",
+      "EP023_S10",
+      "EP023_S15",
+      "EP023_S17"
+     ],
+     "size": 6
+    },
+    {
+     "shots": [
+      "EP023_S12",
+      "EP023_S14",
+      "EP023_S16"
+     ],
+     "size": 3
+    }
+   ],
+   "worst": 6
+  },
+  {
+   "ep": "E24",
+   "shots": 18,
+   "pairs": 0,
+   "clusters": [],
+   "worst": 1
+  },
+  {
+   "ep": "E25",
+   "shots": 20,
+   "pairs": 5,
+   "clusters": [
+    {
+     "shots": [
+      "EP025_S04",
+      "EP025_S14",
+      "EP025_S18"
+     ],
+     "size": 3
+    },
+    {
+     "shots": [
+      "EP025_S08",
+      "EP025_S13",
+      "EP025_S19"
+     ],
+     "size": 3
+    }
+   ],
+   "worst": 3
+  },
+  {
+   "ep": "E26",
+   "shots": 18,
+   "pairs": 4,
+   "clusters": [
+    {
+     "shots": [
+      "EP026_S10",
+      "EP026_S14",
+      "EP026_S18"
+     ],
+     "size": 3
+    },
+    {
+     "shots": [
+      "EP026_S11",
+      "EP026_S12"
+     ],
+     "size": 2
+    }
+   ],
+   "worst": 3
+  },
+  {
+   "ep": "E27",
+   "shots": 20,
+   "pairs": 4,
+   "clusters": [
+    {
+     "shots": [
+      "EP027_S12",
+      "EP027_S16",
+      "EP027_S17"
+     ],
+     "size": 3
+    },
+    {
+     "shots": [
+      "EP027_S03",
+      "EP027_S18"
+     ],
+     "size": 2
+    }
+   ],
+   "worst": 3
+  },
+  {
+   "ep": "E28",
+   "shots": 22,
+   "pairs": 7,
+   "clusters": [
+    {
+     "shots": [
+      "EP028_S03",
+      "EP028_S04",
+      "EP028_S10",
+      "EP028_S19"
+     ],
+     "size": 4
+    },
+    {
+     "shots": [
+      "EP028_S13",
+      "EP028_S18",
+      "EP028_S22"
+     ],
+     "size": 3
+    },
+    {
+     "shots": [
+      "EP028_S07",
+      "EP028_S08"
+     ],
+     "size": 2
+    }
+   ],
+   "worst": 4
+  },
+  {
+   "ep": "E29",
+   "shots": 19,
+   "pairs": 0,
+   "clusters": [],
+   "worst": 1
+  },
+  {
+   "ep": "E30",
+   "shots": 22,
+   "pairs": 6,
+   "clusters": [
+    {
+     "shots": [
+      "EP030_S03",
+      "EP030_S07",
+      "EP030_S11",
+      "EP030_S12"
+     ],
+     "size": 4
+    }
+   ],
+   "worst": 4
+  },
+  {
+   "ep": "E31",
+   "shots": 14,
+   "pairs": 0,
+   "clusters": [],
+   "worst": 1
+  }
+ ],
+ "summary": {
+  "episodes": 31,
+  "clusters_ge3": 18,
+  "imgs_in_clusters": 69,
+  "eps": [
+   {
+    "ep": "E06",
+    "shots": 18,
+    "clusters": [
+     {
+      "size": 3,
+      "shots": [
+       "EP006_S07",
+       "EP006_S09",
+       "EP006_S14"
+      ]
+     }
+    ]
+   },
+   {
+    "ep": "E11",
+    "shots": 18,
+    "clusters": [
+     {
+      "size": 3,
+      "shots": [
+       "EP011_S06",
+       "EP011_S07",
+       "EP011_S14"
+      ]
+     }
+    ]
+   },
+   {
+    "ep": "E12",
+    "shots": 20,
+    "clusters": [
+     {
+      "size": 5,
+      "shots": [
+       "EP012_S05",
+       "EP012_S06",
+       "EP012_S18",
+       "EP012_S19",
+       "EP012_S20"
+      ]
+     },
+     {
+      "size": 3,
+      "shots": [
+       "EP012_S08",
+       "EP012_S14",
+       "EP012_S16"
+      ]
+     }
+    ]
+   },
+   {
+    "ep": "E13",
+    "shots": 18,
+    "clusters": [
+     {
+      "size": 3,
+      "shots": [
+       "EP013_S02",
+       "EP013_S04",
+       "EP013_S09"
+      ]
+     },
+     {
+      "size": 3,
+      "shots": [
+       "EP013_S07",
+       "EP013_S10",
+       "EP013_S11"
+      ]
+     }
+    ]
+   },
+   {
+    "ep": "E18",
+    "shots": 20,
+    "clusters": [
+     {
+      "size": 8,
+      "shots": [
+       "EP018_S04",
+       "EP018_S06",
+       "EP018_S07",
+       "EP018_S09",
+       "EP018_S12",
+       "EP018_S13",
+       "EP018_S15",
+       "EP018_S18"
+      ]
+     }
+    ]
+   },
+   {
+    "ep": "E19",
+    "shots": 18,
+    "clusters": [
+     {
+      "size": 3,
+      "shots": [
+       "EP019_S11",
+       "EP019_S13",
+       "EP019_S15"
+      ]
+     }
+    ]
+   },
+   {
+    "ep": "E20",
+    "shots": 20,
+    "clusters": [
+     {
+      "size": 6,
+      "shots": [
+       "EP020_S06",
+       "EP020_S07",
+       "EP020_S08",
+       "EP020_S11",
+       "EP020_S13",
+       "EP020_S16"
+      ]
+     }
+    ]
+   },
+   {
+    "ep": "E23",
+    "shots": 21,
+    "clusters": [
+     {
+      "size": 6,
+      "shots": [
+       "EP023_S03",
+       "EP023_S06",
+       "EP023_S08",
+       "EP023_S10",
+       "EP023_S15",
+       "EP023_S17"
+      ]
+     },
+     {
+      "size": 3,
+      "shots": [
+       "EP023_S12",
+       "EP023_S14",
+       "EP023_S16"
+      ]
+     }
+    ]
+   },
+   {
+    "ep": "E25",
+    "shots": 20,
+    "clusters": [
+     {
+      "size": 3,
+      "shots": [
+       "EP025_S04",
+       "EP025_S14",
+       "EP025_S18"
+      ]
+     },
+     {
+      "size": 3,
+      "shots": [
+       "EP025_S08",
+       "EP025_S13",
+       "EP025_S19"
+      ]
+     }
+    ]
+   },
+   {
+    "ep": "E26",
+    "shots": 18,
+    "clusters": [
+     {
+      "size": 3,
+      "shots": [
+       "EP026_S10",
+       "EP026_S14",
+       "EP026_S18"
+      ]
+     }
+    ]
+   },
+   {
+    "ep": "E27",
+    "shots": 20,
+    "clusters": [
+     {
+      "size": 3,
+      "shots": [
+       "EP027_S12",
+       "EP027_S16",
+       "EP027_S17"
+      ]
+     }
+    ]
+   },
+   {
+    "ep": "E28",
+    "shots": 22,
+    "clusters": [
+     {
+      "size": 4,
+      "shots": [
+       "EP028_S03",
+       "EP028_S04",
+       "EP028_S10",
+       "EP028_S19"
+      ]
+     },
+     {
+      "size": 3,
+      "shots": [
+       "EP028_S13",
+       "EP028_S18",
+       "EP028_S22"
+      ]
+     }
+    ]
+   },
+   {
+    "ep": "E30",
+    "shots": 22,
+    "clusters": [
+     {
+      "size": 4,
+      "shots": [
+       "EP030_S03",
+       "EP030_S07",
+       "EP030_S11",
+       "EP030_S12"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "eps": [
+  {
+   "ep": "E01",
+   "doc": "剧本",
+   "title": "【0–3s｜黄金钩子：质疑反差】",
+   "score": 38.8,
+   "grade": "D",
+   "scenes": 1,
+   "shots": 9,
+   "est_sec": 72.7,
+   "beats": 0,
+   "density": 0.0,
+   "cross": 0,
+   "unresolved": 0,
+   "issues": {
+    "error": 0,
+    "warn": 4,
+    "info": 2
+   },
+   "open": "none",
+   "end": "none",
+   "world_conflicts": 0
+  }
+ ],
+ "score": 38.8,
+ "summary": {
+  "avg": 38.8,
+  "A": 0,
+  "B": 0,
+  "C": 0,
+  "D": 1,
+  "errors": 0,
+  "warns": 4
+ }
+}

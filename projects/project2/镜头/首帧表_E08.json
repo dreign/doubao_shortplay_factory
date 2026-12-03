@@ -14,17 +14,16 @@
    "refs": [
     "县衙证物房"
    ],
-   "frame": "9:16 vertical, wide shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 杂物堆到房梁，尘土在光柱里飞。墙角一只木箱，落了厚厚一层灰。",
+   "frame": "大全景，24mm，平视略仰。杂物从地面堆到房梁：破箱、卷宗、锈兵器、蒙尘的匾额层层叠叠堵满画面。一道斜光柱从右上方破窗穿进来，照出满屋飞舞的尘粒。左墙角一只半人高木箱，盖着厚灰，箱角缠着麻绳，深处全沉在暗里。",
    "motion": "缓拉远，带出空间关系",
    "motion_en": "Slow pull-back.",
    "line": "",
    "vo": "",
    "anchors": [
-    "杂物堆到房梁",
-    "尘土在光柱里飞",
-    "墙角一只木箱"
+    "杂物从地面堆到房梁：破箱、卷宗、锈兵器、蒙尘的匾额层层叠叠…",
+    "一道斜光柱从右上方破窗穿进来，照出满屋飞舞的尘粒"
    ],
-   "handoff": "开场：杂物堆到房梁，尘土在光柱里飞。墙角一只木箱，落了厚厚一层灰。。",
+   "handoff": "开场：杂物从地面堆到房梁：破箱、卷宗、锈兵器、蒙尘的匾额层层叠叠…。",
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
    "hook": "",
    "looks": {},
@@ -38,21 +37,19 @@
    "sec": "SC001",
    "loc": "内 · 县衙证物房 · 日",
    "refs": [
-    "陈知白",
     "周德海",
     "县衙证物房"
    ],
-   "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 周德海翻箱倒柜，呛得直咳，抱出一个木盒，袖子在盒盖上擦了两下。",
+   "frame": "中景，35mm，略低机位。周德海在画面中央，深绿官袍，蹲在一堆杂物前，双手从箱底捧出一只乌木盒压在胸口，一只手在盒盖上蹭了两下；他扭头朝画面左上方咳，肩膀一耸。背景堆到梁的杂物与一道斜光柱，尘粒乱飞。冷白破窗光从右上方来，照着他半边脸和盒盖的灰。画面前景有一道虚化的堆叠的木箱边沿横过画面下缘，挡住他腰以下。",
    "motion": "固定机位，稳定构图",
    "motion_en": "Static camera, no movement.",
    "line": "周德海：大人，这就是赵文远的“小抄”，人赃并获，白纸黑字……  陈知白：放下。  周德海：啊？  陈知白：盒子放下。你退三步。",
    "vo": "",
    "anchors": [
-    "周德海翻箱倒柜",
-    "呛得直咳",
-    "抱出一个木盒"
+    "周德海在画面中央，深绿官袍，蹲在一堆杂物前，双手从箱底捧出…",
+    "背景堆到梁的杂物与一道斜光柱，尘粒乱飞"
    ],
-   "handoff": "接 S01（全景：杂物堆到房梁，尘土在光柱里飞。）；本镜：周德海翻箱倒柜，呛得直咳，抱出一个木盒，袖子在盒盖上。",
+   "handoff": "接 EP008_S01（同一场景、同一束光，陈设位置延续）；本镜起点：周德海在画面中央，深绿官袍，蹲在一堆杂物前，双手从箱底捧出…。",
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhou Dehai).",
    "hook": "",
    "looks": {
@@ -72,17 +69,16 @@
     "县衙证物房",
     "夹带纸条"
    ],
-   "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 盒盖打开，里面躺着一张皱巴巴的纸条，四四方方，折痕很深。",
+   "frame": "大特写，100mm 微距，俯拍。乌木盒盖半开，盒内衬着褪色的红绒，一张皱巴巴的纸条躺在正中，四四方方，折痕深得发白，纸角起毛。画面只有盒子与纸条，背景是失焦的灰木桌面。冷白窗光从左上方斜落，纸面纤维与折痕阴影清晰。",
    "motion": "固定机位，极缓推近",
    "motion_en": "Static camera, no movement.",
    "line": "",
    "vo": "",
    "anchors": [
-    "盒盖打开",
-    "里面躺着一张皱巴巴的纸条",
-    "四四方方"
+    "乌木盒盖半开，盒内衬着褪色的红绒，一张皱巴巴的纸条躺在正中…",
+    "画面只有盒子与纸条，背景是失焦的灰木桌面"
    ],
-   "handoff": "接 S02（中景：周德海翻箱倒柜，呛得直咳，抱出）；本镜：盒盖打开，里面躺着一张皱巴巴的纸条，四四方方，折痕很。",
+   "handoff": "接 EP008_S02（同一场景、同一束光，陈设位置延续）；本镜起点：乌木盒盖半开，盒内衬着褪色的红绒，一张皱巴巴的纸条躺在正中…。",
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
    "hook": "",
    "looks": {},
@@ -100,16 +96,16 @@
     "县衙证物房",
     "夹带纸条"
    ],
-   "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白捏起纸条，对着窗光。",
+   "frame": "近景，85mm，平视，侧逆光。陈知白在画面中央偏右，侧身立于窗前，左手拈着纸条一角举到眼前，纸被窗光照得半透，右手指尖虚虚点着纸边；侧脸入画三分之一，眼睛落在纸上。背景证物房杂物全虚。窗外冷白日光从右后方来，纸边透出一圈亮。画框下缘切在他的腰带处，腰以下全部在画外，画面里只有胸口到头顶。",
    "motion": "固定机位，轻微呼吸感",
    "motion_en": "Static camera, no movement.",
    "line": "",
    "vo": "",
    "anchors": [
-    "陈知白捏起纸条",
-    "对着窗光"
+    "陈知白在画面中央偏右，侧身立于窗前，左手拈着纸条一角举到眼…",
+    "背景证物房杂物全虚"
    ],
-   "handoff": "接 S03（特写：盒盖打开，里面躺着一张皱巴巴的）；本镜：陈知白捏起纸条，对着窗光。。",
+   "handoff": "接 EP008_S03（同一场景、同一束光，陈设位置延续）；本镜起点：陈知白在画面中央偏右，侧身立于窗前，左手拈着纸条一角举到眼…。",
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
    "looks": {
@@ -125,20 +121,19 @@
    "sec": "SC001",
    "loc": "内 · 县衙证物房 · 日",
    "refs": [
-    "陈知白",
-    "县衙证物房"
+    "县衙证物房",
+    "夹带纸条"
    ],
-   "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 字迹歪扭，墨色发乌，有几处墨洇开了。",
+   "frame": "大特写，100mm 微距，俯拍，纸面迎着光。纸条占满画面：墨字歪扭，笔画收尾处墨色发乌，有三四处洇开成小团，纸面一道旧折痕横过字行。画面里没有手指，只有纸与墨。冷白背光让纸纤维透亮，墨迹边缘起毛。",
    "motion": "固定机位，极缓推近",
    "motion_en": "Static camera, no movement.",
    "line": "陈知白：这墨，是新研的。  陈知白：一年的旧纸，配今早的墨。",
    "vo": "陈知白（心声）：这字……  陈知白（心声）：写得急。写的人，手在抖。",
    "anchors": [
-    "字迹歪扭",
-    "墨色发乌",
-    "有几处墨洇开了"
+    "纸条占满画面：墨字歪扭，笔画收尾处墨色发乌，有三四处洇开成…",
+    "画面里没有手指，只有纸与墨"
    ],
-   "handoff": "接 S04（近景：陈知白捏起纸条，对着窗光。）；本镜：字迹歪扭，墨色发乌，有几处墨洇开了。。",
+   "handoff": "接 EP008_S04（同一场景、同一束光，陈设位置延续）；本镜起点：纸条占满画面：墨字歪扭，笔画收尾处墨色发乌，有三四处洇开成…。",
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
    "looks": {
@@ -154,20 +149,19 @@
    "sec": "SC001",
    "loc": "内 · 县衙证物房 · 日",
    "refs": [
-    "陈知白",
     "县衙证物房",
     "夹带纸条"
    ],
-   "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 他把纸条翻过来，对着光看起笔的顿点。",
+   "frame": "大特写，100mm 微距，低角度侧光。纸条翻过来对着窗光，逆光下纸背透出正面的笔画：每一笔起笔处都有一个深黑顿点，像针尖扎出来的。拇指与食指捏着纸角，指甲修得干净。背景全虚。冷白硬光从纸背透过来，顿点黑得发亮。",
    "motion": "固定机位，轻微呼吸感",
    "motion_en": "Static camera, no movement.",
    "line": "",
    "vo": "陈知白（心声）：起笔在右，收笔往左。  陈知白（心声）：横画的收锋，向左上挑。  陈知白（心声）：左手写的。",
    "anchors": [
-    "他把纸条翻过来",
-    "对着光看起笔的顿点"
+    "纸条翻过来对着窗光，逆光下纸背透出正面的笔画：每一笔起笔处…",
+    "拇指与食指捏着纸角，指甲修得干净"
    ],
-   "handoff": "接 S05（特写：字迹歪扭，墨色发乌，有几处墨洇）；本镜：他把纸条翻过来，对着光看起笔的顿点。。",
+   "handoff": "接 EP008_S05（同一场景、同一束光，陈设位置延续）；本镜起点：纸条翻过来对着窗光，逆光下纸背透出正面的笔画：每一笔起笔处…。",
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
    "looks": {
@@ -184,20 +178,19 @@
    "loc": "内 · 县衙证物房 · 日",
    "refs": [
     "陈知白",
-    "周德海",
     "县衙证物房",
     "夹带纸条"
    ],
-   "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 他抬起头，把纸条举在半空。",
+   "frame": "中景偏近，50mm，平视。陈知白在画面中央，深青官袍，头微微抬起，右手把纸条举到与眼齐高，纸边垂着；下颌线绷紧，眼睛越过纸条看向画面右前方。背景是半开的乌木箱和堆叠卷宗，虚化。冷白窗光从右侧来，照亮纸条和半张脸。画面前景有一道虚化的堆叠的木箱边沿横过画面下缘，挡住他腰以下。",
    "motion": "固定机位，稳定构图",
    "motion_en": "Static camera, no movement.",
    "line": "陈知白：周县令。  周德海：下官在。  陈知白：赵文远，是左撇子吗？",
    "vo": "",
    "anchors": [
-    "他抬起头",
-    "把纸条举在半空"
+    "陈知白在画面中央，深青官袍，头微微抬起，右手把纸条举到与眼…",
+    "背景是半开的乌木箱和堆叠卷宗，虚化"
    ],
-   "handoff": "接 S06（近景：他把纸条翻过来，对着光看起笔的）；本镜：他抬起头，把纸条举在半空。。",
+   "handoff": "接 EP008_S06（同一场景、同一束光，陈设位置延续）；本镜起点：陈知白在画面中央，深青官袍，头微微抬起，右手把纸条举到与眼…。",
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhou Dehai).",
    "hook": "",
    "looks": {
@@ -205,7 +198,7 @@
     "周德海": "青袍县令"
    },
    "seed": 2026120807,
-   "plan": "P04/F04",
+   "plan": "P01/F01",
    "storyboard": false
   },
   {
@@ -214,19 +207,19 @@
    "sec": "SC001",
    "loc": "内 · 县衙证物房 · 日",
    "refs": [
-    "陈知白",
     "周德海",
     "县衙证物房"
    ],
-   "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 周德海的喉结上下滚了一下。",
+   "frame": "特写，85mm，平视略仰。周德海的脖颈与下半张脸占画面：喉结上下滚了一下，脖子上松皮堆起两道褶，浆硬的官服领口卡在下巴下，嘴唇抿着。背景全虚成灰绿。冷白光从左边来，把喉结的阴影压得很重。",
    "motion": "固定机位，极缓推近",
    "motion_en": "Static camera, no movement.",
    "line": "周德海：这……下官……下官没细看……  陈知白：没细看。  陈知白：他方才给本官行礼，用的是右手。",
    "vo": "",
    "anchors": [
-    "周德海的喉结上下滚了一下"
+    "周德海的脖颈与下半张脸占画面：喉结上下滚了一下，脖子上松皮…",
+    "背景全虚成灰绿"
    ],
-   "handoff": "接 S07（中景：他抬起头，把纸条举在半空。）；本镜：周德海的喉结上下滚了一下。。",
+   "handoff": "接 EP008_S07（同一场景、同一束光，陈设位置延续）；本镜起点：周德海的脖颈与下半张脸占画面：喉结上下滚了一下，脖子上松皮…。",
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhou Dehai).",
    "hook": "",
    "looks": {
@@ -247,16 +240,16 @@
     "县衙证物房",
     "夹带纸条"
    ],
-   "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白把纸条拍在他胸口，一字一顿。",
+   "frame": "中近景，50mm，平视。陈知白在画面左侧，侧身向前，右手把纸条按在画面右侧一片深绿官袍的胸口上，手背青筋绷起；他只露侧脸，视线抬向画外。那片官袍胸口位置是虚的，不露脸。背景证物房杂物虚化。冷白光从右上方来，照亮他的手背与纸边。画面前景有一道虚化的堆叠的木箱边沿横过画面下缘，挡住他腰以下。",
    "motion": "固定机位，轻微呼吸感",
    "motion_en": "Static camera, no movement.",
    "line": "陈知白：一个右撇子。  陈知白：怀里揣着一张左手写的罪状。  陈知白：你抓人之前，连他是左是右都没查？",
    "vo": "",
    "anchors": [
-    "陈知白把纸条拍在他胸口",
-    "一字一顿"
+    "陈知白在画面左侧，侧身向前，右手把纸条按在画面右侧一片深绿…",
+    "那片官袍胸口位置是虚的，不露脸"
    ],
-   "handoff": "接 S08（特写：周德海的喉结上下滚了一下。）；本镜：陈知白把纸条拍在他胸口，一字一顿。。",
+   "handoff": "接 EP008_S08（同一场景、同一束光，陈设位置延续）；本镜起点：陈知白在画面左侧，侧身向前，右手把纸条按在画面右侧一片深绿…。",
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
    "looks": {
@@ -275,17 +268,16 @@
     "周德海",
     "县衙证物房"
    ],
-   "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 周德海的脸，由红转绿，再由绿转白。",
+   "frame": "特写，85mm，平视。周德海的脸占满画面中央，从颧骨到下巴：脸皮先涨红，转眼褪成青绿，最后白得像纸，油汗从鬓角渗出来。眼睛睁着，瞳孔不动。背景全虚。冷白光从左侧压过来，脸上血色退得只剩唇边一点。",
    "motion": "固定机位，极缓推近",
    "motion_en": "Static camera, no movement.",
    "line": "周德海：大人明鉴，下官真的不知情……",
    "vo": "周德海（心声）：怎么可能……  周德海（心声）：这纸条，明明是照着模子写的……  周德海（心声）：上头交代，只要人赃并获，谁看得出来？",
    "anchors": [
-    "周德海的脸",
-    "由红转绿",
-    "再由绿转白"
+    "周德海的脸占满画面中央，从颧骨到下巴：脸皮先涨红，转眼褪成…",
+    "眼睛睁着，瞳孔不动"
    ],
-   "handoff": "接 S09（近景：陈知白把纸条拍在他胸口，一字一）；本镜：周德海的脸，由红转绿，再由绿转白。。",
+   "handoff": "接 EP008_S09（同一场景、同一束光，陈设位置延续）；本镜起点：周德海的脸占满画面中央，从颧骨到下巴：脸皮先涨红，转眼褪成…。",
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Zhou Dehai).",
    "hook": "",
    "looks": {
@@ -304,16 +296,16 @@
     "陈知白",
     "县衙证物房"
    ],
-   "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白逼近一步，声音压得极低。",
+   "frame": "近景，85mm，平视偏侧，浅景深。陈知白在画面中央偏左，身子向前压近半步，下巴微收，眼睛直直盯向画面右外，嘴唇几乎不动。深青官袍的领口在画面下缘。背景虚成一片暗木色。冷白光从左侧来，只照亮他一只眼和鼻梁。画框下缘切在他的腰带处，腰以下全部在画外，画面里只有胸口到头顶。",
    "motion": "固定机位，稳定构图",
    "motion_en": "Static camera, no movement.",
    "line": "陈知白：周县令，你说呢？  陈知白：还是说——  陈知白：这纸条，本来就不是给他的？",
    "vo": "",
    "anchors": [
-    "陈知白逼近一步",
-    "声音压得极低"
+    "陈知白在画面中央偏左，身子向前压近半步，下巴微收，眼睛直直…",
+    "深青官袍的领口在画面下缘"
    ],
-   "handoff": "接 S10（特写：周德海的脸，由红转绿，再由绿转）；本镜：陈知白逼近一步，声音压得极低。。",
+   "handoff": "接 EP008_S10（同一场景、同一束光，陈设位置延续）；本镜起点：陈知白在画面中央偏左，身子向前压近半步，下巴微收，眼睛直直…。",
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
    "looks": {
@@ -329,20 +321,19 @@
    "sec": "SC001",
    "loc": "内 · 县衙证物房 · 日",
    "refs": [
-    "陈知白",
     "周德海",
     "县衙证物房"
    ],
-   "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 周德海的汗，顺着下巴滴到鞋面上。",
+   "frame": "大特写，100mm，低机位俯拍。一颗汗珠从下巴坠下，正落在黑布官靴的鞋面上，砸开一小片深色湿痕；画面下缘是靴面与袍摆边，上缘是一截下巴的虚影。背景是失焦的青砖地。冷白光从右上方来，汗珠在半空拉出一道亮线。",
    "motion": "固定机位，极缓推近",
    "motion_en": "Static camera, no movement.",
    "line": "周德海：大人！这、这可能是底下人办事不周，一场误会……  陈知白：误会？  陈知白：十二个人，都是误会？",
    "vo": "",
    "anchors": [
-    "周德海的汗",
-    "顺着下巴滴到鞋面上"
+    "一颗汗珠从下巴坠下，正落在黑布官靴的鞋面上，砸开一小片深色…",
+    "背景是失焦的青砖地"
    ],
-   "handoff": "接 S11（中景：陈知白逼近一步，声音压得极低。）；本镜：周德海的汗，顺着下巴滴到鞋面上。。",
+   "handoff": "接 EP008_S11（同一场景、同一束光，陈设位置延续）；本镜起点：一颗汗珠从下巴坠下，正落在黑布官靴的鞋面上，砸开一小片深色…。",
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhou Dehai).",
    "hook": "",
    "looks": {
@@ -360,19 +351,19 @@
    "loc": "内 · 县衙证物房 · 日",
    "refs": [
     "陈知白",
+    "周德海",
     "县衙证物房"
    ],
-   "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白抬手，指向墙角那只木箱。周德海的脸，彻底白了。",
+   "frame": "中景，40mm，平视，双人同框。陈知白在画面左侧，侧身站着，右臂抬起、食指指向画面右后方的墙角木箱；周德海在画面右侧，半张脸入画，脸色白得发青，眼睛跟着那根手指转过去。背景是堆到梁的杂物与那只盖灰木箱。冷白光柱从右上方斜穿，尘粒浮在光里。两人前后错开半个身位：前方人物实焦占画面主体，后方人物退到焦外只剩轮廓和色块；画面前景有一道虚化的堆叠的木箱边沿横过下缘，挡住两人腰以下。",
    "motion": "固定机位，稳定构图",
    "motion_en": "Static camera, no movement.",
    "line": "",
    "vo": "",
    "anchors": [
-    "陈知白抬手",
-    "指向墙角那只木箱",
-    "周德海的脸"
+    "陈知白在画面左侧，侧身站着，右臂抬起、食指指向画面右后方的…",
+    "背景是堆到梁的杂物与那只盖灰木箱"
    ],
-   "handoff": "接 S12（特写：周德海的汗，顺着下巴滴到鞋面上）；本镜：陈知白抬手，指向墙角那只木箱。周德海的脸，彻底白了。。",
+   "handoff": "接 EP008_S12（同一场景、同一束光，陈设位置延续）；本镜起点：陈知白在画面左侧，侧身站着，右臂抬起、食指指向画面右后方的…。",
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
    "looks": {
@@ -391,17 +382,16 @@
     "县衙证物房",
     "夹带纸条"
    ],
-   "frame": "9:16 vertical, close-up, cinematic realism, cold desaturated palette, fine film grain, practical light. 木箱里，还有十一张一模一样的纸条，整整齐齐码着，折法都一样。",
+   "frame": "大特写，85mm，俯拍。木箱内衬红绒，十一张纸条整整齐齐码成两摞，每张折法一模一样，折痕朝同一方向，纸角压得平平的。箱沿与一把铜锁在画面边缘虚化。冷白光从上方压下，纸摞层次分明，绒布起了毛。",
    "motion": "固定机位，极缓推近",
    "motion_en": "Static camera, no movement.",
    "line": "",
    "vo": "",
    "anchors": [
-    "木箱里",
-    "还有十一张一模一样的纸条",
-    "整整齐齐码着"
+    "木箱内衬红绒，十一张纸条整整齐齐码成两摞，每张折法一模一样…",
+    "箱沿与一把铜锁在画面边缘虚化"
    ],
-   "handoff": "接 S13（中景：陈知白抬手，指向墙角那只木箱。）；本镜：木箱里，还有十一张一模一样的纸条，整整齐齐码着，折法。",
+   "handoff": "接 EP008_S13（同一场景、同一束光，陈设位置延续）；本镜起点：木箱内衬红绒，十一张纸条整整齐齐码成两摞，每张折法一模一样…。",
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
    "hook": "",
    "looks": {},
@@ -415,26 +405,26 @@
    "sec": "SC001",
    "loc": "内 · 县衙证物房 · 日",
    "refs": [
-    "陈知白",
-    "县衙证物房"
+    "县衙证物房",
+    "夹带纸条"
    ],
-   "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白的手指，一张张捻过去。",
+   "frame": "大特写，100mm，俯拍。一双手的指尖在一摞纸条上一张张捻过去，拇指压着纸角，纸页翻起的边微微翘着；袖口是深青官袍的暗纹。画面里没有面孔，背景是失焦的乌木箱与红绒。冷白顶光，纸页边缘透亮。",
    "motion": "固定机位，轻微呼吸感",
    "motion_en": "Static camera, no movement.",
    "line": "陈知白：十二个人，十二张纸。  陈知白：写的人，手一点也不抖。",
    "vo": "陈知白（心声）：十二张。  陈知白（心声）：同一笔迹，同一种折法。  陈知白（心声）：一个人写的。一个左撇子，替十二个人写了罪。",
    "anchors": [
-    "陈知白的手指",
-    "一张张捻过去"
+    "一双手的指尖在一摞纸条上一张张捻过去，拇指压着纸角，纸页翻…",
+    "画面里没有面孔，背景是失焦的乌木箱与红绒"
    ],
-   "handoff": "接 S14（特写：木箱里，还有十一张一模一样的纸）；本镜：陈知白的手指，一张张捻过去。。",
+   "handoff": "接 EP008_S14（同一场景、同一束光，陈设位置延续）；本镜起点：一双手的指尖在一摞纸条上一张张捻过去，拇指压着纸角，纸页翻…。",
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai).",
    "hook": "",
    "looks": {
     "陈知白": "钦差蟒袍"
    },
    "seed": 2026120815,
-   "plan": "P01/F01",
+   "plan": "P04/F04",
    "storyboard": false
   },
   {
@@ -447,16 +437,16 @@
     "周德海",
     "县衙证物房"
    ],
-   "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 他转身，看周德海。",
+   "frame": "中景，40mm，平视，过肩双人。陈知白在画面前景右侧，背对镜头转过半身，肩线正对画面左侧；周德海在画面左后方，深绿官袍，站着不敢动，双手贴在身侧，脸朝陈知白。背景杂物堆虚化。冷白光柱从右上方落下，把两人之间的尘粒照得发亮。两人前后错开半个身位：前方人物实焦占画面主体，后方人物退到焦外只剩轮廓和色块；画面前景有一道虚化的堆叠的木箱边沿横过下缘，挡住两人腰以下。",
    "motion": "横移跟拍，保持人物在中轴",
    "motion_en": "Lateral truck.",
    "line": "周德海：大人！  陈知白：本官数到三。  陈知白：一。  陈知白：写这十二张纸的人，是谁？  周德海：下官不知……下官只管抓人……  陈知白：只管抓人。  陈知白：那你就替这十二个人，把牢底坐穿。",
    "vo": "",
    "anchors": [
-    "他转身",
-    "看周德海"
+    "陈知白在画面前景右侧，背对镜头转过半身，肩线正对画面左侧；…",
+    "背景杂物堆虚化"
    ],
-   "handoff": "接 S15（近景：陈知白的手指，一张张捻过去。）；本镜：他转身，看周德海。。",
+   "handoff": "接 EP008_S15（同一场景、同一束光，陈设位置延续）；本镜起点：陈知白在画面前景右侧，背对镜头转过半身，肩线正对画面左侧；…。",
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhou Dehai).",
    "hook": "",
    "looks": {
@@ -464,7 +454,7 @@
     "周德海": "青袍县令"
    },
    "seed": 2026120816,
-   "plan": "P01/F01",
+   "plan": "P02/F02",
    "storyboard": false
   },
   {
@@ -473,19 +463,19 @@
    "sec": "SC001",
    "loc": "内 · 县衙证物房 · 日",
    "refs": [
-    "陈知白",
     "周德海",
     "县衙证物房"
    ],
-   "frame": "9:16 vertical, medium shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 周德海扑通跪下。",
+   "frame": "中景，35mm，略低机位。周德海跪在画面中央偏右，双膝着地，上身向前倾，双手撑在膝前地面，头低着，官帽歪了、帽翅一高一低。背景是堆叠的卷宗箱与一道斜光柱，虚化。冷白光从右上方来，在他后背和帽顶压出亮边。",
    "motion": "手持跟拍，轻微晃动",
    "motion_en": "Follow shot. Handheld drift.",
    "line": "周德海：大人！下官也是奉命！下官上有老下有小……  陈知白：他们也有。  陈知白：他们的老小，在牢外头等了一年。",
    "vo": "",
    "anchors": [
-    "周德海扑通跪下"
+    "周德海跪在画面中央偏右，双膝着地，上身向前倾，双手撑在膝前…",
+    "背景是堆叠的卷宗箱与一道斜光柱，虚化"
    ],
-   "handoff": "接 S16（近景：他转身，看周德海。）；本镜：周德海扑通跪下。。",
+   "handoff": "接 EP008_S16（同一场景、同一束光，陈设位置延续）；本镜起点：周德海跪在画面中央偏右，双膝着地，上身向前倾，双手撑在膝前…。",
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhou Dehai).",
    "hook": "",
    "looks": {
@@ -503,19 +493,18 @@
    "loc": "内 · 县衙证物房 · 日",
    "refs": [
     "陈知白",
-    "周德海",
     "县衙证物房"
    ],
-   "frame": "9:16 vertical, close shot, cinematic realism, cold desaturated palette, fine film grain, practical light. 陈知白俯身，声音只有两个人能听见。",
+   "frame": "近景，85mm，平视偏侧，浅景深。陈知白俯下身，脸在画面中央偏左，向右侧过去，嘴唇贴近画面右缘，眼睛半垂，声音压得极低；画面右缘只有一片深绿官袍的肩头虚影，不露脸。背景全虚成暗木色。冷白光从左侧擦过他的颧骨。画框下缘切在他的腰带处，腰以下全部在画外，画面里只有胸口到头顶。",
    "motion": "固定机位，轻微呼吸感",
    "motion_en": "Static camera, no movement.",
    "line": "陈知白：放人。  周德海：大人！这不合规矩！案子要报刑部……  陈知白：周县令。  陈知白：你是想让本官把“规矩”两个字，写进奏折，送到京城去？",
    "vo": "",
    "anchors": [
-    "陈知白俯身",
-    "声音只有两个人能听见"
+    "陈知白俯下身，脸在画面中央偏左，向右侧过去，嘴唇贴近画面右…",
+    "背景全虚成暗木色"
    ],
-   "handoff": "接 S17（中景：周德海扑通跪下。）；本镜：陈知白俯身，声音只有两个人能听见。。",
+   "handoff": "接 EP008_S17（同一场景、同一束光，陈设位置延续）；本镜起点：陈知白俯下身，脸在画面中央偏左，向右侧过去，嘴唇贴近画面右…。",
    "continuity_en": "Continuity: same location, light and wardrobe as the previous shot; positions and props carried over (Chen Zhibai, Zhou Dehai).",
    "hook": "周德海腿一软—— “放人！快放人！”",
    "looks": {

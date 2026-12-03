@@ -1,0 +1,1218 @@
+[
+ {
+  "pid": "e5dfa8ee-d521-4bab-834f-2caa4c0d6973",
+  "kind": "frame",
+  "ep": "E18",
+  "shot": "EP018_S05",
+  "state": "success",
+  "at": "2026-12-03 17:50:51",
+  "msg": "ok",
+  "fin": "2026-12-03 17:51:27"
+ },
+ {
+  "pid": "e40e388f-e8a0-46a4-beb3-869cc434b9e9",
+  "kind": "frame",
+  "ep": "E18",
+  "shot": "EP018_S08",
+  "state": "success",
+  "at": "2026-12-03 17:51:27",
+  "msg": "ok",
+  "fin": "2026-12-03 17:51:49"
+ },
+ {
+  "pid": "66b64b72-5104-48ae-b044-16a8ec332830",
+  "kind": "frame",
+  "ep": "E18",
+  "shot": "EP018_S11",
+  "state": "success",
+  "at": "2026-12-03 17:51:49",
+  "msg": "ok",
+  "fin": "2026-12-03 17:52:19"
+ },
+ {
+  "pid": "b247d872-41e6-46e7-a734-813dfbceefbe",
+  "kind": "frame",
+  "ep": "E18",
+  "shot": "EP018_S14",
+  "state": "success",
+  "at": "2026-12-03 17:52:20",
+  "msg": "ok",
+  "fin": "2026-12-03 17:52:53"
+ },
+ {
+  "pid": "39787c59-e875-4cc5-9bef-4440265c56cf",
+  "kind": "frame",
+  "ep": "E18",
+  "shot": "EP018_S16",
+  "state": "success",
+  "at": "2026-12-03 17:52:53",
+  "msg": "ok",
+  "fin": "2026-12-03 17:53:26"
+ },
+ {
+  "pid": "84e1e562-bf8f-47ba-9822-1323d70dd74a",
+  "kind": "frame",
+  "ep": "E18",
+  "shot": "EP018_S17",
+  "state": "success",
+  "at": "2026-12-03 17:53:27",
+  "msg": "ok",
+  "fin": "2026-12-03 17:53:54"
+ },
+ {
+  "pid": "e20ab7c1-9c55-4975-86c9-24ffd347e0be",
+  "kind": "frame",
+  "ep": "E18",
+  "shot": "EP018_S19",
+  "state": "success",
+  "at": "2026-12-03 17:53:54",
+  "msg": "ok",
+  "fin": "2026-12-03 17:54:18"
+ },
+ {
+  "pid": "66f48bec-1083-4b87-9fb2-abf4d625a3cb",
+  "kind": "frame",
+  "ep": "E19",
+  "shot": "EP019_S01",
+  "state": "success",
+  "at": "2026-12-03 17:54:18",
+  "msg": "ok",
+  "fin": "2026-12-03 17:54:42"
+ },
+ {
+  "pid": "ffbb18fa-f296-4547-9930-1e379f6059e1",
+  "kind": "frame",
+  "ep": "E19",
+  "shot": "EP019_S02",
+  "state": "success",
+  "at": "2026-12-03 17:54:43",
+  "msg": "ok",
+  "fin": "2026-12-03 17:55:28"
+ },
+ {
+  "pid": "3c9649c5-abfd-4bdb-aa32-8ac795f9e71d",
+  "kind": "frame",
+  "ep": "E19",
+  "shot": "EP019_S08",
+  "state": "success",
+  "at": "2026-12-03 17:55:28",
+  "msg": "ok",
+  "fin": "2026-12-03 17:55:52"
+ },
+ {
+  "pid": "aee6b720-66f9-4d23-8a75-f9064d91436d",
+  "kind": "frame",
+  "ep": "E19",
+  "shot": "EP019_S10",
+  "state": "success",
+  "at": "2026-12-03 17:55:52",
+  "msg": "ok",
+  "fin": "2026-12-03 17:56:25"
+ },
+ {
+  "pid": "9c686a03-a39c-432c-8fa9-d121732e2908",
+  "kind": "frame",
+  "ep": "E19",
+  "shot": "EP019_S11",
+  "state": "success",
+  "at": "2026-12-03 17:56:26",
+  "msg": "ok",
+  "fin": "2026-12-03 17:56:59"
+ },
+ {
+  "pid": "2c5808aa-69eb-4327-b5a0-58da3431b68d",
+  "kind": "frame",
+  "ep": "E19",
+  "shot": "EP019_S13",
+  "state": "success",
+  "at": "2026-12-03 17:56:59",
+  "msg": "ok",
+  "fin": "2026-12-03 17:57:29"
+ },
+ {
+  "pid": "ef83e361-4452-4fdd-a7b2-17e684ab2e35",
+  "kind": "frame",
+  "ep": "E19",
+  "shot": "EP019_S15",
+  "state": "success",
+  "at": "2026-12-03 17:57:30",
+  "msg": "ok",
+  "fin": "2026-12-03 17:58:01"
+ },
+ {
+  "pid": "d9c6eb58-edbc-4222-b70e-0d9c8652a8b2",
+  "kind": "frame",
+  "ep": "E19",
+  "shot": "EP019_S17",
+  "state": "success",
+  "at": "2026-12-03 17:58:01",
+  "msg": "ok",
+  "fin": "2026-12-03 17:58:32"
+ },
+ {
+  "pid": "1102c864-1e70-47f8-9769-0a7056af1d12",
+  "kind": "frame",
+  "ep": "E19",
+  "shot": "EP019_S18",
+  "state": "success",
+  "at": "2026-12-03 17:58:32",
+  "msg": "ok",
+  "fin": "2026-12-03 17:59:05"
+ },
+ {
+  "pid": "22989d75-4c47-4bc5-9a15-5eae37799578",
+  "kind": "frame",
+  "ep": "E20",
+  "shot": "EP020_S02",
+  "state": "success",
+  "at": "2026-12-03 17:59:06",
+  "msg": "ok",
+  "fin": "2026-12-03 17:59:30"
+ },
+ {
+  "pid": "7ec7cca7-64eb-41ce-ab65-f45284b5e2ec",
+  "kind": "frame",
+  "ep": "E20",
+  "shot": "EP020_S18",
+  "state": "success",
+  "at": "2026-12-03 17:59:30",
+  "msg": "ok",
+  "fin": "2026-12-03 17:59:54"
+ },
+ {
+  "pid": "29848105-1796-4a85-8b72-e4f230cbb27e",
+  "kind": "frame",
+  "ep": "E20",
+  "shot": "EP020_S20",
+  "state": "success",
+  "at": "2026-12-03 17:59:54",
+  "msg": "ok",
+  "fin": "2026-12-03 18:00:09"
+ },
+ {
+  "pid": "62c38c0a-af32-4c2e-b88d-f2ab5edbf7a8",
+  "kind": "frame",
+  "ep": "E21",
+  "shot": "EP021_S01",
+  "state": "success",
+  "at": "2026-12-03 18:00:09",
+  "msg": "ok",
+  "fin": "2026-12-03 18:00:24"
+ },
+ {
+  "pid": "481d6fa7-687f-4733-9833-5380a52a06dc",
+  "kind": "frame",
+  "ep": "E21",
+  "shot": "EP021_S02",
+  "state": "success",
+  "at": "2026-12-03 18:00:25",
+  "msg": "ok",
+  "fin": "2026-12-03 18:00:49"
+ },
+ {
+  "pid": "67c717a6-21a6-4c1c-93cb-32cad1e456d2",
+  "kind": "frame",
+  "ep": "E21",
+  "shot": "EP021_S03",
+  "state": "success",
+  "at": "2026-12-03 18:00:49",
+  "msg": "ok",
+  "fin": "2026-12-03 18:01:04"
+ },
+ {
+  "pid": "9bd80e4c-f850-40a7-9e28-b3bb2bcd56db",
+  "kind": "frame",
+  "ep": "E21",
+  "shot": "EP021_S09",
+  "state": "success",
+  "at": "2026-12-03 18:01:04",
+  "msg": "ok",
+  "fin": "2026-12-03 18:01:19"
+ },
+ {
+  "pid": "9b39944c-3dbf-4f6d-ac04-ea27ff0620af",
+  "kind": "frame",
+  "ep": "E22",
+  "shot": "EP022_S01",
+  "state": "success",
+  "at": "2026-12-03 18:01:19",
+  "msg": "ok",
+  "fin": "2026-12-03 18:01:34"
+ },
+ {
+  "pid": "e74a9d42-fd2e-42e9-b097-ac212e85cc74",
+  "kind": "frame",
+  "ep": "E22",
+  "shot": "EP022_S02",
+  "state": "success",
+  "at": "2026-12-03 18:01:34",
+  "msg": "ok",
+  "fin": "2026-12-03 18:01:49"
+ },
+ {
+  "pid": "3d0af07c-6ba5-4271-8c7b-c53ab8a74235",
+  "kind": "frame",
+  "ep": "E22",
+  "shot": "EP022_S03",
+  "state": "success",
+  "at": "2026-12-03 18:01:50",
+  "msg": "ok",
+  "fin": "2026-12-03 18:02:23"
+ },
+ {
+  "pid": "1709eaff-a58d-4f17-acc9-97d95353fbec",
+  "kind": "frame",
+  "ep": "E22",
+  "shot": "EP022_S15",
+  "state": "success",
+  "at": "2026-12-03 18:02:23",
+  "msg": "ok",
+  "fin": "2026-12-03 18:02:38"
+ },
+ {
+  "pid": "1ad2cfb6-a30d-4f20-a368-9fc9e0cf4492",
+  "kind": "frame",
+  "ep": "E22",
+  "shot": "EP022_S18",
+  "state": "success",
+  "at": "2026-12-03 18:02:38",
+  "msg": "ok",
+  "fin": "2026-12-03 18:03:02"
+ },
+ {
+  "pid": "b522ceaf-0de7-472d-b6f3-e35943bbc46a",
+  "kind": "frame",
+  "ep": "E23",
+  "shot": "EP023_S01",
+  "state": "success",
+  "at": "2026-12-03 18:03:02",
+  "msg": "ok",
+  "fin": "2026-12-03 18:03:18"
+ },
+ {
+  "pid": "91b07339-a6d4-4268-aef1-2ad266732186",
+  "kind": "frame",
+  "ep": "E23",
+  "shot": "EP023_S02",
+  "state": "success",
+  "at": "2026-12-03 18:03:18",
+  "msg": "ok",
+  "fin": "2026-12-03 18:03:42"
+ },
+ {
+  "pid": "3e6dce97-50e0-48f8-9b13-58c683807a74",
+  "kind": "frame",
+  "ep": "E23",
+  "shot": "EP023_S03",
+  "state": "success",
+  "at": "2026-12-03 18:03:42",
+  "msg": "ok",
+  "fin": "2026-12-03 18:04:15"
+ },
+ {
+  "pid": "0be05217-3840-44b5-a65b-22b630995ba8",
+  "kind": "frame",
+  "ep": "E23",
+  "shot": "EP023_S04",
+  "state": "success",
+  "at": "2026-12-03 18:04:15",
+  "msg": "ok",
+  "fin": "2026-12-03 18:04:39"
+ },
+ {
+  "pid": "d274178d-b326-4904-9db7-7c4c06a73a55",
+  "kind": "frame",
+  "ep": "E23",
+  "shot": "EP023_S05",
+  "state": "success",
+  "at": "2026-12-03 18:04:40",
+  "msg": "ok",
+  "fin": "2026-12-03 18:05:04"
+ },
+ {
+  "pid": "2fac283b-a4a3-4735-a2e8-990dc7bf25de",
+  "kind": "frame",
+  "ep": "E23",
+  "shot": "EP023_S06",
+  "state": "success",
+  "at": "2026-12-03 18:05:04",
+  "msg": "ok",
+  "fin": "2026-12-03 18:05:28"
+ },
+ {
+  "pid": "00b789bd-ba76-415f-828a-856845127236",
+  "kind": "frame",
+  "ep": "E23",
+  "shot": "EP023_S07",
+  "state": "success",
+  "at": "2026-12-03 18:05:28",
+  "msg": "ok",
+  "fin": "2026-12-03 18:05:52"
+ },
+ {
+  "pid": "7a9046a4-77bf-4283-9cfd-761b296dc8d8",
+  "kind": "frame",
+  "ep": "E23",
+  "shot": "EP023_S08",
+  "state": "success",
+  "at": "2026-12-03 18:05:53",
+  "msg": "ok",
+  "fin": "2026-12-03 18:06:17"
+ },
+ {
+  "pid": "3394eab3-b265-4155-9853-548a7c35b420",
+  "kind": "frame",
+  "ep": "E23",
+  "shot": "EP023_S09",
+  "state": "success",
+  "at": "2026-12-03 18:06:17",
+  "msg": "ok",
+  "fin": "2026-12-03 18:06:41"
+ },
+ {
+  "pid": "c643ba88-3ca8-4458-a831-24c0940970ff",
+  "kind": "frame",
+  "ep": "E23",
+  "shot": "EP023_S10",
+  "state": "success",
+  "at": "2026-12-03 18:06:41",
+  "msg": "ok",
+  "fin": "2026-12-03 18:07:05"
+ },
+ {
+  "pid": "4047959d-781e-4196-a796-370aa48a49eb",
+  "kind": "frame",
+  "ep": "E23",
+  "shot": "EP023_S11",
+  "state": "success",
+  "at": "2026-12-03 18:07:06",
+  "msg": "ok",
+  "fin": "2026-12-03 18:07:39"
+ },
+ {
+  "pid": "77185109-9635-44d5-97b8-c4ed6101a057",
+  "kind": "frame",
+  "ep": "E23",
+  "shot": "EP023_S12",
+  "state": "success",
+  "at": "2026-12-03 18:07:39",
+  "msg": "ok",
+  "fin": "2026-12-03 18:08:03"
+ },
+ {
+  "pid": "ac44486b-12c1-4ea0-a1ad-795238ce6f66",
+  "kind": "frame",
+  "ep": "E23",
+  "shot": "EP023_S13",
+  "state": "success",
+  "at": "2026-12-03 18:08:03",
+  "msg": "ok",
+  "fin": "2026-12-03 18:08:30"
+ },
+ {
+  "pid": "a4ab208d-e4d0-40d3-9122-bfdfacf49c61",
+  "kind": "frame",
+  "ep": "E23",
+  "shot": "EP023_S14",
+  "state": "success",
+  "at": "2026-12-03 18:08:31",
+  "msg": "ok",
+  "fin": "2026-12-03 18:09:01"
+ },
+ {
+  "pid": "66ad6446-0213-4931-a51f-007124ebfa6f",
+  "kind": "frame",
+  "ep": "E23",
+  "shot": "EP023_S15",
+  "state": "success",
+  "at": "2026-12-03 18:09:02",
+  "msg": "ok",
+  "fin": "2026-12-03 18:09:26"
+ },
+ {
+  "pid": "507ea98d-50ff-452d-912c-4163d2a1b3e4",
+  "kind": "frame",
+  "ep": "E23",
+  "shot": "EP023_S16",
+  "state": "success",
+  "at": "2026-12-03 18:09:26",
+  "msg": "ok",
+  "fin": "2026-12-03 18:09:59"
+ },
+ {
+  "pid": "ce3690d0-60d1-4999-b6d8-275b649a4e48",
+  "kind": "frame",
+  "ep": "E23",
+  "shot": "EP023_S17",
+  "state": "success",
+  "at": "2026-12-03 18:09:59",
+  "msg": "ok",
+  "fin": "2026-12-03 18:10:24"
+ },
+ {
+  "pid": "9b83d031-e6d3-4b44-80ab-7d0a63b3f092",
+  "kind": "frame",
+  "ep": "E23",
+  "shot": "EP023_S18",
+  "state": "success",
+  "at": "2026-12-03 18:10:24",
+  "msg": "ok",
+  "fin": "2026-12-03 18:10:48"
+ },
+ {
+  "pid": "549abf27-c4bb-4251-8c2a-11126854e35b",
+  "kind": "frame",
+  "ep": "E24",
+  "shot": "EP024_S01",
+  "state": "success",
+  "at": "2026-12-03 18:10:48",
+  "msg": "ok",
+  "fin": "2026-12-03 18:11:03"
+ },
+ {
+  "pid": "7473993b-efaa-4f4d-b351-229b5a7fea67",
+  "kind": "frame",
+  "ep": "E26",
+  "shot": "EP026_S01",
+  "state": "success",
+  "at": "2026-12-03 18:11:03",
+  "msg": "ok",
+  "fin": "2026-12-03 18:11:18"
+ },
+ {
+  "pid": "59771fe2-06ea-41fc-b6e1-367d9973ec1a",
+  "kind": "frame",
+  "ep": "E27",
+  "shot": "EP027_S01",
+  "state": "success",
+  "at": "2026-12-03 18:11:18",
+  "msg": "ok",
+  "fin": "2026-12-03 18:11:40"
+ },
+ {
+  "pid": "6ed4b5bb-6450-4d9c-b4d3-cce2a97b7186",
+  "kind": "frame",
+  "ep": "E27",
+  "shot": "EP027_S03",
+  "state": "success",
+  "at": "2026-12-03 18:11:41",
+  "msg": "ok",
+  "fin": "2026-12-03 18:12:05"
+ },
+ {
+  "pid": "80114783-ed3e-4a00-b73f-776e3471ce69",
+  "kind": "frame",
+  "ep": "E27",
+  "shot": "EP027_S05",
+  "state": "success",
+  "at": "2026-12-03 18:12:05",
+  "msg": "ok",
+  "fin": "2026-12-03 18:12:20"
+ },
+ {
+  "pid": "0afabf35-671d-44f0-8e01-eece58e7ac1b",
+  "kind": "frame",
+  "ep": "E27",
+  "shot": "EP027_S07",
+  "state": "success",
+  "at": "2026-12-03 18:12:20",
+  "msg": "ok",
+  "fin": "2026-12-03 18:12:54"
+ },
+ {
+  "pid": "ba808b8c-4a49-47de-a970-33a2c8940389",
+  "kind": "frame",
+  "ep": "E27",
+  "shot": "EP027_S18",
+  "state": "success",
+  "at": "2026-12-03 18:12:54",
+  "msg": "ok",
+  "fin": "2026-12-03 18:13:18"
+ },
+ {
+  "pid": "0b741e7c-1d49-49df-a4ce-1a398dceb2b3",
+  "kind": "frame",
+  "ep": "E28",
+  "shot": "EP028_S01",
+  "state": "success",
+  "at": "2026-12-03 18:13:19",
+  "msg": "ok",
+  "fin": "2026-12-03 18:13:40"
+ },
+ {
+  "pid": "fe7039b9-defa-4bfd-a415-fc50d28f2e7d",
+  "kind": "frame",
+  "ep": "E28",
+  "shot": "EP028_S06",
+  "state": "success",
+  "at": "2026-12-03 18:13:41",
+  "msg": "ok",
+  "fin": "2026-12-03 18:14:08"
+ },
+ {
+  "pid": "7324f5a7-0474-4e8e-bc8c-d4ad2be31bb3",
+  "kind": "frame",
+  "ep": "E28",
+  "shot": "EP028_S14",
+  "state": "success",
+  "at": "2026-12-03 18:14:08",
+  "msg": "ok",
+  "fin": "2026-12-03 18:14:23"
+ },
+ {
+  "pid": "af1e5116-7a91-49dc-ab93-d768f55af563",
+  "kind": "frame",
+  "ep": "E28",
+  "shot": "EP028_S15",
+  "state": "success",
+  "at": "2026-12-03 18:14:23",
+  "msg": "ok",
+  "fin": "2026-12-03 18:14:47"
+ },
+ {
+  "pid": "c22e264c-a4b0-4c80-ae68-91567dd313db",
+  "kind": "frame",
+  "ep": "E29",
+  "shot": "EP029_S01",
+  "state": "success",
+  "at": "2026-12-03 18:14:47",
+  "msg": "ok",
+  "fin": "2026-12-03 18:15:02"
+ },
+ {
+  "pid": "849d3a17-dae1-4ac4-a8f9-f6b34c9f5c2f",
+  "kind": "frame",
+  "ep": "E29",
+  "shot": "EP029_S02",
+  "state": "success",
+  "at": "2026-12-03 18:15:03",
+  "msg": "ok",
+  "fin": "2026-12-03 18:15:18"
+ },
+ {
+  "pid": "4a9b172c-0d50-45d0-ab56-acdf22cdf58f",
+  "kind": "frame",
+  "ep": "E29",
+  "shot": "EP029_S04",
+  "state": "success",
+  "at": "2026-12-03 18:15:18",
+  "msg": "ok",
+  "fin": "2026-12-03 18:15:33"
+ },
+ {
+  "pid": "94ec56cb-7113-493c-a298-9fff76e3fe58",
+  "kind": "frame",
+  "ep": "E29",
+  "shot": "EP029_S05",
+  "state": "success",
+  "at": "2026-12-03 18:15:33",
+  "msg": "ok",
+  "fin": "2026-12-03 18:15:48"
+ },
+ {
+  "pid": "bacec916-3146-46cb-a1b9-7247f2843245",
+  "kind": "frame",
+  "ep": "E29",
+  "shot": "EP029_S06",
+  "state": "success",
+  "at": "2026-12-03 18:15:48",
+  "msg": "ok",
+  "fin": "2026-12-03 18:16:03"
+ },
+ {
+  "pid": "c2249f48-d0fb-456c-b9cb-67cee90e8717",
+  "kind": "frame",
+  "ep": "E29",
+  "shot": "EP029_S08",
+  "state": "success",
+  "at": "2026-12-03 18:16:03",
+  "msg": "ok",
+  "fin": "2026-12-03 18:16:16"
+ },
+ {
+  "pid": "2f9d5f7f-28ca-4df6-a9b2-950bc6f5c401",
+  "kind": "frame",
+  "ep": "E29",
+  "shot": "EP029_S09",
+  "state": "success",
+  "at": "2026-12-03 18:16:16",
+  "msg": "ok",
+  "fin": "2026-12-03 18:16:32"
+ },
+ {
+  "pid": "a9aa8223-7c0f-4310-b5e7-60baff91829c",
+  "kind": "frame",
+  "ep": "E29",
+  "shot": "EP029_S10",
+  "state": "success",
+  "at": "2026-12-03 18:16:32",
+  "msg": "ok",
+  "fin": "2026-12-03 18:16:47"
+ },
+ {
+  "pid": "7842e4c4-7b81-4be2-9d9d-87347920f5d8",
+  "kind": "frame",
+  "ep": "E29",
+  "shot": "EP029_S11",
+  "state": "success",
+  "at": "2026-12-03 18:16:48",
+  "msg": "ok",
+  "fin": "2026-12-03 18:17:00"
+ },
+ {
+  "pid": "d78db7ed-52ea-40aa-9c52-b31aa7d68c28",
+  "kind": "frame",
+  "ep": "E29",
+  "shot": "EP029_S12",
+  "state": "success",
+  "at": "2026-12-03 18:17:00",
+  "msg": "ok",
+  "fin": "2026-12-03 18:17:15"
+ },
+ {
+  "pid": "7ecfd799-85a7-4cbf-9232-39541bbaf4ce",
+  "kind": "frame",
+  "ep": "E29",
+  "shot": "EP029_S14",
+  "state": "success",
+  "at": "2026-12-03 18:17:16",
+  "msg": "ok",
+  "fin": "2026-12-03 18:17:46"
+ },
+ {
+  "pid": "978bb67a-f5a0-4e53-a8c7-8875b587b328",
+  "kind": "frame",
+  "ep": "E29",
+  "shot": "EP029_S15",
+  "state": "success",
+  "at": "2026-12-03 18:17:46",
+  "msg": "ok",
+  "fin": "2026-12-03 18:18:13"
+ },
+ {
+  "pid": "5e4cac22-bd8b-4dee-94ad-cbb08cb21800",
+  "kind": "frame",
+  "ep": "E29",
+  "shot": "EP029_S16",
+  "state": "success",
+  "at": "2026-12-03 18:18:13",
+  "msg": "ok",
+  "fin": "2026-12-03 18:18:40"
+ },
+ {
+  "pid": "124860c6-e30a-408a-b92b-a6646e9d0174",
+  "kind": "frame",
+  "ep": "E29",
+  "shot": "EP029_S17",
+  "state": "success",
+  "at": "2026-12-03 18:18:41",
+  "msg": "ok",
+  "fin": "2026-12-03 18:19:08"
+ },
+ {
+  "pid": "1cfd2e69-b299-404f-a16f-00c66eb6de9b",
+  "kind": "frame",
+  "ep": "E29",
+  "shot": "EP029_S18",
+  "state": "success",
+  "at": "2026-12-03 18:19:08",
+  "msg": "ok",
+  "fin": "2026-12-03 18:19:29"
+ },
+ {
+  "pid": "092a4d4c-a439-4478-8fdf-4738f1e60058",
+  "kind": "frame",
+  "ep": "E29",
+  "shot": "EP029_S19",
+  "state": "success",
+  "at": "2026-12-03 18:19:30",
+  "msg": "ok",
+  "fin": "2026-12-03 18:20:00"
+ },
+ {
+  "pid": "28bf6aa6-10c6-4ae2-b3d6-bf2e1276c916",
+  "kind": "frame",
+  "ep": "E30",
+  "shot": "EP030_S01",
+  "state": "success",
+  "at": "2026-12-03 18:20:00",
+  "msg": "ok",
+  "fin": "2026-12-03 18:20:16"
+ },
+ {
+  "pid": "3a29ec9c-bd39-44c4-afe8-b5cb2cf1274d",
+  "kind": "frame",
+  "ep": "E30",
+  "shot": "EP030_S02",
+  "state": "success",
+  "at": "2026-12-03 18:20:16",
+  "msg": "ok",
+  "fin": "2026-12-03 18:20:43"
+ },
+ {
+  "pid": "e4777270-a093-4882-be1f-ae76d1693df7",
+  "kind": "frame",
+  "ep": "E30",
+  "shot": "EP030_S03",
+  "state": "success",
+  "at": "2026-12-03 18:20:43",
+  "msg": "ok",
+  "fin": "2026-12-03 18:21:10"
+ },
+ {
+  "pid": "38c6bf19-71db-4d97-897d-b91fd361c7b5",
+  "kind": "frame",
+  "ep": "E30",
+  "shot": "EP030_S04",
+  "state": "success",
+  "at": "2026-12-03 18:21:11",
+  "msg": "ok",
+  "fin": "2026-12-03 18:21:47"
+ },
+ {
+  "pid": "692a7f1d-2e60-41ae-90ec-ab50d07b623b",
+  "kind": "frame",
+  "ep": "E30",
+  "shot": "EP030_S05",
+  "state": "success",
+  "at": "2026-12-03 18:21:47",
+  "msg": "ok",
+  "fin": "2026-12-03 18:22:23"
+ },
+ {
+  "pid": "88d35c4d-2400-4935-894f-64653b56726c",
+  "kind": "frame",
+  "ep": "E30",
+  "shot": "EP030_S06",
+  "state": "success",
+  "at": "2026-12-03 18:22:24",
+  "msg": "ok",
+  "fin": "2026-12-03 18:22:51"
+ },
+ {
+  "pid": "e0816c52-c105-42cb-a5ee-fd115812216c",
+  "kind": "frame",
+  "ep": "E30",
+  "shot": "EP030_S07",
+  "state": "success",
+  "at": "2026-12-03 18:22:51",
+  "msg": "ok",
+  "fin": "2026-12-03 18:23:27"
+ },
+ {
+  "pid": "a7636c50-176c-4fc7-899b-cce628d4bec5",
+  "kind": "frame",
+  "ep": "E30",
+  "shot": "EP030_S08",
+  "state": "success",
+  "at": "2026-12-03 18:23:28",
+  "msg": "ok",
+  "fin": "2026-12-03 18:23:55"
+ },
+ {
+  "pid": "b7d477cd-ed45-4831-9864-82808d63390b",
+  "kind": "frame",
+  "ep": "E30",
+  "shot": "EP030_S09",
+  "state": "success",
+  "at": "2026-12-03 18:23:55",
+  "msg": "ok",
+  "fin": "2026-12-03 18:24:16"
+ },
+ {
+  "pid": "7bdaada3-4c8d-4c9a-bc69-07d98b4512d4",
+  "kind": "frame",
+  "ep": "E30",
+  "shot": "EP030_S10",
+  "state": "success",
+  "at": "2026-12-03 18:24:16",
+  "msg": "ok",
+  "fin": "2026-12-03 18:24:44"
+ },
+ {
+  "pid": "dc953c4c-90b4-4e3b-bbb3-fd600a32a70d",
+  "kind": "frame",
+  "ep": "E30",
+  "shot": "EP030_S11",
+  "state": "success",
+  "at": "2026-12-03 18:24:44",
+  "msg": "ok",
+  "fin": "2026-12-03 18:25:11"
+ },
+ {
+  "pid": "34d9d9da-e49c-49ef-9b1c-eb635690cfdb",
+  "kind": "frame",
+  "ep": "E30",
+  "shot": "EP030_S12",
+  "state": "success",
+  "at": "2026-12-03 18:25:12",
+  "msg": "ok",
+  "fin": "2026-12-03 18:25:39"
+ },
+ {
+  "pid": "57560216-2dac-47c4-aa45-ce9d236425ec",
+  "kind": "frame",
+  "ep": "E30",
+  "shot": "EP030_S13",
+  "state": "success",
+  "at": "2026-12-03 18:25:39",
+  "msg": "ok",
+  "fin": "2026-12-03 18:26:01"
+ },
+ {
+  "pid": "40579775-5e07-49a1-a7c4-bd418ea5f001",
+  "kind": "frame",
+  "ep": "E30",
+  "shot": "EP030_S14",
+  "state": "success",
+  "at": "2026-12-03 18:26:01",
+  "msg": "ok",
+  "fin": "2026-12-03 18:26:41"
+ },
+ {
+  "pid": "92ffdc63-d35e-40d9-a45b-38c26a622883",
+  "kind": "frame",
+  "ep": "E30",
+  "shot": "EP030_S15",
+  "state": "success",
+  "at": "2026-12-03 18:26:41",
+  "msg": "ok",
+  "fin": "2026-12-03 18:27:05"
+ },
+ {
+  "pid": "b8ae8c0c-598c-4b67-b0a2-2b4d557b291c",
+  "kind": "frame",
+  "ep": "E30",
+  "shot": "EP030_S16",
+  "state": "success",
+  "at": "2026-12-03 18:27:05",
+  "msg": "ok",
+  "fin": "2026-12-03 18:27:38"
+ },
+ {
+  "pid": "2d2d0c40-83fa-46cc-85f6-70087c9efab8",
+  "kind": "frame",
+  "ep": "E30",
+  "shot": "EP030_S17",
+  "state": "success",
+  "at": "2026-12-03 18:27:38",
+  "msg": "ok",
+  "fin": "2026-12-03 18:27:54"
+ },
+ {
+  "pid": "aaeff948-d19e-438e-a135-b68bfb2869bd",
+  "kind": "frame",
+  "ep": "E30",
+  "shot": "EP030_S18",
+  "state": "success",
+  "at": "2026-12-03 18:27:54",
+  "msg": "ok",
+  "fin": "2026-12-03 18:28:27"
+ },
+ {
+  "pid": "2c137229-7c4e-4f93-9a2e-68a4bf80b7ad",
+  "kind": "frame",
+  "ep": "E30",
+  "shot": "EP030_S19",
+  "state": "success",
+  "at": "2026-12-03 18:28:27",
+  "msg": "ok",
+  "fin": "2026-12-03 18:29:00"
+ },
+ {
+  "pid": "cfd0b3f5-6b4d-4c28-bdd6-b84380330a9e",
+  "kind": "frame",
+  "ep": "E30",
+  "shot": "EP030_S20",
+  "state": "success",
+  "at": "2026-12-03 18:29:01",
+  "msg": "ok",
+  "fin": "2026-12-03 18:29:34"
+ },
+ {
+  "pid": "24464c76-7d16-4a3e-b9af-7ab6474e1ff9",
+  "kind": "frame",
+  "ep": "E30",
+  "shot": "EP030_S21",
+  "state": "success",
+  "at": "2026-12-03 18:29:34",
+  "msg": "ok",
+  "fin": "2026-12-03 18:30:05"
+ },
+ {
+  "pid": "87048b62-9d3c-4c58-a599-61d2ce2b771e",
+  "kind": "frame",
+  "ep": "E30",
+  "shot": "EP030_S22",
+  "state": "success",
+  "at": "2026-12-03 18:30:05",
+  "msg": "ok",
+  "fin": "2026-12-03 18:30:20"
+ },
+ {
+  "pid": "1a5c92b1-60e7-4fc1-8b1b-67c156dd1602",
+  "kind": "frame",
+  "ep": "E31",
+  "shot": "EP031_S02",
+  "state": "success",
+  "at": "2026-12-03 19:51:27",
+  "msg": "ok",
+  "fin": "2026-12-03 19:51:54"
+ },
+ {
+  "pid": "d804f6ae-13f3-4f30-bc6f-d2e7fe8690cd",
+  "kind": "frame",
+  "ep": "E31",
+  "shot": "EP031_S06",
+  "state": "success",
+  "at": "2026-12-03 19:51:54",
+  "msg": "ok",
+  "fin": "2026-12-03 19:52:09"
+ },
+ {
+  "pid": "0517e2d2-e6ff-4e41-88dd-a4b7b749cb5f",
+  "kind": "frame",
+  "ep": "E31",
+  "shot": "EP031_S09",
+  "state": "success",
+  "at": "2026-12-03 19:52:09",
+  "msg": "ok",
+  "fin": "2026-12-03 19:52:33"
+ },
+ {
+  "pid": "18837686-1e2e-49b2-94cf-7e640d1a954f",
+  "kind": "frame",
+  "ep": "E31",
+  "shot": "EP031_S08",
+  "state": "success",
+  "at": "2026-12-03 19:52:44",
+  "msg": "ok",
+  "fin": "2026-12-03 19:53:17"
+ },
+ {
+  "pid": "87d96d09-4e0c-43eb-b113-0d074490f69d",
+  "kind": "frame",
+  "ep": "E31",
+  "shot": "EP031_S10",
+  "state": "success",
+  "at": "2026-12-03 19:53:17",
+  "msg": "ok",
+  "fin": "2026-12-03 19:53:50"
+ },
+ {
+  "pid": "12e1047a-34ea-4623-9137-70764beae473",
+  "kind": "frame",
+  "ep": "E31",
+  "shot": "EP031_S11",
+  "state": "success",
+  "at": "2026-12-03 19:53:50",
+  "msg": "ok",
+  "fin": "2026-12-03 19:54:17"
+ },
+ {
+  "pid": "68d2c6fa-8954-4b0d-b2dd-d6539310edef",
+  "kind": "frame",
+  "ep": "E31",
+  "shot": "EP031_S02",
+  "state": "success",
+  "at": "2026-12-03 19:56:22",
+  "msg": "ok",
+  "fin": "2026-12-03 19:56:52"
+ },
+ {
+  "pid": "21124f32-0e7a-4c1f-8de8-e563152e4606",
+  "kind": "frame",
+  "ep": "E31",
+  "shot": "EP031_S10",
+  "state": "success",
+  "at": "2026-12-03 19:56:53",
+  "msg": "ok",
+  "fin": "2026-12-03 19:57:23"
+ },
+ {
+  "pid": "46d8c513-511b-40c8-ac67-8ee6e9ad4c16",
+  "kind": "frame",
+  "ep": "E31",
+  "shot": "EP031_S11",
+  "state": "success",
+  "at": "2026-12-03 19:57:24",
+  "msg": "ok",
+  "fin": "2026-12-03 19:57:45"
+ },
+ {
+  "pid": "d5260f82-c924-4297-b702-053190f4feaf",
+  "kind": "video",
+  "ep": "E31",
+  "shot": "EP031_S01",
+  "state": "success",
+  "at": "2026-12-03 20:18:25",
+  "mode": "final",
+  "msg": "success",
+  "fin": "2026-12-03 20:19:38"
+ },
+ {
+  "pid": "34dcf756-287e-45b6-9522-191ebfaee655",
+  "kind": "video",
+  "ep": "E31",
+  "shot": "EP031_S02",
+  "state": "success",
+  "at": "2026-12-03 20:19:40",
+  "mode": "final",
+  "msg": "success",
+  "fin": "2026-12-03 20:21:02"
+ },
+ {
+  "pid": "a1522b44-e7c4-4093-a825-04daaf1c4bf6",
+  "kind": "video",
+  "ep": "E31",
+  "shot": "EP031_S03",
+  "state": "success",
+  "at": "2026-12-03 20:21:05",
+  "mode": "final",
+  "msg": "success",
+  "fin": "2026-12-03 20:22:15"
+ },
+ {
+  "pid": "09ff6134-c1ad-4055-a062-4da7fc6d9cc4",
+  "kind": "video",
+  "ep": "E31",
+  "shot": "EP031_S04",
+  "state": "success",
+  "at": "2026-12-03 20:22:18",
+  "mode": "final",
+  "msg": "success",
+  "fin": "2026-12-03 20:23:36"
+ },
+ {
+  "pid": "041a6c09-0c4f-4dfe-99a5-2efb261494bf",
+  "kind": "video",
+  "ep": "E31",
+  "shot": "EP031_S05",
+  "state": "success",
+  "at": "2026-12-03 20:23:41",
+  "mode": "final",
+  "msg": "success",
+  "fin": "2026-12-03 20:25:14"
+ },
+ {
+  "pid": "19f8401d-5080-48c6-89a7-7cfc5fb5a9af",
+  "kind": "video",
+  "ep": "E31",
+  "shot": "EP031_S06",
+  "state": "success",
+  "at": "2026-12-03 20:25:20",
+  "mode": "final",
+  "msg": "success",
+  "fin": "2026-12-03 20:30:00"
+ },
+ {
+  "pid": "d8081593-d43e-4a04-8e52-ea7efa7c3ce1",
+  "kind": "video",
+  "ep": "E31",
+  "shot": "EP031_S07",
+  "state": "success",
+  "at": "2026-12-03 20:30:06",
+  "mode": "final",
+  "msg": "success",
+  "fin": "2026-12-03 20:31:43"
+ },
+ {
+  "pid": "5b4d34c1-9d35-4fb9-9599-ad023b89ddf5",
+  "kind": "video",
+  "ep": "E31",
+  "shot": "EP031_S08",
+  "state": "success",
+  "at": "2026-12-03 20:31:45",
+  "mode": "final",
+  "msg": "success",
+  "fin": "2026-12-03 20:33:28"
+ },
+ {
+  "pid": "908a60bb-9377-4298-a451-0ecd60a7561a",
+  "kind": "video",
+  "ep": "E31",
+  "shot": "EP031_S09",
+  "state": "success",
+  "at": "2026-12-03 20:33:34",
+  "mode": "final",
+  "msg": "success",
+  "fin": "2026-12-03 20:35:01"
+ },
+ {
+  "pid": "8915de1f-708c-466a-b04a-8ee6aab39477",
+  "kind": "video",
+  "ep": "E31",
+  "shot": "EP031_S10",
+  "state": "success",
+  "at": "2026-12-03 20:35:08",
+  "mode": "final",
+  "msg": "success",
+  "fin": "2026-12-03 20:36:23"
+ },
+ {
+  "pid": "83d939df-b9ee-4cdf-bf56-a83b82a528e7",
+  "kind": "video",
+  "ep": "E31",
+  "shot": "EP031_S11",
+  "state": "success",
+  "at": "2026-12-03 20:36:31",
+  "mode": "final",
+  "msg": "success",
+  "fin": "2026-12-03 20:38:10"
+ },
+ {
+  "pid": "0ac63108-9c1f-48f3-885d-e8d3a904d7ad",
+  "kind": "video",
+  "ep": "E31",
+  "shot": "EP031_S12",
+  "state": "success",
+  "at": "2026-12-03 20:38:18",
+  "mode": "final",
+  "msg": "success",
+  "fin": "2026-12-03 20:40:55"
+ },
+ {
+  "pid": "59d28118-0e52-406c-8741-94a7d1b35eef",
+  "kind": "video",
+  "ep": "E31",
+  "shot": "EP031_S13",
+  "state": "success",
+  "at": "2026-12-03 20:40:58",
+  "mode": "final",
+  "msg": "success",
+  "fin": "2026-12-03 20:47:14"
+ },
+ {
+  "pid": "c9ce5a65-0c75-4349-84e1-bc70f3c1580f",
+  "kind": "video",
+  "ep": "E31",
+  "shot": "EP031_S14",
+  "state": "success",
+  "at": "2026-12-03 20:47:58",
+  "mode": "final",
+  "msg": "success",
+  "fin": "2026-12-03 20:52:45"
+ },
+ {
+  "pid": "224598da-1ccd-4d82-8ef2-60ff4e209f25",
+  "kind": "video",
+  "ep": "E31",
+  "shot": "EP031_S08",
+  "state": "success",
+  "at": "2026-12-03 21:19:41",
+  "mode": "final",
+  "msg": "success",
+  "fin": "2026-12-03 21:21:29"
+ },
+ {
+  "pid": "be5da34c-cf03-4479-ac2d-bfd53e2dcdba",
+  "kind": "video",
+  "ep": "E31",
+  "shot": "EP031_S04",
+  "state": "success",
+  "at": "2026-12-03 21:22:10",
+  "mode": "final",
+  "msg": "success",
+  "fin": "2026-12-03 21:26:23"
+ }
+]

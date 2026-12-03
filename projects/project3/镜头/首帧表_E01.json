@@ -1,0 +1,277 @@
+{
+ "ep": "E01",
+ "version": "v4",
+ "storyboard_done": false,
+ "storyboard_shots": 0,
+ "note": "剧本直出占位：10 镜 × 73 帧（3.04 s），待分镜细化",
+ "scene": "古代杂货铺门口",
+ "shots": [
+  {
+   "name": "EP001_S01",
+   "len": 175,
+   "sec": "SC001",
+   "loc": "外 · 古代杂货铺门口 · 日",
+   "refs": [
+    "大娘",
+    "古代杂货铺门口"
+   ],
+   "frame": "中景偏近，50mm，平视略低。大娘在画面中央偏左，靛蓝布衣、袖口挽到小臂，双手捏着一沓白色纸巾，纸巾边缘起毛、有两张被搓得发皱，她皱着眉、拇指搓着纸边，正朝画面右前方说话。背景是铺子的木招牌与柜台，柜台后有一个模糊人影在整理货架，只有一个轮廓。上午日光从画面上方来，暖白，落在纸巾的毛边上。画面里她手里只有这一沓纸巾。",
+   "motion": "固定机位，轻微呼吸感",
+   "motion_en": "Static camera, slight handheld breathing.",
+   "line": "大娘：掌柜的！这寻常草纸又糙又碎，沾水就烂，还掉渣磨手！就没有结实好用的平价纸絮？",
+   "vo": false,
+   "anchors": [
+    "大娘在画面中央偏左，靛蓝布衣、袖口挽到小臂，双手捏着一沓白…",
+    "背景是铺子的木招牌与柜台，柜台后有一个模糊人影在整理货架，…"
+   ],
+   "handoff": "开场：大娘在画面中央偏左，靛蓝布衣、袖口挽到小臂，双手捏着一沓白…。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
+   "hook": "",
+   "seed": 20261203001,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP001_S02",
+   "len": 90,
+   "sec": "SC002",
+   "loc": "内 · 古代杂货铺门口 · 日",
+   "refs": [
+    "掌柜",
+    "大娘",
+    "古代杂货铺门口",
+    "单卷"
+   ],
+   "frame": "中近景，50mm，平视，浅景深。掌柜在画面中央偏右，青灰长衫系布围裙，回身从货架上取下一卷白色粗卷纸，纸卷竖着单手托在胸前；大娘在画面左侧边缘，只入画半个肩膀与侧脸，正转头看过来。背景货架木格与陶罐虚化。窗光从右侧来，暖白，纸卷上压着一道高光。",
+   "motion": "缓推，随掌柜回身取纸",
+   "motion_en": "Slow push-in as the shopkeeper turns to the shelf.",
+   "line": "掌柜：大娘别急，瞧瞧我家这款新式云絮卷纸。",
+   "vo": "",
+   "anchors": [
+    "掌柜在画面中央偏右，青灰长衫系布围裙，回身从货架上取下一卷…",
+    "背景货架木格与陶罐虚化"
+   ],
+   "handoff": "接 EP001_S01（同一场景、同一束光，陈设位置延续）；本镜起点：掌柜在画面中央偏右，青灰长衫系布围裙，回身从货架上取下一卷…。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
+   "hook": "",
+   "looks": {},
+   "seed": 20261203002,
+   "plan": "P02/F02",
+   "storyboard": false
+  },
+  {
+   "name": "EP001_S03",
+   "len": 107,
+   "sec": "SC002",
+   "loc": "内 · 古代杂货铺门口 · 日",
+   "refs": [
+    "古代杂货铺门口",
+    "单卷"
+   ],
+   "frame": "特写，100mm 微距，平视。一双手捏住纸卷一端抽出一段纸面，两手向两侧轻拉，纸面绷平不破，断面能看出五层叠压的厚度。画面里只有手、纸卷和拉出的纸段，没有面孔。背景木柜虚化。侧逆光从左上方斜切，纸面透出细密纤维。",
+   "motion": "固定特写，极缓推近纸面",
+   "motion_en": "Static close-up, very slow push toward the paper.",
+   "line": "掌柜：足足五层叠压，纯木浆所制，摸起来绵软细腻，不糙不硬；",
+   "vo": "",
+   "anchors": [
+    "一双手捏住纸卷一端抽出一段纸面，两手向两侧轻拉，纸面绷平不…",
+    "画面里只有手、纸卷和拉出的纸段，没有面孔"
+   ],
+   "handoff": "接 EP001_S02（同一场景、同一束光，陈设位置延续）；本镜起点：一双手捏住纸卷一端抽出一段纸面，两手向两侧轻拉，纸面绷平不…。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
+   "hook": "",
+   "looks": {},
+   "seed": 20261203003,
+   "plan": "P04/F04",
+   "storyboard": false
+  },
+  {
+   "name": "EP001_S04",
+   "len": 73,
+   "sec": "SC002",
+   "loc": "内 · 古代杂货铺门口 · 日",
+   "refs": [
+    "古代杂货铺门口",
+    "单卷"
+   ],
+   "frame": "大特写，100mm 微距，俯拍。一根手指蘸了水，按在纸面上横向擦过，纸团没有散开，水痕在纸面边缘慢慢洇开一小圈。画面里只有手、纸和水痕，没有面孔。背景是柜台木纹，虚化。窗光从右侧压过来，湿处反着一点亮。",
+   "motion": "固定近景，微距感",
+   "motion_en": "Static close shot, macro feel.",
+   "line": "掌柜：韧劲十足，干擦不掉絮，湿水也不易破。",
+   "vo": "",
+   "anchors": [
+    "一根手指蘸了水，按在纸面上横向擦过，纸团没有散开，水痕在纸…",
+    "画面里只有手、纸和水痕，没有面孔"
+   ],
+   "handoff": "接 EP001_S03（同一场景、同一束光，陈设位置延续）；本镜起点：一根手指蘸了水，按在纸面上横向擦过，纸团没有散开，水痕在纸…。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
+   "hook": "",
+   "looks": {},
+   "seed": 20261203004,
+   "plan": "P04/F04",
+   "storyboard": false
+  },
+  {
+   "name": "EP001_S05",
+   "len": 90,
+   "sec": "SC003",
+   "loc": "内 · 古代杂货铺门口 · 日",
+   "refs": [
+    "大娘",
+    "古代杂货铺门口",
+    "单卷"
+   ],
+   "frame": "近景，85mm，平视，浅景深。大娘在画面中央，靛蓝布衣，双手捧着那卷纸反复揉搓、往两边轻扯，眉头由皱转开，嘴角先绷后松；额前碎发有些乱。背景货架与陶罐虚化。窗光从左侧来，暖白，落在她脸和手上。",
+   "motion": "缓推到大娘面部",
+   "motion_en": "Slow push-in to the woman's face.",
+   "line": "大娘：哎呀！这纸竟如此结实！比绸缎软纸也不差分毫！",
+   "vo": "",
+   "anchors": [
+    "大娘在画面中央，靛蓝布衣，双手捧着那卷纸反复揉搓、往两边轻…",
+    "背景货架与陶罐虚化"
+   ],
+   "handoff": "接 EP001_S04（同一场景、同一束光，陈设位置延续）；本镜起点：大娘在画面中央，靛蓝布衣，双手捧着那卷纸反复揉搓、往两边轻…。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
+   "hook": "",
+   "looks": {},
+   "seed": 20261203005,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP001_S06",
+   "len": 90,
+   "sec": "SC003",
+   "loc": "内 · 古代杂货铺门口 · 日",
+   "refs": [
+    "古代杂货铺门口",
+    "单卷"
+   ],
+   "frame": "大特写，100mm 微距，俯拍。一双女人的手把纸团攥紧再松开，纸面回弹、褶痕慢慢舒展，指腹按出浅浅的凹。画面里只有手和纸团，没有面孔。背景是柜台木纹，虚化。窗光从右上斜落，纸纤维的毛边被照亮。",
+   "motion": "固定特写，手部动作",
+   "motion_en": "Static close-up on the hands.",
+   "line": "大娘：擦手、擦桌、日常取用都合适，实在太省心了！",
+   "vo": "",
+   "anchors": [
+    "一双女人的手把纸团攥紧再松开，纸面回弹、褶痕慢慢舒展，指腹…",
+    "画面里只有手和纸团，没有面孔"
+   ],
+   "handoff": "接 EP001_S05（同一场景、同一束光，陈设位置延续）；本镜起点：一双女人的手把纸团攥紧再松开，纸面回弹、褶痕慢慢舒展，指腹…。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
+   "hook": "",
+   "looks": {},
+   "seed": 20261203006,
+   "plan": "P04/F04",
+   "storyboard": false
+  },
+  {
+   "name": "EP001_S07",
+   "len": 90,
+   "sec": "SC004",
+   "loc": "内 · 古代杂货铺门口 · 日",
+   "refs": [
+    "掌柜",
+    "大娘",
+    "古代杂货铺门口",
+    "大包装"
+   ],
+   "frame": "中景，40mm，平视，双人同框。掌柜在画面左侧侧身让开半步，右手向外一引；画面中央是一整提蓝白纸包装，十八卷竖着码齐、手提孔朝上，包装纸边缘平整。大娘在画面右侧仰头看包装。背景货架与门框虚化。窗光从右上方来，包装的蓝白显得干净。",
+   "motion": "后拉带出整提包装",
+   "motion_en": "Pull-back revealing the whole pack.",
+   "line": "掌柜：足足一十八大卷，分量扎实，一家老小日用都够；",
+   "vo": "",
+   "anchors": [
+    "掌柜在画面左侧侧身让开半步，右手向外一引；画面中央是一整提…",
+    "大娘在画面右侧仰头看包装"
+   ],
+   "handoff": "接 EP001_S06（同一场景、同一束光，陈设位置延续）；本镜起点：掌柜在画面左侧侧身让开半步，右手向外一引；画面中央是一整提…。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
+   "hook": "",
+   "looks": {},
+   "seed": 20261203007,
+   "plan": "P02/F02",
+   "storyboard": false
+  },
+  {
+   "name": "EP001_S08",
+   "len": 158,
+   "sec": "SC004",
+   "loc": "内 · 古代杂货铺门口 · 日",
+   "refs": [
+    "古代杂货铺门口",
+    "大包装",
+    "单卷"
+   ],
+   "frame": "近景，85mm，平视略俯。一整提蓝白纸包装占画面中央，手提孔在正上方，包装正面印着墨色字样与卷数标识，纸面无褶；两侧各露出一排码好的散卷。画面里没有人物面孔。背景柜台木纹虚化。窗光从左上方来，包装正面平整受光。",
+   "motion": "横移，从正面到侧面散卷再回正",
+   "motion_en": "Lateral truck across the pack, then back to front.",
+   "line": "掌柜：无杂味、无添害，老少皆宜。今日定价实惠，破损皆可退换，放心取用便是。",
+   "vo": "",
+   "anchors": [
+    "一整提蓝白纸包装占画面中央，手提孔在正上方，包装正面印着墨…",
+    "画面里没有人物面孔"
+   ],
+   "handoff": "接 EP001_S07（同一场景、同一束光，陈设位置延续）；本镜起点：一整提蓝白纸包装占画面中央，手提孔在正上方，包装正面印着墨…。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
+   "hook": "",
+   "looks": {},
+   "seed": 20261203008,
+   "plan": "P04/F04",
+   "storyboard": false
+  },
+  {
+   "name": "EP001_S09",
+   "len": 56,
+   "sec": "SC005",
+   "loc": "内 · 古代杂货铺门口 · 日",
+   "refs": [
+    "掌柜",
+    "古代杂货铺门口",
+    "大包装"
+   ],
+   "frame": "中景，50mm，平视。整提大包装立在画面中央的柜台上，占画面下三分之二；掌柜站在包装后侧，只入画胸口以上，双手扶在包装上沿，眼睛看向镜头外。背景货架与半开的门虚化。傍晚暖光从右侧窗来，包装与他的脸各受一半光。",
+   "motion": "固定中景，人物与包装同框",
+   "motion_en": "Static medium shot with figure and pack.",
+   "line": "掌柜：居家过日子，备它最是划算！",
+   "vo": "",
+   "anchors": [
+    "整提大包装立在画面中央的柜台上，占画面下三分之二；掌柜站在…",
+    "背景货架与半开的门虚化"
+   ],
+   "handoff": "接 EP001_S08（同一场景、同一束光，陈设位置延续）；本镜起点：整提大包装立在画面中央的柜台上，占画面下三分之二；掌柜站在…。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
+   "hook": "",
+   "looks": {},
+   "seed": 20261203009,
+   "plan": "P01/F01",
+   "storyboard": false
+  },
+  {
+   "name": "EP001_S10",
+   "len": 73,
+   "sec": "SC005",
+   "loc": "内 · 古代杂货铺门口 · 日",
+   "refs": [
+    "掌柜",
+    "古代杂货铺门口",
+    "大包装"
+   ],
+   "frame": "近景，85mm，平视正面。大包装正面居中，标签与字样清晰，包装立得笔直；掌柜在后方半步，双手垂在身侧，身形略虚。背景货架与窗影虚化。暖白窗光从左上方斜落，包装正面干净受光，画面里没有任何现代物品。",
+   "motion": "固定，画面静止两秒",
+   "motion_en": "Static, held for two seconds.",
+   "line": "掌柜：明日还有一桩消暑妙物，记得来看。",
+   "vo": "",
+   "anchors": [
+    "大包装正面居中，标签与字样清晰，包装立得笔直；掌柜在后方半…",
+    "背景货架与窗影虚化"
+   ],
+   "handoff": "接 EP001_S09（同一场景、同一束光，陈设位置延续）；本镜起点：大包装正面居中，标签与字样清晰，包装立得笔直；掌柜在后方半…。",
+   "continuity_en": "Continuity: same location, light and wardrobe as the previous shot.",
+   "hook": "",
+   "looks": {},
+   "seed": 20261203010,
+   "plan": "P01/F01",
+   "storyboard": false
+  }
+ ]
+}

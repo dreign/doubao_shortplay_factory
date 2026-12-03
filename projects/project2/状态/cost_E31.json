@@ -1,0 +1,119 @@
+{
+ "ep": "E31",
+ "shots": {
+  "final:EP031_S01": {
+   "shot": "EP031_S01",
+   "tier": "final",
+   "min": 1.21,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-03 20:19:38"
+  },
+  "final:EP031_S02": {
+   "shot": "EP031_S02",
+   "tier": "final",
+   "min": 1.36,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-03 20:21:02"
+  },
+  "final:EP031_S03": {
+   "shot": "EP031_S03",
+   "tier": "final",
+   "min": 1.16,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-03 20:22:15"
+  },
+  "final:EP031_S04": {
+   "shot": "EP031_S04",
+   "tier": "final",
+   "min": 5.54,
+   "attempts": 2,
+   "failed": 0,
+   "at": "2026-12-03 21:26:23"
+  },
+  "final:EP031_S05": {
+   "shot": "EP031_S05",
+   "tier": "final",
+   "min": 1.56,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-03 20:25:14"
+  },
+  "final:EP031_S06": {
+   "shot": "EP031_S06",
+   "tier": "final",
+   "min": 4.68,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-03 20:30:00"
+  },
+  "final:EP031_S07": {
+   "shot": "EP031_S07",
+   "tier": "final",
+   "min": 1.62,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-03 20:31:43"
+  },
+  "final:EP031_S08": {
+   "shot": "EP031_S08",
+   "tier": "final",
+   "min": 3.52,
+   "attempts": 2,
+   "failed": 0,
+   "at": "2026-12-03 21:21:29"
+  },
+  "final:EP031_S09": {
+   "shot": "EP031_S09",
+   "tier": "final",
+   "min": 1.46,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-03 20:35:01"
+  },
+  "final:EP031_S10": {
+   "shot": "EP031_S10",
+   "tier": "final",
+   "min": 1.26,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-03 20:36:23"
+  },
+  "final:EP031_S11": {
+   "shot": "EP031_S11",
+   "tier": "final",
+   "min": 1.66,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-03 20:38:10"
+  },
+  "final:EP031_S12": {
+   "shot": "EP031_S12",
+   "tier": "final",
+   "min": 2.61,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-03 20:40:55"
+  },
+  "final:EP031_S13": {
+   "shot": "EP031_S13",
+   "tier": "final",
+   "min": 6.28,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-03 20:47:14"
+  },
+  "final:EP031_S14": {
+   "shot": "EP031_S14",
+   "tier": "final",
+   "min": 4.77,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-03 20:52:45"
+  }
+ },
+ "total_min": 38.69,
+ "total_attempts": 16
+}

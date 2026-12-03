@@ -1,0 +1,426 @@
+{
+ "at": "2026-12-03 23:07:04",
+ "p": "project2",
+ "shots": 579,
+ "refs": 1353,
+ "unique": 55,
+ "unresolved": [],
+ "missing_look": [],
+ "groupcast_used": [],
+ "look_miss_shots": [],
+ "crowd_uncovered": [],
+ "crowd_covered": [
+  {
+   "word": "人群",
+   "shots": 14,
+   "eps": [
+    "E01",
+    "E09",
+    "E10",
+    "E28",
+    "E31"
+   ],
+   "has_card": true
+  },
+  {
+   "word": "两侧",
+   "shots": 12,
+   "eps": [
+    "E01",
+    "E07",
+    "E09",
+    "E10",
+    "E16",
+    "E28",
+    "E31"
+   ],
+   "has_card": true
+  },
+  {
+   "word": "衙役",
+   "shots": 10,
+   "eps": [
+    "E04",
+    "E09",
+    "E15",
+    "E18"
+   ],
+   "has_card": true
+  },
+  {
+   "word": "百姓",
+   "shots": 10,
+   "eps": [
+    "E09",
+    "E15",
+    "E16",
+    "E18",
+    "E21",
+    "E31"
+   ],
+   "has_card": true
+  },
+  {
+   "word": "考生",
+   "shots": 2,
+   "eps": [
+    "E10"
+   ],
+   "has_card": true
+  },
+  {
+   "word": "甲士",
+   "shots": 2,
+   "eps": [
+    "E16",
+    "E31"
+   ],
+   "has_card": true
+  },
+  {
+   "word": "围观者",
+   "shots": 1,
+   "eps": [
+    "E09"
+   ],
+   "has_card": true
+  },
+  {
+   "word": "守卒",
+   "shots": 1,
+   "eps": [
+    "E31"
+   ],
+   "has_card": true
+  }
+ ],
+ "bare_shots": [],
+ "bare_empty": [
+  {
+   "ep": "E01",
+   "shot": "EP001_S03",
+   "refs": [
+    "贡院门口",
+    "圣旨（黄绫）"
+   ],
+   "frag": "9:16 vertical medium shot, 35mm lens at chest heig"
+  },
+  {
+   "ep": "E03",
+   "shot": "EP003_S01",
+   "refs": [
+    "清河县城门"
+   ],
+   "frag": "9:16 vertical wide shot, 35mm lens at eye level, o"
+  },
+  {
+   "ep": "E03",
+   "shot": "EP003_S11",
+   "refs": [
+    "清河县城门"
+   ],
+   "frag": "9:16 vertical medium shot, 35mm lens at chest heig"
+  },
+  {
+   "ep": "E03",
+   "shot": "EP003_S18",
+   "refs": [
+    "城中街市"
+   ],
+   "frag": "9:16 vertical wide shot, 35mm lens at eye level, o"
+  },
+  {
+   "ep": "E06",
+   "shot": "EP006_S02",
+   "refs": [
+    "县衙东厢客房"
+   ],
+   "frag": "全景，35mm，平视。客房的花格窗占画面中央，窗纸透出庭院的一点月色；窗外一道人影斜斜晃过，很快没入"
+  },
+  {
+   "ep": "E06",
+   "shot": "EP006_S06",
+   "refs": [
+    "县衙东厢客房"
+   ],
+   "frag": "中景，35mm，平视。客房内景：门关着，门缝下透进一线月光；矮几上的蜡烛烧到一半，烛泪堆在铜盘里已经"
+  },
+  {
+   "ep": "E06",
+   "shot": "EP006_S09",
+   "refs": [
+    "县衙东厢客房"
+   ],
+   "frag": "中景，35mm，平视。房门与门框占画面中央，门外一片安静，只有月光落在门槛上；门缝里没有影子，也没有"
+  },
+  {
+   "ep": "E06",
+   "shot": "EP006_S12",
+   "refs": [
+    "县衙东厢客房"
+   ],
+   "frag": "中景，35mm，平视。门外的影子在门纸上晃了晃，拉长又缩短；门框与门纸占画面中央，月光把影子的边缘照"
+  },
+  {
+   "ep": "E06",
+   "shot": "EP006_S14",
+   "refs": [
+    "县衙东厢客房"
+   ],
+   "frag": "中景，35mm，平视。门外彻底安静，门纸上的人影停了；门槛上一线月光，室内烛火把门框照出暖边。画面里"
+  },
+  {
+   "ep": "E08",
+   "shot": "EP008_S01",
+   "refs": [
+    "县衙证物房"
+   ],
+   "frag": "大全景，24mm，平视略仰。杂物从地面堆到房梁：破箱、卷宗、锈兵器、蒙尘的匾额层层叠叠堵满画面。一道"
+  },
+  {
+   "ep": "E10",
+   "shot": "EP010_S01",
+   "refs": [
+    "梦境·贡院",
+    "红榜"
+   ],
+   "frag": "大全景，24mm，平视略仰。贡院门前的照壁贴着大红榜，榜前挤满人头、都仰着脸；有人把帽子抛起来，纸屑"
+  },
+  {
+   "ep": "E10",
+   "shot": "EP010_S12",
+   "refs": [
+    "县衙东厢客房"
+   ],
+   "frag": "中景，50mm，平视。木格窗占画面中央，窗纸破了一角，一弯残月挂在窗外树梢；窗台落着灰，一只铜烛台空"
+  },
+  {
+   "ep": "E10",
+   "shot": "EP010_S15",
+   "refs": [
+    "县衙东厢客房"
+   ],
+   "frag": "中景，35mm，平视，对着门。一扇旧木门占画面中央，门缝下透进一线廊下的月光，门闩横着；门槛外的青砖"
+  },
+  {
+   "ep": "E11",
+   "shot": "EP011_S01",
+   "refs": [
+    "县衙书房"
+   ],
+   "frag": "9:16 vertical, wide shot, cinematic realism, cold "
+  },
+  {
+   "ep": "E16",
+   "shot": "EP016_S02",
+   "refs": [
+    "县衙门口"
+   ],
+   "frag": "9:16 vertical, medium shot, cinematic realism, col"
+  },
+  {
+   "ep": "E18",
+   "shot": "EP018_S08",
+   "refs": [
+    "县衙门口",
+    "长剑"
+   ],
+   "frag": "9:16 vertical, medium shot, cinematic realism, col"
+  },
+  {
+   "ep": "E20",
+   "shot": "EP020_S20",
+   "refs": [
+    "县衙庭院"
+   ],
+   "frag": "9:16 vertical, wide shot, cinematic realism, cold "
+  },
+  {
+   "ep": "E21",
+   "shot": "EP021_S01",
+   "refs": [
+    "清河县城门"
+   ],
+   "frag": "9:16 vertical, wide shot, cinematic realism, cold "
+  },
+  {
+   "ep": "E22",
+   "shot": "EP022_S01",
+   "refs": [
+    "清河县街道"
+   ],
+   "frag": "9:16 vertical, wide shot, cinematic realism, cold "
+  },
+  {
+   "ep": "E22",
+   "shot": "EP022_S02",
+   "refs": [
+    "清河县街道"
+   ],
+   "frag": "9:16 vertical, medium shot, cinematic realism, col"
+  },
+  {
+   "ep": "E23",
+   "shot": "EP023_S01",
+   "refs": [
+    "城外乱坟（陈父坟）"
+   ],
+   "frag": "9:16 vertical, wide shot, cinematic realism, cold "
+  },
+  {
+   "ep": "E24",
+   "shot": "EP024_S01",
+   "refs": [
+    "回京马车"
+   ],
+   "frag": "9:16 vertical, wide shot, cinematic realism, cold "
+  },
+  {
+   "ep": "E26",
+   "shot": "EP026_S01",
+   "refs": [
+    "宫墙夹道"
+   ],
+   "frag": "9:16 vertical, wide shot, cinematic realism, cold "
+  },
+  {
+   "ep": "E27",
+   "shot": "EP027_S01",
+   "refs": [
+    "贡院门口",
+    "红榜"
+   ],
+   "frag": "9:16 vertical, wide shot, cinematic realism, cold "
+  },
+  {
+   "ep": "E27",
+   "shot": "EP027_S05",
+   "refs": [
+    "贡院门口"
+   ],
+   "frag": "9:16 vertical, medium shot, cinematic realism, col"
+  },
+  {
+   "ep": "E28",
+   "shot": "EP028_S01",
+   "refs": [
+    "金銮大殿",
+    "半块玉"
+   ],
+   "frag": "9:16 vertical, wide shot, cinematic realism, cold "
+  },
+  {
+   "ep": "E28",
+   "shot": "EP028_S14",
+   "refs": [
+    "金銮大殿"
+   ],
+   "frag": "9:16 vertical, wide shot, cinematic realism, cold "
+  },
+  {
+   "ep": "E29",
+   "shot": "EP029_S01",
+   "refs": [
+    "清河茶馆"
+   ],
+   "frag": "9:16 vertical, wide shot, cinematic realism, cold "
+  },
+  {
+   "ep": "E29",
+   "shot": "EP029_S02",
+   "refs": [
+    "清河茶馆"
+   ],
+   "frag": "9:16 vertical, medium shot, cinematic realism, col"
+  },
+  {
+   "ep": "E29",
+   "shot": "EP029_S04",
+   "refs": [
+    "清河茶馆"
+   ],
+   "frag": "9:16 vertical, medium shot, cinematic realism, col"
+  },
+  {
+   "ep": "E29",
+   "shot": "EP029_S06",
+   "refs": [
+    "清河茶馆"
+   ],
+   "frag": "9:16 vertical, medium shot, cinematic realism, col"
+  },
+  {
+   "ep": "E29",
+   "shot": "EP029_S09",
+   "refs": [
+    "清河茶馆"
+   ],
+   "frag": "9:16 vertical, medium shot, cinematic realism, col"
+  },
+  {
+   "ep": "E29",
+   "shot": "EP029_S11",
+   "refs": [
+    "清河茶馆"
+   ],
+   "frag": "9:16 vertical, medium shot, cinematic realism, col"
+  },
+  {
+   "ep": "E29",
+   "shot": "EP029_S12",
+   "refs": [
+    "清河县街道"
+   ],
+   "frag": "9:16 vertical, wide shot, cinematic realism, cold "
+  },
+  {
+   "ep": "E30",
+   "shot": "EP030_S01",
+   "refs": [
+    "城外乱坟（陈父坟）"
+   ],
+   "frag": "9:16 vertical, wide shot, cinematic realism, cold "
+  },
+  {
+   "ep": "E30",
+   "shot": "EP030_S22",
+   "refs": [
+    "城外乱坟（陈父坟）"
+   ],
+   "frag": "9:16 vertical, medium shot, cinematic realism, col"
+  },
+  {
+   "ep": "E31",
+   "shot": "EP031_S14",
+   "refs": [
+    "乱葬岗土坑",
+    "半块玉"
+   ],
+   "frag": "全景，35mm，平视略俯，深景深。画面主体是土坑底，一只手从画面上方伸下来，把半枚玉玺轻轻放进坑底的"
+  }
+ ],
+ "bare_waived": 53,
+ "groupcast_shots": 37,
+ "groupcast_kinds": [
+  "两侧",
+  "人群",
+  "围观者",
+  "守卒",
+  "甲士",
+  "百姓",
+  "考生",
+  "衙役"
+ ],
+ "inferred": [
+  {
+   "name": "明黄龙袍",
+   "to": "陈知白·明黄龙袍",
+   "shots": 1,
+   "eps": [
+    "E31"
+   ]
+  }
+ ],
+ "critical": [],
+ "ok": true
+}

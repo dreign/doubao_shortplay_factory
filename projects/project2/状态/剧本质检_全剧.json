@@ -6,7 +6,7 @@
    "title": "会元变死囚",
    "score": 53.0,
    "grade": "D",
-   "scenes": 1,
+   "scenes": 2,
    "shots": 16,
    "est_sec": 128.0,
    "beats": 2,
@@ -446,7 +446,7 @@
    "title": "摄政王入城",
    "score": 50.5,
    "grade": "D",
-   "scenes": 2,
+   "scenes": 3,
    "shots": 18,
    "est_sec": 144.0,
    "beats": 1,
@@ -456,7 +456,7 @@
    "issues": {
     "error": 0,
     "warn": 1,
-    "info": 5
+    "info": 6
    },
    "open": "weak",
    "end": "none",
@@ -622,7 +622,7 @@
    "title": "新的开始",
    "score": 51.5,
    "grade": "D",
-   "scenes": 2,
+   "scenes": 3,
    "shots": 19,
    "est_sec": 152.0,
    "beats": 1,
@@ -632,7 +632,7 @@
    "issues": {
     "error": 0,
     "warn": 1,
-    "info": 8
+    "info": 9
    },
    "open": "weak",
    "end": "none",

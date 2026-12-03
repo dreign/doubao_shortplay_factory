@@ -1,0 +1,149 @@
+{
+ "ep": "E04",
+ "doc": "剧本",
+ "title": "【3–12s｜卖点展示：上手实测】",
+ "score": 30.0,
+ "grade": "D",
+ "structure": {
+  "scenes": 1,
+  "shots": 1,
+  "est_sec": 2.0,
+  "target_sec": 75.0,
+  "dialogue_lines": 1,
+  "dialogue_chars": 36,
+  "action_chars": 0,
+  "open_hook": {
+   "strength": "none",
+   "hit": "",
+   "text": "掌柜回身取出一卷纸，单卷道具入镜，先给卷纸外形特写，再切指尖撕开、扯拉纸面的近景。 镜头：掌柜回身取出一卷纸，单卷道具入镜，先给卷纸外形特写，再切指尖撕开、扯拉纸面…"
+  },
+  "end_hook": {
+   "strength": "none",
+   "hit": "",
+   "text": "掌柜回身取出一卷纸，单卷道具入镜，先给卷纸外形特写，再切指尖撕开、扯拉纸面的近景。 镜头：掌柜回身取出一卷纸，单卷道具入镜，先给卷纸外形特写，再切指尖撕开、扯拉纸面…"
+  }
+ },
+ "timeline": [
+  {
+   "kind": "shot",
+   "scene": "EP004-SC001",
+   "shot": "S01",
+   "desc": "镜头：掌柜回身取出一卷纸，单卷道具入镜，先给卷纸外形特写，再切指尖撕开、扯拉纸面…",
+   "sec": 2.0,
+   "at": 0.0,
+   "clock": null,
+   "time": "日",
+   "line": 7
+  }
+ ],
+ "payoff": {
+  "beats": [],
+  "types": 0,
+  "density": 0.0,
+  "max_gap_lines": 1,
+  "first_third": 0,
+  "last_third": 0,
+  "score": 0.0
+ },
+ "foreshadow": {
+  "items": [],
+  "unresolved": [],
+  "explicit": [],
+  "cross_pairs": 0,
+  "score": 0
+ },
+ "world": {
+  "locked": true,
+  "era": "架空古代中国",
+  "tone": "低饱和、自然光与烛火照明、电影级写实、轻颗粒胶片质感",
+  "facts": {
+   "覆盖": [
+    "时代基准",
+    "地理空间"
+   ]
+  },
+  "coverage": [
+   "时代基准",
+   "地理空间"
+  ],
+  "score": 6,
+  "issues": []
+ },
+ "dialogue": {
+  "lines": 1,
+  "avg_chars": 36.0,
+  "max_chars": 36,
+  "long": [],
+  "on_nose": [],
+  "written": [],
+  "repeats": [],
+  "static": [],
+  "characters": [
+   {
+    "name": "镜头",
+    "lines": 1,
+    "chars": 36,
+    "first": 5,
+    "last": 5
+   }
+  ],
+  "score": 15.0
+ },
+ "issues": [
+  {
+   "level": "warn",
+   "cat": "开场",
+   "line": 0,
+   "msg": "开头 4 行没有出现冲突/悬念词，前 3 秒可能抓不住人",
+   "fix": "把协议、钱、婚约、威胁或问题提到第一句"
+  },
+  {
+   "level": "warn",
+   "cat": "结尾",
+   "line": 0,
+   "msg": "结尾没有新问题/新信息，缺下一集钩子",
+   "fix": "最后一句改成问句、威胁、身份揭示或新人物进场"
+  },
+  {
+   "level": "warn",
+   "cat": "爽点",
+   "line": 0,
+   "msg": "没有识别到明确的爽点/反转/身份/金钱兑现",
+   "fix": "至少加一个可见的得失或身份落差"
+  },
+  {
+   "level": "info",
+   "cat": "爽点",
+   "line": 0,
+   "msg": "最长 1 行没有爽点，节奏可能塌",
+   "fix": "在空档处加一个信息差或小反转"
+  },
+  {
+   "level": "info",
+   "cat": "节奏",
+   "line": 0,
+   "msg": "估算 2s，明显短于目标 75s",
+   "fix": "补一场信息场或把关键反应拉长"
+  },
+  {
+   "level": "info",
+   "cat": "人物",
+   "line": 0,
+   "msg": "「镜头」独占 100% 台词，对手戏可能失衡",
+   "fix": "给对手角色一句能立住的反击"
+  },
+  {
+   "level": "info",
+   "cat": "时间线",
+   "line": 3,
+   "msg": "场次「EP004-SC001」没有可识别的时间标识（上午/午后/夜…）",
+   "fix": "在场景标题末尾补时间标识，例如「· 午后」"
+  }
+ ],
+ "counts": {
+  "error": 0,
+  "warn": 3,
+  "info": 4
+ },
+ "line_count": 9
+}

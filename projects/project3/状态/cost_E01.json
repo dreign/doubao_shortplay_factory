@@ -1,0 +1,167 @@
+{
+ "ep": "E01",
+ "shots": {
+  "preview:EP001_S01": {
+   "shot": "EP001_S01",
+   "tier": "preview",
+   "min": 0.86,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-03 15:03:15"
+  },
+  "preview:EP001_S02": {
+   "shot": "EP001_S02",
+   "tier": "preview",
+   "min": 2.66,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-03 15:05:55"
+  },
+  "preview:EP001_S03": {
+   "shot": "EP001_S03",
+   "tier": "preview",
+   "min": 0.7,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-03 15:06:37"
+  },
+  "preview:EP001_S04": {
+   "shot": "EP001_S04",
+   "tier": "preview",
+   "min": 0.46,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-03 15:07:04"
+  },
+  "preview:EP001_S05": {
+   "shot": "EP001_S05",
+   "tier": "preview",
+   "min": 0.5,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-03 15:07:35"
+  },
+  "preview:EP001_S06": {
+   "shot": "EP001_S06",
+   "tier": "preview",
+   "min": 0.55,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-03 15:08:08"
+  },
+  "preview:EP001_S07": {
+   "shot": "EP001_S07",
+   "tier": "preview",
+   "min": 2.81,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-03 15:10:57"
+  },
+  "preview:EP001_S08": {
+   "shot": "EP001_S08",
+   "tier": "preview",
+   "min": 0.76,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-03 15:11:43"
+  },
+  "preview:EP001_S09": {
+   "shot": "EP001_S09",
+   "tier": "preview",
+   "min": 0.46,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-03 15:12:10"
+  },
+  "preview:EP001_S10": {
+   "shot": "EP001_S10",
+   "tier": "preview",
+   "min": 0.5,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-03 15:12:41"
+  },
+  "final:EP001_S01": {
+   "shot": "EP001_S01",
+   "tier": "final",
+   "min": 2.36,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-03 15:39:52"
+  },
+  "final:EP001_S02": {
+   "shot": "EP001_S02",
+   "tier": "final",
+   "min": 3.12,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-03 15:42:59"
+  },
+  "final:EP001_S03": {
+   "shot": "EP001_S03",
+   "tier": "final",
+   "min": 1.41,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-03 15:44:24"
+  },
+  "final:EP001_S04": {
+   "shot": "EP001_S04",
+   "tier": "final",
+   "min": 0.91,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-03 15:45:18"
+  },
+  "final:EP001_S05": {
+   "shot": "EP001_S05",
+   "tier": "final",
+   "min": 1.16,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-03 15:46:27"
+  },
+  "final:EP001_S06": {
+   "shot": "EP001_S06",
+   "tier": "final",
+   "min": 1.11,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-03 15:47:34"
+  },
+  "final:EP001_S07": {
+   "shot": "EP001_S07",
+   "tier": "final",
+   "min": 3.12,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-03 15:50:43"
+  },
+  "final:EP001_S08": {
+   "shot": "EP001_S08",
+   "tier": "final",
+   "min": 1.96,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-03 15:52:40"
+  },
+  "final:EP001_S09": {
+   "shot": "EP001_S09",
+   "tier": "final",
+   "min": 0.81,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-03 15:53:29"
+  },
+  "final:EP001_S10": {
+   "shot": "EP001_S10",
+   "tier": "final",
+   "min": 0.95,
+   "attempts": 1,
+   "failed": 0,
+   "at": "2026-12-03 15:54:26"
+  }
+ },
+ "total_min": 27.17,
+ "total_attempts": 20
+}

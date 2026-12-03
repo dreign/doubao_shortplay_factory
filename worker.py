@@ -14,6 +14,7 @@ import array
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import assets as A   # 资产索引：人物/场景/道具分造型、分剧集区间
+import refcheck as R  # 群演卡 + refs 解析校验（lint 前移）
 CFG = json.load(open(os.path.join(HERE, "recipes.json"), encoding="utf-8"))
 PROJ_ROOT = os.path.join(HERE, "projects")
 FC = CFG["comfy"]
@@ -1693,6 +1694,183 @@ def _ts(t):
     return "%02d:%02d:%06.3f" % (h, m, s)
 
 
+def _has_audio(fp):
+    try:
+        r = subprocess.run([FF, "-hide_banner", "-i", fp], capture_output=True, text=True,
+                           encoding="utf-8", errors="ignore", creationflags=CNW)
+        return "Audio:" in (r.stderr or "")
+    except Exception:
+        return False
+
+
+def _stitch_sources(p, ep, tier_cn):
+    """按首帧表顺序取该集要拼的逐镜视频：配音版优先，没有配音就退到原档。"""
+    ss = shots_of(p, ep)
+    dubs = pfile(p, "产出", "配音", ep)
+    src = pfile(p, "产出", "预览" if tier_cn == "预览" else "正式", ep)
+    names, missing = [], []
+    for s in ss:
+        cand = [os.path.join(dubs, s["name"] + ".mp4"), os.path.join(src, s["name"] + ".mp4")]
+        f = next((x for x in cand if os.path.exists(x)), None)
+        if f:
+            names.append(f)
+        else:
+            missing.append(s["name"])
+    return names, missing
+
+
+def _concat_list(files, lst):
+    with open(lst, "w", encoding="utf-8") as f:
+        for x in files:
+            f.write("file '" + os.path.abspath(x).replace("\\", "/") + "'\n")
+
+
+def stitch_ep(p, ep, tier_cn):
+    """一集拼合：逐镜 -> 一集。响度按整条实测一次推平，成功后出交付包。"""
+    names, missing = _stitch_sources(p, ep, tier_cn)
+    if not names:
+        log(p, "%s 没有可拼的%s视频（预览/正式和配音都为空）" % (ep, tier_cn))
+        return None
+    if missing:
+        log(p, "%s 有 %d 镜没有%s视频，先补镜：%s" % (ep, len(missing), tier_cn, "、".join(missing[:10])))
+    outdir = pfile(p, "产出", "成片")
+    os.makedirs(outdir, exist_ok=True)
+    lst = os.path.join(outdir, "_拼合_%s_%s.txt" % (ep, tier_cn))
+    _concat_list(names, lst)
+    final = os.path.join(outdir, "%s_%s.mp4" % (ep, tier_cn))
+    cat = final + ".cat.mp4"
+    _run([FF, "-y", "-hide_banner", "-loglevel", "error", "-f", "concat", "-safe", "0",
+          "-i", lst, "-c", "copy", cat], check=True)
+    try:
+        if _has_audio(cat):
+            st = loud_stats(cat)
+            _run([FF, "-y", "-hide_banner", "-loglevel", "error", "-i", cat, "-c:v", "copy",
+                  "-af", "anull" if loud_ok(st) else loud_af(st),
+                  "-c:a", "aac", "-b:a", "128k", "-ar", "32000",
+                  "-movflags", "+faststart", final], check=True)
+        else:
+            _run([FF, "-y", "-hide_banner", "-loglevel", "error", "-i", cat, "-c", "copy",
+                  "-movflags", "+faststart", final], check=True)
+    finally:
+        if os.path.exists(cat):
+            os.remove(cat)
+    if os.path.exists(lst):
+        os.remove(lst)
+    sec = round(dur_of(final), 2)
+    # 每集也落一份 json：和全剧那份同构，前端、交付包、事后核对都靠它，不靠现场算时长
+    ep_meta = {"project": p, "ep": ep, "tier": tier_cn, "shots": len(names),
+               "missing": missing, "seconds": sec, "size": os.path.getsize(final),
+               "created": time.strftime("%Y-%m-%d %H:%M:%S")}
+    json.dump(ep_meta, open(os.path.join(outdir, "%s_%s.json" % (ep, tier_cn)), "w", encoding="utf-8"),
+              ensure_ascii=False, indent=1)
+    if tier_cn == "正式":
+        st = state_load(p)
+        st.setdefault("eps", {})[ep] = {"final": sec,
+                                        "at": ep_meta["created"]}
+        state_save(p, st)
+    log(p, "%s %s拼合完成 %.1fs / %d 镜 -> 成片/%s" % (ep, tier_cn, sec, len(names),
+                                                    os.path.basename(final)))
+    try:
+        pack_ep(p, ep, final, tier_cn)
+    except Exception as e:
+        log(p, "%s 交付包生成失败（成片本身已出）：%s" % (ep, e))
+    return final
+
+
+def _is_trailer(p, ep):
+    fp = pfile(p, "镜头", "首帧表_%s.json" % ep)
+    if not os.path.exists(fp):
+        return False
+    try:
+        d = json.load(open(fp, encoding="utf-8"))
+    except Exception:
+        return False
+    return "预告" in (d.get("note") or "") or "trailer" in str(d.get("version") or "")
+
+
+def stitch_all(p, tier_cn):
+    """全剧拼合：先查每一集的分集成片是否都在，全在才拼成一整片。"""
+    outdir = pfile(p, "产出", "成片")
+    eps = all_eps(p)
+    main_eps = [e for e in eps if not _is_trailer(p, e)]
+    trailers = [e for e in eps if _is_trailer(p, e)]
+    have, missing = [], []
+    for e in main_eps:
+        fp = os.path.join(outdir, "%s_%s.mp4" % (e, tier_cn))
+        (have if os.path.exists(fp) and os.path.getsize(fp) > 10000 else missing).append(e)
+    if missing:
+        log(p, "全剧%s拼合未开始：%d/%d 集已就绪，缺 %s"
+            % (tier_cn, len(have), len(main_eps), "、".join(missing)))
+        return {"ok": False, "have": have, "missing": missing, "trailers": trailers}
+    files = [os.path.join(outdir, "%s_%s.mp4" % (e, tier_cn)) for e in main_eps]
+    lst = os.path.join(outdir, "_拼合_全剧_%s.txt" % tier_cn)
+    _concat_list(files, lst)
+    final = os.path.join(outdir, "全剧_%s.mp4" % tier_cn)
+    cat = final + ".cat.mp4"
+    _run([FF, "-y", "-hide_banner", "-loglevel", "error", "-f", "concat", "-safe", "0",
+          "-i", lst, "-c", "copy", cat], check=True)
+    try:
+        if _has_audio(cat):
+            st = loud_stats(cat)
+            _run([FF, "-y", "-hide_banner", "-loglevel", "error", "-i", cat, "-c:v", "copy",
+                  "-af", "anull" if loud_ok(st) else loud_af(st),
+                  "-c:a", "aac", "-b:a", "128k", "-ar", "32000",
+                  "-movflags", "+faststart", final], check=True)
+        else:
+            _run([FF, "-y", "-hide_banner", "-loglevel", "error", "-i", cat, "-c", "copy",
+                  "-movflags", "+faststart", final], check=True)
+    finally:
+        if os.path.exists(cat):
+            os.remove(cat)
+    if os.path.exists(lst):
+        os.remove(lst)
+    total = dur_of(final)
+    meta = {"project": p, "tier": tier_cn, "episodes": main_eps,
+            "trailers_skipped": trailers,
+            "ep_count": len(main_eps),
+            "seconds": round(total, 2), "size": os.path.getsize(final),
+            "created": time.strftime("%Y-%m-%d %H:%M:%S"),
+            "eps_detail": [{"ep": e,
+                            "seconds": round(dur_of(os.path.join(outdir, "%s_%s.mp4" % (e, tier_cn))), 2)}
+                           for e in main_eps],
+            "note": "预告片不计入正片整片" if trailers else ""}
+    json.dump(meta, open(os.path.join(outdir, "全剧_%s.json" % tier_cn), "w", encoding="utf-8"),
+              ensure_ascii=False, indent=1)
+    log(p, "全剧%s拼合完成：%d 集 / %.1f 分钟 -> 成片/全剧_%s.mp4"
+        % (tier_cn, len(main_eps), total / 60, tier_cn))
+    return {"ok": True, "file": final, "seconds": round(total, 2), "episodes": main_eps}
+
+
+def stitch_state(p):
+    """给前端的一次性检查：每集和全剧是否可拼。"""
+    outdir = pfile(p, "产出", "成片")
+    eps = all_eps(p)
+    rows = []
+    for e in eps:
+        pv = os.path.join(outdir, "%s_预览.mp4" % e)
+        fn = os.path.join(outdir, "%s_正式.mp4" % e)
+        rows.append({"ep": e,
+                     "trailer": _is_trailer(p, e),
+                     "preview": os.path.exists(pv) and os.path.getsize(pv) > 10000,
+                     "final": os.path.exists(fn) and os.path.getsize(fn) > 10000,
+                     "preview_sec": round(dur_of(pv), 1) if os.path.exists(pv) else 0,
+                     "final_sec": round(dur_of(fn), 1) if os.path.exists(fn) else 0})
+    main = [r for r in rows if not r["trailer"]]
+    all_p = os.path.join(outdir, "全剧_预览.mp4")
+    all_f = os.path.join(outdir, "全剧_正式.mp4")
+    return {"ok": True,
+            "eps": rows,
+            "main_total": len(main),
+            "preview_ready": sum(1 for r in main if r["preview"]),
+            "final_ready": sum(1 for r in main if r["final"]),
+            "missing_preview": [r["ep"] for r in main if not r["preview"]],
+            "missing_final": [r["ep"] for r in main if not r["final"]],
+            "film_preview": all_p if os.path.exists(all_p) else "",
+            "film_final": all_f if os.path.exists(all_f) else "",
+            "film_preview_sec": round(dur_of(all_p), 1) if os.path.exists(all_p) else 0,
+            "film_final_sec": round(dur_of(all_f), 1) if os.path.exists(all_f) else 0}
+
+
 def pack_ep(p, ep, final, tier):
     """交付包：成片 + srt 字幕 + manifest（镜头清单/时长/指纹）+ 人读的素材清单。
     台词时间先用首帧表按字数均分，若有 ASR 转写（状态/asr_<EP>.json）则改用实测时间。"""
@@ -1822,6 +2000,21 @@ def _burn_srt(p, ep, srt):
     return out
 
 
+def _sub_style(h):
+    """SRT 交给 libass 时默认 PlayResY=288，force_style 里的字号/描边/底距会被 h/288 倍放大
+    （720x1280 就是 4.44 倍，FontSize=19 会渲成 85px 的巨字幕）。这里按成片高度反算成 PlayRes
+    单位，保证无论出 480p 还是 1080p，字高都≈画面高 3%、底距≈8.5%。"""
+    h = h or 1280
+    k = 288.0 / h
+    fs = round(h * 0.032 * k, 1)    # 字高 3.2% 画面高（720x1280 约 41px，抖音竖屏常规）
+    ol = round(h * 0.0030 * k, 1)   # 描边约 0.3% 画面高
+    sh = round(h * 0.0018 * k, 1)   # 阴影
+    mv = int(round(h * 0.085 * k))  # 底距 8.5% 画面高
+    return ("FontName=Microsoft YaHei,FontSize=%s,PrimaryColour=&H00FFFFFF,"
+            "OutlineColour=&H00101010,BorderStyle=1,Outline=%s,Shadow=%s,MarginV=%d,"
+            "Alignment=2,Bold=1" % (fs, ol, sh, max(6, mv)))
+
+
 def do_burn(p, ep, tier=None):
     """把交付 srt 烧进画面，产出可直接发布的硬字幕版（疑留 srt 供平台再挂）。"""
     srt = pfile(p, "产出", "交付", ep, "%s_字幕.srt" % ep)
@@ -1850,9 +2043,7 @@ def do_burn(p, ep, tier=None):
         log(p, f"{ep} 没有 {tier} 成片")
         return
     out = pfile(p, "产出", "成片", "%s_%s_字幕版.mp4" % (ep, tier))
-    style = ("FontName=Microsoft YaHei,FontSize=19,PrimaryColour=&H00FFFFFF,"
-             "OutlineColour=&H00101010,BorderStyle=1,Outline=2,Shadow=1,MarginV=52,"
-             "Alignment=2,Bold=1")
+    style = _sub_style(probe_av(src).get("h"))
     r = _run([FF, "-y", "-hide_banner", "-loglevel", "error", "-i", src,
                         "-vf", "subtitles=%s:force_style='%s'" % (os.path.basename(srt), style),
                         "-c:v", "libx264", "-crf", "19", "-preset", "medium",
@@ -2371,20 +2562,45 @@ def has_person(p, shot):
 def frame_ref_files(p, refs, ep=None, shot=None):
     """refs 名字 -> 本地资产文件（人物优先，其次场景，最后道具）；同一张图只取一次。
     同一角色/场景有多套造型时，按「镜头 looks > 该集 eps 区间 > 默认图」解析成片那一套。
-    两槽挂同一张定妆图会让模型在画面里画两个人，所以按文件名去重。"""
-    out, roles = [], []
-    for sub in ("人物", "场景", "道具"):
-        for nm in (refs or []):
-            fp = A.resolve_file(p, sub, nm, ep, shot)
-            if not fp:
-                continue
+    两槽挂同一张定妆图会让模型在画面里画两个人，所以按文件名去重。
+
+    2026-12 起走 refcheck.resolve_ref：
+    - refs 里写「陈知白·钦差蟒袍」这种造型全名也能挂对图（以前 A.resolve_file 只认本名，整条丢）
+    - 群演卡命中就跳过（不进参考图，由 frame_prompt 转成文字约束）
+    - 真解析不到的写日志，不再静默 continue
+    """
+    order = {"人物": 0, "场景": 1, "道具": 2}
+    got, miss = [], []
+    for nm in (refs or []):
+        nm = str(nm).strip()
+        if not nm:
+            continue
+        st, info = R.resolve_ref(p, nm, ep, shot)
+        if st == "asset":
+            fp = info["file"]
             nfp = os.path.normcase(os.path.abspath(fp))
-            if any(nfp == os.path.normcase(os.path.abspath(x)) for x in out):
+            if any(nfp == os.path.normcase(os.path.abspath(x[1])) for x in got):
                 continue
-            out.append(fp)
-            lab = A.look_label(p, sub, nm, ep, shot)
-            label = nm + ("·" + lab if lab else "")
-            roles.append("%s（%s）" % (label, sub))
+            if info.get("inferred"):          # refs 只写了造型名，自动认领到某角色的那一套
+                label = "%s·%s" % (info["inferred"], info.get("look") or "")
+            elif "·" in nm:
+                label = nm
+            else:
+                lab = A.look_label(p, info["kind"], nm, ep, shot)
+                label = nm + ("·" + lab if lab else "")
+            got.append((order.get(info["kind"], 9), fp, label, info["kind"]))
+        elif st == "groupcast":
+            continue
+        elif st == "look_missing":
+            miss.append(nm + "（造型不存在）")
+        else:
+            miss.append(nm)
+    got.sort(key=lambda x: x[0])
+    if miss:
+        log(p, "%s %s refs 解析不到，已跳过：%s"
+            % (ep or "-", (shot or {}).get("name") or "-", "、".join(miss)))
+    out = [x[1] for x in got]
+    roles = ["%s（%s）" % (x[2], x[3]) for x in got]
     return out, roles
 
 
@@ -2458,12 +2674,25 @@ def strip_look(text):
 def frame_prompt(shot, roles, p=None):
     parts = []
     if p:
-        head = lock_head(p)
+        # no_era：现代商品棚等「不在本剧时代里」的镜，主动跳过时代锚，免得古制前缀污染画面
+        head = "" if shot.get("no_era") else lock_head(p)
         if head:
             parts.append(head)
+    # 画面内容排第二，紧跟全局锁定之后。
+    # 排在"参考说明/地点/服装"后面时，这些段落一长就把构图吃掉：实测同样的 frame，
+    # 排后面出全身站姿证件照，排前面出半身、动作也对。
+    body = (shot.get("frame") or "").strip() or (shot.get("motion") or "").strip()
+    if body and any("（人物）" in r for r in roles):
+        body = strip_look(body)      # 有定妆图就不再用文字复述长相与衣服，交给参考图
+    if body:
+        parts.append("画面内容（定格在这一镜的第一帧）：" + body.rstrip("。. "))
     if roles:
         parts.append("参考图说明：" + "；".join("<image%d>是%s" % (i + 1, r)
                                                for i, r in enumerate(roles)))
+        if any("（人物）" in r for r in roles):
+            # 人物定妆图是「上脸+下三视图」的拼版，不点明就会被当成画面版式抄进首帧
+            parts.append("人物参考图是设定稿，画面里常有多个角度或多个人像：只取长相、发型、服装与配饰，"
+                         "不要照搬它的排版、分格、白底和多视角排列")
     loc = (shot.get("loc") or "").strip()
     if loc:
         parts.append("本镜地点：%s（空间与陈设以参考图为准）" % loc)
@@ -2482,11 +2711,19 @@ def frame_prompt(shot, roles, p=None):
                 wl.append("%s：%s" % (nm, W[base_nm]))
         if wl:
             parts.append("人物服装（照参考图，不另加衣物）：" + "；".join(wl))
-    body = (shot.get("frame") or "").strip() or (shot.get("motion") or "").strip()
-    if body and any("（人物）" in r for r in roles):
-        body = strip_look(body)      # 有定妆图就不再用文字复述长相与衣服，交给参考图
-    if body:
-        parts.append("画面内容（定格在这一镜的第一帧）：" + body.rstrip("。. "))
+    # 群演：refs 里几乎不写、资产库里也不该有，全靠一张文字卡锁住服饰与人数。
+    # 不显式约束时，模型对「三四十个百姓」的默认解每次都不一样，人物妆造也跟着漂。
+    if p:
+        raw = (shot.get("frame") or "") + (shot.get("motion") or "") + (shot.get("line") or "")
+        cand = [str(x).strip() for x in (shot.get("refs") or [])]
+        for c in (shot.get("cast") or []):
+            cand.append(c.get("card") if isinstance(c, dict) else c)
+        cand += [w for w in R.CROWD_WORDS if w in raw]
+        gl = R.gc_lines(p, cand)
+        if gl:
+            parts.append("群演（没有参考图，按下列设定塑造，彼此长相不同，不得与主角共用同一张脸）："
+                         + "；".join(gl))
+            parts.append("群演只作背景与人群，不占据画面中心，不与主要人物做同等清晰的面部特写")
     hand = (shot.get("handoff") or "").strip()
     hand = re.sub(r"[，、；:：]\s*[）)]", "）", hand)   # 截断留下的"（…，）"清掉尾逗号
     anchors = [a for a in (shot.get("anchors") or []) if str(a).strip()]
@@ -2500,11 +2737,13 @@ def frame_prompt(shot, roles, p=None):
     parts.append(lock_line(roles, has_person(p, shot) if p else bool(roles)))
     # 画风只在这一句出现一次：tone 已含"电影级写实/浅景深"，就不再重复；
     # body 自己写了 9:16 / vertical 时也不重复画幅
-    tone = ((lock_of(p) or {}).get("tone") or "").strip() if p else ""
+    tone = ((shot.get("tone") or (lock_of(p) or {}).get("tone") or "")).strip() if p else ""
     style = tone or "电影级写实质感，浅景深"
     ratio = "" if ("9:16" in body or "vertical" in body.lower()) else "9:16 竖屏构图，"
     parts.append("%s%s，光线自然，人物面部与发型保持一致，画面无任何文字、字幕、水印、台标"
                  % (ratio, style))
+    # 提示词里没写清构图时，模型会退回「概念设定图/多视角拼版」，一张首帧废成三格
+    parts.append("只输出一幅完整画面：整幅一张照片，不分格、不做多视角拼版、不并排小图、不加边框")
     return "。".join(x.strip().rstrip("。. ") for x in parts if x) + "。"
 
 
@@ -3245,6 +3484,16 @@ if __name__ == "__main__":
         do_direct(p, ep, "preview")
     elif op == "direct_final":
         do_direct(p, ep, "final")
+    elif op == "stitch_preview":
+        if ep in (None, "ALL"):
+            stitch_all(p, "预览")
+        else:
+            stitch_ep(p, ep, "预览")
+    elif op == "stitch_final":
+        if ep in (None, "ALL"):
+            stitch_all(p, "正式")
+        else:
+            stitch_ep(p, ep, "正式")
     elif op == "pack":
         ss = shots_of(p, ep)
         tier = "正式" if os.path.exists(pfile(p, "产出", "正式", ep, ss[0]["name"] + ".mp4")) else "预览"

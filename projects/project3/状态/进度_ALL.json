@@ -1,0 +1,18 @@
+{
+ "stage": "done",
+ "mode": "final",
+ "eps": [
+  "E02:26"
+ ],
+ "done_eps": [
+  "E01"
+ ],
+ "fail_eps": [],
+ "updated": "2026-12-03 17:12:28",
+ "cur": "E02",
+ "ep_pos": "1/1",
+ "last_ep": "E02",
+ "total": 26,
+ "frames_ok": 26,
+ "frame": "EP002_S26 26/26"
+}

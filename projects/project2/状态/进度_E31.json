@@ -1,0 +1,18 @@
+{
+ "stage": "render-done",
+ "frame": "3/3",
+ "frames_ok": 3,
+ "updated": "2026-12-03 21:26:23",
+ "mode": "final",
+ "total": 1,
+ "plan": [
+  "EP031_S04"
+ ],
+ "skipped": [],
+ "done": [
+  "EP031_S04"
+ ],
+ "failed": [],
+ "blocked": [],
+ "shot": ""
+}
