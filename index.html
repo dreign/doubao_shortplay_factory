@@ -275,6 +275,9 @@
   .refgrp h4{font-size:11px;color:var(--dim);margin:10px 0 6px;font-weight:600;letter-spacing:.5px}
   .refchip{display:inline-block;font-size:11.5px;padding:3px 9px;border:1px solid var(--line);border-radius:999px;margin:0 5px 5px 0;cursor:pointer;color:var(--dim)}
   .refchip.on{color:#e8f1ff;border-color:#4f8dff;background:#1b2a44;font-weight:600}
+.refchip.card{border-style:dashed;border-color:#6b5a33;color:#c9a961}
+.refchip.card.on{color:#1a1408;border-color:#c9a961;background:#c9a961;font-weight:600}
+.refchip.card em{font-style:normal;opacity:.65;font-size:10px;margin-left:4px}
   .edit-r label{display:block;font-size:11.5px;color:var(--dim);margin:10px 0 4px}
   .edit-r textarea,.edit-r input[type=text],.edit-r select{width:100%;background:#0f151c;border:1px solid var(--line);border-radius:8px;color:var(--text);font-family:inherit;font-size:12.5px;padding:8px;line-height:1.7;resize:vertical}
   .edit-f{grid-column:1/-1;display:flex;gap:8px;align-items:center;flex-wrap:wrap;position:sticky;bottom:-16px;background:var(--panel);padding:10px 0 4px;margin-top:12px;border-top:1px solid var(--line)}
@@ -1418,9 +1421,20 @@ function openShotEditor(s0){
     const s = sd.shot || s0;
     EDIT_REFS = (s.refs||[]).slice();
     const list = ar.assets||[];
-    const refHtml = ['人物','造型','场景','道具'].map(kind=>{
+    const refHtml = ['人物','群演','造型','场景','道具'].map(kind=>{
       const items = list.filter(a=>a.kind===kind);
       if(!items.length) return '';
+      if(kind==='群演'){
+        // 群演是文字卡：不进参考图，选中后由 worker 编译成一句服饰/人数约束写进提示词
+        return '<div class="refgrp"><h4>群演 · 文字卡（不进参考图，只写进提示词）</h4>'+
+          items.map(a=>{
+            const nm = a.name;
+            const on = EDIT_REFS.indexOf(nm)>=0 ? ' on' : '';
+            const n = (a.card && a.card.count) ? '<em>'+a.card.count+'人</em>' : '';
+            const tip = (a.desc || '') + (a.card && (a.card.aliases||[]).length ? '\n别名：'+a.card.aliases.join(' / ') : '');
+            return '<span class="refchip card'+on+'" data-nm="'+esc(nm)+'" data-card="1" title="'+esc(tip)+'">'+esc(nm)+n+'</span>';
+          }).join('')+'</div>';
+      }
       return '<div class="refgrp"><h4>'+kind+'</h4>'+items.map(a=>{
         const nm = a.name.replace('.png','').replace('_定妆底图','');
         const on = EDIT_REFS.indexOf(nm)>=0 ? ' on' : '';
@@ -1483,7 +1497,7 @@ function openShotEditor(s0){
           '<div id="eCand" style="margin-top:10px"></div>'+
         '</div>'+
         '<div class="refgrp"><h4>素材 refs（点一下加入 / 移出）</h4></div>'+refHtml+
-        '<div class="muted" style="font-size:12px;margin-top:8px;line-height:1.7">换构图就直接上传首帧图；只改 refs 的话，下一次出图才会用新素材。</div>'+
+        '<div class="muted" style="font-size:12px;margin-top:8px;line-height:1.7">换构图就直接上传首帧图；只改 refs 的话，下一次出图才会用新素材。群演卡（虚线）不进参考图，选中后按「服饰 + 面部处理 + 人数」编译成一句文字约束，用来锁住这一镜的人群，避免每次随机换脸。</div>'+
         '<div style="margin-top:10px;display:flex;gap:8px;align-items:center">'+
           '<label class="btn" for="eUp" style="cursor:pointer;margin:0">上传首帧图</label>'+
           '<input type="file" id="eUp" accept="image/png,image/jpeg" style="display:none">'+
@@ -1583,7 +1597,10 @@ function openShotEditor(s0){
         const nm = ch.dataset.nm;
         const i = EDIT_REFS.indexOf(nm);
         if(i>=0){ EDIT_REFS.splice(i,1); ch.classList.remove('on'); }
-        else { EDIT_REFS.push(nm); ch.classList.add('on'); }
+        else {
+          EDIT_REFS.push(nm); ch.classList.add('on');
+          if(ch.dataset.card) toast('群演卡已加入：不出参考图，下次出图时按服饰/人数写成文字约束');
+        }
       };
     });
     const save = async (then)=>{
