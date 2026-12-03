@@ -1146,11 +1146,16 @@ class H(BaseHTTPRequestHandler):
                     return self.send_json({"error": str(e)}, 404)
                 fmt = file.rsplit(".", 1)[-1].lower()
                 clean = NI.preclean(text)
+                try:
+                    sec = float(q.get("sec", ["120"])[0] or 120)
+                except Exception:
+                    sec = 120.0
                 stats = {"chars": len(NI.cp(text)),
                          "chapters": len(NI.split_chapters(clean, "md" if fmt == "md" else "txt")),
                          "characters": NI.find_characters(clean)[:12],
                          "places": NI.find_places(clean)[:12],
-                         "props": NI.find_props(clean)[:12]}
+                         "props": NI.find_props(clean)[:12],
+                         "plan": NI.estimate_episodes(clean, "md" if fmt == "md" else "txt", sec)}
             return self.send_json({"ok": True, "novels": lists, "file": file,
                                    "fmt": fmt, "text": text, "stats": stats})
         if u.path == "/api/scripts":
@@ -1371,6 +1376,25 @@ class H(BaseHTTPRequestHandler):
                                              "characters": NI.find_characters(clean)[:12],
                                              "places": NI.find_places(clean)[:12],
                                              "props": NI.find_props(clean)[:12]}})
+        if u.path == "/api/novel_plan":
+            import novel_import as NI
+            text = body.get("text") or ""
+            if not text.strip():
+                try:
+                    text = NI.read_novel(body.get("p") or "", body.get("file") or "")
+                except Exception:
+                    text = ""
+            if not text.strip():
+                return self.send_json({"ok": False, "error": "没有原文可算"}, 400)
+            try:
+                sec = float(body.get("sec_per_ep") or 120)
+            except Exception:
+                sec = 120.0
+            try:
+                plan = NI.estimate_episodes(text, body.get("fmt") or "txt", sec)
+            except Exception as e:
+                return self.send_json({"ok": False, "error": str(e)}, 500)
+            return self.send_json({"ok": True, "plan": plan})
         if u.path == "/api/novel_to_script":
             import novel_import as NI
             p = body.get("p")
@@ -1389,7 +1413,8 @@ class H(BaseHTTPRequestHandler):
                                     mode=body.get("mode") or "auto",
                                     book_title=body.get("title") or "",
                                     overwrite=bool(body.get("overwrite")),
-                                    write=bool(body.get("write", True)))
+                                    write=bool(body.get("write", True)),
+                                    sec_per_ep=float(body.get("sec_per_ep") or 0))
             except ValueError as e:
                 return self.send_json({"ok": False, "error": str(e)}, 400)
             except Exception as e:

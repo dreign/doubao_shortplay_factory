@@ -15,6 +15,7 @@
 供 serve.py 的 /api/novel_save、/api/novel_to_script、/api/assets_extract 调用。
 """
 import json
+import math
 import os
 import re
 import shutil
@@ -23,6 +24,8 @@ import time
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SHOT_SEC = 8.0            # 与 project.json 的 shot_sec 一致
+SPEECH_CPS = 4.6          # 成片口播密度，字/秒（项目 2 实测 15,396 字 / 30 集 ≈ 4.3–4.6）
+EP_SEC_DEFAULT = 120.0    # 默认每集 2 分钟
 DEFAULT_EPS = 30
 DEFAULT_EP_CHARS = 5600   # 单集净字数（项目 2 实测 30 集 15,652 字，约 520 字/集的口播量级的 10 倍余量）
 
@@ -390,7 +393,9 @@ def to_episodes(text, fmt="txt", episodes=DEFAULT_EPS, ep_chars=0, title_prefix=
         m = re.search(r"第\s*(\d{1,3})\s*[集话]", c["title"])
         if m:
             marks.append(int(m.group(1)))
-    if len(marks) >= max(3, int(episodes * 0.6)) and all(b >= a for a, b in zip(marks, marks[1:])):
+    if len(marks) >= 3 and all(b >= a for a, b in zip(marks, marks[1:])) \
+            and abs(len(marks) - episodes) < max(2, int(episodes * 0.2)):
+        # 原稿集号与目标集数接近才按集号归并；差太远说明要按时长重切
         groups, cur_no, buf = [], None, []
         for c in chaps:
             m = re.search(r"第\s*(\d{1,3})\s*[集话]", c["title"])
@@ -456,6 +461,48 @@ def to_episodes(text, fmt="txt", episodes=DEFAULT_EPS, ep_chars=0, title_prefix=
                     "text": txt, "chars": len(cp(txt)),
                     "chapters": [x["title"] for x in grp if x["title"]]})
     return out
+
+
+def count_ep_marks(chaps):
+    """数原稿里自带多少个「第N集/第N话」标题，并检查是否递增。"""
+    nos = []
+    for c in chaps or []:
+        m = re.search(r"第\s*(\d{1,3})\s*[集话]", c.get("title") or "")
+        if m:
+            nos.append(int(m.group(1)))
+    ok = len(nos) >= 3 and all(b >= a for a, b in zip(nos, nos[1:]))
+    return len(nos) if ok else 0
+
+
+def estimate_episodes(text, fmt="txt", sec_per_ep=EP_SEC_DEFAULT, cps=SPEECH_CPS):
+    """按「每集时长」估该切几集：净字数 ÷ 语速(字/秒) ÷ 每集秒数，向上取整。
+
+    只给数，不改文本。原稿自带「第N集」时 to_episodes 会按集号归并，
+    此时 est_eps 只作参考，source_eps 才是实际会出的集数。
+    """
+    clean = preclean(norm(text))
+    chaps = split_chapters(clean, "md" if fmt == "md" else "txt")
+    # 与 to_episodes 同口径：只数够长、真正会被装进集的章节
+    total = sum(c["chars"] for c in chaps if c["chars"] >= 60) or len(cp(clean))
+    chars = len(cp(clean))
+    cps = float(cps or SPEECH_CPS)
+    sec = float(sec_per_ep or EP_SEC_DEFAULT)
+    sec = min(900.0, max(20.0, sec))
+    est_sec = total / cps
+    est_eps = max(1, min(120, int(math.ceil(est_sec / sec))))
+    src = count_ep_marks(chaps)
+    if src:
+        if abs(src - est_eps) <= max(2, int(est_eps * 0.2)):
+            note = "原稿自带 %d 集，与每集 %.1f 分钟基本吻合，导入按原稿集号归并（每集约 %.1f 分钟）" % (
+                src, sec / 60.0, est_sec / src / 60.0)
+        else:
+            note = "原稿自带 %d 集，但每集 %.1f 分钟约 %d 集，导入按时长重切（原稿集号仅作参考）" % (
+                src, sec / 60.0, est_eps)
+    else:
+        note = "原稿没有集号，按每集 %.1f 分钟切成 %d 集" % (sec / 60.0, est_eps)
+    return {"chars": chars, "cps": cps, "sec_per_ep": round(sec, 1),
+            "est_sec": round(est_sec, 1), "est_eps": est_eps,
+            "source_eps": src, "total_min": round(est_sec / 60.0, 1), "note": note}
 
 
 def clean_title(t):
@@ -622,11 +669,14 @@ def extract_assets(p, text, write=False, kinds=("人物", "地点", "道具")):
 # ---------------- 主流程 ----------------
 
 def import_novel(p, text, fmt="txt", episodes=DEFAULT_EPS, ep_chars=0,
-                 mode="auto", book_title="", overwrite=False, write=True):
+                 mode="auto", book_title="", overwrite=False, write=True, sec_per_ep=0):
     """小说 → 每集剧本 + 世界观 + 资产；返回逐集报告，不写盘时只作预览。"""
     text = preclean(norm(text))
     if not text.strip():
         raise ValueError("小说正文是空的")
+    if sec_per_ep and not ep_chars:
+        # 按「每集多少秒」换算成单集字数，交给 to_episodes 的字数分支
+        ep_chars = float(sec_per_ep) * SPEECH_CPS
     lock, why, votes = guess_lock(text, mode)
     eps = to_episodes(text, fmt, episodes, ep_chars, book_title)
     chars_all = find_characters(text)

@@ -2146,7 +2146,12 @@ async function openScriptWork(epSel, docSel){
           '<span class="chip on" data-swnf="txt">TXT</span>'+
           '<span class="chip" data-swnf="md">Markdown</span>'+
           '<span class="grow"></span>'+
-          '<input id="swNovelEps" class="sw-note" type="number" min="1" max="120" value="30" title="目标集数（留空按字数自动）" style="width:70px">'+
+          '<label class="sw-ck" title="勾上后按每集时长推算集数，集数框只读">'+
+            '<input type="checkbox" id="swNovelAuto" checked> 按时长</label>'+
+          '<input id="swNovelEps" class="sw-note" type="number" min="1" max="120" value="30" title="目标集数（取消「按时长」后可手填）" style="width:56px">'+
+          '<span class="sw-note">集 ·</span>'+
+          '<input id="swNovelEpMin" class="sw-note" type="number" min="0.5" max="15" step="0.5" value="2" title="每集目标时长" style="width:44px">'+
+          '<span class="sw-note">分/集</span>'+
           '<select id="swNovelMode" class="btn" style="max-width:140px;padding:4px 6px" title="时代">'+
             '<option value="auto">自动识别时代</option>'+
             '<option value="period">古装</option>'+
@@ -2173,7 +2178,8 @@ async function openScriptWork(epSel, docSel){
     '</div>');
   const ta = document.getElementById('swEditor');
   ta.addEventListener('input', ()=>{
-    if(SW.mode==='novel'){ SW.novel.text=ta.value; if(!SW.dirty){ SW.dirty=true; swStatus('小说未保存'); } return; }
+    if(SW.mode==='novel'){ SW.novel.text=ta.value; if(!SW.dirty){ SW.dirty=true; swStatus('小说未保存'); }
+      clearTimeout(window._swNovelT); window._swNovelT=setTimeout(()=>swNovelRecalc(true),700); return; }
     SW.text=ta.value; if(!SW.dirty){ SW.dirty=true; swStatus('未保存'); }
   });
   document.querySelectorAll('[data-swmode]').forEach(c=>c.onclick=()=>swMode(c.dataset.swmode));
@@ -2181,6 +2187,8 @@ async function openScriptWork(epSel, docSel){
   document.getElementById('swNovelSave').onclick=()=>swNovelSave();
   document.getElementById('swNovelImport').onclick=()=>swNovelImport();
   document.getElementById('swAssets').onclick=()=>swAssetsExtract();
+  document.getElementById('swNovelAuto').onchange=()=>swNovelRecalc();
+  document.getElementById('swNovelEpMin').onchange=()=>swNovelRecalc();
   document.querySelectorAll('[data-swt]').forEach(c=>c.onclick=()=>swTab(c.dataset.swt));
   document.getElementById('swSave').onclick=()=>swSave();
   document.getElementById('swQcNow').onclick=()=>swQcNow();
@@ -2265,6 +2273,7 @@ async function swLoadNovel(file){
     swTab(SW.tab==='assets'?'assets':'parse');
     swStatus(SW.novel.text?('已载入 '+r.file+' · '+(SW.novel.stats.chars||0)+' 字'):
              '还没有小说原文，粘贴后点「保存原文」');
+    if(SW.novel.text) swNovelRecalc(true);
   }catch(e){ swStatus('小说读取失败：'+e.message); }
 }
 
@@ -2272,6 +2281,7 @@ function swRenderParse(){
   const box=document.getElementById('swQc'); if(!box) return;
   if(SW.novel.imported){ swRenderImport(SW.novel.imported); return; }
   const s=SW.novel.stats||{};
+  const pl=s.plan||SW.novel.plan||{};
   const chips=(arr,k)=> (arr&&arr.length)
     ? arr.slice(0,14).map(x=>'<span class="tag">'+esc(x.name)+' ×'+x.hits+'</span>').join('')
     : '<span class="m">未识别（出现不足 3 次）</span>';
@@ -2281,6 +2291,10 @@ function swRenderParse(){
       swStatBox((s.characters||[]).length,'人物')+swStatBox((s.places||[]).length,'地点')+
       swStatBox((s.props||[]).length,'道具')+
     '</div></div>'+
+    (pl.est_eps?('<div class="qc-sec"><div class="qc-h">分集估算</div><div class="qc-grid">'+
+      swStatBox(pl.total_min||0,'全剧分钟')+swStatBox(pl.est_eps,'按'+Math.round((pl.sec_per_ep||120)/60)+'分/集')+
+      swStatBox(pl.source_eps||pl.est_eps,'实际会出')+
+      '</div><div class="m">'+esc(pl.note||'')+'</div></div>'):'')+
     '<div class="qc-sec"><div class="qc-h">人物候选</div><div class="qc-row">'+chips(s.characters)+'</div></div>'+
     '<div class="qc-sec"><div class="qc-h">地点候选</div><div class="qc-row">'+chips(s.places)+'</div></div>'+
     '<div class="qc-sec"><div class="qc-h">道具候选</div><div class="qc-row">'+chips(s.props)+'</div></div>'+
@@ -2326,22 +2340,62 @@ async function swNovelSave(){
     document.getElementById('swNovelTitle').textContent='小说原文 · '+r.novel.file;
     swRenderNovelSide(SW.novel.novels, SW.novel.file); swRenderParse();
     swStatus('已保存 '+r.novel.path+' · '+(r.stats&&r.stats.chars||0)+' 字');
+    swNovelRecalc(true);
     toast('小说已入库');
   }catch(e){ swStatus('保存失败：'+e.message); toast('保存失败'); }
+}
+
+async function swNovelPlan(sec){
+  const text=(document.getElementById('swEditor')||{}).value||'';
+  if(!text.trim()) return null;
+  const res=await fetch('/api/novel_plan',{method:'POST',headers:{'Content-Type':'application/json'},
+    body:JSON.stringify({p:P,text,fmt:SW.novel.fmt,sec_per_ep:sec})});
+  const r=await res.json();
+  if(!r.ok) return null;
+  return r.plan;
+}
+
+async function swNovelRecalc(quiet){
+  const auto=document.getElementById('swNovelAuto').checked;
+  const epsEl=document.getElementById('swNovelEps');
+  if(!epsEl) return null;
+  epsEl.readOnly=auto;
+  epsEl.style.opacity=auto?'0.72':'1';
+  if(!auto){ if(!quiet) swStatus('集数可手填'); SW.novel.plan=null; return null; }
+  const min=parseFloat(document.getElementById('swNovelEpMin').value||'2')||2;
+  let plan=null;
+  try{ plan=await swNovelPlan(min*60); }catch(e){}
+  if(!plan){ SW.novel.plan=null; if(!quiet) swStatus('原文太短或读不到，先粘贴正文再算'); return null; }
+  SW.novel.plan=plan;
+  epsEl.value=plan.source_eps||plan.est_eps;
+  if(!quiet) swStatus(plan.note+' · 全剧约 '+plan.total_min+' 分钟');
+  return plan;
 }
 
 async function swNovelImport(){
   const text=document.getElementById('swEditor').value;
   if(!text.trim()) return toast('先粘贴小说正文');
+  const auto=document.getElementById('swNovelAuto').checked;
+  const min=parseFloat(document.getElementById('swNovelEpMin').value||'2')||2;
+  let plan=null;
+  if(auto){
+    swStatus('按每集 '+min+' 分钟推算集数…');
+    plan=await swNovelRecalc(true);
+    if(!plan) return toast('算不出集数，改成手填');
+  }
   const eps=parseInt(document.getElementById('swNovelEps').value||'30',10)||30;
   const mode=document.getElementById('swNovelMode').value||'auto';
   const ow=!!document.getElementById('swNovelOverwrite').checked;
-  if(!confirm('将按 '+eps+' 集拆分，并自动写入：世界锁定、每集剧本初稿、视觉设定条目、资产索引。\n'+
+  const how=auto
+    ? '按每集 '+min+' 分钟推算：'+eps+' 集'+(plan&&plan.source_eps?'（原稿自带集号，按原稿归并）':'')
+    : '手动指定 '+eps+' 集';
+  if(!confirm('将按 '+how+'拆分，并自动写入：世界锁定、每集剧本初稿、视觉设定条目、资产索引。\n'+
               (ow?'已有剧本会被覆盖（先存历史版本）。':'已有剧本的集不会覆盖。')+'\n继续？')) return;
   swStatus('正在拆集、生成剧本、抽资产…');
   try{
     const res=await fetch('/api/novel_to_script',{method:'POST',headers:{'Content-Type':'application/json'},
       body:JSON.stringify({p:P,text,fmt:SW.novel.fmt,episodes:eps,mode,write:true,overwrite:ow,
+        sec_per_ep:auto?(min*60):0,
         title:document.getElementById('swNovelTitle').textContent.replace(/^小说原文\s*·?\s*/,'')})});
     const r=await res.json();
     if(!r.ok) throw new Error(r.error||'导入失败');
