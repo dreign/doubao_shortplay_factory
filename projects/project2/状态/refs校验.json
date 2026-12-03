@@ -1,8 +1,8 @@
 {
- "at": "2026-12-04 00:46:36",
+ "at": "2026-12-04 02:15:24",
  "p": "project2",
  "shots": 579,
- "refs": 1353,
+ "refs": 1352,
  "unique": 55,
  "unresolved": [],
  "missing_look": [],
@@ -95,6 +95,50 @@
   }
  ],
  "bare_shots": [],
+ "bare_text": [
+  {
+   "ep": "E10",
+   "shot": "EP010_S02",
+   "refs": [
+    "梦境·贡院",
+    "红榜"
+   ],
+   "named": [
+    "陈知白"
+   ],
+   "kind": "文字",
+   "why": "「陈知白」只出现在画面文字里（榜单/告示/书信等），人不在画内",
+   "frag": "特写，100mm，平视略仰。红榜占满画面，上面一行行墨字还没干透，最上面一行写得最大：会元，陈知白。"
+  },
+  {
+   "ep": "E22",
+   "shot": "EP022_S01",
+   "refs": [
+    "清河县街道"
+   ],
+   "named": [
+    "太后",
+    "摄政王"
+   ],
+   "kind": "远景",
+   "why": "远景，「太后、摄政王」指兵马/人群整体，挂人物参考反而会把人放大",
+   "frag": "9:16 vertical, wide shot, cinematic realism, cold "
+  },
+  {
+   "ep": "E31",
+   "shot": "EP031_S01",
+   "refs": [
+    "贡院门口",
+    "红榜"
+   ],
+   "named": [
+    "陈知白"
+   ],
+   "kind": "文字",
+   "why": "「陈知白」只出现在画面文字里（榜单/告示/书信等），人不在画内",
+   "frag": "特写，135mm 长焦，平视正对。砖墙上帖一张红色榜单占满画面，大字标题：科考榜单，榜单排列很多姓名"
+  }
+ ],
  "bare_empty": [
   {
    "ep": "E01",
@@ -240,14 +284,6 @@
    "shot": "EP021_S01",
    "refs": [
     "清河县城门"
-   ],
-   "frag": "9:16 vertical, wide shot, cinematic realism, cold "
-  },
-  {
-   "ep": "E22",
-   "shot": "EP022_S01",
-   "refs": [
-    "清河县街道"
    ],
    "frag": "9:16 vertical, wide shot, cinematic realism, cold "
   },
@@ -399,7 +435,7 @@
    "frag": "全景，35mm，平视略俯，深景深。画面主体是土坑底，一只手从画面上方伸下来，把半枚玉玺轻轻放进坑底的"
   }
  ],
- "bare_waived": 53,
+ "bare_waived": 52,
  "groupcast_shots": 37,
  "groupcast_kinds": [
   "两侧",

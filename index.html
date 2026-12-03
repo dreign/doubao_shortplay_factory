@@ -3021,6 +3021,7 @@ function refsAudit(){
       +(d.unique||0)+' 个唯一名<br>解析不到 <b style="color:#ff8a65">'+(d.unresolved||[]).length+'</b> 个名字'
       +' · 造型名对不上 '+(d.missing_look||[]).length
       +' · 人物裸奔镜 <b style="color:#ff8a65">'+((d.bare_shots||[]).length)+'</b>'
+      +' · 人名在字上/远景 '+((d.bare_text||[]).length)
       +' · 正文群演未建卡 '+((d.crowd_uncovered||[]).length);
     w.appendChild(head);
     const tbl=(title,cols,rows,note)=>{
@@ -3046,9 +3047,12 @@ function refsAudit(){
     tbl('③ 人物裸奔镜（有人物却拿不到参考图）',['集','镜','为什么算问题','refs'],
       (d.bare_shots||[]).map(r=>[r.ep,r.shot,r.why||'',(r.refs||[]).join('、')]),
       '已排除 '+((d.bare_waived||0))+' 个物件特写、'+((d.bare_empty||[]).length)+' 个无人物大景（空镜开场等）');
-    tbl('④ 正文群演未建卡（refs 不写它们，只能靠文字碰运气）',['群演词','镜数','集'],
+    tbl('④ 人名在字上 / 远景（不拦，核对一遍即可）',['集','镜','类型','正文里的人名','豁免理由'],
+      (d.bare_text||[]).map(r=>[r.ep,r.shot,r.kind||'',(r.named||[]).join('、'),r.why||'']),
+      '两类：一是人名只作画面文字（红榜、告示、书信里的字），二是远景里指兵马人群整体。这类镜挂人物参考反而会把脸放大到画面中心。');
+    tbl('⑤ 正文群演未建卡（refs 不写它们，只能靠文字碰运气）',['群演词','镜数','集'],
       (d.crowd_uncovered||[]).map(r=>[r.word,r.shots,(r.eps||[]).slice(0,8).join('、')]));
-    tbl('⑤ 自动认领（refs 只写了造型名，按全库唯一认到角色）',['原名','认领为','镜数','集'],
+    tbl('⑥ 自动认领（refs 只写了造型名，按全库唯一认到角色）',['原名','认领为','镜数','集'],
       (d.inferred||[]).map(r=>[r.name,r.to,r.shots,(r.eps||[]).slice(0,8).join('、')]),
       '不算错误，但建议改写成「角色·造型」，免得以后有第二个人穿同一套时认错');
     if(d.ok) w.appendChild(el('div','muted','全部 refs 都能解析，可以放心生成。'));

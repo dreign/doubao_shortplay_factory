@@ -42,6 +42,52 @@ CROWD_WORDS = ("守卒", "甲士", "衙役", "差役", "百姓", "众人", "路�
 # 景别：特写/大特写里只有一只手、一件袍角，没有人物参考是正常的，不该报错
 SIZE_CLOSE = ("大特写", "特写", "近景", "extreme close", "close-up", "close shot", "微距")
 SIZE_FAR = ("大全景", "全景", "中景", "wide shot", "medium shot", "远景")
+# 文字载体：人名可能只作为「画面里的字」出现（红榜、圣旨、告示、书信…），
+# 这时人并不在画面内，不该按「人物裸奔」算。古装剧全靠这一条压误报。
+# 强载体：这个词一出现，基本就说明镜头在拍「字」，人不在画内。
+TEXT_STRONG = ("圣旨", "诏书", "告示", "匾额", "名册", "名录", "文书", "卷宗", "案卷",
+               "令牌", "腰牌", "牌位", "碑文", "碑帖", "条陈", "题本", "奏折", "折子",
+               "路引", "银票", "账册", "字条", "纸条", "名单", "榜文", "皇榜", "金榜",
+               "红榜", "榜单", "告身", "敕书", "邸报", "通缉", "私印", "官印", "毛笔")
+# 弱载体：可能是「榜下站着」这种方位用法，必须同时有书写动作才算。
+TEXT_WEAK = ("榜", "贴", "契", "墨字", "题名", "手书", "字", "信")
+WRITE_VERB = ("写", "书", "题", "刻", "印", "钤", "署", "注", "标", "落款", "墨", "钞", "划")
+# 集体词：远景里人名常指「兵马/军阵/仪仗」这类整体，不是某一张脸
+COLLECTIVE = ("兵马", "军阵", "队伍", "仪仗", "车驾", "銮驾", "人马", "车马", "队列",
+              "人群", "众人", "众官", "群臣", "街市", "长街", "两旁", "两侧")
+SENT_END = "。；;！!？?\n"
+
+
+def _sentence_at(body, pos):
+    """取 pos 所在的那一句，避免把上一句的「红榜」算到下一句的人名头上。"""
+    a = max([body.rfind(c, 0, pos) for c in SENT_END] + [-1]) + 1
+    ends = [i for i in (body.find(c, pos) for c in SENT_END) if i >= 0]
+    return body[a:(min(ends) if ends else len(body))]
+
+
+def _name_in_text(body, name, win=20):
+    """这个名字在正文里的每一次出现，是否都落在「画面文字」的语境里。
+
+    只看同一句内的词：强载体单独出现即可；弱载体（榜/字/信）必须配上书写动作，
+    否则「陈知白站在榜下抬头看」也会被当成文字，把真裸奔放过去。
+    """
+    i = body.find(name)
+    if i < 0:
+        return False
+    while i >= 0:
+        sent = _sentence_at(body, i)
+        strong = any(w in sent for w in TEXT_STRONG)
+        weak = any(w in sent for w in TEXT_WEAK) and any(v in sent for v in WRITE_VERB)
+        if not (strong or weak):
+            return False
+        i = body.find(name, i + 1)
+    return True
+
+
+def _named_only_as_text(body, names):
+    """正文点到的名字，是不是全都只作画面文字（一处不满足就不豁免）。"""
+    names = [n for n in (names or []) if n]
+    return bool(names) and all(_name_in_text(body, n) for n in names)
 
 
 # ---------------- 群演卡 ----------------
@@ -271,12 +317,16 @@ def audit(p, eps=None, write=True):
     look_miss = []
     crowd = {}
     bare_shots = []
+    bare_text = []          # 人名只作画面文字 / 远景集体，不拦，只供核对
     bare_empty = []
     waived_bare = 0
     gc_shots = 0
     gc_kinds = set()
     inferred = {}
-    pn = [n for n in A._names(p, "人物") if n]
+    # 人物名单取本项目的资产索引键。不能用 A._names(p,"人物")：那个函数对"人物"
+    # 读的是全局 声音设定.json（一直是项目1 的音色表），换项目后名单是别人的角色，
+    # 「正文点名了角色却没挂参考图」这一档永远匹配不到，bare_shots 恒为 0。
+    pn = [n for n in (A.load_index(p).get("人物") or {}) if n]
     gcn = gc_names(p)
     for ep, s in all_shots(p, eps):
         shots_n += 1
@@ -305,12 +355,27 @@ def audit(p, eps=None, write=True):
             is_close = any(w in bl for w in SIZE_CLOSE) and not any(w in bl for w in SIZE_FAR)
             named = [n for n in pn if n and n in bl]
             crowd_hit = [w for w in CROWD_WORDS if w in bl]
+            is_far = any(w in bl for w in SIZE_FAR)
             if named:
-                # 正文点名了具体角色、却一张人物参考图都没挂上：最严重
-                bare_shots.append({"ep": ep, "shot": s.get("name") or "", "refs": refs,
-                                   "named": named[:4], "crowd": crowd_hit[:4],
-                                   "why": "正文写了 %s 却没有参考图" % "、".join(named),
-                                   "frag": bl[:50]})
+                # 先排两种「人名在、人不在」的情况，免得把红榜、远景军阵误判成裸奔
+                if _named_only_as_text(bl, named):
+                    bare_text.append({"ep": ep, "shot": s.get("name") or "", "refs": refs,
+                                      "named": named[:4], "kind": "文字",
+                                      "why": "「%s」只出现在画面文字里（榜单/告示/书信等），人不在画内"
+                                             % "、".join(named[:3]),
+                                      "frag": bl[:50]})
+                elif is_far and (crowd_hit or any(w in bl for w in COLLECTIVE)):
+                    bare_text.append({"ep": ep, "shot": s.get("name") or "", "refs": refs,
+                                      "named": named[:4], "kind": "远景",
+                                      "why": "远景，「%s」指兵马/人群整体，挂人物参考反而会把人放大"
+                                             % "、".join(named[:3]),
+                                      "frag": bl[:50]})
+                else:
+                    # 正文点名了具体角色、却一张人物参考图都没挂上：最严重
+                    bare_shots.append({"ep": ep, "shot": s.get("name") or "", "refs": refs,
+                                       "named": named[:4], "crowd": crowd_hit[:4],
+                                       "why": "正文写了 %s 却没有参考图" % "、".join(named),
+                                       "frag": bl[:50]})
             elif hit_cast:
                 waived_bare += 1          # 纯群戏镜，群演卡已经给了服饰与人数约束
             elif crowd_hit:
@@ -372,7 +437,8 @@ def audit(p, eps=None, write=True):
         "unresolved": unresolved, "missing_look": missing_look,
         "groupcast_used": cast_used, "look_miss_shots": look_miss,
         "crowd_uncovered": crowd_list, "crowd_covered": crowd_ok,
-        "bare_shots": bare_shots, "bare_empty": bare_empty, "bare_waived": waived_bare,
+        "bare_shots": bare_shots, "bare_text": bare_text, "bare_empty": bare_empty,
+        "bare_waived": waived_bare,
         "groupcast_shots": gc_shots, "groupcast_kinds": sorted(gc_kinds),
         "inferred": [{"name": k.split(" → ")[0], "to": k.split(" → ")[1],
                       "shots": len(v), "eps": sorted({x[0] for x in v})} for k, v in inferred.items()],
@@ -411,6 +477,16 @@ def audit_md(rep):
         for x in rep["bare_shots"]:
             L.append("| %s | %s | %s | %s | %s |" % (x["ep"], x["shot"], "、".join(x["refs"]) or "（空）",
                                                    x.get("why", ""), (x["frag"] or "").replace("|", "/")))
+        L.append("")
+    if rep.get("bare_text"):
+        L += ["## 〇·一、人名在、人不在（不拦，核对一遍即可）", "",
+              "两类：一是人名只作画面文字（红榜、告示、书信里的字）；二是远景里指兵马人群整体。",
+              "这类镜挂人物参考没有意义，反而会把人放大到画面中心。", "",
+              "| 集 | 镜 | 类型 | 正文里的人名 | 豁免理由 | 画面摘要 |", "|---|---|---|---|---|---|"]
+        for x in rep["bare_text"]:
+            L.append("| %s | %s | %s | %s | %s | %s |" % (
+                x["ep"], x["shot"], x.get("kind", ""), "、".join(x.get("named") or []),
+                x.get("why", ""), (x.get("frag") or "").replace("|", "/")))
         L.append("")
     if rep["crowd_uncovered"]:
         L += ["## 零、正文里出现、但没有群演卡的群体（最容易出错的临时演员）", "",
